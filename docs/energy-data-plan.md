@@ -33,6 +33,32 @@ Probed through the project's own `Http` client (generic user agent, robots.txt c
 
 Fixtures recorded under `tests/fixtures/http/` (keys `energy:energy-charts:power:{se,de,fr,es,pl,uk}` and `energy:energinet:dayahead`), one hour of data each. The fixture trimmer now keeps every entry of `production_types` (a list of series, not of articles) and trims each series instead; before that it kept only the first five types and dropped the renewable share.
 
+### ENTSO-E probe (2026-11-27)
+
+Benjamin registered, got API access and checked the terms: day-ahead prices ("Energy Prices [12.1.D]") are on ENTSO-E's list of data free to reuse. The token is the GitHub secret `ENTSOE_API_TOKEN` and a line in Benjamin's `.env`. `scripts/probe_entsoe.py` (run by Benjamin; it never prints the token) asked for 27 November:
+
+| Zone | Points | Mean | Min | Max (EUR/MWh) |
+|---|---|---|---|---|
+| SE1 | 96 | 132.3 | 64.0 | 228.8 |
+| SE2 | 96 | 134.6 | 57.7 | 257.3 |
+| SE3 | 96 | 276.6 | 169.6 | 398.8 |
+| SE4 | 95 | 315.2 | 201.0 | 447.6 |
+| FI | 95 | 200.4 | 63.7 | 302.8 |
+| DE-LU | 192 | 303.4 | 203.3 | 460.0 |
+| FR | 96 | 299.1 | 203.3 | 426.3 |
+| NL | 96 | 297.0 | 200.1 | 426.3 |
+| ES | 315 | 229.7 | 173.5 | 355.6 |
+| IT-North | 96 | 295.2 | 203.3 | 402.5 |
+| PL | 96 | 310.4 | 151.6 | 454.6 |
+| AT | 185 | 302.6 | 203.3 | 454.7 |
+
+- **Every zone answers, at 15-minute resolution,** and agrees with Energinet where both have it (SE3 276.6 in both).
+- **Missing positions:** SE4 and FI have 95 points. ENTSO-E compresses a curve by leaving out a position whose price equals the one before (curve type A03), so the parser must fill forward by `position`, not count points.
+- **More than one series:** DE-LU (192), AT (185) and ES (315) return several `TimeSeries` for one day (other auctions or classification sequences). The parser must keep one series per zone (the day-ahead auction's, at PT15M) or the means double-count.
+- **The token works as a `SECURITY_TOKEN` header;** `Authorization: Bearer` is refused. The fetcher sends the header, so the token never appears in URLs, logs or recorded fixtures.
+- **Generation (A75, realised) for Sweden** returns 6 production types (B04 gas, B12 run-of-river hydro, B14 nuclear, B16 solar, B19 onshore wind, B20 other): enough for a renewable share. This unblocks step 2 without Energy-Charts.
+- **Responses are XML**, not JSON. One request per zone (prices are per bidding zone), so 12 zones is 12 requests per publish; ENTSO-E's limit is 400 requests a minute.
+
 ## 2. How it fits the code
 
 - **Not items.** These are numbers over time, not articles, so they don't go through `fetchers/` → `items`. A new module `src/quiet_ai/pipeline/energy_data.py` fetches through the same `Http` client (robots.txt, per-host spacing, retries, fixtures) and writes to a new table:
@@ -64,7 +90,7 @@ Each step is a separate yes or no.
 2. **Generation mix.** Table, fetch, edition block and the strip with renewable share for a first set of countries. Suggested: SE, DE, FR, ES, PL (GB dropped, see step 1); Benjamin picks. Waits on the Energy-Charts license question.
 3. **Day-ahead prices.** Add Energinet prices for SE3, SE4, NO2, DK1, DK2 and DE, same strip. No license question; can go before step 2.
    **Done 2026-11-27.** `pipeline/energy_data.py` makes one request per publish (`qa run`, after ingest; also `qa ingest --record` and every `--dry-run`), stores daily mean, min and max per area in `energy_daily`, and `build_editions` puts an `energy_data` block in the energy desk's editions. The page shows each area's day (mean, range) and a 7-day ink sparkline (`build.price_spark`); phones get one line per area. The About page's Desks section names Energinet and CC BY 4.0. Settings: `energy_data:` in `settings.yaml`. Tests: `tests/test_energy_data.py`.
-4. **ENTSO-E (optional, later).** All European price zones (all four Swedish ones) and cross-border flows from one source. Needs Benjamin to register at transparency.entsoe.eu and email transparency@entsoe.eu for API access (about three working days), then put the token in `.env` and the GitHub secrets. Agents never enter the token.
+4. **ENTSO-E.** **Done 2026-11-27.** Benjamin chose ENTSO-E as the source with Energinet as the no-key fallback, and nine zones shown: SE1–SE4, FI, DE-LU, FR, PL, ES (NL, IT-North and AT are listed with `show: false`, so adding one is a settings change). `energy_data.update` makes one ENTSO-E request per shown zone (a week up to tomorrow, token in the `SECURITY_TOKEN` header), then one Energinet request for any zone it carries that ENTSO-E didn't answer. `parse_entsoe` keeps contract type A01, classification sequence 1, and fills left-out positions forward. Rows are stored per source; the block prefers ENTSO-E per day and reads older Energinet rows stored as "DE" for DE-LU. The strip credits whichever sources it used. The workflow passes `ENTSOE_API_TOKEN` to the publish and the deploy's build step only. Fixtures: `scripts/probe_entsoe.py --record` (Benjamin runs it). Originally: All European price zones (all four Swedish ones) and cross-border flows from one source. Needs Benjamin to register at transparency.entsoe.eu and email transparency@entsoe.eu for API access (about three working days), then put the token in `.env` and the GitHub secrets. Agents never enter the token.
 5. **Gas storage (optional, later).** GIE AGSI+ EU storage fill level, a figure the energy press quotes often in winter. Free key, same registration pattern; GIE must be credited.
 
 ## 4. Not chosen

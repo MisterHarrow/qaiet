@@ -110,11 +110,12 @@ jobs:
         if: env.MODE == 'collect'
         run: uv run qa ingest
 
-      # The speech keys are only in this step (qa run voices the day's bulletin with bulletin.tts_engine;
+      # The speech keys and the ENTSO-E key are only in this step (and the ENTSO-E key in the deploy's build step) (qa run voices the day's bulletin with bulletin.tts_engine;
       # without its key it skips it).
       - name: Publish
         if: env.MODE == 'publish'
         env:
+          ENTSOE_API_TOKEN: ${{ secrets.ENTSOE_API_TOKEN }}
           SPEECHIFY_API_KEY: ${{ secrets.SPEECHIFY_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
@@ -141,6 +142,8 @@ jobs:
       # current figures even when the code that shows them was merged after the morning publish.
       - name: Build the site only (no model calls)
         if: env.MODE == 'deploy'
+        env:
+          ENTSOE_API_TOKEN: ${{ secrets.ENTSOE_API_TOKEN }}
         run: |
           uv run qa data
           uv run qa build

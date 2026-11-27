@@ -20,6 +20,7 @@ http:
     public.api.bsky.app: 0.3
     huggingface.co: 0.5
     api.energidataservice.dk: 15   # Energinet answers HTTP 429 after about five quick calls
+    web-api.tp.entsoe.eu: 1        # ENTSO-E allows 400 requests a minute
     api.tech.ec.europa.eu: 2       # the Commission's Agri-food Data Portal (rate-limited, no figure given)
   workers: 8                      # different hosts are fetched in parallel
 
@@ -199,19 +200,29 @@ bulletin:
   bitrate: 96k
 
 energy_data:
-  # Figures beside the energy desk's news (docs/energy-data-plan.md): today's day-ahead power price per area, with
-  # seven days of daily means. One request to Energinet's Energi Data Service per publish (CC BY 4.0, no key).
-  # Never labeled, never sent to a model, never part of the sentiment index. A failed fetch keeps the last day.
+  # Figures beside the energy desk's news (docs/energy-data-plan.md): today's day-ahead power price per bidding zone,
+  # with seven days of daily means. ENTSO-E's Transparency Platform first (day-ahead prices are on its list of data free
+  # to reuse; one request per shown zone; key in ENTSOE_API_TOKEN, sent as a header), Energinet's Energi Data Service
+  # (CC BY 4.0, no key, one request) for the zones it carries when ENTSO-E has no key or fails. Never labeled, never
+  # sent to a model, never part of the sentiment index. A failed fetch keeps the last day.
   enabled: true
   desk: energy
+  entsoe_url: https://web-api.tp.entsoe.eu/api
+  token_env: ENTSOE_API_TOKEN
   prices_url: https://api.energidataservice.dk/dataset/DayAheadPrices
-  price_areas:                    # every area the dataset carries (checked 2026-11-27); SE1, SE2 need ENTSO-E
-    - {code: SE3, label: Sweden SE3}
-    - {code: SE4, label: Sweden SE4}
-    - {code: NO2, label: Norway NO2}
-    - {code: DK1, label: Denmark DK1}
-    - {code: DK2, label: Denmark DK2}
-    - {code: DE, label: Germany}
+  price_zones:                    # Benjamin, 2026-11-27: the Nordics and the big markets; set show: true to add one
+    - {code: SE1, label: Sweden SE1, eic: 10Y1001A1001A44P}
+    - {code: SE2, label: Sweden SE2, eic: 10Y1001A1001A45N}
+    - {code: SE3, label: Sweden SE3, eic: 10Y1001A1001A46L, energinet: SE3}
+    - {code: SE4, label: Sweden SE4, eic: 10Y1001A1001A47J, energinet: SE4}
+    - {code: FI, label: Finland, eic: 10YFI-1--------U}
+    - {code: DE-LU, label: Germany, eic: 10Y1001A1001A82H, energinet: DE}
+    - {code: FR, label: France, eic: 10YFR-RTE------C}
+    - {code: PL, label: Poland, eic: 10YPL-AREA-----S}
+    - {code: ES, label: Spain, eic: 10YES-REE------0}
+    - {code: NL, label: Netherlands, eic: 10YNL----------L, show: false}
+    - {code: IT-North, label: Italy North, eic: 10Y1001A1001A73I, show: false}
+    - {code: AT, label: Austria, eic: 10YAT-APG------L, show: false}
   days: 7
   min_points: 88
 

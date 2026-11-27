@@ -305,17 +305,22 @@ class BulletinSettings(_Model):
     bitrate: str = "96k"
 
 
-class PriceArea(_Model):
-    code: str   # Energinet's PriceArea, e.g. "SE3"
-    label: str  # shown on the page
+class PriceZone(_Model):
+    code: str            # our name for the bidding zone, e.g. "SE3", "DE-LU"
+    label: str           # shown on the page
+    eic: str = ""        # ENTSO-E's EIC code for the zone
+    energinet: str = ""  # Energinet's PriceArea, when it carries the zone (the fallback)
+    show: bool = True    # listed but not shown: fetched only once shown
 
 
 class EnergyDataSettings(_Model):
     """Figures beside the energy desk's news (pipeline/energy_data.py, docs/energy-data-plan.md). No model calls."""
     enabled: bool = True
     desk: str = "energy"
-    prices_url: str = "https://api.energidataservice.dk/dataset/DayAheadPrices"  # Energinet, CC BY 4.0
-    price_areas: list[PriceArea] = Field(default_factory=list)
+    entsoe_url: str = "https://web-api.tp.entsoe.eu/api"  # day-ahead prices are on ENTSO-E's list of data free to reuse
+    token_env: str = "ENTSOE_API_TOKEN"                    # the key's environment variable (never in settings or git)
+    prices_url: str = "https://api.energidataservice.dk/dataset/DayAheadPrices"  # Energinet, CC BY 4.0, the fallback
+    price_zones: list[PriceZone] = Field(default_factory=list)
     days: int = 7             # sparkline length
     min_points: int = 88      # 15-minute prices in a day (92 on the short DST day); fewer marks the day partial
 

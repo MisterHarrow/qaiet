@@ -365,6 +365,84 @@
   "status": 200,
   "url": "https://api.energy-charts.info/public_power?country=uk&start=2026-11-26T11%3A00Z&end=2026-11-26T12%3A00Z"
  },
+ "energy:entsoe:generation:SE": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_generation_SE.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10YSE-1--------K&periodStart=202611262300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:AT": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_AT.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YAT-APG------L&out_Domain=10YAT-APG------L&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:DE-LU": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_DE-LU.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A82H&out_Domain=10Y1001A1001A82H&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:ES": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_ES.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YES-REE------0&out_Domain=10YES-REE------0&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:FI": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_FI.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YFI-1--------U&out_Domain=10YFI-1--------U&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:FR": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_FR.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YFR-RTE------C&out_Domain=10YFR-RTE------C&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:IT-North": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_IT-North.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A73I&out_Domain=10Y1001A1001A73I&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:NL": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_NL.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YNL----------L&out_Domain=10YNL----------L&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:PL": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_PL.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YPL-AREA-----S&out_Domain=10YPL-AREA-----S&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:SE1": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_SE1.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A44P&out_Domain=10Y1001A1001A44P&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:SE2": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_SE2.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A45N&out_Domain=10Y1001A1001A45N&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:SE3": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_SE3.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A46L&out_Domain=10Y1001A1001A46L&periodStart=202611252300&periodEnd=202611272300"
+ },
+ "energy:entsoe:prices:SE4": {
+  "content_type": "text/xml",
+  "file": "energy_entsoe_prices_SE4.xml",
+  "status": 200,
+  "url": "https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A47J&out_Domain=10Y1001A1001A47J&periodStart=202611252300&periodEnd=202611272300"
+ },
  "gdelt:artlist:0": {
   "content_type": "application/json; charset=utf-8",
   "file": "gdelt_artlist_0.json",
