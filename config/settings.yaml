@@ -21,6 +21,8 @@ http:
     huggingface.co: 0.5
     api.energidataservice.dk: 15   # Energinet answers HTTP 429 after about five quick calls
     web-api.tp.entsoe.eu: 1        # ENTSO-E allows 400 requests a minute
+    api.pricing.us-east-1.amazonaws.com: 0.5
+    cloudbilling.googleapis.com: 0.5
     api.tech.ec.europa.eu: 2       # the Commission's Agri-food Data Portal (rate-limited, no figure given)
   workers: 8                      # different hosts are fetched in parallel
 
@@ -259,6 +261,7 @@ model_prices:
   rankings_url: https://datasets-server.huggingface.co/filter
   rankings_max: 600
   value_tiers: [10, 25, 50]       # statistics: the cheapest model (3:1 blended price) among the arena's top N
+  strip_size: 9                   # the masthead strip under the map: each company's best-ranked model, best first
   move_periods: [30, 91, 365, 0]  # price moves over 1, 3 and 12 months and all time (0); from the daily snapshots
   companies:
     - {name: Anthropic, prefixes: [anthropic]}
@@ -274,6 +277,38 @@ model_prices:
     - {name: MiniMax, prefixes: [minimax]}
     - {name: Cohere, prefixes: [cohere]}
     - {name: Amazon, prefixes: [amazon]}
+
+gpu_prices:
+  # The AI desk's "GPU rent" strip under the map (pipeline/gpu_prices.py): the on-demand price per GPU-hour of the
+  # big AI accelerators at Microsoft Azure (official Retail Prices API, no key, one request per publish): the
+  # cheapest region's machine price divided by its GPUs. AWS and Google Cloud need free keys first (Benjamin decides).
+  # A daily snapshot draws the sparkline. Never labeled or part of the sentiment index.
+  enabled: true
+  azure_url: https://prices.azure.com/api/retail/prices
+  # Per GPU: Azure's machine, AWS's instance type and Google Cloud's machine parts (SKU descriptions as substrings,
+  # with the machine's GPUs, vCPUs and GB of memory). A GPU a provider doesn't rent leaves its fields empty.
+  # Google's patterns were set without seeing its catalog (2026-11-29); the run log names what didn't match.
+  gpus:
+    - {label: H100, name: NVIDIA H100 80GB (8 per machine), azure_sku: Standard_ND96isr_H100_v5, gpus: 8,
+       aws_type: p5.48xlarge,
+       gcp_gpu_sku: H100 80GB GPU, gcp_core_sku: A3 Instance Core, gcp_ram_sku: A3 Instance Ram, gcp_gpus: 8, gcp_vcpus: 208, gcp_ram_gb: 1872}
+    - {label: H200, name: NVIDIA H200 141GB (8 per machine), azure_sku: Standard_ND96isr_H200_v5, gpus: 8,
+       aws_type: p5en.48xlarge,
+       gcp_gpu_sku: H200 141GB GPU, gcp_core_sku: A3 Ultra Instance Core, gcp_ram_sku: A3 Ultra Instance Ram, gcp_gpus: 8, gcp_vcpus: 224, gcp_ram_gb: 2952}
+    - {label: GB200, name: NVIDIA GB200 (4 per machine), azure_sku: Standard_ND128isr_NDR_GB200_v6, gpus: 4}
+    - {label: MI300X, name: AMD MI300X (8 per machine), azure_sku: Standard_ND96is_MI300X_v5, gpus: 8}
+    - {label: A100, name: NVIDIA A100 80GB (8 per machine), azure_sku: Standard_ND96amsr_A100_v4, gpus: 8,
+       aws_type: p4de.24xlarge,
+       gcp_gpu_sku: A100 80GB GPU, gcp_core_sku: A2 Instance Core, gcp_ram_sku: A2 Instance Ram, gcp_gpus: 8, gcp_vcpus: 96, gcp_ram_gb: 1360}
+  # The table's columns (Benjamin, 2026-11-29: GPUs down the side, providers across). Only Azure has prices so far;
+  # AWS (signed with AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY) and Google Cloud (GOOGLE_CLOUD_API_KEY) use Benjamin's
+  # keys from the GitHub secrets (2026-11-29); without prices they show their note.
+  providers:
+    - {key: azure, name: Azure, url: "https://azure.microsoft.com/pricing/details/virtual-machines/linux/"}
+    - {key: aws, name: AWS, url: "https://aws.amazon.com/ec2/pricing/on-demand/", note: no prices yet}
+    - {key: gcp, name: Google Cloud, url: "https://cloud.google.com/compute/gpus-pricing", note: no prices yet}
+  days: 30
+  max_pages: 5
 
 site:
   out_dir: site                   # qa build writes here; git-ignored

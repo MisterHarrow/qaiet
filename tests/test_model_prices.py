@@ -233,3 +233,7 @@ def test_young_history_doesnt_pass_for_a_year(settings):
     model_prices.update(store, full_http(settings), settings, NOW - timedelta(days=10))
     model_prices.update(store, full_http(settings), settings, NOW)
     assert [m["days"] for m in model_prices.block(store, settings)["stats"]["moves"]] == [0]  # only all time
+
+
+def test_usd_short_drops_cents_on_whole_dollars():
+    assert [build.usd_short(v) for v in (2.0, 10.0, 1.5, 0.192, 0.07, 1000.0, None)] == ["$2", "$10", "$1.50", "$0.192", "$0.07", "$1,000", "–"]

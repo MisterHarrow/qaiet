@@ -110,12 +110,16 @@ jobs:
         if: env.MODE == 'collect'
         run: uv run qa ingest
 
-      # The speech keys and the ENTSO-E key are only in this step (and the ENTSO-E key in the deploy's build step) (qa run voices the day's bulletin with bulletin.tts_engine;
+      # The speech keys and the price keys (ENTSO-E, AWS, Google Cloud) are only in this step (the price keys also in
+      # the deploy's build step) (qa run voices the day's bulletin with bulletin.tts_engine;
       # without its key it skips it).
       - name: Publish
         if: env.MODE == 'publish'
         env:
           ENTSOE_API_TOKEN: ${{ secrets.ENTSOE_API_TOKEN }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          GOOGLE_CLOUD_API_KEY: ${{ secrets.GOOGLE_CLOUD_API_KEY }}
           SPEECHIFY_API_KEY: ${{ secrets.SPEECHIFY_API_KEY }}
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: |
@@ -144,6 +148,9 @@ jobs:
         if: env.MODE == 'deploy'
         env:
           ENTSOE_API_TOKEN: ${{ secrets.ENTSOE_API_TOKEN }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          GOOGLE_CLOUD_API_KEY: ${{ secrets.GOOGLE_CLOUD_API_KEY }}
         run: |
           uv run qa data
           uv run qa build

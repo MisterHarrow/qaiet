@@ -515,6 +515,12 @@
   "status": 200,
   "url": "https://api.github.com/search/repositories?q=topic%3Arag+created%3A%3E2026-11-10&sort=stars&order=desc&per_page=50"
  },
+ "gpu:azure:0": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "gpu_azure_0.json",
+  "status": 200,
+  "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+priceType+eq+%27Consumption%27+and+%28armSkuName+eq+%27Standard_ND96isr_H100_v5%27+or+armSkuName+eq+%27Standard_ND96isr_H200_v5%27+or+armSkuName+eq+%27Standard_ND128isr_NDR_GB200_v6%27+or+armSkuName+eq+%27Standard_ND96is_MI300X_v5%27+or+armSkuName+eq+%27Standard_ND96amsr_A100_v4%27%29"
+ },
  "hf:datasets": {
   "content_type": "application/json; charset=utf-8",
   "file": "hf_datasets.json",

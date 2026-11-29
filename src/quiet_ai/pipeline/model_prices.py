@@ -269,8 +269,16 @@ def block(store: Store, settings: Settings) -> dict | None:
     order = {c.name: i for i, c in enumerate(cfg.companies)}
     all_rows = sorted(store.conn.execute("SELECT * FROM model_prices WHERE day = ?", (day,)).fetchall(),
                       key=lambda r: (order.get(r["company"], 99), r["model_id"]))
+    # The masthead strip: each company's best-ranked model among all its listed models (not only the newest shown),
+    # best first; companies with no ranked model are left out.
+    best: dict[str, tuple[int, object]] = {}
+    for r in all_rows:
+        if (rk := _rank_of(ranks, r["name"], r["model_id"])) and (r["company"] not in best or rk["rank"] < best[r["company"]][0]):
+            best[r["company"]] = (rk["rank"], r)
+    leaders = sorted(({"company": co, "name": r["name"], "rank": rank, "input": r["input"], "output": r["output"]}
+                      for co, (rank, r) in best.items()), key=lambda m: m["rank"])
     return {"day": day, "since": then_day, "unit": "USD per million tokens", "source": "OpenRouter", "url": SOURCE_URL,
-            "per_company": cfg.per_company, "companies": companies,
+            "per_company": cfg.per_company, "companies": companies, "leaders": leaders[: cfg.strip_size],
             "stats": {**stats(all_rows, ranks, cfg.value_tiers if board else []),
                       "moves": period_moves(store, all_rows, day, cfg.move_periods)},
             "arena": {"date": board, "models": of, "url": ARENA_URL} if board else None}

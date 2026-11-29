@@ -270,6 +270,7 @@ def _env() -> Environment:
     env.filters["seal"] = seal
     env.filters["price_spark"] = price_spark
     env.filters["usd"] = usd
+    env.filters["usd_short"] = usd_short
     env.filters["month_label"] = month_label
     env.filters["pct"] = lambda v: "–" if v is None else (f"{v:+.1f}%".replace("-", "−"))
     env.filters["eur2"] = lambda v: "–" if v is None else f"{v:,.2f}".replace("-", "−").replace(",", "\u202f")
@@ -709,6 +710,15 @@ def usd(v: float | None) -> str:
     if v >= 1 or abs(round(v, 2) - v) < 1e-9:
         return f"${v:,.2f}"
     return f"${v:.3g}"
+
+
+def usd_short(v: float | None) -> str:
+    """The compact strips: $2, $1.50, $0.19, $0.07: no cents on whole dollars."""
+    if v is None:
+        return "–"
+    if v >= 1 and abs(v - round(v)) < 0.005:
+        return f"${round(v):,}"
+    return usd(v)
 
 
 def price_spark(points: list[dict], label: str, unit: str = "€ per MWh", what: str = "daily mean", step: str = "day",

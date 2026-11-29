@@ -57,8 +57,9 @@
   {# Where the coverage comes from: outlets per region (one square per country), each region's sentiment in this view,
      and a dot map that lights up where they are. Hover or focus for the counts. #}
   {% set geo_label %}{{ geo.outlets }} outlet{{ "s" if geo.outlets != 1 }} in {{ geo.countries|length }} countr{{ "ies" if geo.countries|length != 1 else "y" }}: {% for c, n in geo.countries %}{{ country_names.get(c, c) }} {{ n }}{% if not loop.last %}, {% endif %}{% endfor %}{% endset %}
-  <div class="geo-box">
-  <p class="geo-head">Outlets and sentiment by region</p>
+  {# The box opens and closes (a <details>, so it works without JS); app.js remembers a closed map. #}
+  <details class="geo-box" open>
+  <summary class="geo-head">Outlets and sentiment by region</summary>
   <div class="geo" tabindex="0" role="img" aria-label="Where the coverage in this view comes from. {{ geo_label }}." style="--legend-h: {{ geo.legend_h }}">
     <ul class="geo-legend" aria-hidden="true">
       {% for r in geo.regions %}{% set v = (((e.sentiment or {}).get("places") or {}).get(r.name) or {}).get("values", {}).get("all") %}<li{% if not r.n %} class="geo-none"{% endif %}><span class="geo-region">{{ r.name }}</span><span class="geo-sqs">{% for c in r.countries %}<i class="geo-sq{% if c.n > 3 %} n3{% elif c.n > 1 %} n2{% elif c.n %} n1{% endif %}" title="{{ c.name }}: {{ c.n }} outlet{{ "s" if c.n != 1 }}"></i>{% endfor %}</span><b class="geo-sent{% if v is not none and v <= -0.15 %} crit{% elif v is not none and v >= 0.15 %} pos{% endif %}">{{ v|signed }}</b></li>{% endfor %}
@@ -66,18 +67,15 @@
     {{ geo.svg }}
     <span class="geo-tip" aria-hidden="true"><span class="tip-head">{{ geo.outlets }} outlet{{ "s" if geo.outlets != 1 }} · {{ geo.countries|length }} countr{{ "ies" if geo.countries|length != 1 else "y" }}</span>{% for c, n in geo.countries %}<span class="tip-row">{{ country_names.get(c, c) }}<b>{{ n }}</b></span>{% endfor %}</span>
   </div>
-  </div>
+  </details>
   {% endif %}
-  {# The day's line runs across the page under both. #}
+  {# Under both: the desk's price strips (energy, food), then the day's line across the page (Benjamin, 2026-11-29: map, prices, then the line). #}
   <div class="mb-lead">
   {% if frozen_date %}
   <p class="partial">The edition published on {{ frozen_date }} at {{ updated }} {{ tz_name }}. It no longer changes. <a href="{{ base or './' }}">Today's overview</a></p>
   {% endif %}
   {% if data_since and not frozen_date %}
   <p class="partial">Collecting since {{ data_since }}, so this view covers less than {{ period.label }} so far. It fills in as the days pass.</p>
-  {% endif %}
-  {% if e.weather %}
-  <p class="weather">{{ e.weather }}</p>
   {% endif %}
   {% if e.energy_data %}
   {# Figures beside the news (pipeline/energy_data.py): never labeled, never in the index. Ink only, no stance colors. #}
@@ -102,6 +100,46 @@
       {% endfor %}
     </ul>
   </section>
+  {% endif %}
+  {% if e.model_prices and e.model_prices.leaders %}
+  {# The AI desk's price strips under the map, like energy and food: each company's best-ranked model, then GPU rent.
+     The full model price section (sorting, statistics) stays further down the page. #}
+  {% set ml = e.model_prices %}
+  <section class="data-strip" aria-labelledby="mstrip-h">
+    <h2 class="eyebrow" id="mstrip-h">Model prices<span class="eyebrow-note">each company's best, by arena rank · $ per million tokens, in / out · <a href="#mp-h">all models</a></span></h2>
+    <ul class="prices">
+      {% for m in ml.leaders %}
+      <li title="{{ m.name }} ({{ m.company }}): arena rank {{ m.rank }}; {{ m.input|usd }} input, {{ m.output|usd }} output per million tokens"><span class="zone"><span class="rk">#{{ m.rank }}</span>{{ m.name }} <span class="co">{{ m.company }}</span></span><span class="pv">{{ m.input|usd_short }} / {{ m.output|usd_short }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if e.gpu_prices and e.gpu_prices.rows %}
+  {# GPU rent as a table (Benjamin, 2026-11-29): GPUs down the side, providers across. A cell is the price per GPU-hour
+     in that provider's cheapest region (hover for the region and machine); the row's cheapest is marked. #}
+  {% set gp2 = e.gpu_prices %}
+  <section class="data-strip" aria-labelledby="gpu-h">
+    <h2 class="eyebrow" id="gpu-h">GPU rent<span class="eyebrow-note">$ per GPU-hour, on demand, each provider's cheapest region, {{ gp2.day|day_label }}</span></h2>
+    <table class="gpu-table">
+      <thead><tr><th scope="col">GPU</th>{% for p in gp2.providers %}<th scope="col">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for r in gp2.rows %}
+        <tr>
+          <th scope="row" title="{{ r.name }}">{{ r.gpu }}</th>
+          {% for c in r.cells %}{% set p = gp2.providers[loop.index0] %}
+          {% if c %}<td{% if gp2.providers|selectattr("has")|list|length > 1 and c.per_gpu == gp2.cheapest[r.gpu] %} class="low"{% endif %} title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPUs">{{ c.per_gpu|usd }}</td>
+          {% else %}{% set why = (r.why or [])[loop.index0] if r.why else p.note %}<td class="none"{% if why %} title="{{ p.name }}: {{ why }}"{% endif %}>–</td>{% endif %}
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% set waiting = gp2.providers|rejectattr("has")|list %}
+    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if not loop.last %} and {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash in a row means that provider doesn't rent the GPU or has no price today; hover for which.</p>
+  </section>
+  {% endif %}
+  {% if e.weather %}
+  <p class="weather">{{ e.weather }}</p>
   {% endif %}
   {% if listen %}
   {# The edition read aloud (qa bulletin). The native player works without JS; app.js adds the speed buttons. #}

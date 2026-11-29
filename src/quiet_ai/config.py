@@ -358,7 +358,49 @@ class ModelPricesSettings(_Model):
     rankings_url: str = "https://datasets-server.huggingface.co/filter"
     rankings_max: int = 600    # rows read at most (100 per request)
     value_tiers: list[int] = Field(default_factory=lambda: [10, 25, 50])  # "cheapest in the arena's top N"
+    strip_size: int = 9        # the masthead strip: this many companies' best-ranked models
     move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # price moves over these days; 0 = all time
+
+
+class GpuMachine(_Model):
+    label: str            # short, e.g. "H100"
+    name: str = ""        # shown on hover, e.g. "NVIDIA H100 SXM (8 per machine)"
+    azure_sku: str = ""   # Azure's armSkuName
+    gpus: int = 1         # GPUs in that machine (Azure's and AWS's)
+    aws_type: str = ""    # AWS instance type, e.g. p5.48xlarge (same GPU count as gpus)
+    # Google Cloud bills a GPU machine in parts: the GPUs, the vCPUs and the memory (SKU descriptions matched as
+    # substrings, "... running in <region>"). The price per GPU is the whole machine's (gcp_gpus GPUs, gcp_vcpus vCPUs,
+    # gcp_ram_gb GB) divided by its GPUs, so it compares with Azure's and AWS's; without all three parts, no price.
+    gcp_gpu_sku: str = ""
+    gcp_core_sku: str = ""
+    gcp_ram_sku: str = ""
+    gcp_gpus: int = 8
+    gcp_vcpus: int = 0
+    gcp_ram_gb: float = 0
+
+
+class GpuProvider(_Model):
+    key: str              # azure | aws | gcp; the gpu_prices.provider value
+    name: str             # the column heading
+    url: str = ""         # its price page
+    note: str = ""        # shown when it has no prices yet, e.g. "needs a key"
+
+
+class GpuPricesSettings(_Model):
+    """The AI desk's GPU prices (pipeline/gpu_prices.py): rent per GPU-hour at the big clouds. No model calls."""
+    enabled: bool = True
+    azure_url: str = "https://prices.azure.com/api/retail/prices"   # official, keyless
+    aws_url: str = "https://api.pricing.us-east-1.amazonaws.com/"     # Price List API, signed (SigV4) with a key
+    gcp_url: str = "https://cloudbilling.googleapis.com/v1/services/6F81-5844-456A/skus"  # Compute Engine's catalog
+    # The keys' environment variables (never in settings or git; Benjamin's .env and the GitHub secrets).
+    aws_key_env: str = "AWS_ACCESS_KEY_ID"
+    aws_secret_env: str = "AWS_SECRET_ACCESS_KEY"
+    gcp_key_envs: list[str] = Field(default_factory=lambda: ["GOOGLE_CLOUD_API_KEY", "GOOGLE_CLOUD_API_TOKEN"])
+    gpus: list[GpuMachine] = Field(default_factory=list)
+    providers: list[GpuProvider] = Field(default_factory=list)  # the table's columns, in order
+    days: int = 30            # daily snapshots kept in the block
+    max_pages: int = 5        # Azure and AWS pages (100 rows each) read at most
+    gcp_max_pages: int = 10   # Google catalog pages (5,000 SKUs each) read at most
 
 
 class Settings(_Model):
@@ -388,6 +430,7 @@ class Settings(_Model):
     energy_data: EnergyDataSettings = Field(default_factory=EnergyDataSettings)
     food_data: FoodDataSettings = Field(default_factory=FoodDataSettings)
     model_prices: ModelPricesSettings = Field(default_factory=ModelPricesSettings)
+    gpu_prices: GpuPricesSettings = Field(default_factory=GpuPricesSettings)
     desks: list[DeskSettings] = Field(default_factory=lambda: [DeskSettings(key="ai", label="AI", name="AI", builders=True)])
 
     @property

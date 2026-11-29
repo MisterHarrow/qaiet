@@ -17,6 +17,17 @@
   });
 })();
 
+// The map box ("Outlets and sentiment by region") opens and closes on its heading: a <details>, so it works without JS.
+// A closed map is kept closed on the next page (localStorage); open is the default.
+(function () {
+  var box = document.querySelector("details.geo-box");
+  if (!box) return;
+  try { if (localStorage.getItem("map") === "closed") box.open = false; } catch (e) {}
+  box.addEventListener("toggle", function () {
+    try { if (box.open) localStorage.removeItem("map"); else localStorage.setItem("map", "closed"); } catch (e) {}
+  });
+})();
+
 // The spoken edition: playback speed. The buttons stay hidden without JS (the native player still plays at 1x);
 // the chosen speed is kept in localStorage for the next day's bulletin.
 (function () {

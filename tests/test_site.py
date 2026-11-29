@@ -301,7 +301,7 @@ def test_coverage_map_lights_up_the_outlets_countries(tmp_path):
     assert svg.count('<circle class="lit') > 4 and "--d:" in svg
     assert build.coverage_map([{"coverage": []}]) is None
     html = build.render(edition(), tmp_path).read_text()
-    assert '<p class="geo-head">Outlets and sentiment by region</p>\n  <div class="geo" tabindex="0" role="img" aria-label="Where the coverage in this view comes from. 2 outlets in 1 country: United States 2." style="--legend-h: ' in html
+    assert '<details class="geo-box" open>\n  <summary class="geo-head">Outlets and sentiment by region</summary>\n  <div class="geo" tabindex="0" role="img" aria-label="Where the coverage in this view comes from. 2 outlets in 1 country: United States 2." style="--legend-h: ' in html
     # The map matches the legend's height on wide screens: one row per region, Europe's 21 countries on two
     assert geo["legend_h"] == build.legend_height(build.REGIONS, columns=2, pad=0.4) and build.legend_height([("A", ["X"])]) == "0.850rem"
     # two columns: rows pair up, and a row is as tall as its taller cell (here the 21-country one)

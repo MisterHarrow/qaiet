@@ -139,6 +139,14 @@ button { font: inherit; }
 /* The map's own heading sits above the legend and the dots. */
 .geo-box { margin-top: 0.75rem; }
 .geo-head { margin: 0 0 0.5rem; font: 600 0.6rem/1 var(--mono); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+/* The box opens and closes on its heading (a <details>): a quiet "hide" or "show" after it, no triangle. */
+.geo-box > summary { list-style: none; cursor: pointer; width: fit-content; }
+.geo-box > summary::-webkit-details-marker { display: none; }
+.geo-box > summary::after { margin-left: 0.7em; font-weight: 400; letter-spacing: 0.04em; color: var(--faint); text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.geo-box[open] > summary::after { content: "hide"; }
+.geo-box:not([open]) > summary::after { content: "show map"; }
+.geo-box > summary:hover, .geo-box > summary:hover::after { color: var(--ink); }
+.geo-box:not([open]) > summary { margin-bottom: 0; }
 .geo { position: relative; display: flex; align-items: flex-start; gap: 0.9rem; border-radius: 3px; cursor: default; }
 .geo:focus-visible { outline-offset: 4px; }
 .geo-legend { margin: 0; padding: 0; list-style: none; font: 0.6rem/1 var(--mono); letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
@@ -210,32 +218,44 @@ button { font: inherit; }
 .speed button:hover { color: var(--ink); border-color: var(--ink); }
 .speed button[aria-pressed="true"] { color: var(--paper); background: var(--ink); border-color: var(--ink); }
 /* Figures beside the energy desk's news (day-ahead prices): ink only, numbers in mono. Never stance colors. */
-.data-strip { max-width: 54rem; margin: 1.3rem 0 0; }
-.data-strip .eyebrow { margin-bottom: 0.5rem; }
+/* Figures beside the news (energy, food and AI prices): ink only, numbers in mono. Never stance colors. Compact
+   (Benjamin, 2026-11-29: "so the data can be consumed quicker"): one line per item (name, figure, detail, week),
+   in three columns on wide screens, two on tablets, one on phones. */
+.data-strip { max-width: 72rem; margin: 1.1rem 0 0; }
+.data-strip .eyebrow { margin-bottom: 0.3rem; }
 .data-strip .eyebrow-note a { color: inherit; text-decoration-color: var(--rule); }
 .data-strip .eyebrow-note a:hover { color: var(--signal); }
-.prices { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem 1.6rem; }
+.prices { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 2rem; }
 .prices li {
-  display: grid; grid-template-columns: auto 1fr auto; grid-template-areas: "zone zone zone" "pv range spark";
-  align-items: baseline; column-gap: 0.5rem; padding-top: 0.4rem; border-top: 1px solid var(--rule); min-width: 0;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; grid-template-areas: "zone pv range spark";
+  align-items: center; column-gap: 0.5rem; padding: 0.22rem 0; border-top: 1px solid var(--wash); min-width: 0;
 }
-.prices .zone { grid-area: zone; font: 0.78rem/1.3 var(--sans); color: var(--muted); }
-.prices .pv { grid-area: pv; font: 500 1.15rem/1.2 var(--mono); font-variant-numeric: tabular-nums; }
-.prices .range { grid-area: range; font: 0.72rem/1.2 var(--mono); color: var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.prices .zone { grid-area: zone; min-width: 0; font: 0.8rem/1.25 var(--sans); color: var(--muted); }
+.prices .zone .rk { font: 0.7rem/1 var(--mono); color: var(--faint); margin-right: 0.35em; font-variant-numeric: tabular-nums; }
+.prices .zone .co { color: var(--faint); }
+.prices .pv { grid-area: pv; font: 500 0.8rem/1.25 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; }  /* the size of the name beside it */
+.prices .range { grid-area: range; font: 0.68rem/1.2 var(--mono); color: var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.prices .range:empty { display: none; }
 .prices .range abbr { text-decoration: none; }
-.spark-mini { grid-area: spark; align-self: center; overflow: visible; }
+.spark-mini { grid-area: spark; align-self: center; overflow: visible; width: 56px; height: 18px; }
 .spark-mini polyline { fill: none; stroke: var(--ink); stroke-width: 1.25; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
 .spark-mini circle { fill: var(--ink); }
 .spark-mini circle.day { fill: var(--faint); }
-@media (max-width: 48rem) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.55rem 1.1rem; } }
-/* Phones: one line per area (name, price, range, week), so six areas stay short. */
-@media (max-width: 34rem) {
-  .prices { grid-template-columns: 1fr; gap: 0; }
-  .prices li { grid-template-columns: minmax(0, 1fr) auto auto auto; grid-template-areas: "zone pv range spark"; padding: 0.35rem 0; }
-  .prices li { align-items: center; }
-  .prices .zone { min-width: 0; line-height: 1.25; } /* long names wrap rather than lose their end (a fertiliser's month) */
-  .prices .pv { font-size: 1rem; }
-}
+@media (max-width: 64rem) { .prices { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.6rem; } }
+/* GPU rent: a small table, GPUs down, providers across; same type sizes as the strips. */
+.gpu-table { border-collapse: collapse; font-size: 0.8rem; min-width: 18rem; }
+.gpu-table th, .gpu-table td { padding: 0.22rem 0 0.22rem 1.6rem; border-top: 1px solid var(--wash); text-align: right; white-space: nowrap; }
+.gpu-table th:first-child { padding-left: 0; text-align: left; }
+.gpu-table thead th { border-top: 0; font: 0.68rem/1.2 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--faint); font-weight: 400; }
+.gpu-table thead th a { color: inherit; text-decoration-color: var(--rule); }
+.gpu-table thead th a:hover { color: var(--signal); }
+.gpu-table tbody th { font: 400 0.8rem/1.25 var(--sans); color: var(--muted); }
+.gpu-table td { font: 500 0.8rem/1.25 var(--mono); font-variant-numeric: tabular-nums; }
+.gpu-table td.none { color: var(--faint); font-weight: 400; }
+.gpu-table td.low { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 3px; }
+.gpu-note { margin: 0.3rem 0 0; font-size: 0.74rem; color: var(--faint); }
+@media (max-width: 38rem) { .gpu-table { width: 100%; min-width: 0; } .gpu-table th, .gpu-table td { padding-left: 0.8rem; } }
+@media (max-width: 38rem) { .prices { grid-template-columns: 1fr; } }
 .notice { max-width: 52rem; margin: 1.1rem 0 0; padding: 0.7rem 0.9rem; border-left: 3px solid var(--signal); background: var(--wash); font-size: 0.9rem; color: var(--muted); }
 
 .eyebrow { margin: 0 0 0.6rem; font: 600 0.72rem/1.3 var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
@@ -661,8 +681,9 @@ summary:hover { color: var(--ink); }
 .colophon p { margin: 0 0 0.75rem; max-width: 46rem; }
 .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font: 0.7rem/1.5 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; }
 
+.geo-box > summary::before { content: ""; position: absolute; inset: -0.6rem -0.35rem; }
 /* Hit areas: small controls get an invisible pad, so a finger finds them (about 44px tall) without anything moving. */
-.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .speed button, .data-strip .eyebrow-note a, .mp-co summary { position: relative; }
+.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary { position: relative; }
 .sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after {
   content: ""; position: absolute; inset: -0.6rem -0.35rem;
 }

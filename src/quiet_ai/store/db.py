@@ -248,6 +248,20 @@ CREATE TABLE IF NOT EXISTS model_rankings (
     PRIMARY KEY (board, date, name)
 );
 
+-- The AI desk's GPU prices (pipeline/gpu_prices.py): per day, provider and GPU, the cheapest region's price.
+CREATE TABLE IF NOT EXISTS gpu_prices (
+    day          TEXT NOT NULL,
+    provider     TEXT NOT NULL,   -- azure
+    gpu          TEXT NOT NULL,   -- H100 | H200 | GB200 | MI300X | A100
+    sku          TEXT NOT NULL,
+    region       TEXT,
+    machine_hour REAL NOT NULL,   -- USD per machine-hour
+    gpus         INTEGER NOT NULL,
+    per_gpu      REAL NOT NULL,   -- USD per GPU-hour
+    updated_at   TEXT NOT NULL,
+    PRIMARY KEY (day, provider, gpu)
+);
+
 -- Weekly or monthly figures beside a desk's news (pipeline/food_data.py): one value per metric and period.
 CREATE TABLE IF NOT EXISTS desk_figures (
     desk       TEXT NOT NULL,   -- food
