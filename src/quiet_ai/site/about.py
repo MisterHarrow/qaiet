@@ -137,9 +137,9 @@ def about_context(store: Store, settings: Settings, sources: SourcesConfig, acco
         "groups": groups,
         "desks": [{"key": d.key, "name": d.name, "subject": d.subject, "stance": d.stance, "builders": d.builders,
                    "prefix": "" if i == 0 else f"{d.key}/"} for i, d in enumerate(settings.active_desks)],
-        "energy_data": ({"desk": settings.energy_data.desk, "areas": [a.label for a in settings.energy_data.price_areas],
+        "energy_data": ({"desk": settings.energy_data.desk, "areas": [z.label for z in settings.energy_data.price_zones if z.show],
                          "days": settings.energy_data.days}
-                        if settings.energy_data.enabled and settings.energy_data.price_areas
+                        if settings.energy_data.enabled and any(z.show for z in settings.energy_data.price_zones)
                         and any(d.key == settings.energy_data.desk for d in settings.active_desks) else None),
         "food_data": ({"desk": settings.food_data.desk,
                        "figures": [f.label for f in settings.food_data.cereals + settings.food_data.dairy + settings.food_data.fertiliser]}
