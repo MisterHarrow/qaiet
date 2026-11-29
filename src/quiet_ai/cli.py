@@ -20,7 +20,7 @@ from quiet_ai.llm.client import LLM
 from quiet_ai.pipeline import archive
 from quiet_ai.pipeline import sentiment as sentiment_mod
 from quiet_ai.pipeline import edition as edition_mod
-from quiet_ai.pipeline import energy_data, food_data
+from quiet_ai.pipeline import energy_data, food_data, model_prices
 from quiet_ai.pipeline import momentum
 from quiet_ai.pipeline import narratives as narratives_mod
 from quiet_ai.pipeline import stories as story_views
@@ -309,7 +309,8 @@ def build(dry_run: DryRun = False, out: Out = None) -> None:
 def _desk_data(store: Store, ctx: Context) -> str:
     """The figures beside the desks' news (energy prices, food prices). Never raises."""
     return (f"energy: {energy_data.update(store, ctx.http, ctx.settings, ctx.now)}; "
-            f"food: {food_data.update(store, ctx.http, ctx.settings, ctx.now)}")
+            f"food: {food_data.update(store, ctx.http, ctx.settings, ctx.now)}; "
+            f"models: {model_prices.update(store, ctx.http, ctx.settings, ctx.now)}")
 
 
 @app.command()

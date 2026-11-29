@@ -494,9 +494,9 @@ summary:hover { color: var(--ink); }
 .empty .reset { margin-left: 0.5rem; padding: 0.3rem 0.7rem; color: var(--ink); background: none; border: 1px solid var(--rule); border-radius: 2px; font: 0.72rem var(--mono); text-transform: uppercase; letter-spacing: 0.06em; cursor: pointer; }
 
 /* Front-page sections: The gap and Rising */
-.gap, .rising, .narratives { margin-top: 3.2rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); }
-.gap h2, .rising-head h2, .narratives h2 { margin: 0; font: 500 1.5rem/1.25 var(--serif); letter-spacing: -0.01em; }
-.gap h2::before, .rising-head h2::before, .narratives h2::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.6rem; vertical-align: 0.15em; background: var(--signal); }
+.gap, .rising, .narratives, .model-prices { margin-top: 3.2rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); }
+.gap h2, .rising-head h2, .narratives h2, .model-prices h2 { margin: 0; font: 500 1.5rem/1.25 var(--serif); letter-spacing: -0.01em; }
+.gap h2::before, .rising-head h2::before, .narratives h2::before, .model-prices h2::before { content: ""; display: inline-block; width: 0.5rem; height: 0.5rem; margin-right: 0.6rem; vertical-align: 0.15em; background: var(--signal); }
 .section-note { margin: 0.3rem 0 0; color: var(--muted); font-size: 0.88rem; }
 
 .gap-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; margin-top: 1.3rem; }
@@ -508,6 +508,52 @@ summary:hover { color: var(--ink); }
 .gap .num { margin: 0.2rem 0 0; }
 
 .rising-filters { margin-top: 1rem; }
+/* Model prices: one small table per company, in columns like Rising. Numbers in mono, ink only. */
+.mp-groups { columns: 3 18rem; column-gap: 2.5rem; margin-top: 1.4rem; }
+.mp { width: 100%; break-inside: avoid; margin-bottom: 1.6rem; border-collapse: collapse; font-size: 0.86rem; }
+.mp caption { text-align: left; padding-bottom: 0.45rem; border-bottom: 1px solid var(--rule); margin-bottom: 0; }
+.mp thead th { font: 0.68rem/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--faint); font-weight: 400; padding: 0.45rem 0 0.2rem; }
+.mp th, .mp td { text-align: right; vertical-align: baseline; }
+.mp th:first-child { text-align: left; }
+.mp tbody th { font: 400 0.86rem/1.3 var(--sans); padding: 0.45rem 0.8rem 0.45rem 0; border-top: 1px solid var(--wash); }
+.mp td { font: 0.82rem/1.3 var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; padding: 0.45rem 0 0.45rem 0.8rem; border-top: 1px solid var(--wash); }
+.mp tbody tr:first-child th, .mp tbody tr:first-child td { border-top: 0; }
+.mp .was { display: block; font-size: 0.7rem; color: var(--faint); }
+.mp-sort { margin-top: 1rem; }
+/* Model price statistics: a row of figures, then lines, then a closed table by company. Ink only. */
+.mp-stats { margin-top: 1.3rem; max-width: 64rem; }
+.mp-figs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.6rem 1.6rem; }
+.mp-figs li { display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.45rem; border-top: 1px solid var(--rule); min-width: 0; }
+.mp-stats .lbl { font: 0.68rem/1.3 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.mp-figs .fig { font: 500 1.15rem/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.mp-figs .sub { font: 0.78rem/1.3 var(--sans); color: var(--muted); overflow-wrap: anywhere; }
+.mp-line { margin: 0.9rem 0 0; font-size: 0.86rem; display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; align-items: baseline; }
+.mp-line .lbl { margin-right: 0.2rem; }
+.mp-line b { font-weight: 600; }
+.mp-co { margin-top: 0.9rem; }
+.mp-co summary { cursor: pointer; font: 0.72rem/1 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.3rem 0; }
+.mp-co summary:hover { color: var(--ink); }
+.mp-co .mp { max-width: 52rem; margin: 0.5rem 0 0; }
+.mp-co td.co { font: 0.8rem/1.3 var(--sans); text-align: left; white-space: normal; }
+.mp-co thead th:last-child { text-align: left; }
+.mp-foot { margin: 0.6rem 0 0; font-size: 0.78rem; color: var(--faint); }
+.mp-moves { max-width: 52rem; margin: 1.1rem 0 0; }
+.mp-moves td.co { font: 0.8rem/1.3 var(--sans); text-align: left; white-space: normal; }
+.mp-moves thead th:nth-child(n+4) { text-align: left; }
+@media (max-width: 38rem) { .mp-moves thead th:nth-child(5), .mp-moves tbody td:nth-child(5) { display: none; } }
+@media (max-width: 64rem) { .mp-figs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 38rem) {
+  .mp-figs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .mp-co thead th:nth-child(2), .mp-co td:nth-child(2) { display: none; }
+}
+.mp thead th + th { padding-left: 0.8rem; }
+.mp-sort .periods-label { color: var(--faint); margin-right: 0.2rem; }
+.mp .rk { color: var(--muted); }
+.mp-all { margin-top: 1.4rem; max-width: 52rem; }
+.mp-all td.co { font: 0.8rem/1.3 var(--sans); color: var(--muted); text-align: left; white-space: normal; }
+.mp-all thead th:nth-child(2) { text-align: left; padding-left: 0.8rem; }
+.mp-all .mp-order { font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--faint); margin-left: 0.4em; }
+@media (max-width: 38rem) { .mp-all td.co { display: none; } .mp-all thead th:nth-child(2) { display: none; } }
 .rising-groups { columns: 3 20rem; column-gap: 2.5rem; margin-top: 1.4rem; }
 .rgroup { break-inside: avoid; margin-bottom: 1.6rem; }
 .rising-groups.single { columns: 1; max-width: 48rem; }
@@ -616,8 +662,8 @@ summary:hover { color: var(--ink); }
 .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font: 0.7rem/1.5 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; }
 
 /* Hit areas: small controls get an invisible pad, so a finger finds them (about 44px tall) without anything moving. */
-.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .speed button, .data-strip .eyebrow-note a { position: relative; }
-.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after {
+.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .speed button, .data-strip .eyebrow-note a, .mp-co summary { position: relative; }
+.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after {
   content: ""; position: absolute; inset: -0.6rem -0.35rem;
 }
 .card-foot summary::after { inset: -0.9rem -0.6rem -0.9rem -1.1rem; }

@@ -806,3 +806,46 @@
   if (document.hidden) document.addEventListener("visibilitychange", function once() { document.removeEventListener("visibilitychange", once); setTimeout(play, 500); });
   else setTimeout(play, 500);
 })();
+
+// Model prices: sort every listed model by input price, output price or arena rank (cheapest or best first; the
+// active button again reverses it), or go back to the tables by company. Without JS the tables by company stay.
+(function () {
+  var nav = document.querySelector(".mp-sort");
+  var all = document.querySelector(".mp-all");
+  var groups = document.querySelector(".mp-groups");
+  if (!nav || !all || !groups) return;
+  var body = all.querySelector("tbody");
+  var rows = Array.prototype.slice.call(body.querySelectorAll("tr"));
+  var order = all.querySelector(".mp-order");
+  var WORDS = { input: ["cheapest input first", "dearest input first"], output: ["cheapest output first", "dearest output first"],
+                rank: ["best ranked first", "lowest ranked first"] };
+  var state = { by: "company", desc: false };
+  function value(r, by) {
+    var v = r.dataset[by];
+    return v === "" || v === undefined ? null : parseFloat(v);
+  }
+  function apply() {
+    nav.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.sort === state.by)); });
+    var grouped = state.by === "company";
+    groups.hidden = !grouped;
+    all.hidden = grouped;
+    if (grouped) return;
+    var sorted = rows.slice().sort(function (a, b) {
+      var x = value(a, state.by), y = value(b, state.by);
+      if (x === null && y === null) return a.dataset.name.localeCompare(b.dataset.name);
+      if (x === null) return 1;  // unranked or unpriced last, whichever way
+      if (y === null) return -1;
+      return (state.desc ? y - x : x - y) || a.dataset.name.localeCompare(b.dataset.name);
+    });
+    sorted.forEach(function (r) { body.appendChild(r); });
+    if (order) order.textContent = WORDS[state.by][state.desc ? 1 : 0];
+  }
+  nav.querySelectorAll("button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (b.dataset.sort === state.by && state.by !== "company") state.desc = !state.desc;
+      else { state.by = b.dataset.sort; state.desc = false; }
+      apply();
+    });
+  });
+  nav.hidden = false;
+})();

@@ -557,6 +557,12 @@
   "status": 200,
   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=created_at_i%3E1795335576%2Cpoints%3E%3D20&hitsPerPage=500"
  },
+ "lmarena:text:0": {
+  "content_type": "application/json",
+  "file": "lmarena_text_0.json",
+  "status": 200,
+  "url": "https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&config=text&split=latest&where=%22category%22%3D%27overall%27&orderby=%22rank%22&offset=0&length=100"
+ },
  "openrouter:models": {
   "content_type": "application/json",
   "file": "openrouter_models.json",

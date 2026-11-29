@@ -219,6 +219,35 @@ CREATE TABLE IF NOT EXISTS energy_daily (
     PRIMARY KEY (source, metric, zone, day)
 );
 
+-- The AI desk's model prices (pipeline/model_prices.py): one snapshot per day, USD per million tokens.
+CREATE TABLE IF NOT EXISTS model_prices (
+    day        TEXT NOT NULL,   -- Stockholm date of the snapshot
+    model_id   TEXT NOT NULL,   -- OpenRouter's id, e.g. anthropic/claude-fable-5.2
+    company    TEXT NOT NULL,
+    name       TEXT NOT NULL,
+    created    INTEGER,         -- when OpenRouter added it (unix seconds)
+    input      REAL NOT NULL,
+    output     REAL NOT NULL,
+    cache_read REAL,
+    context    INTEGER,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (day, model_id)
+);
+
+-- LMArena's leaderboard (pipeline/model_prices.py): one row per model per published leaderboard.
+CREATE TABLE IF NOT EXISTS model_rankings (
+    board      TEXT NOT NULL,   -- text
+    date       TEXT NOT NULL,   -- the leaderboard's publish date
+    name       TEXT NOT NULL,   -- as the arena writes it, e.g. "Claude Opus 5.5 (High)"
+    name_key   TEXT NOT NULL,   -- model_prices.name_key: letters and digits, no setting
+    organization TEXT,
+    rank       INTEGER NOT NULL,
+    rating     REAL,
+    votes      REAL,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (board, date, name)
+);
+
 -- Weekly or monthly figures beside a desk's news (pipeline/food_data.py): one value per metric and period.
 CREATE TABLE IF NOT EXISTS desk_figures (
     desk       TEXT NOT NULL,   -- food

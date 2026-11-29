@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 
 from quiet_ai.config import ROOT, Settings, SourcesConfig
 from quiet_ai.llm.client import LLM
-from quiet_ai.pipeline import classify, cluster, edition, embed, energy_data, food_data, gap, momentum, narratives, relevance, sentiment, summarize
+from quiet_ai.pipeline import classify, cluster, edition, embed, energy_data, food_data, gap, model_prices, momentum, narratives, relevance, sentiment, summarize
 from quiet_ai.regions import REGIONS
 from quiet_ai.store.db import Store, iso
 
@@ -154,6 +154,7 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
     member_of = narratives.by_story(narr)
     energy_block = energy_data.block(store, settings, now) if desk == settings.energy_data.desk else None
     food_block = food_data.block(store, settings) if desk == settings.food_data.desk else None
+    prices_block = model_prices.block(store, settings) if desk == "ai" else None
     out = []
     for v in views.values():
         ed = edition.build(store, settings, sources, v.scores, v.rising, now, settings.analysis.top_stories, v.period, desk)
@@ -165,6 +166,8 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
             ed["energy_data"] = energy_block
         if desk == settings.food_data.desk:
             ed["food_data"] = food_block
+        if prices_block:
+            ed["model_prices"] = prices_block
         days = view_days[v.period.key]
         values = sentiment.period_value(hist, days)
         latest = hist["all"][-1]["date"] if hist.get("all") else None

@@ -379,6 +379,97 @@
   </div>
 </section>
 {% endif %}
+
+{% if e.model_prices %}
+{# What each company's API charges per token, model by model (pipeline/model_prices.py). Figures, not news:
+   never labeled, never in the index. Ink only. #}
+{% set mp = e.model_prices %}
+<section class="model-prices" aria-labelledby="mp-h">
+  <h2 id="mp-h">Model prices</h2>
+  <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a> of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
+  {% set st = mp.stats or {} %}
+  {% if st.market %}
+  {# Statistics over every priced model of the listed companies, not only the newest shown below. #}
+  {% set mk = st.market %}
+  <div class="mp-stats">
+    <ul class="mp-figs">
+      <li><span class="lbl">Models</span><span class="fig">{{ mk.models }}</span><span class="sub">from {{ mk.companies }} companies</span></li>
+      <li><span class="lbl">Median input</span><span class="fig">{{ mk.median_input|usd }}</span><span class="sub">per million tokens</span></li>
+      <li><span class="lbl">Median output</span><span class="fig">{{ mk.median_output|usd }}</span><span class="sub">{% if mk.output_ratio %}output costs {{ mk.output_ratio }}× input{% endif %}</span></li>
+      <li><span class="lbl">Cheapest</span><span class="fig">{{ mk.cheapest.input|usd }} / {{ mk.cheapest.output|usd }}</span><span class="sub">{{ mk.cheapest.name }}, {{ mk.cheapest.company }}</span></li>
+      <li><span class="lbl">Dearest</span><span class="fig">{{ mk.dearest.input|usd }} / {{ mk.dearest.output|usd }}</span><span class="sub">{{ mk.dearest.name }}, {{ mk.dearest.company }}</span></li>
+    </ul>
+    {% if st.value %}
+    <p class="mp-line"><span class="lbl">Best value by arena rank</span>{% for v in st.value %}<span class="mp-v">top {{ v.top }}: <b>{{ v.name }}</b> ({{ v.company }}, #{{ v.rank }}) {{ v.input|usd }} / {{ v.output|usd }}</span>{% endfor %}</p>
+    {% endif %}
+    {% set names = {30: "Past month", 91: "Past 3 months", 365: "Past 12 months", 0: "All time"} %}
+    <table class="mp mp-moves">
+      <caption class="eyebrow">Price moves</caption>
+      <thead><tr><th scope="col">Period</th><th scope="col">Cuts</th><th scope="col">Rises</th><th scope="col">Biggest cut</th><th scope="col">Biggest rise</th></tr></thead>
+      <tbody>
+        {% for m in st.moves %}
+        <tr><th scope="row">{{ names.get(m.days, m.days ~ " days") }} <span class="was">since {{ m.since|day_label }}</span></th><td>{{ m.cuts }}</td><td>{{ m.raises }}</td>
+          <td class="co">{% if m.biggest_cut %}{{ m.biggest_cut.name }} <span class="was">{{ m.biggest_cut.company }}, {{ m.biggest_cut.pct|pct }}</span>{% else %}–{% endif %}</td>
+          <td class="co">{% if m.biggest_rise %}{{ m.biggest_rise.name }} <span class="was">{{ m.biggest_rise.company }}, {{ m.biggest_rise.pct|pct }}</span>{% else %}–{% endif %}</td></tr>
+        {% else %}
+        <tr><td colspan="5" class="co">The site keeps a snapshot of these prices each day from {{ mp.day|day_label }} on; moves over the past month, 3 months, 12 months and all time show as the snapshots cover them.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <details class="mp-co">
+      <summary>Statistics by company</summary>
+      <table class="mp">
+        <thead><tr><th scope="col">Company</th><th scope="col">Models</th><th scope="col">Median input</th><th scope="col">Median output</th><th scope="col">Cheapest</th></tr></thead>
+        <tbody>
+          {% for c in st.companies %}
+          <tr><th scope="row">{{ c.name }}</th><td>{{ c.models }}</td><td>{{ c.median_input|usd }}</td><td>{{ c.median_output|usd }}</td><td class="co">{{ c.cheapest.name }} <span class="was">{{ c.cheapest.input|usd }} / {{ c.cheapest.output|usd }}</span></td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    <p class="mp-foot">Over every model OpenRouter lists for these companies. "Cheapest" and "best value" compare a blended price: three parts input to one part output.</p>
+  </div>
+  {% endif %}
+  {# Sorting (app.js; hidden without JS, which keeps the tables by company): one list of every model above,
+     cheapest or best ranked first. Pressing the active button again reverses it. #}
+  <nav class="filters mp-sort" aria-label="Sort model prices" hidden>
+    <span class="periods-label">Sort</span>
+    <button type="button" data-sort="company" aria-pressed="true">By company</button>
+    <button type="button" data-sort="input" aria-pressed="false">Input price</button>
+    <button type="button" data-sort="output" aria-pressed="false">Output price</button>
+    {% if mp.arena %}<button type="button" data-sort="rank" aria-pressed="false">Arena rank</button>{% endif %}
+  </nav>
+  <div class="mp-groups">
+    {% for c in mp.companies %}
+    <table class="mp">
+      <caption class="eyebrow">{{ c.name }}</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Output</th>{% if mp.arena %}<th scope="col">Arena</th>{% endif %}</tr></thead>
+      <tbody>
+        {% for m in c.models %}
+        <tr>
+          <th scope="row">{{ m.name }}</th>
+          <td>{{ m.input|usd }}{% if m.was and m.was.input != m.input %}<span class="was">was {{ m.was.input|usd }}</span>{% endif %}</td>
+          <td>{{ m.output|usd }}{% if m.was and m.was.output != m.output %}<span class="was">was {{ m.was.output|usd }}</span>{% endif %}</td>
+          {% if mp.arena %}<td class="rk"{% if m.arena_name %} title="{{ m.arena_name }}{% if m.rating %}: rating {{ m.rating }}{% endif %}"{% endif %}>{{ m.rank or "–" }}</td>{% endif %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endfor %}
+  </div>
+  <table class="mp mp-all" hidden>
+    <caption class="eyebrow">All {{ mp.companies|sum(attribute="models", start=[])|length }} models <span class="mp-order"></span></caption>
+    <thead><tr><th scope="col">Model</th><th scope="col">Company</th><th scope="col">Input</th><th scope="col">Output</th>{% if mp.arena %}<th scope="col">Arena</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for c in mp.companies %}{% for m in c.models %}
+      <tr data-input="{{ m.input }}" data-output="{{ m.output }}" data-rank="{{ m.rank or '' }}" data-name="{{ m.name }}">
+        <th scope="row">{{ m.name }}</th><td class="co">{{ c.name }}</td><td>{{ m.input|usd }}</td><td>{{ m.output|usd }}</td>{% if mp.arena %}<td class="rk">{{ m.rank or "–" }}</td>{% endif %}
+      </tr>
+      {% endfor %}{% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
 </main>
 
 <footer class="colophon">

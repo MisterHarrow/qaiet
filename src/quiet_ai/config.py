@@ -342,6 +342,25 @@ class FoodDataSettings(_Model):
     change_weeks: int = 4     # the change shown for weekly figures; monthly ones compare with the month before
 
 
+class ModelCompany(_Model):
+    name: str              # shown on the page
+    prefixes: list[str]    # OpenRouter's id prefixes, e.g. ["meta", "meta-llama"]
+
+
+class ModelPricesSettings(_Model):
+    """The AI desk's model prices (pipeline/model_prices.py): API price per token by model, by company. No model calls."""
+    enabled: bool = True
+    url: str = "https://openrouter.ai/api/v1/models"
+    companies: list[ModelCompany] = Field(default_factory=list)
+    per_company: int = 4       # the newest models of each company
+    change_days: int = 30      # a price shows its change since the oldest snapshot this many days back
+    # LMArena's text leaderboard (CC BY 4.0) through Hugging Face's dataset viewer; empty turns ranks off.
+    rankings_url: str = "https://datasets-server.huggingface.co/filter"
+    rankings_max: int = 600    # rows read at most (100 per request)
+    value_tiers: list[int] = Field(default_factory=lambda: [10, 25, 50])  # "cheapest in the arena's top N"
+    move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # price moves over these days; 0 = all time
+
+
 class Settings(_Model):
     db_path: str = "data/quiet-ai.db"
     db_release_url: str = ""  # public URL of the gzipped database the workflow saves (qa pull)
@@ -368,6 +387,7 @@ class Settings(_Model):
     bulletin: BulletinSettings = Field(default_factory=BulletinSettings)
     energy_data: EnergyDataSettings = Field(default_factory=EnergyDataSettings)
     food_data: FoodDataSettings = Field(default_factory=FoodDataSettings)
+    model_prices: ModelPricesSettings = Field(default_factory=ModelPricesSettings)
     desks: list[DeskSettings] = Field(default_factory=lambda: [DeskSettings(key="ai", label="AI", name="AI", builders=True)])
 
     @property

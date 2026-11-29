@@ -269,6 +269,7 @@ def _env() -> Environment:
     env.filters["narrative_chart"] = narrative_chart
     env.filters["seal"] = seal
     env.filters["price_spark"] = price_spark
+    env.filters["usd"] = usd
     env.filters["month_label"] = month_label
     env.filters["pct"] = lambda v: "–" if v is None else (f"{v:+.1f}%".replace("-", "−"))
     env.filters["eur2"] = lambda v: "–" if v is None else f"{v:,.2f}".replace("-", "−").replace(",", "\u202f")
@@ -699,6 +700,15 @@ def render_narratives(narratives: list[dict], out_dir: Path, tz: str = "Europe/S
     (page_dir / "index.html").write_text(html, encoding="utf-8")
     shutil.copytree(HERE / "static", out_dir / "static", dirs_exist_ok=True)
     return page_dir / "index.html"
+
+
+def usd(v: float | None) -> str:
+    """$15.00, $3.00, $0.10, $0.075: two decimals, or three significant digits for a price two decimals would round."""
+    if v is None:
+        return "–"
+    if v >= 1 or abs(round(v, 2) - v) < 1e-9:
+        return f"${v:,.2f}"
+    return f"${v:.3g}"
 
 
 def price_spark(points: list[dict], label: str, unit: str = "€ per MWh", what: str = "daily mean", step: str = "day",

@@ -246,6 +246,35 @@ food_data:
   points: 12
   change_weeks: 4
 
+model_prices:
+  # The AI desk's "Model prices" (pipeline/model_prices.py): each company's newest models with their API price per
+  # million input and output tokens, from OpenRouter's model list (keyless, one request per publish; usually the
+  # provider's own list price). A daily snapshot shows when a price moved. Never labeled or part of the index.
+  enabled: true
+  url: https://openrouter.ai/api/v1/models
+  per_company: 4
+  change_days: 30
+  # Each model's rank on LMArena's text leaderboard (people vote between two answers; CC BY 4.0, weekly), read from
+  # its Hugging Face dataset through the dataset viewer's JSON API: about five requests per publish.
+  rankings_url: https://datasets-server.huggingface.co/filter
+  rankings_max: 600
+  value_tiers: [10, 25, 50]       # statistics: the cheapest model (3:1 blended price) among the arena's top N
+  move_periods: [30, 91, 365, 0]  # price moves over 1, 3 and 12 months and all time (0); from the daily snapshots
+  companies:
+    - {name: Anthropic, prefixes: [anthropic]}
+    - {name: OpenAI, prefixes: [openai]}
+    - {name: Google, prefixes: [google]}
+    - {name: Meta, prefixes: [meta, meta-llama]}
+    - {name: xAI, prefixes: [x-ai]}
+    - {name: Mistral, prefixes: [mistralai]}
+    - {name: DeepSeek, prefixes: [deepseek]}
+    - {name: Alibaba (Qwen), prefixes: [qwen]}
+    - {name: Zhipu (Z.ai), prefixes: [z-ai]}
+    - {name: Moonshot (Kimi), prefixes: [moonshotai]}
+    - {name: MiniMax, prefixes: [minimax]}
+    - {name: Cohere, prefixes: [cohere]}
+    - {name: Amazon, prefixes: [amazon]}
+
 site:
   out_dir: site                   # qa build writes here; git-ignored
   editions_dir: editions          # frozen daily editions (JSON), committed by the workflow
