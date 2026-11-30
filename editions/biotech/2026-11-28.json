@@ -1,0 +1,2297 @@
+{
+ "generated_at": "2026-11-28T21:47:20+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Research-heavy day, with studies on dementia risk, sleep and heart cancer alongside a planned cancer vaccine trial in Brazil.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "bbc",
+   "label": "BBC",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "doctors without borders",
+   "label": "Doctors Without Borders",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "israel",
+   "label": "Israel",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "mounjaro",
+   "label": "Mounjaro",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "parkinson",
+   "label": "Parkinson",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "sus",
+   "label": "SUS",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "sweden",
+   "label": "Sweden",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "who",
+   "label": "WHO",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "world health organization",
+   "label": "World Health Organization",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "acg capsules",
+   "label": "ACG Capsules Inc.",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "afe",
+   "label": "AFE",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "ahf-nigeria",
+   "label": "AHF-Nigeria",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-cbd0a28c0f",
+   "rank": 1,
+   "momentum": 0.2599,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An Israeli strike near a Doctors Without Borders site in Gaza killed two people, and the charity condemned it.",
+   "track": "political",
+   "summary": {
+    "headline": "An Israeli strike near a Doctors Without Borders site in Gaza killed two people, and the charity condemned it.",
+    "track": "political",
+    "coverage": "Both outlets report the strike and the deaths of two people. ABC News (Australia) stresses the wider condemnation of attacks on health facilities, while Asharq Al-Awsat (Saudi Arabia) centres on the charity's own condemnation.",
+    "frames": [
+     {
+      "frame": "Stress condemnation of attacks on health facilities, citing the World Health Organization",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     },
+     {
+      "frame": "Report the charity's condemnation of a drone strike on its staff",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Israeli air strike on Doctors Without Borders Gaza office kills two",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The World Health Organization condemns attacks on health facilities"
+       ],
+       "rationale": "Reports an airstrike on a medical facility and the WHO condemnation, critical of the attack.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "MSF Charity Condemns Israeli Drone Strike That Killed Two Staff Outside Gaza Clinic",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5346508",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Israeli Strike That Killed 2 Security Staff"
+       ],
+       "rationale": "Condemnatory framing of a strike affecting a medical charity's staff.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-11-28/two-killed-israeli-air-strike-gaza-msf/107438266",
+    "title": "Israeli air strike on Doctors Without Borders Gaza office kills two",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Doctors Without Borders",
+    "Gaza",
+    "Israel",
+    "World Health Organization"
+   ],
+   "terms": [
+    "doctors without borders",
+    "israel",
+    "world health organization"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4a4bfdf260",
+   "rank": 2,
+   "momentum": 0.215,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Limpe Foundation described Parkinson's symptoms beyond tremor, including changes in sleep, mood and digestion.",
+   "track": "technical",
+   "summary": {
+    "headline": "The Limpe Foundation described Parkinson's symptoms beyond tremor, including changes in sleep, mood and digestion.",
+    "track": "technical",
+    "coverage": "Only one outlet, Italy's ANSA, covered the story. It reports the foundation's description of non-tremor symptoms in plain terms.",
+    "frames": [
+     {
+      "frame": "Report non-tremor Parkinson's symptoms plainly, citing the Limpe Foundation",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Sonno, umore e digestione, i sintomi del Parkinson che vanno oltre il tremore",
+       "title_en": "Sleep, mood and digestion: Parkinson's symptoms that go beyond tremor | Limpe Foundation: \"Describing secondary changes can help anticipate the",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Describing secondary changes can help anticipate"
+       ],
+       "rationale": "Plain informational piece on early Parkinson's symptoms with no hype or judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/sanita/2026/11/28/sonno-umore-e-digestione-i-sintomi-del-parkinson-che-vanno-oltre-il-tremore_46ccc4cb-cc8f-4213-be62-381411fe4c8a.html",
+    "title": "Sleep, mood and digestion: Parkinson's symptoms that go beyond tremor | Limpe Foundation: \"Describing secondary changes can help anticipate the",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Fondazione Limpe",
+    "Parkinson"
+   ],
+   "terms": [
+    "parkinson"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c609b26e1c",
+   "rank": 3,
+   "momentum": 0.2149,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Researchers identified a gene linked to herniated discs, which could become a target for tailored therapies for people at risk.",
+   "track": "technical",
+   "summary": {
+    "headline": "Researchers identified a gene linked to herniated discs, which could become a target for tailored therapies for people at risk.",
+    "track": "technical",
+    "coverage": "Only one outlet, Il Sole 24 Ore in Italy, covered the story. It presents the finding as a hopeful step toward future gene-based treatment.",
+    "frames": [
+     {
+      "frame": "Present the gene finding as a hopeful route to future tailored therapy",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Mal di schiena: ecco il gene dell'ernia del disco, un target per terapie su misura",
+       "title_en": "Back pain: the gene for the herniated disc, a target for tailored therapies | A gene therapy to treat herniated discs. It sounds like a dream, but in the future it could become the optimal strategy for those at particular risk of developing this",
+       "url": "https://www.ilsole24ore.com/art/mal-schiena-ecco-gene-ernia-disco-target-terapie-misura-AJQv2IVC",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "It sounds like a dream, but in the future it could become",
+        "Una terapia genica per trattare l'ernia del disco"
+       ],
+       "rationale": "Presents gene therapy for herniated discs as a dream-like future prospect, exceeding the current evidence.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://www.ilsole24ore.com/art/mal-schiena-ecco-gene-ernia-disco-target-terapie-misura-AJQv2IVC",
+    "title": "Back pain: the gene for the herniated disc, a target for tailored therapies | A gene therapy to treat herniated discs. It sounds like a dream, but in the future it could become the optimal strategy for those at particular risk of developing this",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "ernia del disco"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-70caada56c",
+   "rank": 4,
+   "momentum": 0.2126,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A study found older adults who feel lonely in a marriage or shared home have a 38% higher dementia risk.",
+   "track": "technical",
+   "summary": {
+    "headline": "A study found older adults who feel lonely in a marriage or shared home have a 38% higher dementia risk.",
+    "track": "technical",
+    "coverage": "Only Fox News, a US outlet, covered the story. It reported the study's finding plainly.",
+    "frames": [
+     {
+      "frame": "Report the study's dementia risk finding plainly",
+      "outlets": [
+       "Fox News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Feeling lonely in a marriage or shared home raises dementia risk by 38%, study finds",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Older adults with chronic loneliness face a 38% higher dementia risk"
+       ],
+       "rationale": "Plainly reports a study finding with its caveat that occasional loneliness showed no link.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Fox News",
+    "url": "https://www.foxnews.com/health/feeling-lonely-marriage-shared-home-raises-dementia-risk-38-percent-study-finds",
+    "title": "Feeling lonely in a marriage or shared home raises dementia risk by 38%, study finds",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Université de Bordeaux"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-627e07faba",
+   "rank": 5,
+   "momentum": 0.2124,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A study found older adults with low levels of a key vitamin sleep nearly 30 minutes less per night.",
+   "track": "technical",
+   "summary": {
+    "headline": "A study found older adults with low levels of a key vitamin sleep nearly 30 minutes less per night.",
+    "track": "technical",
+    "coverage": "Only one outlet, the New York Post in the US, covered the story. It reports the study findings plainly.",
+    "frames": [
+     {
+      "frame": "Report the study findings plainly, including longer time awake",
+      "outlets": [
+       "New York Post"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Older adults low in key vitamin sleep nearly 30 minutes less per night: study",
+       "title_en": null,
+       "url": "https://nypost.com/2026/11/28/health/older-adults-low-in-key-vitamin-sleep-nearly-30-minutes-less-per-night-study",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "People with lower levels also stayed awake longer"
+       ],
+       "rationale": "Descriptive reporting of a sleep and vitamin study.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "New York Post",
+    "url": "https://nypost.com/2026/11/28/health/older-adults-low-in-key-vitamin-sleep-nearly-30-minutes-less-per-night-study",
+    "title": "Older adults low in key vitamin sleep nearly 30 minutes less per night: study",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5cd5909623",
+   "rank": 6,
+   "momentum": 0.2073,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A cancer vaccine to be tested in Brazil will target lymphomas and stomach tumors, according to Folha de S.Paulo.",
+   "track": "technical",
+   "summary": {
+    "headline": "A cancer vaccine to be tested in Brazil will target lymphomas and stomach tumors, according to Folha de S.Paulo.",
+    "track": "technical",
+    "coverage": "Only one outlet, Folha de S.Paulo in Brazil, covered the story. It frames the vaccine study in a positive, informative way.",
+    "frames": [
+     {
+      "frame": "Present the planned Brazilian cancer vaccine trial as promising news",
+      "outlets": [
+       "Folha de S.Paulo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Vacina contra câncer em estudo no Brasil vai mirar linfomas e tumores de estômago",
+       "title_en": "Cancer vaccine in study in Brazil will target lymphomas and stomach tumors",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/vacina-contra-cancer-em-estudo-no-brasil-vai-mirar-linfomas-e-tumores-de-estomago.shtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "A vacina contra o câncer que deve ser testada no Brasil"
+       ],
+       "rationale": "Neutral-to-positive reporting on a planned cancer vaccine trial with Oxford.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Folha de S.Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/vacina-contra-cancer-em-estudo-no-brasil-vai-mirar-linfomas-e-tumores-de-estomago.shtml",
+    "title": "Cancer vaccine in study in Brazil will target lymphomas and stomach tumors",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Brasil",
+    "Covid",
+    "Epstein-Barr",
+    "Ministério da Saúde",
+    "SUS",
+    "Universidade de Oxford"
+   ],
+   "terms": [
+    "sus"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-7710773dc8",
+   "rank": 7,
+   "momentum": 0.2066,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Lee Kang-in scored his third league goal as Atletico Madrid led Elche 3-1 at half-time.",
+   "track": "economic",
+   "summary": {
+    "headline": "Lee Kang-in scored his third league goal as Atletico Madrid led Elche 3-1 at half-time.",
+    "track": "economic",
+    "coverage": "Only one outlet, Chosun Ilbo in South Korea, covered this story, and it reported the match result plainly. The item is a sports report and does not concern biotech or health tech.",
+    "frames": [
+     {
+      "frame": "Report the match score and goalscorers plainly",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "イ・ガンインがリーグ3号、アトレティコ前半3－1…グリマルドらも得点",
+       "title_en": "Lee Kang-in scores 3rd league goal, Atletico lead 3-1 at half-time against Elche; Griezmann and others also score | OSEN reporter Jeong Seung-woo: Lee Kang-in (25, Atletico Madrid) scored in the 7th minute, as Atletico Madrid went into halftime with a 2-goal lead.",
+       "url": "https://www.chosun.com/jp/sports-jp/2026/11/29/I33H333OWJCEJHTH65ZNHHGCAQ",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Lee Kang-in (25, Atletico Madrid) scored in the 7th minute"
+       ],
+       "rationale": "Plain sports match report unrelated to health technology.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/jp/sports-jp/2026/11/29/I33H333OWJCEJHTH65ZNHHGCAQ",
+    "title": "Lee Kang-in scores 3rd league goal, Atletico lead 3-1 at half-time against Elche; Griezmann and others also score | OSEN reporter Jeong Seung-woo: Lee Kang-in (25, Atletico Madrid) scored in the 7th minute, as Atletico Madrid went into halftime with a 2-goal lead.",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Atletico Madrid",
+    "Elche",
+    "Griezmann",
+    "Lee Kang-in"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5032f04d55",
+   "rank": 8,
+   "momentum": 0.2065,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Il Sole 24 Ore published a list of ten challenges for future healthcare, from population aging to cancer neuroscience.",
+   "track": "technical",
+   "summary": {
+    "headline": "Il Sole 24 Ore published a list of ten challenges for future healthcare, from population aging to cancer neuroscience.",
+    "track": "technical",
+    "coverage": "Only one outlet, Il Sole 24 Ore in Italy, covered the story. It presents the list of challenges in a plain, neutral way.",
+    "frames": [
+     {
+      "frame": "Present a list of future healthcare challenges plainly",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Dall'invecchiamento alla cancer neuroscience: un decalogo con le sfide della sanità del futuro",
+       "title_en": "From aging to cancer neuroscience: a decalogue of the challenges facing future healthcare | The aging population and the impact of related neurological diseases, big data and AI to support predictive and personalized medicine, new research areas on the",
+       "url": "https://www.ilsole24ore.com/art/dall-invecchiamento-cancer-neuroscience-decalogo-le-sfide-sanita-futuro-AJyjJuVC",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "un decalogo con le sfide della sanità del futuro"
+       ],
+       "rationale": "Neutral overview listing challenges in future healthcare without strong judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://www.ilsole24ore.com/art/dall-invecchiamento-cancer-neuroscience-decalogo-le-sfide-sanita-futuro-AJyjJuVC",
+    "title": "From aging to cancer neuroscience: a decalogue of the challenges facing future healthcare | The aging population and the impact of related neurological diseases, big data and AI to support predictive and personalized medicine, new research areas on the",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "AI",
+    "big data"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ef7b8d4d41",
+   "rank": 9,
+   "momentum": 0.2052,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Concern is being voiced about the significant impact of Fiji's HIV crisis, according to a New Zealand outlet.",
+   "track": "political",
+   "summary": {
+    "headline": "Concern is being voiced about the significant impact of Fiji's HIV crisis, according to a New Zealand outlet.",
+    "track": "political",
+    "coverage": "Only one outlet, 1News (TVNZ) in New Zealand, covered the story. It frames the HIV situation in Fiji as a crisis with significant impact.",
+    "frames": [
+     {
+      "frame": "Frame Fiji's HIV situation as a crisis with serious impact",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Concern about 'significant impact' of Fiji's HIV crisis",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/11/29/concern-about-significant-impact-of-fijis-hiv-crisis",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Concern about 'significant impact' of Fiji's HIV crisis"
+       ],
+       "rationale": "Expresses concern over an HIV crisis and calls for education and testing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/11/29/concern-about-significant-impact-of-fijis-hiv-crisis",
+    "title": "Concern about 'significant impact' of Fiji's HIV crisis",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Fiji"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-194d181647",
+   "rank": 10,
+   "momentum": 0.2016,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Researchers may have found an answer to why cancer almost never starts in the heart.",
+   "track": "technical",
+   "summary": {
+    "headline": "Researchers may have found an answer to why cancer almost never starts in the heart.",
+    "track": "technical",
+    "coverage": "Only one outlet, the New York Post in the US, covered the story. It presents the finding plainly as an answer to a long-standing scientific question.",
+    "frames": [
+     {
+      "frame": "Present a possible scientific answer to a long-standing question",
+      "outlets": [
+       "New York Post"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why you almost never hear of people having ‘heart cancer’",
+       "title_en": null,
+       "url": "https://nypost.com/2026/11/28/health/why-you-almost-never-hear-of-people-having-heart-cancer",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "A question that has long baffled scientists may now have an answer."
+       ],
+       "rationale": "Neutral explanatory framing of a biology question with no overclaiming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "New York Post",
+    "url": "https://nypost.com/2026/11/28/health/why-you-almost-never-hear-of-people-having-heart-cancer",
+    "title": "Why you almost never hear of people having ‘heart cancer’",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-25fdf56a37",
+   "rank": 11,
+   "momentum": 0.2014,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "1News reported on how insufficient sleep affects memory, saying the brain stays active during sleep.",
+   "track": "technical",
+   "summary": {
+    "headline": "1News reported on how insufficient sleep affects memory, saying the brain stays active during sleep.",
+    "track": "technical",
+    "coverage": "Only one outlet, New Zealand's 1News (TVNZ), covered the story. It frames the topic as a plain explainer on sleep and memory.",
+    "frames": [
+     {
+      "frame": "Explain how too little sleep affects memory",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Not getting enough sleep? Here’s how it's affecting your memory",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/11/29/not-getting-enough-sleep-heres-how-its-affecting-your-memory",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Sleep isn’t just a time when the brain shuts down."
+       ],
+       "rationale": "Explanatory health content on sleep and memory, neutral.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/11/29/not-getting-enough-sleep-heres-how-its-affecting-your-memory",
+    "title": "Not getting enough sleep? Here’s how it's affecting your memory",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9d33e20ebb",
+   "rank": 12,
+   "momentum": 0.2009,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Exame explains the link between a lizard's saliva and weight-loss injection pens used to treat obesity.",
+   "track": "technical",
+   "summary": {
+    "headline": "Exame explains the link between a lizard's saliva and weight-loss injection pens used to treat obesity.",
+    "track": "technical",
+    "coverage": "Only one outlet, Exame in Brazil, covered the story. It frames the lizard saliva link as background to treatments that changed obesity care.",
+    "frames": [
+     {
+      "frame": "Explain the lizard saliva origin of weight-loss drugs in positive terms",
+      "outlets": [
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Qual a relação entre a saliva de um lagarto e as canetas emagrecedoras?",
+       "title_en": "What is the link between a lizard's saliva and weight-loss pens?",
+       "url": "https://exame.com/saude/qual-a-relacao-entre-a-saliva-de-um-lagarto-e-as-canetas-emagrecedoras",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "que revolucionaram o tratamento da obesidade"
+       ],
+       "rationale": "Explains the origin of weight-loss drugs with a mildly positive note on their impact.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Exame",
+    "url": "https://exame.com/saude/qual-a-relacao-entre-a-saliva-de-um-lagarto-e-as-canetas-emagrecedoras",
+    "title": "What is the link between a lizard's saliva and weight-loss pens?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Mounjaro",
+    "Ozempic",
+    "monstro-de-gila"
+   ],
+   "terms": [
+    "mounjaro"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 3.7271,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 0,
+  "items": []
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": 0.03,
+   "technical": -0.1,
+   "political": -0.18,
+   "economic": 0.62
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-11-28",
+  "outlets": 40,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.36,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": 0.05,
+     "technical": 0.05,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.39,
+     "technical": -0.45,
+     "political": 0.0,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": -0.8,
+     "technical": null,
+     "political": -0.33,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 1.14,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.75,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": 0.36,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": 0.42,
+     "technical": 0.42,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": 1.14,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-28",
+  "at": "2026-11-30T14:09:32+00:00"
+ }
+}

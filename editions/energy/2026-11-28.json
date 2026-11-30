@@ -1,0 +1,3137 @@
+{
+ "generated_at": "2026-11-28T21:47:20+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Politics-heavy day, with a tribunal ruling on Falklands oil, strikes on Russian and Ukrainian power grids, and stalled COP31 fossil fuel talks.",
+ "terms": [
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 5,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "ukraine",
+   "label": "Ukraine",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "saudi arabia",
+   "label": "Saudi Arabia",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "south korea",
+   "label": "South Korea",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "cop31",
+   "label": "COP31",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "energy commission of nigeria",
+   "label": "Energy Commission of Nigeria",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "girabolhos",
+   "label": "Girabolhos",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "israel",
+   "label": "Israel",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "los ángeles",
+   "label": "Los Ángeles",
+   "outlets": 2,
+   "size": 3
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-744da5dbaa",
+   "rank": 1,
+   "momentum": 0.3075,
+   "features": {
+    "outlets": 5,
+    "countries": 5,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "International tribunal rejects Argentina's request to suspend the Sea Lion oil project off the Falkland Islands.",
+   "track": "political",
+   "summary": {
+    "headline": "International tribunal rejects Argentina's request to suspend the Sea Lion oil project off the Falkland Islands.",
+    "track": "political",
+    "coverage": "Coverage is mostly uniform and plain in tone. Breitbart and Dagens industri add a national-competition angle, while Exame, Free Malaysia Today and ORF report the ruling neutrally.",
+    "frames": [
+     {
+      "frame": "Report the tribunal's rejection plainly, without a national angle",
+      "outlets": [
+       "Exame",
+       "Free Malaysia Today",
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Frame the ruling as Argentina losing a dispute with Britain",
+      "outlets": [
+       "Breitbart",
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 5,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Argentina Loses Bid to Halt Oil Drilling Off Nearby British Falkland Islands",
+       "title_en": null,
+       "url": "https://www.breitbart.com/europe/2026/11/28/argentina-loses-bid-to-halt-oil-drilling-off-nearby-british-falkland-islands",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Argentina's bid to temporarily block oil drilling off the nearby U.K.-held Falkland…"
+       ],
+       "rationale": "Plain reporting of a legal ruling on a territorial drilling dispute between two countries.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Argentina nekas oljestopp vid Falklandsöarna",
+       "title_en": "Argentina denied oil stop at the Falkland Islands",
+       "url": "https://www.di.se/nyheter/argentina-nekas-oljestopp-vid-falklandsoarna",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "En internationell domstol avslår Argentinas begäran om att stoppa ett brittiskt-israeliskt oljeprojekt"
+       ],
+       "rationale": "Factual reporting of a court decision on an oil project near a disputed territory.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Argentina perde na Justiça internacional tentativa de barrar exploração de petróleo nas Malvinas",
+       "title_en": "Argentina loses at international court its bid to block oil exploration in the Falklands | The International Tribunal for the Law of the Sea rejected, by 18 votes to 3, Argentina's request to suspend an oil project in the",
+       "url": "https://exame.com/mundo/argentina-perde-na-justica-internacional-tentativa-de-barrar-exploracao-de-petroleo-nas-malvinas",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Tribunal Internacional do Direito do Mar rejeitou, por 18 votos a 3"
+       ],
+       "rationale": "Factual report of a court ruling on an oil project.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN-backed court rejects Argentine bid to halt Falklands oil project",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/un-backed-court-rejects-argentine-bid-to-halt-falklands-oil-project",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Argentina launched an arbitration process against London over the Sea Lion project"
+       ],
+       "rationale": "Descriptive legal and geopolitical report on an oil project dispute.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Ölförderung vor Falklandinseln: Seegerichtshof lehnt Stopp ab",
+       "title_en": "Oil extraction off the Falkland Islands: Sea tribunal rejects halt",
+       "url": "https://orf.at/stories/3449542",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Seegerichtshof lehnt Stopp ab"
+       ],
+       "rationale": "Plain report of a tribunal ruling on oil extraction.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/11/28/un-backed-court-rejects-argentine-bid-to-halt-falklands-oil-project",
+    "title": "UN-backed court rejects Argentine bid to halt Falklands oil project",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Argentina",
+    "Breitbart",
+    "Britain",
+    "Falkland Islands",
+    "Falklandinseln",
+    "Falklands",
+    "Falklandsöarna",
+    "Israel",
+    "Malvinas",
+    "Navitas",
+    "Rockhopper",
+    "Seegerichtshof",
+    "Storbritannien",
+    "Tribunal Internacional do Direito do Mar",
+    "U.K.",
+    "UN-backed court"
+   ],
+   "terms": [
+    "argentina",
+    "israel"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-adf223bcc8",
+   "rank": 2,
+   "momentum": 0.2522,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Russia and Ukraine struck each other's energy infrastructure, and attacks reportedly killed 10 people.",
+   "track": "political",
+   "summary": {
+    "headline": "Russia and Ukraine struck each other's energy infrastructure, and attacks reportedly killed 10 people.",
+    "track": "political",
+    "coverage": "Most outlets report the strikes on energy sites as part of the war, with Al Jazeera and TASS describing damage and casualties. Dagens industri looks at Norway's preparations, ECO relays a Zelensky warning, and Observador reports Ukrainian drone hits on Russian oil sites.",
+    "frames": [
+     {
+      "frame": "Report strikes and damage to energy and rail infrastructure",
+      "outlets": [
+       "Al Jazeera",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Warn of coming Russian attacks or sabotage on power systems",
+      "outlets": [
+       "ECO",
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Report Ukrainian drone hits on Russian oil facilities plainly",
+      "outlets": [
+       "Observador"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 5,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 5,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 4,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "Russia-Ukraine attacks have become more regular and hybrid"
+       ],
+       "rationale": "Reports deadly strikes on energy infrastructure in plain terms, with alarming but factual wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Norge rustar kraftsektorn för krig – räknar med ryskt sabotage inom ett år",
+       "title_en": "Norway arms the power sector for war – expects Russian sabotage within a year",
+       "url": "https://www.di.se/nyheter/norge-rustar-kraftsektorn-for-krig-raknar-med-ryskt-sabotage-inom-ett-ar",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Norge rustar kraftsektorn för krig",
+        "Ryssland genomför sabotage på norsk mark inom ett år"
+       ],
+       "rationale": "Frames energy infrastructure as a wartime security threat from Russia, with strongly alarmed wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Zelensky alerta para iminência de grande ataque russo à rede elétrica",
+       "title_en": "Zelensky warns of imminent large Russian attack on power grid",
+       "url": "https://eco.sapo.pt/2026/11/26/zelensky-alerta-para-iminencia-de-grande-ataque-russo-a-rede-eletrica",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "alertou esta quinta-feira que a Rússia está a preparar um novo ataque",
+        "grande envergadura às infraestruturas energéticas"
+       ],
+       "rationale": "Warning of imminent attack on energy grid conveys strong alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Locomotives, power substations damaged in Ukraine overnight — prime minister",
+       "title_en": null,
+       "url": "https://tass.com/world/2225901",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Locomotives, power substations damaged in Ukraine overnight"
+       ],
+       "rationale": "Reports damage to power substations and locomotives from an attack, a harmful event stated plainly but alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Netanyahu cede cargo de primeiro-ministro a Eisenkot",
+       "title_en": "Ukrainian drones hit Russian oil refinery | The Ukrainian offensive also targeted an oil pumping station in Samara, which had already been targeted by Kyiv attacks in the month of",
+       "url": "https://observador.pt/liveblogs/drones-ucranianos-atingem-refinaria-petrolifera-russa-em-rostov",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "A ofensiva ucraniana visou também uma estação de bombagem de petróleo"
+       ],
+       "rationale": "Plain reporting of a strike on Russian oil infrastructure with no judgment in the wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/defense/2226341",
+    "title": "Russian forces strike energy and fuel facilities in Ukraine overnight",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "Belaya Tserkov",
+    "CHEGA",
+    "Dnepropetrovsk Region",
+    "Hugo Soares",
+    "Jared Kushner",
+    "Kamenskoye",
+    "Kiev Region",
+    "Krivoi Rog",
+    "Kyiv",
+    "Norge",
+    "Rostov",
+    "Russia",
+    "Ryssland",
+    "Rússia",
+    "Samara",
+    "Ucrânia",
+    "Ukraine",
+    "Volodymyr Zelensky",
+    "Zarechye"
+   ],
+   "terms": [
+    "russia",
+    "ukraine"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-60422e1fa5",
+   "rank": 3,
+   "momentum": 0.1995,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "COP31 climate talks ended without agreement on fossil fuel language after the EU declined to back the final draft.",
+   "track": "political",
+   "summary": {
+    "headline": "COP31 climate talks ended without agreement on fossil fuel language after the EU declined to back the final draft.",
+    "track": "political",
+    "coverage": "All seven outlets treat the talks as a failure, but they differ on who is to blame and what it means. Western and Asian outlets such as NPR and The Hindu report the collapse, while Daily Sabah and TASS put the blame on the EU.",
+    "frames": [
+     {
+      "frame": "Report the collapse of talks over fossil fuel language",
+      "outlets": [
+       "la Repubblica",
+       "NPR",
+       "The Hindu",
+       "CNN Indonesia"
+      ]
+     },
+     {
+      "frame": "Blame the EU for rejecting the deal and weakening its own rules",
+      "outlets": [
+       "Daily Sabah",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Present the summit as the end of the climate movement",
+      "outlets": [
+       "The Sydney Morning Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 6,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 6,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 6,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fallimento della Cop 31 sui combustibili fossili, la Ue non vota la bozza",
+       "title_en": "Cop 31 fails on fossil fuels as the EU does not vote on the draft",
+       "url": "https://www.repubblica.it/esteri/2026/11/22/news/cop31_negoziati_fallimento_scontro_combustibili_fossili_plenaria-425741337",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Fallimento della Cop 31 sui combustibili fossili",
+        "Un passo falso: la scienza parla chiaro"
+       ],
+       "rationale": "Reports a failure and Guterres's sharp criticism.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "COP31 Berakhir Buntu, Paus Leo Desak Komitmen Iklim",
+       "title_en": "COP31 ends in deadlock, Pope Leo urges climate commitment | Pope Leo XIV urged world leaders to commit to fighting the climate crisis after COP31 ended",
+       "url": "https://www.cnnindonesia.com/teknologi/20261127094718-641-1432164/cop31-berakhir-buntu-paus-leo-desak-komitmen-iklim",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "COP31 berakhir buntu",
+        "mendesak pemimpin dunia"
+       ],
+       "rationale": "Reports the climate talks ending in deadlock and a call for commitment, a critical tone without policy argument.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU eases its own climate rules while rejecting COP31 deal",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/energy/eu-eases-its-own-climate-rules-while-rejecting-cop31-deal",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU's rejection of a final deal",
+        "absence of explicit language on transitioning away from fossil fuels"
+       ],
+       "rationale": "Critical account of the EU easing climate rules and the weakened climate deal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NPR",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+       "title_en": null,
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "U.N. climate talks collapsed over whether to mention fossil fuels"
+       ],
+       "rationale": "Reports a collapsed climate negotiation, a plainly negative outcome with no stated judgement of blame.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Sydney Morning Herald",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 was the last gasp of the climate crusades",
+       "title_en": null,
+       "url": "https://www.smh.com.au/environment/climate-change/cop31-was-the-last-gasp-of-the-climate-crusades-20261129-p61hoa.html",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "COP31 was the last gasp of the climate crusades",
+        "scaremongering"
+       ],
+       "rationale": "Dismisses climate policy push as scaremongering and argues for abundance over emissions cuts, a critical tone toward the transition.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
+       "title_en": null,
+       "url": "https://tass.com/politics/2226037",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "EU may go down in history as main obstacle of climate efforts"
+       ],
+       "rationale": "Russian ministry blames the EU for climate failures, a critical and rivalrous framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why is COP31 perceived to be a failure? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-is-cop31-perceived-to-be-a-failure-explained/article71749253.ece",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Why is COP31 perceived to be a failure?",
+        "this fund is practically underfunded"
+       ],
+       "rationale": "Explainer on climate talks, framed around perceived failure and underfunding.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "TR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Daily Sabah",
+    "url": "https://www.dailysabah.com/business/energy/eu-eases-its-own-climate-rules-while-rejecting-cop31-deal",
+    "title": "EU eases its own climate rules while rejecting COP31 deal",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "Adaptation Fund",
+    "Article 6.4",
+    "Brussels",
+    "COP31",
+    "Cop 31",
+    "E.U.",
+    "EU",
+    "Guterres",
+    "Maria Zakharova",
+    "Paris Agreement",
+    "Pope Leo XIV",
+    "Russian Foreign Ministry",
+    "Turchia",
+    "Türkiye",
+    "U.N.",
+    "Ue"
+   ],
+   "terms": [
+    "cop31"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-cfae2cf365",
+   "rank": 4,
+   "momentum": 0.171,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China announced a new flexible coal-power technology and completed tests of a 600 MW expander for compressed-air energy storage.",
+   "track": "technical",
+   "summary": {
+    "headline": "China announced a new flexible coal-power technology and completed tests of a 600 MW expander for compressed-air energy storage.",
+    "track": "technical",
+    "coverage": "Both outlets, one Chinese and one Spanish, report Chinese technical milestones in a positive, factual tone. ITHome covers flexible coal power, while Xataka covers compressed-air storage.",
+    "frames": [
+     {
+      "frame": "Report the release of flexible coal-fired generation technology",
+      "outlets": [
+       "ITHome (IT之家)"
+      ]
+     },
+     {
+      "frame": "Report completed tests of a compressed-air storage expander",
+      "outlets": [
+       "Xataka"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "我国发布全球首个高效灵活燃煤发电技术，最低可降至额定负荷 15% 稳定运行",
+       "title_en": "China releases world's first high-efficiency flexible coal-fired power generation technology, stable operation down to 15% of rated load",
+       "url": "https://www.ithome.com/1/033/947.htm",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "我国自主研发的全球首个新型高效灵活燃煤发电技术成功发布"
+       ],
+       "rationale": "Reports a technology release with stated performance figures in plain terms, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "China completa las pruebas de un expansor de 600 MW, una pieza clave para almacenar electricidad con aire comprimido",
+       "title_en": "China completes tests of a 600 MW expander, a key component for storing electricity with compressed air",
+       "url": "https://www.xataka.com/energia/china-completa-pruebas-expansor-600-mw-pieza-clave-para-almacenar-electricidad-aire-comprimido",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China completes tests of a 600 MW expander"
+       ],
+       "rationale": "Reports a storage test milestone in neutral terms with mild positivity about its role.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ],
+      [
+       "ES",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ITHome (IT之家)",
+    "url": "https://www.ithome.com/1/033/947.htm",
+    "title": "China releases world's first high-efficiency flexible coal-fired power generation technology, stable operation down to 15% of rated load",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "CCTV",
+    "China",
+    "Institute of Thermal Physics Engineering"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-db794cc285",
+   "rank": 5,
+   "momentum": 0.1627,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "President Tinubu tasked the Energy Commission with speeding up Nigeria's bioenergy industry after the country joined the Global Bioenergy Partnership.",
+   "track": "political",
+   "summary": {
+    "headline": "President Tinubu tasked the Energy Commission with speeding up Nigeria's bioenergy industry after the country joined the Global Bioenergy Partnership.",
+    "track": "political",
+    "coverage": "Both outlets are Nigerian news sites and frame the story the same way, as a presidential push to expand bioenergy. BusinessDay stresses lower reliance on petrol and diesel, while Premium Times stresses the task given to the Energy Commission.",
+    "frames": [
+     {
+      "frame": "Present the partnership as a way to cut petrol and diesel dependence",
+      "outlets": [
+       "BusinessDay"
+      ]
+     },
+     {
+      "frame": "Report the presidential order to speed up the bioenergy industry",
+      "outlets": [
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tinubu sees Nigeria’s admission into Global Bioenergy Partnership reducing dependence on petrol and diesel",
+       "title_en": null,
+       "url": "https://businessday.ng/news/article/tinubu-sees-nigerias-admission-into-global-bioenergy-partnership-reducing-dependence-on-petrol-and-diesel",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tinubu sees Nigeria’s admission into Global Bioenergy Partnership reducing dependence on petrol…",
+        "charged the Energy Commission of Nigeria with accelerating"
+       ],
+       "rationale": "Positive framing of bioenergy admission and accelerated development.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tinubu tasks Energy Commission with accelerating Nigeria’s bioenergy industry",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/business/business-news/928591-tinubu-tasks-energy-commission-with-accelerating-nigerias-bioenergy-industry.html",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tinubu tasks Energy Commission with accelerating Nigeria’s bioenergy industry",
+        "reducing dependence on petrol and diesel, lowering energy costs and creating jobs"
+       ],
+       "rationale": "Government directive to accelerate bioenergy is presented as a positive push for buildout and jobs.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/928591-tinubu-tasks-energy-commission-with-accelerating-nigerias-bioenergy-industry.html",
+    "title": "Tinubu tasks Energy Commission with accelerating Nigeria’s bioenergy industry",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Energy Commission of Nigeria",
+    "Global Bioenergy Partnership",
+    "Nigeria",
+    "Tinubu"
+   ],
+   "terms": [
+    "energy commission of nigeria"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d66c1990f4",
+   "rank": 6,
+   "momentum": 0.1353,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Taiwan's nuclear energy referendum passed with about 7 million 'yes' votes, according to Taipei Times.",
+   "track": "political",
+   "summary": {
+    "headline": "Taiwan's nuclear energy referendum passed with about 7 million 'yes' votes, according to Taipei Times.",
+    "track": "political",
+    "coverage": "Only Taipei Times, a Taiwanese outlet, covered the story. It reports the referendum result plainly.",
+    "frames": [
+     {
+      "frame": "Report the referendum result plainly, citing the vote count",
+      "outlets": [
+       "Taipei Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Nuclear energy referendum passes with 7 million ‘yes’ votes"
+       ],
+       "rationale": "Factual report of a referendum result without evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TW",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Taipei Times",
+    "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868573",
+    "title": "Nuclear energy referendum passes with 7 million ‘yes’ votes",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-4a22638649",
+   "rank": 7,
+   "momentum": 0.1353,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Singapore reached an oil deal with Saudi Arabia, and Nikkei Asia asked who benefits most from it.",
+   "track": "economic",
+   "summary": {
+    "headline": "Singapore reached an oil deal with Saudi Arabia, and Nikkei Asia asked who benefits most from it.",
+    "track": "economic",
+    "coverage": "Only one outlet, Nikkei Asia in Japan, covered the story. It frames the deal as a question about who gains most.",
+    "frames": [
+     {
+      "frame": "Question who gains most from the Singapore-Saudi oil deal",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Who benefits most from Singapore's Saudi oil deal?",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Who benefits most from Singapore's Saudi oil deal?"
+       ],
+       "rationale": "Question-style headline on an oil deal with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/opinion/who-benefits-most-from-singapore-s-saudi-oil-deal",
+    "title": "Who benefits most from Singapore's Saudi oil deal?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Saudi Arabia",
+    "Singapore"
+   ],
+   "terms": [
+    "saudi arabia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-1b84ed33e7",
+   "rank": 8,
+   "momentum": 0.1329,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An underground cable fault left hundreds of properties without power in Palmerston North, New Zealand.",
+   "track": "technical",
+   "summary": {
+    "headline": "An underground cable fault left hundreds of properties without power in Palmerston North, New Zealand.",
+    "track": "technical",
+    "coverage": "Only one outlet, 1News (TVNZ) in New Zealand, covered the story. It reports the outage and its cause as a fault.",
+    "frames": [
+     {
+      "frame": "Report the outage and its cable fault cause plainly",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Hundreds without power in Palmerston North after underground cable fault",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/11/29/hundreds-without-power-in-palmerston-north-after-underground-cable-fault",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Hundreds without power in Palmerston North after underground cable fault",
+        "1272 customers in and around Highbury lost power"
+       ],
+       "rationale": "Plain outage reporting with a negative event, no framing beyond the disruption.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/11/29/hundreds-without-power-in-palmerston-north-after-underground-cable-fault",
+    "title": "Hundreds without power in Palmerston North after underground cable fault",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Highbury",
+    "Palmerston North",
+    "Powerco"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5b04b59c3b",
+   "rank": 9,
+   "momentum": 0.1319,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Gazprom reported record gas withdrawals from storage in Germany and France during cold weather.",
+   "track": "economic",
+   "summary": {
+    "headline": "Gazprom reported record gas withdrawals from storage in Germany and France during cold weather.",
+    "track": "economic",
+    "coverage": "Only one outlet, Russia's TASS, covered the story. It frames the withdrawals as a sign of supply strain in Europe.",
+    "frames": [
+     {
+      "frame": "Stress record gas withdrawals in Europe as a cold-weather supply strain",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 5,
+      "-1": 4,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 5,
+    "-1": 4,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gazprom reports record gas withdrawals in Germany, France due to cold weather",
+       "title_en": null,
+       "url": "https://tass.com/economy/2224857",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "record gas withdrawals in Germany, France due to cold weather"
+       ],
+       "rationale": "Reports record withdrawals and falling storage levels, a worrying supply picture.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2225689",
+    "title": "Europe withdraws 10 bln cubic meters of gas from storage since heating season began",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Europe",
+    "European Union",
+    "Federal Network Agency",
+    "France",
+    "Gazprom",
+    "Germany",
+    "LNG",
+    "La Repubblica",
+    "Russia",
+    "TASS",
+    "UGS"
+   ],
+   "terms": [
+    "europe",
+    "france",
+    "germany",
+    "russia"
+   ],
+   "narrative": {
+    "id": "s-5b04b59c3b",
+    "days": 4,
+    "first": "2026-11-25",
+    "last": "2026-11-28",
+    "outlets": 1,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 5,
+     "-1": 4,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -1.56
+   }
+  },
+  {
+   "id": "s-9e8a0a00c9",
+   "rank": 10,
+   "momentum": 0.131,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Chosun Ilbo ran a promotion for a carbon heater priced around 50,000 won, saying it keeps monthly electricity bills near 20,000 won.",
+   "track": "economic",
+   "summary": {
+    "headline": "Chosun Ilbo ran a promotion for a carbon heater priced around 50,000 won, saying it keeps monthly electricity bills near 20,000 won.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Korea's Chosun Ilbo, covered this, and it presents the heater as a low-cost way to cut heating bills.",
+    "frames": [
+     {
+      "frame": "Promote a carbon heater as a cheap way to cut heating costs",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "매일 8시간 써도 전기요금 월 2만원대, 난방비 확 줄이는 카본 히터 5만원대 특가",
+       "title_en": "Even using 8 hours a day, monthly electricity bill in the 20,000 won range; carbon heater in the 50,000 won range special offer to cut heating costs",
+       "url": "https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "전기요금 월 2만원대",
+        "특가"
+       ],
+       "rationale": "Promotional sales copy pushing a heater with bargain framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/startup_story/2026/01/19/SI4XCG2GGBF6NLNOLBOBPUR2L4",
+    "title": "Even using 8 hours a day, monthly electricity bill in the 20,000 won range; carbon heater in the 50,000 won range special offer to cut heating costs",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "carbon heater"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5dc2b93cef",
+   "rank": 11,
+   "momentum": 0.1308,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An energy analyst said the Finance Ministry has delayed releasing $50 million in funding for GRIDCo transmission projects.",
+   "track": "political",
+   "summary": {
+    "headline": "An energy analyst said the Finance Ministry has delayed releasing $50 million in funding for GRIDCo transmission projects.",
+    "track": "political",
+    "coverage": "Only one outlet, Ghana's MyJoyOnline, covered the story. It frames the funding delay as a failure by the Finance Minister, citing an energy analyst.",
+    "frames": [
+     {
+      "frame": "Blame the Finance Minister for delaying transmission funding, citing an analyst",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Finance Ministry delay holding up $50m GRIDCo transmission funding – Energy analyst",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/finance-ministry-delay-holding-up-50m-gridco-transmission-funding-energy-analyst",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "accused the Finance Minister, Dr Cassiel Ato Forson, of delaying the release…"
+       ],
+       "rationale": "Critical of a funding delay for electricity transmission, framed as an accusation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/value-for-money-behind-delays-in-energy-sector-funding-approvals-energy-ministry",
+    "title": "Value for money behind delays in energy-sector funding approvals – Energy Ministry",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Cassiel Ato Forson",
+    "GRIDCo",
+    "Ghana",
+    "Kwadwo Poku",
+    "Ministry of Energy"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9e52048087",
+   "rank": 12,
+   "momentum": 0.1305,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ghana's Energy Ministry attributed recent power outages and low-voltage problems to transmission and distribution infrastructure.",
+   "track": "technical",
+   "summary": {
+    "headline": "Ghana's Energy Ministry attributed recent power outages and low-voltage problems to transmission and distribution infrastructure.",
+    "track": "technical",
+    "coverage": "Only one outlet, MyJoyOnline in Ghana, covered the story. It reported the ministry's explanation plainly.",
+    "frames": [
+     {
+      "frame": "Report the ministry's explanation of the outages plainly",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Energy Ministry blames recent power outages on transmission and distribution infrastructure",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/energy-ministry-blames-recent-power-outages-on-transmission-and-distribution-infrastructure",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "attributed recent power outages and low-voltage challenges"
+       ],
+       "rationale": "Official explanation of outages in plain, balanced wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/transmission-gaps-driving-power-outages-despite-improved-generation-energy-analyst",
+    "title": "Transmission gaps driving power outages despite improved generation – Energy analyst",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Adenta",
+    "Amasaman",
+    "Dansoman",
+    "Ghana",
+    "Kwadwo Poku",
+    "Lakeside",
+    "Ministry of Energy"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 3.7271,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 2,
+  "items": [
+   {
+    "id": "s-47870a13b5",
+    "headline": "Swedish electricity prices rose to their highest level in about four years, lifting the November bill for households in the south.",
+    "first": "2026-11-25",
+    "last": "2026-11-28",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 7,
+    "countries": 3,
+    "mean": -1.89,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 8,
+     "-1": 1,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.83
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-5b04b59c3b",
+    "headline": "Gazprom reported record gas withdrawals from storage in Germany and France during cold weather.",
+    "first": "2026-11-25",
+    "last": "2026-11-28",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -1.56,
+    "first_mean": -2.0,
+    "last_mean": -1.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 5,
+     "-1": 4,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-11-28",
+  "unit": "EUR/MWh",
+  "source": "Energinet",
+  "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices",
+  "license": "CC BY 4.0",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 154.8,
+    "min": 102.63,
+    "max": 197.8,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 99.12
+     },
+     {
+      "date": "2026-11-23",
+      "value": 141.11
+     },
+     {
+      "date": "2026-11-24",
+      "value": 191.4
+     },
+     {
+      "date": "2026-11-25",
+      "value": 218.5
+     },
+     {
+      "date": "2026-11-26",
+      "value": 282.72
+     },
+     {
+      "date": "2026-11-27",
+      "value": 276.6
+     },
+     {
+      "date": "2026-11-28",
+      "value": 154.8
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 186.64,
+    "min": 125.67,
+    "max": 229.81,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 157.69
+     },
+     {
+      "date": "2026-11-23",
+      "value": 234.74
+     },
+     {
+      "date": "2026-11-24",
+      "value": 249.11
+     },
+     {
+      "date": "2026-11-25",
+      "value": 268.93
+     },
+     {
+      "date": "2026-11-26",
+      "value": 297.03
+     },
+     {
+      "date": "2026-11-27",
+      "value": 315.89
+     },
+     {
+      "date": "2026-11-28",
+      "value": 186.64
+     }
+    ]
+   },
+   {
+    "code": "NO2",
+    "label": "Norway NO2",
+    "mean": 193.71,
+    "min": 178.05,
+    "max": 221.78,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 196.34
+     },
+     {
+      "date": "2026-11-23",
+      "value": 233.43
+     },
+     {
+      "date": "2026-11-24",
+      "value": 244.6
+     },
+     {
+      "date": "2026-11-25",
+      "value": 234.1
+     },
+     {
+      "date": "2026-11-26",
+      "value": 289.82
+     },
+     {
+      "date": "2026-11-27",
+      "value": 274.32
+     },
+     {
+      "date": "2026-11-28",
+      "value": 193.71
+     }
+    ]
+   },
+   {
+    "code": "DK1",
+    "label": "Denmark DK1",
+    "mean": 190.62,
+    "min": 136.01,
+    "max": 229.4,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 201.48
+     },
+     {
+      "date": "2026-11-23",
+      "value": 240.52
+     },
+     {
+      "date": "2026-11-24",
+      "value": 254.17
+     },
+     {
+      "date": "2026-11-25",
+      "value": 241.12
+     },
+     {
+      "date": "2026-11-26",
+      "value": 290.79
+     },
+     {
+      "date": "2026-11-27",
+      "value": 300.9
+     },
+     {
+      "date": "2026-11-28",
+      "value": 190.62
+     }
+    ]
+   },
+   {
+    "code": "DK2",
+    "label": "Denmark DK2",
+    "mean": 189.42,
+    "min": 132.78,
+    "max": 231.97,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 199.7
+     },
+     {
+      "date": "2026-11-23",
+      "value": 238.9
+     },
+     {
+      "date": "2026-11-24",
+      "value": 256.81
+     },
+     {
+      "date": "2026-11-25",
+      "value": 267.72
+     },
+     {
+      "date": "2026-11-26",
+      "value": 296.74
+     },
+     {
+      "date": "2026-11-27",
+      "value": 314.52
+     },
+     {
+      "date": "2026-11-28",
+      "value": 189.42
+     }
+    ]
+   },
+   {
+    "code": "DE",
+    "label": "Germany",
+    "mean": 191.77,
+    "min": 138.91,
+    "max": 232.03,
+    "partial": false,
+    "series": [
+     {
+      "date": "2026-11-22",
+      "value": 204.08
+     },
+     {
+      "date": "2026-11-23",
+      "value": 240.42
+     },
+     {
+      "date": "2026-11-24",
+      "value": 254.15
+     },
+     {
+      "date": "2026-11-25",
+      "value": 246.29
+     },
+     {
+      "date": "2026-11-26",
+      "value": 291.77
+     },
+     {
+      "date": "2026-11-27",
+      "value": 301.82
+     },
+     {
+      "date": "2026-11-28",
+      "value": 191.77
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.09,
+   "technical": -0.03,
+   "political": -0.28,
+   "economic": 0.18
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-11-28",
+  "outlets": 48,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.2,
+     "technical": null,
+     "political": null,
+     "economic": 0.67
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.05,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.3,
+     "technical": 0.04,
+     "political": -0.46,
+     "economic": -0.16
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": -0.03,
+     "technical": null,
+     "political": -0.12,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.88,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.44,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": -0.75,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": 0.35,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": 0.56,
+     "technical": null,
+     "political": null,
+     "economic": 0.86
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-28",
+  "at": "2026-11-30T14:09:32+00:00"
+ }
+}

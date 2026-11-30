@@ -1,0 +1,3070 @@
+{
+ "generated_at": "2026-11-28T21:47:20+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Hunger warnings led the day, with the UN's alerts on crisis areas and famine risk, alongside smaller farm and food market stories from several countries.",
+ "terms": [
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "fssai",
+   "label": "FSSAI",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "yemen",
+   "label": "Yemen",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "bisleri",
+   "label": "Bisleri",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "emmanuel macron",
+   "label": "Emmanuel Macron",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "frança",
+   "label": "França",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "houthi",
+   "label": "Houthi",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "un",
+   "label": "UN",
+   "outlets": 2,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "west asia",
+   "label": "West Asia",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "30 fermes",
+   "label": "30 fermes",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agricultura",
+   "label": "Agricultura",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agtech ireland",
+   "label": "AgTech Ireland",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-9dcf82a1d1",
+   "rank": 1,
+   "momentum": 0.3224,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "FAO and WFP warned that hunger is likely to worsen in 16 crisis areas worldwide.",
+   "track": "political",
+   "summary": {
+    "headline": "FAO and WFP warned that hunger is likely to worsen in 16 crisis areas worldwide.",
+    "track": "political",
+    "coverage": "All six outlets report the UN warning in a similar way. Some stress a global count of 16 areas, while others focus on the Middle East and its conflict, fuel costs and aid cuts.",
+    "frames": [
+     {
+      "frame": "Report the UN warning of worsening hunger across 16 areas",
+      "outlets": [
+       "DR",
+       "ORF",
+       "SRF",
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Focus on deepening hunger in the Middle East from war, fuel costs and aid cuts",
+      "outlets": [
+       "1News (TVNZ)",
+       "The National"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 7,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN Warns Famine Risks Rising as Hunger Hotspots Increase",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5346251",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "UN Warns Famine Risks Rising as Hunger Hotspots Increase"
+       ],
+       "rationale": "Famine risk and rising hunger hotspots indicate food shortage and strong alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "DR",
+       "country": "DK",
+       "kind": "news",
+       "lang": "da",
+       "title": "FN advarer: Sult og hungersnød truer 16 områder i verden",
+       "title_en": "UN warns: Hunger and famine threaten 16 areas of the world",
+       "url": "https://www.dr.dk/nyheder/seneste/fn-advarer-sult-og-hungersnoed-truer-16-omraader-i-verden",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Sult og hungersnød truer 16 områder i verden"
+       ],
+       "rationale": "Warns of hunger and famine threatening many regions, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN warns hunger will deepen in Middle East as war, fuel costs collide",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/11/28/un-warns-hunger-will-deepen-in-middle-east-as-war-fuel-costs-collide",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "UN warns hunger will deepen in Middle East",
+        "facing the gravest risk"
+       ],
+       "rationale": "Warns of deepening hunger and grave risk, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "UNO warnt vor Verschärfung von Hungersnöten",
+       "title_en": "UN warns of worsening famines",
+       "url": "https://orf.at/stories/3449438",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "UNO warnt vor Verschärfung von Hungersnöten"
+       ],
+       "rationale": "Warns of worsening famines, a strongly alarmed outlook on hunger.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Bericht von FAO und WFP – UNO: Hunger dürfte sich in 16 Krisengebieten deutlich verschärfen",
+       "title_en": "FAO and WFP UN report: hunger likely to worsen significantly in 16 crisis areas",
+       "url": "https://www.srf.ch/news/international/bericht-von-fao-und-wfp-uno-hunger-duerfte-sich-in-16-krisengebieten-deutlich-verschaerfen",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Hunger dürfte sich in 16 Krisengebieten deutlich verschärfen",
+        "Hunger-Hotspots"
+       ],
+       "rationale": "Warns of sharply worsening hunger across many crisis areas.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN warns of worsening hunger in Middle East due to conflict and aid cuts",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/2026/11/27/un-warns-of-worsening-hunger-in-middle-east-due-to-conflict-and-aid-cuts",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "UN warns of worsening hunger in Middle East"
+       ],
+       "rationale": "Warning of worsening hunger signals strongly alarmed outlook on food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "CH",
+       1
+      ],
+      [
+       "DK",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/2026/11/27/un-warns-of-worsening-hunger-in-middle-east-due-to-conflict-and-aid-cuts",
+    "title": "UN warns of worsening hunger in Middle East due to conflict and aid cuts",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "FAO",
+    "FN",
+    "Houthi",
+    "Middle East",
+    "Sudan",
+    "UN",
+    "UNO",
+    "WFP",
+    "Yemen"
+   ],
+   "terms": [
+    "houthi",
+    "un",
+    "yemen"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-134a1b5c1e",
+   "rank": 2,
+   "momentum": 0.2633,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "FAO and WFP warned that El Niño and conflict are adding hunger hotspots and raising famine risk worldwide.",
+   "track": "economic",
+   "summary": {
+    "headline": "FAO and WFP warned that El Niño and conflict are adding hunger hotspots and raising famine risk worldwide.",
+    "track": "economic",
+    "coverage": "The story is told as a food and climate risk by outlets in several countries. Al Jazeera and FAO stress famine and conflict, while Observador, Globo Rural and Infobae focus on local harvests and drought, and Scroll.in looks at migration.",
+    "frames": [
+     {
+      "frame": "Stress El Niño threats to harvests, farming and regional food security",
+      "outlets": [
+       "Observador",
+       "Globo Rural",
+       "Infobae"
+      ]
+     },
+     {
+      "frame": "Warn that conflict and El Niño are driving famine risk",
+      "outlets": [
+       "Al Jazeera",
+       "FAO"
+      ]
+     },
+     {
+      "frame": "Treat El Niño effects as a test for borders and migration rights",
+      "outlets": [
+       "Scroll.in"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Famine expect to rise due to global conflict",
+        "El Nino"
+       ],
+       "rationale": "Warns of rising famine and hunger from conflict and El Nino.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "El Niño ameaça colheitas e segurança alimentar em Moçambique",
+       "title_en": "El Niño threatens harvests and food security in Mozambique",
+       "url": "https://observador.pt/2026/11/26/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "El Niño ameaça colheitas e segurança alimentar",
+        "Moçambique entre os países de maior risco"
+       ],
+       "rationale": "Warns of harvest threats and high food security risk from El Niño.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "El Niño forte amplia pressão sobre agricultura, alimentos e adaptação climática",
+       "title_en": "Strong El Niño intensifies pressure on agriculture, food and climate adaptation",
+       "url": "https://globorural.globo.com/conteudo-de-marca/pulse-brand/noticia/2026/11/el-nino-forte-amplia-pressao-sobre-agricultura-alimentos-e-adaptacao-climatica-1.ghtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño forte amplia pressão sobre agricultura"
+       ],
+       "rationale": "Warns of pressure on agriculture from a strong El Niño, a worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El Niño amenaza con prolongar la sequía en la Amazonía y elevar el riesgo de incendios hasta 2027",
+       "title_en": "El Niño threatens to prolong drought in the Amazon and raise fire risk through 2027",
+       "url": "https://www.infobae.com/america/medio-ambiente/2026/11/28/el-nino-amenaza-con-prolongar-la-sequia-en-la-amazonia-y-elevar-el-riesgo-de-incendios-hasta-2027",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño amenaza con prolongar la sequía",
+        "elevar el riesgo de incendios"
+       ],
+       "rationale": "Warns of worsening drought and fire risk for the Amazon, a critical tone without overstatement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño climate effects will test political borders, highlight the right to migrate",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097250/el-nino-climate-effects-will-test-political-borders-highlight-the-right-to-migrate",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño climate effects will test political borders"
+       ],
+       "rationale": "Analytical piece on climate-driven migration and pastoral strain, mildly concerned.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "FAO",
+       "country": "IT",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño adds new hunger hotspots as conflict continues to drive risk of famine, warn FAO and WFP",
+       "title_en": null,
+       "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "conflict continues to drive risk of famine"
+       ],
+       "rationale": "Warns of famine and new hunger hotspots, a strongly alarmed outlook.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+    "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Africa",
+    "Amazonía",
+    "Brasil",
+    "El Nino",
+    "El Niño",
+    "FAO",
+    "Manaos",
+    "Moçambique",
+    "Organização Meteorológica Mundial (OMM)",
+    "South Asia",
+    "UN",
+    "WFP",
+    "West Asia",
+    "África austral"
+   ],
+   "terms": [
+    "brasil",
+    "el niño",
+    "un",
+    "west asia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-1738f4502c",
+   "rank": 3,
+   "momentum": 0.1744,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A couple who moved to a lychee farm describe how the change has affected their lives, according to ABC News.",
+   "track": "economic",
+   "summary": {
+    "headline": "A couple who moved to a lychee farm describe how the change has affected their lives, according to ABC News.",
+    "track": "economic",
+    "coverage": "Only ABC News in Australia covered the story. It presents the move to a lychee farm as a positive lifestyle change.",
+    "frames": [
+     {
+      "frame": "Present the move to a lychee farm as a positive life change",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tree changers find 'slice of heaven' on lychee farm",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-11-29/first-time-lychee-farmers-bought-property-on-a-whim/107435070",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "changed their lives for the better"
+       ],
+       "rationale": "Plain profile of a farm change with a positive personal outlook but no claims about technology or yields.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-11-29/first-time-lychee-farmers-bought-property-on-a-whim/107435070",
+    "title": "Tree changers find 'slice of heaven' on lychee farm",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Brett and Nichole Coad",
+    "lychee farm"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-897c3d2518",
+   "rank": 4,
+   "momentum": 0.172,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Two unusually large steers, Frank and Tiny Tim, have drawn attention as possibly among the tallest cattle in Australia.",
+   "track": "economic",
+   "summary": {
+    "headline": "Two unusually large steers, Frank and Tiny Tim, have drawn attention as possibly among the tallest cattle in Australia.",
+    "track": "economic",
+    "coverage": "Both outlets run a light human-interest story about the giant steers. The Guardian stresses their size, while ABC News (Australia) stresses Frank's rescue as a newborn calf.",
+    "frames": [
+     {
+      "frame": "Focus on the steers' record-scale size as a curiosity",
+      "outlets": [
+       "The Guardian"
+      ]
+     },
+     {
+      "frame": "Tell a warm rescue story of a calf spared from slaughter",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "How now big cows: meet Frank and Tiny Tim, perhaps the largest cattle in Australia",
+       "title_en": null,
+       "url": "https://www.theguardian.com/environment/2026/nov/27/big-cows-meet-frank-and-tiny-tim-perhaps-largest-cattle-in-australia",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "perhaps the largest cattle in Australia"
+       ],
+       "rationale": "Plain feature on two large cattle, neutral reporting.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rescued calf grows into one of Australia's tallest steers",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-11-29/tas-frank-steer-tallest-bovine-australia/107420510",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "saved Frank from slaughter as a newborn calf"
+       ],
+       "rationale": "Positive human-interest story about livestock welfare, reported plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/environment/2026/nov/27/big-cows-meet-frank-and-tiny-tim-perhaps-largest-cattle-in-australia",
+    "title": "How now big cows: meet Frank and Tiny Tim, perhaps the largest cattle in Australia",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Australia",
+    "Chris Hemsworth",
+    "Companion Cows Australia",
+    "Frank",
+    "Krystal Camilleri",
+    "Tiny Tim"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-0d3441220b",
+   "rank": 5,
+   "momentum": 0.1702,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A father-and-daughter team in Uljin, North Gyeongsang, sells freshly caught rockfish directly from the source, from 4,500 won each.",
+   "track": "economic",
+   "summary": {
+    "headline": "A father-and-daughter team in Uljin, North Gyeongsang, sells freshly caught rockfish directly from the source, from 4,500 won each.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Korea's Chosun Ilbo, covered the story. It reports the direct sale plainly as a local consumer item.",
+    "frames": [
+     {
+      "frame": "Report the direct-from-source rockfish sale plainly, with its price",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "아버지가 잡으면 딸이 손질해 산지 직송, 경북 울진 ‘볼락’ 한 마리 최저 4500원",
+       "title_en": "Father catches, daughter prepares, direct from the source: Uljin, Gyeongbuk rockfish, one fish from 4,500 won minimum",
+       "url": "https://www.chosun.com/economy/startup_story/2026/04/21/CMOGWUC5DBEQ5M3KZBEJTFLHBY",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "산지 직송"
+       ],
+       "rationale": "Product listing for fresh rockfish with a price, plain commercial description.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/startup_story/2026/04/21/CMOGWUC5DBEQ5M3KZBEJTFLHBY",
+    "title": "Father catches, daughter prepares, direct from the source: Uljin, Gyeongbuk rockfish, one fish from 4,500 won minimum",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "경북",
+    "볼락",
+    "울진"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-02081b4571",
+   "rank": 6,
+   "momentum": 0.1699,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Chosun Ilbo reported a flour-free, low-sugar sticky barley bread from Yeonggwang, made with red beans, on sale at 400 won per piece.",
+   "track": "economic",
+   "summary": {
+    "headline": "Chosun Ilbo reported a flour-free, low-sugar sticky barley bread from Yeonggwang, made with red beans, on sale at 400 won per piece.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Korea's Chosun Ilbo, covered the story. It reports the product and its sale price plainly.",
+    "frames": [
+     {
+      "frame": "Report the product and its special price plainly",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "밀가루 제로, 영광 찰보리와 팥으로 만든 53㎉ 저당 찰보리빵 1개 400원 특가",
+       "title_en": "Zero flour, 53 kcal low-sugar sticky barley bread made with Yeonggwang sticky barley and red beans, 1 piece special price of 400 won",
+       "url": "https://www.chosun.com/economy/startup_story/2026/10/02/Z4SNWLUS65GORIW6GM7VMDSZ6E",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "1개 400원 특가"
+       ],
+       "rationale": "Retail product promotion with a price, neutral description.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/startup_story/2026/10/02/Z4SNWLUS65GORIW6GM7VMDSZ6E",
+    "title": "Zero flour, 53 kcal low-sugar sticky barley bread made with Yeonggwang sticky barley and red beans, 1 piece special price of 400 won",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "영광",
+    "찰보리",
+    "팥"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8849a9144a",
+   "rank": 7,
+   "momentum": 0.1679,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ghana Standards Authority will inspect warehouses in the Ashanti Region for expired and substandard goods before Christmas",
+   "track": "political",
+   "summary": {
+    "headline": "Ghana Standards Authority will inspect warehouses in the Ashanti Region for expired and substandard goods before Christmas",
+    "track": "political",
+    "coverage": "Only one outlet, MyJoyOnline in Ghana, covered the story. It reports the planned inspections plainly.",
+    "frames": [
+     {
+      "frame": "Report the planned warehouse inspections plainly",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "GSA targets expired, substandard goods in warehouses in Ashanti Region ahead of Christmas",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/gsa-targets-expired-substandard-goods-in-warehouses-in-ashanti-region-ahead-of-christmas",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "will begin inspecting warehouses across the Ashanti Region"
+       ],
+       "rationale": "Factual announcement of a standards inspection exercise.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/gsa-targets-expired-substandard-goods-in-warehouses-in-ashanti-region-ahead-of-christmas",
+    "title": "GSA targets expired, substandard goods in warehouses in Ashanti Region ahead of Christmas",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Ashanti Region",
+    "Ghana",
+    "Ghana Standards Authority"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e896dce951",
+   "rank": 8,
+   "momentum": 0.1643,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "MyJoyOnline reports the NDC's promised farmers' service centres have not been delivered ahead of Mahama's second Farmers' Day.",
+   "track": "political",
+   "summary": {
+    "headline": "MyJoyOnline reports the NDC's promised farmers' service centres have not been delivered ahead of Mahama's second Farmers' Day.",
+    "track": "political",
+    "coverage": "Only one outlet, MyJoyOnline in Ghana, covered the story. It frames the service centres promise as unfulfilled.",
+    "frames": [
+     {
+      "frame": "Frame the service centres promise as unfulfilled by the government",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "NDC’s farmers’ service centres promise remains unfulfilled ahead of Mahama’s second Farmers’ Day celebration",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/ndcs-farmers-service-centres-promise-remains-unfulfilled-ahead-of-mahamas-second-farmers-day-celebration",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "promise remains unfulfilled"
+       ],
+       "rationale": "Criticises the government for not delivering a farm support promise.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/ndcs-farmers-service-centres-promise-remains-unfulfilled-ahead-of-mahamas-second-farmers-day-celebration",
+    "title": "NDC’s farmers’ service centres promise remains unfulfilled ahead of Mahama’s second Farmers’ Day celebration",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Farmers' Service Centres",
+    "Ghana",
+    "Mahama",
+    "NDC"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e75da844c2",
+   "rank": 9,
+   "momentum": 0.1638,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A fire broke out in a pig barn in Norway, and all the animals will be put down.",
+   "track": "economic",
+   "summary": {
+    "headline": "A fire broke out in a pig barn in Norway, and all the animals will be put down.",
+    "track": "economic",
+    "coverage": "Only NRK in Norway covered the story. It reports the fire and the decision to put down all the animals, with a focus on the loss of livestock.",
+    "frames": [
+     {
+      "frame": "Stress that all the animals will be put down after the fire",
+      "outlets": [
+       "NRK"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "NRK",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "Brenner i grisefjøs: – Alle dyra blir avlivet",
+       "title_en": "Fire in pig barn: – All the animals will be put down | Evacuation of several hundred pigs has begun. Now they must",
+       "url": "https://www.nrk.no/vestfoldogtelemark/brann-i-holmestrand_-flere-hundre-griser-evakueres-1.18090286",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Alle dyra blir avlivet",
+        "Evakuering av flere hundre griser"
+       ],
+       "rationale": "Reports a barn fire forcing the culling of hundreds of pigs, a grave tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NO",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NRK",
+    "url": "https://www.nrk.no/vestfoldogtelemark/brann-i-holmestrand_-flere-hundre-griser-evakueres-1.18090286",
+    "title": "Fire in pig barn: – All the animals will be put down | Evacuation of several hundred pigs has begun. Now they must",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Brenner",
+    "grisefjøs"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-b0b0113e64",
+   "rank": 10,
+   "momentum": 0.1622,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Zichis, a Nigerian poultry firm, targets N700 million in monthly revenue as the country's poultry supply gap widens.",
+   "track": "economic",
+   "summary": {
+    "headline": "Zichis, a Nigerian poultry firm, targets N700 million in monthly revenue as the country's poultry supply gap widens.",
+    "track": "economic",
+    "coverage": "Only Nairametrics in Nigeria covered the story. It pairs the company's revenue target with a widening poultry supply shortage.",
+    "frames": [
+     {
+      "frame": "Frame the revenue target against a widening poultry supply shortage",
+      "outlets": [
+       "Nairametrics"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/11/28/zichis-targets-n700-million-monthly-revenue-as-nigerias-poultry-supply-gap-widens",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria's poultry supply gap widens"
+       ],
+       "rationale": "Highlights a widening poultry supply gap and industry constraints.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nairametrics",
+    "url": "https://nairametrics.com/2026/11/28/zichis-targets-n700-million-monthly-revenue-as-nigerias-poultry-supply-gap-widens",
+    "title": "Zichis targets N700 million monthly revenue as Nigeria’s poultry supply gap widens",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Anthonia Chinyere Akabusi",
+    "Nairametrics",
+    "Nigeria",
+    "Zichis"
+   ],
+   "terms": [
+    "nigeria"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-0e44dca01a",
+   "rank": 11,
+   "momentum": 0.1607,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An event in São Paulo marked 300 years of coffee growing in the state.",
+   "track": "economic",
+   "summary": {
+    "headline": "An event in São Paulo marked 300 years of coffee growing in the state.",
+    "track": "economic",
+    "coverage": "Only one outlet, Globo Rural in Brazil, covered the story. It presents the event as a celebration of coffee's history in the state.",
+    "frames": [
+     {
+      "frame": "Present the event as a celebration of coffee's history",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Evento em São Paulo celebra a história de 300 anos do café no Estado",
+       "title_en": "Event in São Paulo celebrates the 300-year history of coffee in the State",
+       "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/11/evento-em-sao-paulo-celebra-a-historia-de-300-anos-do-cafe-no-estado.ghtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "celebra os 300 anos do café no Estado"
+       ],
+       "rationale": "Descriptive event coverage celebrating coffee history.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/agricultura/cafe/noticia/2026/11/evento-em-sao-paulo-celebra-a-historia-de-300-anos-do-cafe-no-estado.ghtml",
+    "title": "Event in São Paulo celebrates the 300-year history of coffee in the State",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Alexandre Magno Belchior Ribeiro",
+    "Instituto Biológico",
+    "São Paulo",
+    "São Sebastião da Grama"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-94faaad92c",
+   "rank": 12,
+   "momentum": 0.1597,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Animal Equality published a report alleging cruelty to animals on dairy farms in Maharashtra, India.",
+   "track": "political",
+   "summary": {
+    "headline": "Animal Equality published a report alleging cruelty to animals on dairy farms in Maharashtra, India.",
+    "track": "political",
+    "coverage": "Only NDTV India covered the story. It reports the cruelty allegations from the Animal Equality report in a critical tone.",
+    "frames": [
+     {
+      "frame": "Present the report's cruelty allegations as serious and well documented",
+      "outlets": [
+       "NDTV India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "महाराष्ट्र के डेयरी फार्मों में पशुओं के साथ क्रूरता, एनिमल इक्वैलिटी की रिपोर्ट में गंभीर आरोप",
+       "title_en": "Cruelty to animals in Maharashtra dairy farms, serious allegations in Animal Equality report | Several cases of cruelty to animals in dairies come to light",
+       "url": "https://ndtv.in/maharashtra-news/cruelty-towards-animals-on-dairy-farms-in-maharashtra-serious-allegations-in-animal-equality-report-12390227",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "पशुओं के साथ क्रूरता",
+        "गंभीर आरोप"
+       ],
+       "rationale": "Reports serious animal cruelty allegations in dairy farms, strongly critical.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NDTV India",
+    "url": "https://ndtv.in/maharashtra-news/cruelty-towards-animals-on-dairy-farms-in-maharashtra-serious-allegations-in-animal-equality-report-12390227",
+    "title": "Cruelty to animals in Maharashtra dairy farms, serious allegations in Animal Equality report | Several cases of cruelty to animals in dairies come to light",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Animal Equality",
+    "Maharashtra"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 3.7271,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 2,
+  "items": [
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Soybeans rise on the Chicago exchange with gains in meal and oil",
+    "first": "2026-11-25",
+    "last": "2026-11-28",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.14,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 1,
+     "0": 6,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-2e889fd8ec",
+    "headline": "Cyclone and cold front lower temperatures and keep rain in Brazil this Thursday",
+    "first": "2026-11-25",
+    "last": "2026-11-28",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 4,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-16",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 209.19,
+    "change_pct": -5.3,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 208.16
+     },
+     {
+      "date": "2026-09-07",
+      "value": 211.53
+     },
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 224.78,
+    "change_pct": 1.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 219.13
+     },
+     {
+      "date": "2026-09-07",
+      "value": 230.97
+     },
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 179.19,
+    "change_pct": -0.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 176.32
+     },
+     {
+      "date": "2026-09-07",
+      "value": 179.46
+     },
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 407.68,
+    "change_pct": 0.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 410.77
+     },
+     {
+      "date": "2026-09-07",
+      "value": 420.06
+     },
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 358.95,
+    "change_pct": 5.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 306.09
+     },
+     {
+      "date": "2026-09-07",
+      "value": 308.19
+     },
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-09-01",
+    "monthly": true,
+    "value": 469.0,
+    "change_pct": 3.3,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-10-01",
+      "value": 366.0
+     },
+     {
+      "date": "2025-11-01",
+      "value": 396.0
+     },
+     {
+      "date": "2025-12-01",
+      "value": 397.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 416.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 519.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 554.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 541.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 486.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 451.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 454.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 469.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.38,
+   "technical": -0.17,
+   "political": -0.51,
+   "economic": -0.24
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-11-28",
+  "outlets": 33,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.1,
+     "technical": -0.07,
+     "political": null,
+     "economic": 0.29
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.47,
+     "technical": -0.05,
+     "political": -0.75,
+     "economic": -0.27
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": -0.52,
+     "technical": null,
+     "political": null,
+     "economic": -0.4
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.22,
+     "technical": -0.5,
+     "political": 0.0,
+     "economic": 0.0
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": -0.07,
+     "technical": -0.5,
+     "political": 0.33,
+     "economic": 0.0
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-28",
+  "at": "2026-11-30T14:09:32+00:00"
+ }
+}
