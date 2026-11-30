@@ -1,0 +1,49 @@
+# One-off check that the AWS_* secrets work for the Price List API (GPU rent). Asks for one price, prints
+# "AWS works" or AWS's error type and message. Never prints the key. No build, no deploy.
+name: aws-key-check
+on:
+  push:
+    branches: [jeeves/aws-key-check]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask AWS for one EC2 price
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+        shell: python
+        run: |
+          import datetime, hashlib, hmac, json, os, re, sys, urllib.request, urllib.error
+          kid, sec = os.environ.get("AWS_ACCESS_KEY_ID", "").strip(), os.environ.get("AWS_SECRET_ACCESS_KEY", "").strip()
+          if not (kid and sec):
+              sys.exit("AWS secrets missing")
+          print(f"key ID starts {kid[:4]}, {len(kid)} characters; secret {len(sec)} characters (40 expected)")
+          host, region, service, target = "api.pricing.us-east-1.amazonaws.com", "us-east-1", "pricing", "AWSPriceListService.GetProducts"
+          body = json.dumps({"ServiceCode": "AmazonEC2", "FormatVersion": "aws_v1", "MaxResults": 1,
+                             "Filters": [{"Type": "TERM_MATCH", "Field": "instanceType", "Value": "p5.48xlarge"}]}).encode()
+          now = datetime.datetime.now(datetime.timezone.utc)
+          amz, day = now.strftime("%Y%m%dT%H%M%SZ"), now.strftime("%Y%m%d")
+          ctype = "application/x-amz-json-1.1"
+          signed = "content-type;host;x-amz-date;x-amz-target"
+          canon = "\n".join(["POST", "/", "", f"content-type:{ctype}", f"host:{host}", f"x-amz-date:{amz}", f"x-amz-target:{target}", "",
+                             signed, hashlib.sha256(body).hexdigest()])
+          scope = f"{day}/{region}/{service}/aws4_request"
+          sts = "\n".join(["AWS4-HMAC-SHA256", amz, scope, hashlib.sha256(canon.encode()).hexdigest()])
+          k = hmac.new(f"AWS4{sec}".encode(), day.encode(), hashlib.sha256).digest()
+          for p in (region, service, "aws4_request"):
+              k = hmac.new(k, p.encode(), hashlib.sha256).digest()
+          sig = hmac.new(k, sts.encode(), hashlib.sha256).hexdigest()
+          req = urllib.request.Request(f"https://{host}/", data=body, method="POST", headers={
+              "Content-Type": ctype, "X-Amz-Date": amz, "X-Amz-Target": target,
+              "Authorization": f"AWS4-HMAC-SHA256 Credential={kid}/{scope}, SignedHeaders={signed}, Signature={sig}"})
+          try:
+              data = json.load(urllib.request.urlopen(req, timeout=30))
+              print(f"AWS works: {len(data.get('PriceList') or [])} price record(s) for p5.48xlarge")
+          except urllib.error.HTTPError as e:
+              err = json.loads(e.read() or b"{}")
+              msg = re.sub(r"A[SK]IA[0-9A-Z]{12,}", "AKIA…", str(err.get("message") or err.get("Message") or ""))[:240]
+              sys.exit(f"AWS refused: HTTP {e.code} {str(err.get('__type', '?')).split('#')[-1]}: {msg}")
