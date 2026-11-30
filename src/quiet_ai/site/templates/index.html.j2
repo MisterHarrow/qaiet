@@ -120,22 +120,43 @@
   {% set gp2 = e.gpu_prices %}
   <section class="data-strip" aria-labelledby="gpu-h">
     <h2 class="eyebrow" id="gpu-h">GPU rent<span class="eyebrow-note">$ per GPU-hour, on demand, each provider's cheapest region, {{ gp2.day|day_label }}</span></h2>
-    <table class="gpu-table">
-      <thead><tr><th scope="col">GPU</th>{% for p in gp2.providers %}<th scope="col">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>{% endfor %}</tr></thead>
+    <div class="gpu-wrap"><table class="gpu-table gpu-main">
+      <thead>{% if gp2.areas %}<tr class="gpu-areas"><td></td>{% for a in gp2.areas %}<th scope="colgroup" colspan="{{ a.span }}">{{ a.name }}</th>{% endfor %}</tr>{% endif %}<tr><th scope="col">GPU</th>{% for p in gp2.providers %}<th scope="col">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>{% endfor %}</tr></thead>
       <tbody>
         {% for r in gp2.rows %}
         <tr>
           <th scope="row" title="{{ r.name }}">{{ r.gpu }}</th>
           {% for c in r.cells %}{% set p = gp2.providers[loop.index0] %}
-          {% if c %}<td{% if gp2.providers|selectattr("has")|list|length > 1 and c.per_gpu == gp2.cheapest[r.gpu] %} class="low"{% endif %} title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPUs">{{ c.per_gpu|usd }}</td>
+          {% if c %}<td{% if gp2.providers|selectattr("has")|list|length > 1 and c.per_gpu == gp2.cheapest[r.gpu] %} class="low"{% endif %} title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPU{{ 's' if c.gpus != 1 }} ({{ c.sku }})"><span class="cur">$</span>{{ "%.2f"|format(c.per_gpu) }}</td>
           {% else %}{% set why = (r.why or [])[loop.index0] if r.why else p.note %}<td class="none"{% if why %} title="{{ p.name }}: {{ why }}"{% endif %}>–</td>{% endif %}
           {% endfor %}
         </tr>
         {% endfor %}
       </tbody>
-    </table>
+    </table></div>
     {% set waiting = gp2.providers|rejectattr("has")|list %}
-    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if not loop.last %} and {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash in a row means that provider doesn't rent the GPU or has no price today; hover for which.</p>
+    {% set reg = gp2.rows|selectattr("regional")|list %}
+    {% if reg %}
+    {# Every region's price (Benjamin, 2026-11-29: "expandable to see regional prices and their statistics"): closed by
+       default, a <details> per GPU inside, so it works without JS. #}
+    <details class="gpu-regions">
+      <summary>Prices by region</summary>
+      {% for r in reg %}{% set g = r.regional %}
+      <details class="gpu-r">
+        <summary><b>{{ r.gpu }}</b> <span class="gpu-sum">{{ g.all.regions }} regions · {{ g.all.min|usd }} to {{ g.all.max|usd }}, median {{ g.all.median|usd }}{% if g.all.spread %} · dearest {{ g.all.spread }}× cheapest{% endif %}</span></summary>
+        <table class="gpu-table gpu-stats">
+          <thead><tr><th scope="col">Provider</th><th scope="col">Regions</th><th scope="col">Cheapest</th><th scope="col">Median</th><th scope="col">Dearest</th></tr></thead>
+          <tbody>{% for p in g.providers %}<tr><th scope="row">{{ p.provider }}</th><td>{{ p.regions }}</td><td>{{ p.min|usd }}</td><td>{{ p.median|usd }}</td><td>{{ p.max|usd }}</td></tr>{% endfor %}</tbody>
+        </table>
+        <table class="gpu-table gpu-list">
+          <thead><tr><th scope="col">Region</th><th scope="col">Provider</th><th scope="col">$/GPU-hour</th></tr></thead>
+          <tbody>{% for x in g.list %}<tr><th scope="row">{{ x.region }}</th><td class="pr">{{ x.provider }}</td><td title="{{ x.machine_hour|usd }} an hour for the machine">{{ x.per_gpu|usd }}</td></tr>{% endfor %}</tbody>
+        </table>
+      </details>
+      {% endfor %}
+    </details>
+    {% endif %}
+    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash in a row means that provider doesn't rent the GPU or has no price today; hover for which.{% set has = gp2.providers|selectattr("has")|map(attribute="key")|list %}{% if "ovh" in has or "e2e" in has or "hetzner" in has or "stackit" in has or "cloudafrica" in has or "hostafrica" in has or "naver" in has %} Euro, rand, rupee and won prices are converted at the ECB's daily rate, before VAT or GST.{% endif %}{% if "immers" in has or "vk" in has or "cloudru" in has %} Roubles at the daily rate from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>, before VAT; Immers prices the GPU alone, with processors and memory extra.{% endif %}{% if "gmi" in has or "latitude" in has %} GMI's and Latitude's are their "from" prices.{% endif %}{% if "cloudafrica" in has or "hostafrica" in has %} The African clouds sell by the month; their monthly price is shown per hour (divided by 730).{% else %} No cloud based in Africa publishes hourly GPU prices we can read.{% endif %}</p>
   </section>
   {% endif %}
   {% if e.weather %}

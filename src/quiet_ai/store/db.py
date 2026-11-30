@@ -262,6 +262,17 @@ CREATE TABLE IF NOT EXISTS gpu_prices (
     PRIMARY KEY (day, provider, gpu)
 );
 
+-- Every region's GPU price per day (pipeline/gpu_prices.py): the regional view under the GPU table.
+CREATE TABLE IF NOT EXISTS gpu_region_prices (
+    day          TEXT NOT NULL,
+    provider     TEXT NOT NULL,
+    gpu          TEXT NOT NULL,
+    region       TEXT NOT NULL,
+    machine_hour REAL NOT NULL,
+    per_gpu      REAL NOT NULL,
+    PRIMARY KEY (day, provider, gpu, region)
+);
+
 -- Weekly or monthly figures beside a desk's news (pipeline/food_data.py): one value per metric and period.
 CREATE TABLE IF NOT EXISTS desk_figures (
     desk       TEXT NOT NULL,   -- food

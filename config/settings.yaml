@@ -280,33 +280,90 @@ model_prices:
 
 gpu_prices:
   # The AI desk's "GPU rent" strip under the map (pipeline/gpu_prices.py): the on-demand price per GPU-hour of the
-  # big AI accelerators at Microsoft Azure (official Retail Prices API, no key, one request per publish): the
-  # cheapest region's machine price divided by its GPUs. AWS and Google Cloud need free keys first (Benjamin decides).
+  # big AI accelerators at Azure (keyless), AWS and Google Cloud (Benjamin's keys), Verda and OVHcloud (Europe,
+  # keyless), Hetzner (Germany, its GPU server page) and E2E Networks (India, keyless): the cheapest region's machine price divided by its GPUs, euros and
+  # rupees converted at the ECB's daily rate. About six requests per publish (`qa data`).
   # A daily snapshot draws the sparkline. Never labeled or part of the sentiment index.
   enabled: true
   azure_url: https://prices.azure.com/api/retail/prices
   # Per GPU: Azure's machine, AWS's instance type and Google Cloud's machine parts (SKU descriptions as substrings,
   # with the machine's GPUs, vCPUs and GB of memory). A GPU a provider doesn't rent leaves its fields empty.
-  # Google's patterns were set without seeing its catalog (2026-11-29); the run log names what didn't match.
+  # Google's patterns were set without seeing its catalog (2026-11-29). With gcp_family set, a part the exact pattern
+  # misses is found by machine family during the publish, and the run log names the SKU it used.
   gpus:
-    - {label: H100, name: NVIDIA H100 80GB (8 per machine), azure_sku: Standard_ND96isr_H100_v5, gpus: 8,
+    - {label: H100, name: NVIDIA H100 80GB, azure_sku: Standard_ND96isr_H100_v5, gpus: 8,
        aws_type: p5.48xlarge,
-       gcp_gpu_sku: H100 80GB GPU, gcp_core_sku: A3 Instance Core, gcp_ram_sku: A3 Instance Ram, gcp_gpus: 8, gcp_vcpus: 208, gcp_ram_gb: 1872}
-    - {label: H200, name: NVIDIA H200 141GB (8 per machine), azure_sku: Standard_ND96isr_H200_v5, gpus: 8,
+       gcp_gpu_sku: H100 80GB GPU, gcp_core_sku: A3 Instance Core, gcp_ram_sku: A3 Instance Ram, gcp_gpus: 8, gcp_vcpus: 208, gcp_ram_gb: 1872,
+       verda_model: H100, ovh_model: H100, e2e_slug: nvidia-h100,
+       immers_key: teslah100, cloudru_gpu: H100 NVLink, gmi_gpu: H100, latitude_gpu: H100 80GB,
+       nebius_gpu: H100, hyperstack_gpu: H100 SXM, stackit_family: n3, coreweave_gpu: HGX H100, lambda_gpu: H100 80,
+       alibaba_gpu: H100, tencent_gpu: H100, gcore_gpu: H100}
+    - {label: H200, name: NVIDIA H200 141GB, azure_sku: Standard_ND96isr_H200_v5, gpus: 8,
        aws_type: p5en.48xlarge,
-       gcp_gpu_sku: H200 141GB GPU, gcp_core_sku: A3 Ultra Instance Core, gcp_ram_sku: A3 Ultra Instance Ram, gcp_gpus: 8, gcp_vcpus: 224, gcp_ram_gb: 2952}
-    - {label: GB200, name: NVIDIA GB200 (4 per machine), azure_sku: Standard_ND128isr_NDR_GB200_v6, gpus: 4}
-    - {label: MI300X, name: AMD MI300X (8 per machine), azure_sku: Standard_ND96is_MI300X_v5, gpus: 8}
-    - {label: A100, name: NVIDIA A100 80GB (8 per machine), azure_sku: Standard_ND96amsr_A100_v4, gpus: 8,
+       gcp_gpu_sku: H200 141GB GPU, gcp_core_sku: A3 Ultra Instance Core, gcp_ram_sku: A3 Ultra Instance Ram, gcp_gpus: 8, gcp_vcpus: 224, gcp_ram_gb: 2952,
+       gcp_family: A3 Ultra,
+       verda_model: H200, ovh_model: H200, e2e_slug: nvidia-h200,
+       immers_key: teslah200, vk_gpu: H200, gmi_gpu: H200,
+       nebius_gpu: H200, hyperstack_gpu: H200 SXM, cloudafrica_gpu: H200, coreweave_gpu: HGX H200, alibaba_gpu: H200, tencent_gpu: H200, gcore_gpu: H200}
+    - {label: B200, name: NVIDIA B200, gpus: 8, aws_type: p6-b200.48xlarge, verda_model: B200, e2e_slug: nvidia-b200, gmi_gpu: B200,
+       nebius_gpu: B200, hyperstack_gpu: B200, coreweave_gpu: HGX B200, lambda_gpu: B200 180}
+    - {label: B300, name: NVIDIA B300, verda_model: B300, ovh_model: B300 HGX, latitude_gpu: B300, nebius_gpu: B300,
+       hyperstack_gpu: B300, gcore_gpu: B300}
+    - {label: RTX PRO 6000, name: NVIDIA RTX PRO 6000 Blackwell 96GB, verda_model: RTX PRO 6000, e2e_slug: nvidia-rtx-pro-6000,
+       hetzner_gpu: RTX PRO 6000, immers_key: rtx6000pro, latitude_gpu: RTX PRO 6000,
+       nebius_gpu: RTX PRO 6000, hyperstack_gpu: RTX Pro 6000 SE, exoscale_key: rtx6000pro, hostafrica_gpu: RTX Pro 6000}
+    - {label: L40S, name: NVIDIA L40S 48GB, verda_model: L40S, ovh_model: L40S, e2e_slug: nvidia-l40s, vk_gpu: L40S, nebius_gpu: L40S,
+       stackit_family: n2, coreweave_gpu: L40S, alibaba_gpu: L40S, tencent_gpu: L40S,
+       gcore_gpu: L40S, naver_gpu: L40S}
+    - {label: GB200, name: NVIDIA GB200, azure_sku: Standard_ND128isr_NDR_GB200_v6, gpus: 4, gmi_gpu: GB200, coreweave_gpu: GB200 NVL72}
+    - {label: MI300X, name: AMD MI300X, azure_sku: Standard_ND96is_MI300X_v5, gpus: 8}
+    - {label: A100, name: NVIDIA A100 80GB, azure_sku: Standard_ND96amsr_A100_v4, gpus: 8,
        aws_type: p4de.24xlarge,
-       gcp_gpu_sku: A100 80GB GPU, gcp_core_sku: A2 Instance Core, gcp_ram_sku: A2 Instance Ram, gcp_gpus: 8, gcp_vcpus: 96, gcp_ram_gb: 1360}
-  # The table's columns (Benjamin, 2026-11-29: GPUs down the side, providers across). Only Azure has prices so far;
-  # AWS (signed with AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY) and Google Cloud (GOOGLE_CLOUD_API_KEY) use Benjamin's
-  # keys from the GitHub secrets (2026-11-29); without prices they show their note.
+       gcp_gpu_sku: A100 80GB GPU, gcp_core_sku: A2 Instance Core, gcp_ram_sku: A2 Instance Ram, gcp_gpus: 8, gcp_vcpus: 96, gcp_ram_gb: 1360,
+       verda_model: A100 80GB, ovh_model: A100, e2e_slug: nvidia-a100-80gb,
+       immers_key: teslaa100, vk_gpu: A100x80, cloudru_gpu: A100 80 GB NVLink,
+       hyperstack_gpu: A100 SXM, stackit_family: n1, coreweave_gpu: A100, lambda_gpu: A100 80, alibaba_gpu: A100, tencent_gpu: A100,
+       tencent_family: GT4, gcore_gpu: A100}
+  # The table's columns (Benjamin, 2026-11-29: GPUs down the side, providers across), grouped by where each company
+  # is based (`area`; Benjamin asked for European, South American, African and Asian clouds the same day). AWS
+  # (AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY) and Google Cloud (GOOGLE_CLOUD_API_KEY) use Benjamin's keys from the
+  # GitHub secrets; without prices they show their note. Verda, Hetzner, OVHcloud and E2E Networks need no key (Benjamin
+  # asked for Hetzner on 2026-11-29; it rents RTX PRO 6000 cards, not H100-class chips, hence that row). Russia, Asia
+  # and South America (Benjamin, 2026-11-30, "add all five"): Immers.cloud (the GPU alone; processors and memory are
+  # extra), VK Cloud (VAT taken out) and Cloud.ru (a Sberbank company; only its public price page is linked, never
+  # sign-up pages); GMI Cloud (founded in Taiwan, US headquarters; "from" prices) beside E2E under Asia; Latitude.sh
+  # (founded in Brazil; "starting at" prices) as South America. Then every other open price list (Benjamin,
+  # 2026-11-30, "integrate the open ones"): Nebius, Hyperstack, STACKIT and Exoscale under Europe, and CloudAfrica and
+  # HOSTAFRICA under Africa (monthly packages, shown per hour as monthly / month_hours, and said so). Taiwan AI Cloud
+  # disallows robots; CoreWeave and Lambda (US) join the US group. The keyed ones are listed in docs/gpu-price-sources.md. No cloud based
+  # in South America or Africa publishes GPU prices that can be fetched (checked 2026-11-29): Magalu Cloud and
+  # Locaweb rent no data-centre GPUs, Teraco and Africa Data Centres sell colocation, Cassava's prices are on request.
+  # Scaleway's API host disallows robots and Sakura, Alibaba, Tencent, Huawei and NAVER need an account key.
   providers:
-    - {key: azure, name: Azure, url: "https://azure.microsoft.com/pricing/details/virtual-machines/linux/"}
-    - {key: aws, name: AWS, url: "https://aws.amazon.com/ec2/pricing/on-demand/", note: no prices yet}
-    - {key: gcp, name: Google Cloud, url: "https://cloud.google.com/compute/gpus-pricing", note: no prices yet}
+    - {key: azure, name: Azure, area: United States, url: "https://azure.microsoft.com/pricing/details/virtual-machines/linux/"}
+    - {key: aws, name: AWS, area: United States, url: "https://aws.amazon.com/ec2/pricing/on-demand/", note: no prices yet}
+    - {key: gcp, name: Google, area: United States, url: "https://cloud.google.com/compute/gpus-pricing", note: no prices yet}
+    - {key: coreweave, name: CoreWeave, area: United States, url: "https://www.coreweave.com/pricing", note: no prices yet}
+    - {key: lambda, name: Lambda, area: United States, url: "https://lambda.com/pricing", note: no prices yet}
+    - {key: verda, name: Verda, area: Europe, url: "https://verda.com/pricing", note: no prices yet}
+    - {key: hetzner, name: Hetzner, area: Europe, url: "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/", note: no prices yet}
+    - {key: ovh, name: OVH, area: Europe, url: "https://www.ovhcloud.com/en/public-cloud/prices/", note: no prices yet}
+    - {key: nebius, name: Nebius, area: Europe, url: "https://nebius.com/prices", note: no prices yet}
+    - {key: hyperstack, name: Hyperstack, area: Europe, url: "https://www.hyperstack.cloud/gpu-pricing", note: no prices yet}
+    - {key: stackit, name: STACKIT, area: Europe, url: "https://www.stackit.de/en/pricing/", note: no prices yet}
+    - {key: exoscale, name: Exoscale, area: Europe, url: "https://www.exoscale.com/pricing/", note: no prices yet}
+    - {key: gcore, name: Gcore, area: Europe, url: "https://gcore.com/pricing/ai", note: no prices yet}
+    - {key: immers, name: Immers, area: Russia, url: "https://immers.cloud/prices/", note: no prices yet}
+    - {key: vk, name: VK, area: Russia, url: "https://cloud.vk.ru/pricelist/", note: no prices yet}
+    - {key: cloudru, name: Cloud.ru, area: Russia, url: "https://cloud.ru/documents/tariffs/evolution/evolution-compute-gpu", note: no prices yet}
+    - {key: gmi, name: GMI, area: Asia, url: "https://www.gmicloud.ai/en/pricing", note: no prices yet}
+    - {key: alibaba, name: Alibaba, area: Asia, url: "https://www.alibabacloud.com/en/product/ecs-pricing-list/en", note: no prices yet}
+    - {key: tencent, name: Tencent, area: Asia, url: "https://www.tencentcloud.com/pricing", note: no prices yet}
+    - {key: naver, name: NAVER, area: Asia, url: "https://www.ncloud.com/product/compute/gpuServer", note: no prices yet}
+    - {key: e2e, name: E2E, area: Asia, url: "https://www.e2enetworks.com/pricing", note: no prices yet}
+    - {key: latitude, name: Latitude, area: South America, url: "https://www.latitude.sh/pricing", note: no prices yet}
+    - {key: cloudafrica, name: CloudAfrica, area: Africa, url: "https://cloudafrica.net/gpu", note: no prices yet}
+    - {key: hostafrica, name: HOSTAFRICA, area: Africa, url: "https://hostafrica.co.za/servers/gpu-servers/", note: no prices yet}
   days: 30
   max_pages: 5
 
