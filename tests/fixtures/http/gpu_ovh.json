@@ -1,0 +1,1114 @@
+{
+ "locale": {
+  "currencyCode": "EUR",
+  "subsidiary": "FR",
+  "taxRate": 20
+ },
+ "addons": [
+  {
+   "planCode": "b300-1920.consumption",
+   "invoiceName": "b300-1920",
+   "pricings": [
+    {
+     "price": 8560000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 240,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM3e",
+       "size": 288
+      },
+      "model": "B300 HGX",
+      "number": 8
+     },
+     "memory": {
+      "size": 1920
+     },
+     "name": "b300-1920",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 400,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3000,
+        "number": 8,
+        "technology": "NVMe Ephemeral"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-720.consumption",
+   "invoiceName": "a100-720",
+   "pricings": [
+    {
+     "price": 1100000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-720",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 60,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 4
+     },
+     "memory": {
+      "size": 720
+     },
+     "name": "a100-720",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 500,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h200-1920.consumption",
+   "invoiceName": "h200-1920",
+   "pricings": [
+    {
+     "price": 4200000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h200-1920",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 224,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM3e",
+       "size": 141
+      },
+      "model": "H200",
+      "number": 8
+     },
+     "memory": {
+      "size": 1920
+     },
+     "name": "h200-1920",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 400,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 7680,
+        "number": 4,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-1520.monthly.postpaid",
+   "invoiceName": "h100-1520",
+   "pricings": [
+    {
+     "price": 777000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-1520",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 120,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 4
+     },
+     "memory": {
+      "size": 1520
+     },
+     "name": "h100-1520",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 4,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-180.consumption",
+   "invoiceName": "a100-180",
+   "pricings": [
+    {
+     "price": 275000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-180",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 15,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 1
+     },
+     "memory": {
+      "size": 180
+     },
+     "name": "a100-180",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 300,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-760.consumption",
+   "invoiceName": "h100-760",
+   "pricings": [
+    {
+     "price": 560000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-760",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 60,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 2
+     },
+     "memory": {
+      "size": 760
+     },
+     "name": "h100-760",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 2,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-360.monthly.postpaid",
+   "invoiceName": "a100-360",
+   "pricings": [
+    {
+     "price": 220000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-360",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 30,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 2
+     },
+     "memory": {
+      "size": 360
+     },
+     "name": "a100-360",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 500,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-360.consumption",
+   "invoiceName": "a100-360",
+   "pricings": [
+    {
+     "price": 550000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-360",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 30,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 2
+     },
+     "memory": {
+      "size": 360
+     },
+     "name": "a100-360",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 500,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-760.monthly.postpaid",
+   "invoiceName": "h100-760",
+   "pricings": [
+    {
+     "price": 388000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-760",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 60,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 2
+     },
+     "memory": {
+      "size": 760
+     },
+     "name": "h100-760",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 2,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 16000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-380.consumption",
+   "invoiceName": "h100-380",
+   "pricings": [
+    {
+     "price": 280000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-380",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 30,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 1
+     },
+     "memory": {
+      "size": 380
+     },
+     "name": "h100-380",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 1,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h200-1920.monthly.postpaid",
+   "invoiceName": "h200-1920",
+   "pricings": [
+    {
+     "price": 3066000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h200-1920",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 224,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM3e",
+       "size": 141
+      },
+      "model": "H200",
+      "number": 8
+     },
+     "memory": {
+      "size": 1920
+     },
+     "name": "h200-1920",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 400,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 7680,
+        "number": 4,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-720.monthly.postpaid",
+   "invoiceName": "a100-720",
+   "pricings": [
+    {
+     "price": 440000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-720",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 60,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 4
+     },
+     "memory": {
+      "size": 720
+     },
+     "name": "a100-720",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 500,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-1520.consumption",
+   "invoiceName": "h100-1520",
+   "pricings": [
+    {
+     "price": 1120000000,
+     "intervalUnit": "hour",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-1520",
+     "price": {
+      "interval": "PT1H",
+      "precision": 4,
+      "unit": "h"
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 120,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 4
+     },
+     "memory": {
+      "size": 1520
+     },
+     "name": "h100-1520",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 4,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 25000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "a100-180.monthly.postpaid",
+   "invoiceName": "a100-180",
+   "pricings": [
+    {
+     "price": 110000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "a100-180",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 15,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "A100",
+      "number": 1
+     },
+     "memory": {
+      "size": 180
+     },
+     "name": "a100-180",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 300,
+        "number": 1,
+        "technology": "NVMe"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     }
+    }
+   }
+  },
+  {
+   "planCode": "h100-380.monthly.postpaid",
+   "invoiceName": "h100-380",
+   "pricings": [
+    {
+     "price": 194000000000,
+     "intervalUnit": "month",
+     "capacities": [
+      "consumption"
+     ],
+     "mode": "default"
+    }
+   ],
+   "blobs": {
+    "commercial": {
+     "brick": "gpu",
+     "brickSubtype": null,
+     "name": "h100-380",
+     "price": {
+      "interval": "P1M",
+      "precision": 2
+     }
+    },
+    "tags": [
+     "active"
+    ],
+    "technical": {
+     "bandwidth": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     },
+     "cpu": {
+      "cores": 30,
+      "frequency": 3,
+      "model": "vCore",
+      "type": "vCore"
+     },
+     "gpu": {
+      "memory": {
+       "interface": "HBM2e",
+       "size": 80
+      },
+      "model": "H100",
+      "number": 1
+     },
+     "memory": {
+      "size": 380
+     },
+     "name": "h100-380",
+     "os": {
+      "family": "linux"
+     },
+     "storage": {
+      "disks": [
+       {
+        "capacity": 200,
+        "number": 1,
+        "technology": "NVMe"
+       },
+       {
+        "capacity": 3840,
+        "number": 1,
+        "technology": "NVMe Passthrough"
+       }
+      ],
+      "raid": "local"
+     },
+     "vrack": {
+      "guaranteed": false,
+      "level": 8000,
+      "unlimited": false
+     }
+    }
+   }
+  }
+ ]
+}

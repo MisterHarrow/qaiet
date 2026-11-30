@@ -515,6 +515,144 @@
   "status": 200,
   "url": "https://api.github.com/search/repositories?q=topic%3Arag+created%3A%3E2026-11-10&sort=stars&order=desc&per_page=50"
  },
+ "gpu:awspub:US East (N. Virginia)": {
+  "content_type": "application/json",
+  "file": "gpu_awspub.json",
+  "status": 200,
+  "url": "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20East%20%28N.%20Virginia%29/Linux/index.json"
+ },
+ "gpu:azure:0": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "gpu_azure_0.json",
+  "status": 200,
+  "url": "https://prices.azure.com/api/retail/prices?%24filter=serviceName+eq+%27Virtual+Machines%27+and+priceType+eq+%27Consumption%27+and+%28armSkuName+eq+%27Standard_ND96isr_H100_v5%27+or+armSkuName+eq+%27Standard_ND96isr_H200_v5%27+or+armSkuName+eq+%27Standard_ND128isr_NDR_GB200_v6%27+or+armSkuName+eq+%27Standard_ND96is_MI300X_v5%27+or+armSkuName+eq+%27Standard_ND96amsr_A100_v4%27%29"
+ },
+ "gpu:cloudafrica": {
+  "content_type": "text/html",
+  "file": "gpu_cloudafrica.html",
+  "status": 200,
+  "url": "https://cloudafrica.net/gpu"
+ },
+ "gpu:cloudru": {
+  "content_type": "text/html",
+  "file": "gpu_cloudru.html",
+  "status": 200,
+  "url": "https://cloud.ru/documents/tariffs/evolution/evolution-compute-gpu"
+ },
+ "gpu:coreweave": {
+  "content_type": "text/html",
+  "file": "gpu_coreweave.html",
+  "status": 200,
+  "url": "https://www.coreweave.com/pricing"
+ },
+ "gpu:e2e": {
+  "content_type": "text/html",
+  "file": "gpu_e2e.html",
+  "status": 200,
+  "url": "https://www.e2enetworks.com/pricing"
+ },
+ "gpu:ecb": {
+  "content_type": "text/xml",
+  "file": "gpu_ecb.xml",
+  "status": 200,
+  "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+ },
+ "gpu:exoscale": {
+  "content_type": "application/json",
+  "file": "gpu_exoscale.json",
+  "status": 200,
+  "url": "https://portal.exoscale.com/api/pricing/opencompute"
+ },
+ "gpu:gcore": {
+  "content_type": "text/html",
+  "file": "gpu_gcore.html",
+  "status": 200,
+  "url": "https://gcore.com/pricing/ai"
+ },
+ "gpu:gmi": {
+  "content_type": "text/html",
+  "file": "gpu_gmi.html",
+  "status": 200,
+  "url": "https://www.gmicloud.ai/en/pricing"
+ },
+ "gpu:hetzner": {
+  "content_type": "text/html",
+  "file": "gpu_hetzner.html",
+  "status": 200,
+  "url": "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/"
+ },
+ "gpu:hostafrica": {
+  "content_type": "text/html",
+  "file": "gpu_hostafrica.html",
+  "status": 200,
+  "url": "https://hostafrica.co.za/servers/gpu-servers/"
+ },
+ "gpu:hyperstack": {
+  "content_type": "text/html",
+  "file": "gpu_hyperstack.html",
+  "status": 200,
+  "url": "https://www.hyperstack.cloud/gpu-pricing"
+ },
+ "gpu:immers": {
+  "content_type": "application/json",
+  "file": "gpu_immers.json",
+  "status": 200,
+  "url": "https://immers.cloud/apiv1/rate/actual/?currencyID=1&tariffID="
+ },
+ "gpu:lambda": {
+  "content_type": "text/html",
+  "file": "gpu_lambda.html",
+  "status": 200,
+  "url": "https://lambda.com/pricing"
+ },
+ "gpu:latitude": {
+  "content_type": "text/html",
+  "file": "gpu_latitude.html",
+  "status": 200,
+  "url": "https://www.latitude.sh/pricing"
+ },
+ "gpu:naver": {
+  "content_type": "text/html",
+  "file": "gpu_naver.html",
+  "status": 200,
+  "url": "https://www.ncloud.com/product/compute/gpuServer"
+ },
+ "gpu:nebius": {
+  "content_type": "text/html",
+  "file": "gpu_nebius.html",
+  "status": 200,
+  "url": "https://nebius.com/prices"
+ },
+ "gpu:ovh": {
+  "content_type": "application/json",
+  "file": "gpu_ovh.json",
+  "status": 200,
+  "url": "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR"
+ },
+ "gpu:rub": {
+  "content_type": "application/json",
+  "file": "gpu_rub.json",
+  "status": 200,
+  "url": "https://open.er-api.com/v6/latest/USD"
+ },
+ "gpu:stackit": {
+  "content_type": "application/json",
+  "file": "gpu_stackit.json",
+  "status": 200,
+  "url": "https://pim.api.stackit.cloud/v1/skus"
+ },
+ "gpu:verda": {
+  "content_type": "application/json",
+  "file": "gpu_verda.json",
+  "status": 200,
+  "url": "https://api.verda.com/v1/instance-types"
+ },
+ "gpu:vk": {
+  "content_type": "text/html",
+  "file": "gpu_vk.html",
+  "status": 200,
+  "url": "https://cloud.vk.ru/pricelist/"
+ },
  "hf:datasets": {
   "content_type": "application/json; charset=utf-8",
   "file": "hf_datasets.json",
@@ -556,6 +694,12 @@
   "file": "hn_stories.json",
   "status": 200,
   "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=created_at_i%3E1795335576%2Cpoints%3E%3D20&hitsPerPage=500"
+ },
+ "lmarena:text:0": {
+  "content_type": "application/json",
+  "file": "lmarena_text_0.json",
+  "status": 200,
+  "url": "https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&config=text&split=latest&where=%22category%22%3D%27overall%27&orderby=%22rank%22&offset=0&length=100"
  },
  "openrouter:models": {
   "content_type": "application/json",

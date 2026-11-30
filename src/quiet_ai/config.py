@@ -342,6 +342,137 @@ class FoodDataSettings(_Model):
     change_weeks: int = 4     # the change shown for weekly figures; monthly ones compare with the month before
 
 
+class ModelCompany(_Model):
+    name: str              # shown on the page
+    prefixes: list[str]    # OpenRouter's id prefixes, e.g. ["meta", "meta-llama"]
+
+
+class ModelPricesSettings(_Model):
+    """The AI desk's model prices (pipeline/model_prices.py): API price per token by model, by company. No model calls."""
+    enabled: bool = True
+    url: str = "https://openrouter.ai/api/v1/models"
+    companies: list[ModelCompany] = Field(default_factory=list)
+    per_company: int = 4       # the newest models of each company
+    change_days: int = 30      # a price shows its change since the oldest snapshot this many days back
+    # LMArena's text leaderboard (CC BY 4.0) through Hugging Face's dataset viewer; empty turns ranks off.
+    rankings_url: str = "https://datasets-server.huggingface.co/filter"
+    rankings_max: int = 600    # rows read at most (100 per request)
+    value_tiers: list[int] = Field(default_factory=lambda: [10, 25, 50])  # "cheapest in the arena's top N"
+    strip_size: int = 9        # the masthead strip: this many companies' best-ranked models
+    move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # price moves over these days; 0 = all time
+
+
+class GpuMachine(_Model):
+    label: str            # short, e.g. "H100"
+    name: str = ""        # shown on hover, e.g. "NVIDIA H100 SXM (8 per machine)"
+    azure_sku: str = ""   # Azure's armSkuName
+    gpus: int = 1         # GPUs in that machine (Azure's and AWS's)
+    aws_type: str = ""    # AWS instance type, e.g. p5.48xlarge (same GPU count as gpus)
+    # Google Cloud bills a GPU machine in parts: the GPUs, the vCPUs and the memory (SKU descriptions matched as
+    # substrings, "... running in <region>"). The price per GPU is the whole machine's (gcp_gpus GPUs, gcp_vcpus vCPUs,
+    # gcp_ram_gb GB) divided by its GPUs, so it compares with Azure's and AWS's; without all three parts, no price.
+    gcp_gpu_sku: str = ""
+    gcp_core_sku: str = ""
+    gcp_ram_sku: str = ""
+    gcp_gpus: int = 8
+    gcp_vcpus: int = 0
+    gcp_ram_gb: float = 0
+    # When a part's exact pattern finds nothing, the publish looks for it by machine family (e.g. "A3 Ultra": a
+    # description with those words and "Core"/"Ram"; for the GPU, the label and "GPU") and names what it used in the
+    # run log, so nobody has to probe Google's catalog by hand.
+    gcp_family: str = ""
+    verda_model: str = ""  # Verda's `model` (e.g. "H100", "A100 80GB"); its largest machine of that GPU
+    ovh_model: str = ""    # OVHcloud's gpu model in the public catalog (e.g. "H100", "B300 HGX")
+    e2e_slug: str = ""     # the end of E2E Networks' offer URL (e.g. "nvidia-h100")
+    hetzner_gpu: str = ""  # the GPU as Hetzner's GPU server page names it, without ™ (e.g. "RTX PRO 6000")
+    immers_key: str = ""   # Immers.cloud's rate key before "GPUPerHour" (e.g. "teslah100")
+    vk_gpu: str = ""       # the GPU in VK Cloud's flavor names (e.g. "H200" in GPU-240-2048-H200-8)
+    cloudru_gpu: str = ""  # the start of Cloud.ru's GPU text after "N GPU " (e.g. "H100 NVLink")
+    gmi_gpu: str = ""      # GMI Cloud's GPU name after "NVIDIA " (e.g. "H100")
+    latitude_gpu: str = "" # Latitude.sh's GPU text after "N x NVIDIA " starts with or contains this (e.g. "H100 80GB")
+    nebius_gpu: str = ""   # Nebius's GPU name after "NVIDIA " / "NVIDIA HGX " (e.g. "H100", "L40S")
+    hyperstack_gpu: str = ""  # Hyperstack's on-demand row name after "NVIDIA " (e.g. "H100 SXM")
+    stackit_family: str = ""  # STACKIT's flavor family (n1 = A100 80GB, n2 = L40S, n3 = H100, per its docs)
+    exoscale_key: str = ""    # Exoscale's opencompute key part (e.g. "rtx6000pro" in running_gpurtx6000pro_huge)
+    cloudafrica_gpu: str = "" # CloudAfrica's package GPU (e.g. "H200" in CA-H200-DUAL); whole-GPU packages only
+    hostafrica_gpu: str = ""  # HOSTAFRICA's GPU name (e.g. "RTX Pro 6000"); the package with the whole card
+    coreweave_gpu: str = ""   # CoreWeave's machine name after "NVIDIA " (e.g. "HGX H100", "GB200 NVL72")
+    lambda_gpu: str = ""      # Lambda's GPU name and GB of memory (e.g. "H100 80"), first (8-GPU) on-demand table
+    alibaba_gpu: str = ""     # Alibaba Cloud's GPUSpec contains this (e.g. "A100"); its type with the most GPUs is priced
+    tencent_gpu: str = ""     # Tencent Cloud: its GPU types whose Remark/TypeName contain this, or whose InstanceFamily is
+    tencent_family: str = ""  # tencent_family (e.g. "GT4" = A100); the run log lists the GPU families Tencent has
+    gcore_gpu: str = ""       # Gcore's GPU column heading (e.g. "H100") in its "GPU Cloud prices" table
+    naver_gpu: str = ""       # NAVER Cloud's GPU section heading (e.g. "L40S" in "L40S (KVM기반)")
+
+
+class GpuProvider(_Model):
+    key: str              # azure | aws | gcp | verda | ovh | e2e; the gpu_prices.provider value
+    name: str             # the column heading
+    url: str = ""         # its price page
+    note: str = ""        # shown when it has no prices yet, e.g. "needs a key"
+    area: str = ""        # where the company is based (a heading over its columns), e.g. "Europe"
+
+
+class GpuPricesSettings(_Model):
+    """The AI desk's GPU prices (pipeline/gpu_prices.py): rent per GPU-hour at the big clouds. No model calls."""
+    enabled: bool = True
+    azure_url: str = "https://prices.azure.com/api/retail/prices"   # official, keyless
+    aws_url: str = "https://api.pricing.us-east-1.amazonaws.com/"     # Price List API, signed (SigV4) with a key
+    gcp_url: str = "https://cloudbilling.googleapis.com/v1/services/6F81-5844-456A/skus"  # Compute Engine's catalog
+    # The keys' environment variables (never in settings or git; Benjamin's .env and the GitHub secrets).
+    aws_key_env: str = "AWS_ACCESS_KEY_ID"
+    aws_secret_env: str = "AWS_SECRET_ACCESS_KEY"
+    gcp_key_envs: list[str] = Field(default_factory=lambda: ["GOOGLE_CLOUD_API_KEY", "GOOGLE_CLOUD_API_TOKEN"])
+    # Clouds based outside the US with keyless price lists (2026-11-29). Euro and rupee prices are converted to
+    # dollars at the ECB's daily reference rate (one more request).
+    verda_url: str = "https://api.verda.com/v1/instance-types"
+    ovh_url: str = "https://eu.api.ovh.com/v1/order/catalog/public/cloud?ovhSubsidiary=FR"
+    e2e_url: str = "https://www.e2enetworks.com/pricing"
+    hetzner_url: str = "https://www.hetzner.com/dedicated-rootserver/matrix-gpu/"
+    immers_url: str = "https://immers.cloud/apiv1/rate/actual/?currencyID=1&tariffID="
+    vk_url: str = "https://cloud.vk.ru/pricelist/"
+    cloudru_url: str = "https://cloud.ru/documents/tariffs/evolution/evolution-compute-gpu"
+    gmi_url: str = "https://www.gmicloud.ai/en/pricing"
+    latitude_url: str = "https://www.latitude.sh/pricing"
+    # Roubles: the ECB stopped its rouble rate in 2022, so ExchangeRate-API's open endpoint (keyless, daily, credit
+    # required) converts them.
+    rub_url: str = "https://open.er-api.com/v6/latest/USD"
+    ru_vat: float = 0.22   # Russian VAT, taken out of VK Cloud's prices (which include it) so they compare
+    nebius_url: str = "https://nebius.com/prices"
+    hyperstack_url: str = "https://www.hyperstack.cloud/gpu-pricing"
+    stackit_url: str = "https://pim.api.stackit.cloud/v1/skus"
+    exoscale_url: str = "https://portal.exoscale.com/api/pricing/opencompute"
+    cloudafrica_url: str = "https://cloudafrica.net/gpu"
+    hostafrica_url: str = "https://hostafrica.co.za/servers/gpu-servers/"
+    coreweave_url: str = "https://www.coreweave.com/pricing"
+    lambda_url: str = "https://lambda.com/pricing"
+    # Alibaba Cloud (Benjamin's RAM user "qaiet", read-only; keys in .env and the GitHub secrets, 2026-11-30): the ECS
+    # OpenAPI signed with ACS3-HMAC-SHA256, the AccessKey only in the Authorization header.
+    alibaba_key_env: str = "ALIBABA_ACCESS_KEY_ID"
+    alibaba_secret_env: str = "ALIBABA_ACCESS_KEY_SECRET"
+    alibaba_regions: list[str] = Field(default_factory=lambda: ["ap-southeast-1", "cn-hongkong", "eu-central-1", "us-east-1", "ap-northeast-1"])
+    # Tencent Cloud (Benjamin's sub-user "qaiet", CVM read-only; keys in .env and the GitHub secrets, 2026-11-30): CVM
+    # DescribeZoneInstanceConfigInfos (which carries each pay-as-you-go price), signed with TC3-HMAC-SHA256.
+    tencent_key_env: str = "TENCENT_SECRET_ID"
+    tencent_secret_env: str = "TENCENT_SECRET_KEY"
+    tencent_host: str = "cvm.tencentcloudapi.com"
+    tencent_regions: list[str] = Field(default_factory=lambda: ["ap-singapore", "ap-hongkong", "eu-frankfurt", "na-siliconvalley", "ap-tokyo"])
+    # AWS without a key (2026-11-30): the price files behind its on-demand pricing page, one per region (~60 KB).
+    aws_public_url: str = "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/{region}/Linux/index.json"
+    aws_public_regions: list[str] = Field(default_factory=lambda: [
+        "US East (N. Virginia)", "US East (Ohio)", "US West (Oregon)", "Europe (Frankfurt)", "Europe (Ireland)", "Europe (Stockholm)",
+        "Asia Pacific (Tokyo)", "Asia Pacific (Singapore)", "Asia Pacific (Mumbai)", "South America (Sao Paulo)"])
+    gcore_url: str = "https://gcore.com/pricing/ai"
+    naver_url: str = "https://www.ncloud.com/product/compute/gpuServer"
+    month_hours: float = 730  # a monthly package's price per hour = monthly price / this (CloudAfrica, HOSTAFRICA)
+    fx_url: str = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
+    gpus: list[GpuMachine] = Field(default_factory=list)
+    providers: list[GpuProvider] = Field(default_factory=list)  # the table's columns, in order
+    days: int = 30            # daily snapshots kept in the block
+    max_pages: int = 5        # Azure and AWS pages (100 rows each) read at most
+    gcp_max_pages: int = 10   # Google catalog pages (5,000 SKUs each) read at most
+
+
 class Settings(_Model):
     db_path: str = "data/quiet-ai.db"
     db_release_url: str = ""  # public URL of the gzipped database the workflow saves (qa pull)
@@ -368,6 +499,8 @@ class Settings(_Model):
     bulletin: BulletinSettings = Field(default_factory=BulletinSettings)
     energy_data: EnergyDataSettings = Field(default_factory=EnergyDataSettings)
     food_data: FoodDataSettings = Field(default_factory=FoodDataSettings)
+    model_prices: ModelPricesSettings = Field(default_factory=ModelPricesSettings)
+    gpu_prices: GpuPricesSettings = Field(default_factory=GpuPricesSettings)
     desks: list[DeskSettings] = Field(default_factory=lambda: [DeskSettings(key="ai", label="AI", name="AI", builders=True)])
 
     @property

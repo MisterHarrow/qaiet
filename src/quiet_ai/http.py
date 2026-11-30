@@ -199,6 +199,38 @@ class Http:
             return resp
         raise last_error or FetchError("retries exhausted")
 
+    # -- POST ----------------------------------------------------------------------------
+
+    def post(self, url: str, *, key: str, body: bytes, headers: dict | None = None) -> Response:
+        """A read-only API call that must be a POST (AWS's Price List API): the same robots.txt check, per-host spacing,
+        retries and fixtures as get(). The body and headers (which may carry a signature) are never recorded."""
+        if self.mode == "replay":
+            return self._replay(key)
+        if self.s.respect_robots and not self.allowed(url):
+            raise RobotsBlocked(self.robots(url).reason or "disallowed by robots.txt")
+        host = urlsplit(url).netloc
+        last_error: FetchError | None = None
+        for attempt in range(self.s.max_retries + 1):
+            try:
+                with self._host_slot(host):
+                    r = self.client.post(url, content=body, headers=dict(headers or {}))
+            except httpx.HTTPError as e:
+                last_error = FetchError(f"{type(e).__name__}: {e}"[:200])
+                if attempt < self.s.max_retries:
+                    self.sleep(self.s.backoff_base_s * 2**attempt)
+                    continue
+                raise last_error from e
+            if r.status_code in RETRY_STATUS and attempt < self.s.max_retries:
+                self.sleep(self._retry_wait(r, attempt))
+                continue
+            if r.status_code >= 400:
+                raise FetchError(f"HTTP {r.status_code}", status=r.status_code)
+            resp = Response(str(r.url), r.status_code, r.content, r.headers.get("content-type", ""))
+            if self.mode == "record":
+                self.fixtures.put(key, url, resp.status, resp.content_type, resp.content)
+            return resp
+        raise last_error or FetchError("retries exhausted")
+
     def _retry_wait(self, r: httpx.Response, attempt: int) -> float:
         wait = self.s.backoff_base_s * 2**attempt
         ra = r.headers.get("retry-after")

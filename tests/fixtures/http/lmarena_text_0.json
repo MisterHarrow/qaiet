@@ -1,0 +1,134 @@
+{
+ "features": [
+  {
+   "feature_idx": 0,
+   "name": "model_name",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 1,
+   "name": "organization",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 2,
+   "name": "license",
+   "type": {
+    "dtype": "string",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 3,
+   "name": "rating",
+   "type": {
+    "dtype": "float64",
+    "_type": "Value"
+   }
+  },
+  {
+   "feature_idx": 4,
+   "name": "rating_lower",
+   "type": {
+    "dtype": "float64",
+    "_type": "Value"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "row_idx": 0,
+   "row": {
+    "model_name": "Gemini 4 Carbon (High)",
+    "organization": "google",
+    "license": "Proprietary",
+    "rating": 1538.8733656178997,
+    "rating_lower": 1529.316314120831,
+    "rating_upper": 1548.4304171149683,
+    "variance": 23.77670504381913,
+    "vote_count": 4255.0,
+    "rank": 1.0,
+    "category": "overall",
+    "leaderboard_publish_date": "2026-11-22"
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 1,
+   "row": {
+    "model_name": "Gemini 4 Argon (High)",
+    "organization": "google",
+    "license": "Proprietary",
+    "rating": 1527.6707454486746,
+    "rating_lower": 1522.6761688503434,
+    "rating_upper": 1532.6653220470062,
+    "variance": 6.493833869105634,
+    "vote_count": 28856.0,
+    "rank": 2.0,
+    "category": "overall",
+    "leaderboard_publish_date": "2026-11-22"
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 2,
+   "row": {
+    "model_name": "Gemini 4 Neon (High)",
+    "organization": "google",
+    "license": "Proprietary",
+    "rating": 1522.8896905416118,
+    "rating_lower": 1514.4615620110144,
+    "rating_upper": 1531.3178190722097,
+    "variance": 18.491243520720783,
+    "vote_count": 5611.0,
+    "rank": 3.0,
+    "category": "overall",
+    "leaderboard_publish_date": "2026-11-22"
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 3,
+   "row": {
+    "model_name": "Claude Opus 5.5 (High)",
+    "organization": "anthropic",
+    "license": "Proprietary",
+    "rating": 1514.1182801107798,
+    "rating_lower": 1508.4813900458362,
+    "rating_upper": 1519.7551701757238,
+    "variance": 8.27147474107819,
+    "vote_count": 18959.0,
+    "rank": 4.0,
+    "category": "overall",
+    "leaderboard_publish_date": "2026-11-22"
+   },
+   "truncated_cells": []
+  },
+  {
+   "row_idx": 4,
+   "row": {
+    "model_name": "Claude Fable 5.1 (Max)",
+    "organization": "anthropic",
+    "license": "Proprietary",
+    "rating": 1511.7703155455783,
+    "rating_lower": 1506.5015454459635,
+    "rating_upper": 1517.0390856451932,
+    "variance": 7.226405295053676,
+    "vote_count": 22920.0,
+    "rank": 5.0,
+    "category": "overall",
+    "leaderboard_publish_date": "2026-11-22"
+   },
+   "truncated_cells": []
+  }
+ ],
+ "num_rows_total": 427,
+ "num_rows_per_page": 100,
+ "partial": false
+}

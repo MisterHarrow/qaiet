@@ -1,0 +1,548 @@
+"""The AI desk's GPU rent: Azure's keyless retail prices, the cheapest region per GPU, a daily snapshot."""
+
+from __future__ import annotations
+
+from datetime import datetime, timedelta, timezone
+
+import httpx
+from typer.testing import CliRunner
+
+from quiet_ai.cli import app
+from quiet_ai.http import Http
+from quiet_ai.pipeline import gpu_prices
+from quiet_ai.store.db import Store
+
+NOW = datetime(2026, 11, 29, 5, 30, tzinfo=timezone.utc)
+
+
+def vm(sku, region, price, product="Virtual Machines NDsr H100 v5 Series", sku_name="ND96isr H100 v5", unit="1 Hour"):
+    return {"armSkuName": sku, "armRegionName": region, "location": region.title(), "retailPrice": price,
+            "unitOfMeasure": unit, "productName": product, "skuName": sku_name, "priceType": "Consumption"}
+
+
+ROWS = [
+    vm("Standard_ND96isr_H100_v5", "eastus", 98.32),
+    vm("Standard_ND96isr_H100_v5", "westeurope", 127.816),
+    vm("Standard_ND96isr_H100_v5", "eastus", 60.0, sku_name="ND96isr H100 v5 Spot"),          # spot: left out
+    vm("Standard_ND96isr_H100_v5", "eastus", 50.0, product="Virtual Machines ND H100 Windows"),  # Windows: left out
+    vm("Standard_ND96is_MI300X_v5", "eastus2", 48.0),
+    vm("Standard_ND128isr_NDR_GB200_v6", "eastus", 108.16),
+]
+
+
+def http(settings, pages=None, status=200, seen=None):
+    pages = pages or [{"Items": ROWS, "NextPageLink": None}]
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        if seen is not None:
+            seen.append(request)
+        if status != 200:
+            return httpx.Response(status)
+        n = int(request.url.params.get("page", "0"))
+        return httpx.Response(200, json=pages[n])
+
+    return Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None)
+
+
+def test_cheapest_region_per_gpu_on_demand_linux_only(settings):
+    best = {b["gpu"]: b for b in gpu_prices.cheapest(ROWS, settings) if b}
+    assert set(best) == {"H100", "GB200", "MI300X"}  # H200 and A100 aren't in these rows
+    assert (best["H100"]["machine_hour"], best["H100"]["per_gpu"], best["H100"]["region"]) == (98.32, 12.29, "Eastus")
+    assert best["GB200"]["per_gpu"] == 27.04 and best["GB200"]["gpus"] == 4
+
+
+def test_one_filtered_request_following_next_pages(settings):
+    seen = []
+    pages = [{"Items": ROWS[:2], "NextPageLink": "https://prices.azure.com/api/retail/prices?page=1"},
+             {"Items": ROWS[4:], "NextPageLink": None}]
+    rows = gpu_prices.azure_rows(http(settings, pages, seen=seen), settings)
+    assert len(seen) == 2 and len(rows) == 4
+    flt = seen[0].url.params["$filter"]
+    assert "priceType eq 'Consumption'" in flt and "armSkuName eq 'Standard_ND96isr_H100_v5'" in flt
+
+
+def test_block_keeps_a_daily_series(settings):
+    store = Store(":memory:")
+    cheaper = [vm("Standard_ND96isr_H100_v5", "eastus", 80.0)] + ROWS[1:]
+    gpu_prices.update(store, http(settings, [{"Items": ROWS}]), settings, NOW - timedelta(days=1))
+    assert gpu_prices.update(store, http(settings, [{"Items": cheaper}]), settings, NOW).startswith("Azure H100 $10.00 (Eastus)")
+    b = gpu_prices.block(store, settings)
+    assert [p["name"] for p in b["providers"]] == ["Azure", "AWS", "Google", "CoreWeave", "Lambda", "Verda", "Hetzner", "OVH", "Nebius", "Hyperstack", "STACKIT", "Exoscale", "Gcore",
+                                                  "Immers", "VK", "Cloud.ru", "GMI", "Alibaba", "Tencent", "NAVER", "E2E", "Latitude", "CloudAfrica", "HOSTAFRICA"]  # the columns, settings order
+    assert [(p["has"], p["note"]) for p in b["providers"]][:3] == [(True, ""), (False, "no prices yet"), (False, "no prices yet")]
+    assert [r["gpu"] for r in b["rows"]] == ["H100", "GB200", "MI300X"]  # rows in settings order, only GPUs with a price
+    h100 = b["rows"][0]
+    assert h100["cells"][0]["per_gpu"] == 10.0 and h100["cells"][0]["region"] == "Eastus" and h100["cells"][1:] == [None] * 23
+    assert b["cheapest"]["H100"] == 10.0 and b["unit"] == "USD per GPU-hour"
+
+
+def test_a_failed_fetch_keeps_the_last_day(settings):
+    store = Store(":memory:")
+    gpu_prices.update(store, http(settings), settings, NOW - timedelta(days=1))
+    assert gpu_prices.update(store, http(settings, status=503), settings, NOW).startswith("Azure not updated")
+    assert gpu_prices.block(store, settings)["day"] == "2026-11-28"
+
+
+def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    front = (tmp_path / "index.html").read_text()
+    at_map, at_models, at_gpu = front.index('<details class="geo-box" open>'), front.index('id="mstrip-h"'), front.index('id="gpu-h"')
+    assert at_map < at_models < at_gpu
+    if 'class="weather"' in front:
+        assert at_gpu < front.index('class="weather"')
+    assert '<a href="#mp-h">all models</a>' in front
+    assert '<table class="gpu-table gpu-main">' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
+    assert "Google, Alibaba and Tencent: no prices yet." in front  # AWS comes from its public price files
+    for desk in ("energy", "food"):
+        page = (tmp_path / desk / "index.html").read_text()
+        assert "gpu-h" not in page and "mstrip-h" not in page
+
+
+
+import json  # noqa: E402
+from pathlib import Path  # noqa: E402
+
+import pytest  # noqa: E402
+
+
+@pytest.fixture
+def no_keys(monkeypatch):
+    for n in ("AWS_ACCESS_KEY_ID", "AWS_SECRET_ACCESS_KEY", "GOOGLE_CLOUD_API_KEY", "GOOGLE_CLOUD_API_TOKEN", "ALIBABA_ACCESS_KEY_ID",
+              "ALIBABA_ACCESS_KEY_SECRET", "TENCENT_SECRET_ID", "TENCENT_SECRET_KEY"):
+        monkeypatch.delenv(n, raising=False)
+
+
+@pytest.fixture
+def keys(monkeypatch):
+    monkeypatch.setenv("AWS_ACCESS_KEY_ID", "AKIDEXAMPLE")
+    monkeypatch.setenv("AWS_SECRET_ACCESS_KEY", "wJalrXUtnFEMI/K7MDENG+bPxRfiCYEXAMPLEKEY")
+    monkeypatch.setenv("GOOGLE_CLOUD_API_KEY", "test-google-key")
+
+
+def test_sigv4_matches_aws_published_test_case():
+    # AWS's Signature Version 4 test suite, "get-vanilla".
+    auth = gpu_prices.sigv4("GET", "example.amazonaws.com", "/", "", {"host": "example.amazonaws.com", "x-amz-date": "20150830T123600Z"},
+                            b"", "us-east-1", "service", "AKIDEXAMPLE", "wJalrXUtnFEMI/K7MDENG+bPxRfiCYEXAMPLEKEY", "20150830T123600Z")
+    assert auth == ("AWS4-HMAC-SHA256 Credential=AKIDEXAMPLE/20150830/us-east-1/service/aws4_request, SignedHeaders=host;x-amz-date, "
+                    "Signature=5fa00fa31553b73ebf1942676e86291e8372ff2a2260956d9b8aae1d763fbf31")
+
+
+def aws_product(itype, location, usd, unit="Hrs"):
+    return json.dumps({"product": {"attributes": {"instanceType": itype, "location": location}},
+                       "terms": {"OnDemand": {"x": {"priceDimensions": {"y": {"unit": unit, "pricePerUnit": {"USD": str(usd)}}}}}}})
+
+
+def gcp_sku(desc, regions, usd, usage="OnDemand"):
+    units, nanos = int(usd), round((usd - int(usd)) * 1e9)
+    return {"description": desc, "category": {"usageType": usage}, "serviceRegions": regions,
+            "pricingInfo": [{"pricingExpression": {"usageUnitDescription": "hour", "tieredRates": [{"unitPrice": {"units": str(units), "nanos": nanos}}]}}]}
+
+
+GCP_SKUS = [
+    gcp_sku("Nvidia H100 80GB GPU running in Americas", ["us-central1", "us-east4"], 11.06),
+    gcp_sku("A3 Instance Core running in Americas", ["us-central1", "us-east4"], 0.0291),
+    gcp_sku("A3 Instance Ram running in Americas", ["us-central1"], 0.0025),
+    gcp_sku("Nvidia H100 80GB GPU running in Americas", ["us-central1"], 3.0, usage="Preemptible"),   # spot: left out
+    gcp_sku("Nvidia H100 80GB Plus GPU running in Americas", ["us-central1"], 1.0),                     # A3 Mega: not "80GB GPU"
+]
+
+
+FIX = Path(__file__).parent / "fixtures" / "http"
+KEYLESS = {"api.verda.com": "gpu_verda.json", "eu.api.ovh.com": "gpu_ovh.json", "www.e2enetworks.com": "gpu_e2e.html",
+           "www.hetzner.com": "gpu_hetzner.html", "immers.cloud": "gpu_immers.json", "cloud.vk.ru": "gpu_vk.html",
+           "cloud.ru": "gpu_cloudru.html", "www.gmicloud.ai": "gpu_gmi.html", "www.latitude.sh": "gpu_latitude.html",
+           "open.er-api.com": "gpu_rub.json", "nebius.com": "gpu_nebius.html", "www.hyperstack.cloud": "gpu_hyperstack.html",
+           "pim.api.stackit.cloud": "gpu_stackit.json", "portal.exoscale.com": "gpu_exoscale.json",
+           "cloudafrica.net": "gpu_cloudafrica.html", "hostafrica.co.za": "gpu_hostafrica.html",
+           "www.coreweave.com": "gpu_coreweave.html", "lambda.com": "gpu_lambda.html", "gcore.com": "gpu_gcore.html",
+           "www.ncloud.com": "gpu_naver.html",
+           "www.ecb.europa.eu": "gpu_ecb.xml"}
+
+
+def clouds(settings, aws_status=200, gcp_status=200, seen=None, keyless_status=200, aws_public=False):
+    def handler(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        if seen is not None:
+            seen.append(request)
+        host = request.url.host
+        if host == "b0.p.awsstatic.com":  # AWS's public price files: off unless a test asks, so the signed path is tested
+            ok = aws_public and "N.%20Virginia" in str(request.url.raw_path, "ascii")
+            return httpx.Response(200, content=(FIX / "gpu_awspub.json").read_bytes()) if ok else httpx.Response(404)
+        if host in KEYLESS:  # the recorded responses of Verda, OVHcloud, E2E Networks and the ECB
+            return httpx.Response(keyless_status, content=(FIX / KEYLESS[host]).read_bytes() if keyless_status == 200 else b"")
+        if host == "api.pricing.us-east-1.amazonaws.com":
+            if aws_status != 200:
+                return httpx.Response(aws_status, json={"__type": "UnrecognizedClientException"})
+            itype = json.loads(request.content)["Filters"][0]["Value"]
+            prices = {"p5.48xlarge": [("US East (N. Virginia)", 55.04), ("Asia Pacific (Tokyo)", 68.0)],
+                      "p4de.24xlarge": [("US East (N. Virginia)", 40.97)]}.get(itype, [])
+            return httpx.Response(200, json={"PriceList": [aws_product(itype, loc, usd) for loc, usd in prices]})
+        if host == "cloudbilling.googleapis.com":
+            return httpx.Response(gcp_status, json={"skus": GCP_SKUS} if gcp_status == 200 else {})
+        return httpx.Response(200, json={"Items": ROWS})
+    return Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None)
+
+
+def test_all_three_providers_land_in_one_table(settings, keys):
+    store, seen = Store(":memory:"), []
+    note = gpu_prices.update(store, clouds(settings, seen=seen), settings, NOW)
+    assert "AWS H100 $6.88 (US East (N. Virginia)), A100 $5.12" in note
+    assert "Google Cloud H100 $12.40 (us-central1)" in note  # (8 x 11.06 + 208 x 0.0291 + 1872 x 0.0025) / 8 = 99.2128 / 8
+    aws = [r for r in seen if r.url.host == "api.pricing.us-east-1.amazonaws.com"]
+    assert aws and all("AKIDEXAMPLE" not in str(r.url) and r.headers["authorization"].startswith("AWS4-HMAC-SHA256 Credential=AKIDEXAMPLE/")
+                       for r in aws)
+    assert "wJalrXUtnFEMI" not in "".join(str(r.headers) + str(r.url) for r in aws)  # the secret never travels
+    gcp = [r for r in seen if r.url.host == "cloudbilling.googleapis.com"]
+    assert gcp and gcp[0].headers["x-goog-api-key"] == "test-google-key" and "test-google-key" not in str(gcp[0].url)
+    b = gpu_prices.block(store, settings)
+    h100 = next(r for r in b["rows"] if r["gpu"] == "H100")
+    assert [c and c["per_gpu"] for c in h100["cells"]][:3] == [12.29, 6.88, 12.4016]
+    mi300x = next(r for r in b["rows"] if r["gpu"] == "MI300X")
+    assert mi300x["why"][:3] == [None, "not offered", "not offered"]
+
+
+def test_one_provider_failing_leaves_the_others(settings, keys):
+    store = Store(":memory:")
+    note = gpu_prices.update(store, clouds(settings, aws_status=400), settings, NOW)
+    assert "AWS not updated (HTTP 400)" in note and note.startswith("Azure H100") and "Google Cloud H100" in note
+    b = gpu_prices.block(store, settings)
+    assert [p["has"] for p in b["providers"]] == [True, False, True] + [True] * 14 + [False, False] + [True] * 5  # Alibaba, Tencent: no key here
+
+
+def test_without_keys_only_the_keyless_clouds_are_asked(settings, no_keys):
+    seen = []
+    note = gpu_prices.update(Store(":memory:"), clouds(settings, seen=seen), settings, NOW)
+    assert "AWS: no key" in note and "Google Cloud: no key" in note
+    assert {r.url.host for r in seen} == {"prices.azure.com", "b0.p.awsstatic.com", *KEYLESS}
+
+
+def test_google_without_all_parts_gives_no_price_and_says_why(settings):
+    rows, notes = gpu_prices.gcp_best(GCP_SKUS[:2], settings)  # no RAM SKU
+    assert rows == [] or all(r["gpu"] != "H100" for r in rows)
+    assert any(n.startswith("H100: no region with all of gpu (2 regions), core (2 regions), ram (0 regions)") for n in notes)
+
+
+def test_every_region_is_kept_with_statistics(settings, keys):
+    store = Store(":memory:")
+    gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    h100 = next(r for r in b["rows"] if r["gpu"] == "H100")["regional"]
+    # Azure: Eastus 98.32 and Westeurope 127.816 (spot and Windows left out); AWS: two regions; Google: us-central1.
+    assert [(p["provider"], p["regions"]) for p in h100["providers"]][:3] == [("Azure", 2), ("AWS", 2), ("Google", 1)]
+    settings.gpu_prices.providers = settings.gpu_prices.providers[:3]
+    h100 = next(r for r in gpu_prices.block(store, settings)["rows"] if r["gpu"] == "H100")["regional"]
+    assert h100["all"]["regions"] == 5 and h100["all"]["min"] == 6.88 and h100["all"]["max"] == 15.977
+    assert [x["per_gpu"] for x in h100["list"]] == sorted(x["per_gpu"] for x in h100["list"])  # cheapest first
+    assert h100["list"][0] == {"provider": "AWS", "region": "US East (N. Virginia)", "per_gpu": 6.88, "machine_hour": 55.04}
+    azure = next(p for p in h100["providers"] if p["provider"] == "Azure")
+    assert azure["median"] == 14.1335 and azure["spread"] == 1.3
+
+
+def test_a_days_regions_are_replaced_not_merged(settings, no_keys):
+    store = Store(":memory:")
+    gpu_prices.update(store, http(settings), settings, NOW)
+    gpu_prices.update(store, http(settings, [{"Items": [vm("Standard_ND96isr_H100_v5", "eastus", 98.32)]}]), settings, NOW)
+    n = store.conn.execute("SELECT COUNT(*) FROM gpu_region_prices WHERE gpu = 'H100'").fetchone()[0]
+    assert n == 1  # West Europe dropped out today, so it's gone from today's rows
+
+
+def test_prices_by_region_render_closed(tmp_path, no_keys):
+    # The recorded price lists have the H200 in seventeen regions.
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    front = (tmp_path / "index.html").read_text()
+    assert '<details class="gpu-regions">\n      <summary>Prices by region</summary>' in front  # closed: no "open"
+    assert '<summary><b>H200</b> <span class="gpu-sum">17 regions' in front  # Azure 3, AWS, CoreWeave, Verda 3, OVH, E2E, Immers, VK, GMI, Nebius, Hyperstack, Gcore, CloudAfrica
+    assert front.index('class="gpu-table gpu-stats"') < front.index('class="gpu-table gpu-list"')
+
+
+# -- Clouds based outside the US (2026-11-29) ----------------------------------------------------------------------
+
+def test_european_and_asian_clouds_from_their_recorded_price_lists(settings, no_keys):
+    store = Store(":memory:")
+    note = gpu_prices.update(store, clouds(settings), settings, NOW)
+    rates = gpu_prices.ecb_rates(clouds(settings), settings)
+    usd, inr = rates["USD"], rates["INR"]
+    # Verda: the largest machine (8 GPUs), every location; its confidential-computing (.CC) twin at $1.00 is ignored.
+    assert "Verda H100 $5.29 (FIN-01)" in note and "$0.12" not in note
+    # OVHcloud: h100-1520 is 4 GPUs at 1,120,000,000 x 1e-8 EUR = €11.20 an hour; the monthly plan is ignored.
+    b = gpu_prices.block(store, settings)
+    cols = [p["key"] for p in b["providers"]]
+    h100 = next(r for r in b["rows"] if r["gpu"] == "H100")
+    ovh = h100["cells"][cols.index("ovh")]
+    assert ovh["gpus"] == 4 and ovh["region"] == "all regions" and ovh["sku"] == "h100-1520, €11.20 an hour"
+    assert ovh["per_gpu"] == round(11.20 * usd / 4, 4)
+    # E2E Networks: one GPU, rupees before GST, matched by the offer URL's end (the 40GB A100 is a different offer).
+    e2e = h100["cells"][cols.index("e2e")]
+    assert e2e["gpus"] == 1 and e2e["region"] == "India" and e2e["per_gpu"] == round(379.05 * usd / inr, 4)
+    a100 = next(r for r in b["rows"] if r["gpu"] == "A100")
+    assert a100["cells"][cols.index("e2e")]["sku"] == "NVIDIA A100 GPU Cloud Instance, ₹189.00 an hour"
+    b300 = next(r for r in b["rows"] if r["gpu"] == "B300")
+    assert b300["why"][cols.index("azure")] == "not offered" and b300["cells"][cols.index("verda")]
+    assert b["areas"] == [{"name": "United States", "span": 5}, {"name": "Europe", "span": 8}, {"name": "Russia", "span": 3},
+                          {"name": "Asia", "span": 5}, {"name": "South America", "span": 1}, {"name": "Africa", "span": 2}]
+
+
+def test_without_the_ecb_rates_euro_and_rupee_prices_wait(settings, no_keys):
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        if request.url.host == "www.ecb.europa.eu":
+            return httpx.Response(503)
+        if request.url.host in KEYLESS:
+            return httpx.Response(200, content=(FIX / KEYLESS[request.url.host]).read_bytes())
+        return httpx.Response(200, json={"Items": ROWS})
+    store = Store(":memory:")
+    note = gpu_prices.update(store, Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None), settings, NOW)
+    assert "ECB rates not fetched (HTTP 503), so the euro and rupee prices not updated" in note and "Verda H100" in note
+    assert store.conn.execute("SELECT COUNT(*) FROM gpu_prices WHERE provider IN ('ovh', 'e2e', 'hetzner', 'stackit', 'cloudafrica', 'hostafrica')").fetchone()[0] == 0
+
+
+def test_a_changed_price_list_is_a_line_in_the_log_not_a_failure(settings, no_keys):
+    note = gpu_prices.update(Store(":memory:"), clouds(settings, keyless_status=500), settings, NOW)
+    assert "Verda not updated (HTTP 500)" in note and note.startswith("Azure H100")
+
+
+def test_the_table_groups_providers_by_where_they_are_based(tmp_path, no_keys):
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    front = (tmp_path / "index.html").read_text()
+    assert '<tr class="gpu-areas"><td></td><th scope="colgroup" colspan="5">United States</th>' in front
+    assert '<th scope="colgroup" colspan="8">Europe</th><th scope="colgroup" colspan="3">Russia</th>' in front
+    assert '<th scope="colgroup" colspan="5">Asia</th><th scope="colgroup" colspan="1">South America</th><th scope="colgroup" colspan="2">Africa</th>' in front
+    assert "converted at the ECB" in front and "ExchangeRate-API</a>" in front and "divided by 730" in front
+
+
+def test_hetzner_gpu_servers_from_its_page(settings, no_keys):
+    servers = gpu_prices.hetzner_servers((FIX / "gpu_hetzner.html").read_text())
+    assert [(x["name"], x["gpus"], x["eur_hour"]) for x in servers] == [("GEX45", 1, 0.3429), ("GEX63", 1, 1.6009), ("GEX131", 1, 2.4022),
+                                                                         ("GEX430", 4, 5.7676)]
+    rows = gpu_prices.hetzner_best(servers, settings, 1.10)
+    assert len(rows) == 1 and rows[0]["gpu"] == "RTX PRO 6000" and rows[0]["gpus"] == 4  # the server with the most
+    assert rows[0]["per_gpu"] == round(5.7676 * 1.10 / 4, 4) and rows[0]["sku"].startswith("GEX430, €5.77 an hour plus a one-time setup fee")
+
+
+# -- Russia, Taiwan-founded and Brazil-founded clouds (Benjamin, 2026-11-30) ----------------------------------------
+
+def test_russian_clouds_in_roubles_converted_and_without_vat(settings, no_keys):
+    store = Store(":memory:")
+    note = gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    cols = [p["key"] for p in b["providers"]]
+    cell = {r["gpu"]: r["cells"] for r in b["rows"]}
+    # Immers: the GPU alone, ₽320 an hour at 82 roubles to the dollar.
+    assert cell["H100"][cols.index("immers")]["per_gpu"] == round(320 / 82, 4) and "processors and memory extra" in cell["H100"][cols.index("immers")]["sku"]
+    # VK: the 8-GPU H200 server at ₽146.85 a minute including 22% VAT.
+    vk = cell["H200"][cols.index("vk")]
+    assert vk["gpus"] == 8 and vk["per_gpu"] == round(146.85 * 60 / 1.22 / 82 / 8, 4) and vk["sku"].startswith("GPU-240-2048-H200-8")
+    # Cloud.ru: of the two 8-GPU A100 machines, the cheaper (₽2,400 before VAT); the H100 is the NVLink machine.
+    assert cell["A100"][cols.index("cloudru")]["per_gpu"] == round(2400 / 82 / 8, 4)
+    assert cell["H100"][cols.index("cloudru")]["sku"] == "4x H100 NVLink, ₽2,800.00 an hour before VAT"
+    assert "Immers.cloud H100 $3.90 (Russia)" in note
+
+
+def test_gmi_and_latitude_from_prices(settings, no_keys):
+    store = Store(":memory:")
+    gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    cols = [p["key"] for p in b["providers"]]
+    cell = {r["gpu"]: r["cells"] for r in b["rows"]}
+    assert cell["GB200"][cols.index("gmi")]["per_gpu"] == 8.0 and cell["H100"][cols.index("gmi")]["per_gpu"] == 2.6
+    assert cell["B300"][cols.index("latitude")]["per_gpu"] == 8.0  # $64 an hour for 8
+    assert cell["H100"][cols.index("latitude")]["per_gpu"] == 1.68 and b["cheapest"]["H100"] == 1.68
+
+
+def test_without_the_rouble_rate_the_russian_clouds_wait(settings, no_keys):
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        if request.url.host == "open.er-api.com":
+            return httpx.Response(503)
+        if request.url.host in KEYLESS:
+            return httpx.Response(200, content=(FIX / KEYLESS[request.url.host]).read_bytes())
+        return httpx.Response(200, json={"Items": ROWS})
+    store = Store(":memory:")
+    note = gpu_prices.update(store, Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None), settings, NOW)
+    assert "rouble rate not fetched (HTTP 503), so the Russian clouds not updated" in note and "GMI Cloud H100" in note
+    assert store.conn.execute("SELECT COUNT(*) FROM gpu_prices WHERE provider IN ('immers', 'vk', 'cloudru')").fetchone()[0] == 0
+
+
+def test_numbers_in_either_notation():
+    assert gpu_prices._num("1 586 000") == 1586000 and gpu_prices._num("18,36") == 18.36 and gpu_prices._num("46,720") == 46720
+    assert gpu_prices._num("1,230.50") == 1230.5
+
+
+# -- The other open price lists: Nebius, Hyperstack, STACKIT, Exoscale, CloudAfrica, HOSTAFRICA (2026-11-30) --------
+
+def test_nebius_and_hyperstack_on_demand_not_spot_or_reserved(settings):
+    nebius = {r["gpu"]: r["per_gpu"] for r in gpu_prices.nebius_best((FIX / "gpu_nebius.html").read_text(), settings)}
+    assert nebius["H100"] == 4.5 and nebius["L40S"] == 1.55  # not the spot "from $0.79"
+    hyper = {r["gpu"]: r["per_gpu"] for r in gpu_prices.hyperstack_best((FIX / "gpu_hyperstack.html").read_text(), settings)}
+    assert hyper["H100"] == 3.2 and hyper["A100"] == 1.6  # not the reserved $2.72 after the on-demand table
+
+
+def test_stackit_largest_flavor_not_metro_with_the_gpu_from_its_docs(settings):
+    rows = {r["gpu"]: r for r in gpu_prices.stackit_best(json.loads((FIX / "gpu_stackit.json").read_text()), settings, 1.0)}
+    assert rows["H100"]["sku"].startswith("n3.104d.g8") and rows["H100"]["gpus"] == 8
+    assert rows["A100"]["sku"].startswith("n1.28d.g2")  # n1.56d.g4 is a metro variant, on request
+    assert rows["L40S"]["region"] == "EU01"
+
+
+def test_exoscale_largest_size_in_dollars(settings):
+    rows = gpu_prices.exoscale_best(json.loads((FIX / "gpu_exoscale.json").read_text()), settings)
+    assert [(r["gpu"], r["gpus"], r["machine_hour"]) for r in rows] == [("RTX PRO 6000", 8, 15.9722)]
+
+
+def test_african_monthly_packages_shown_per_hour_and_said_so(settings):
+    ca = gpu_prices.cloudafrica_best((FIX / "gpu_cloudafrica.html").read_text(), settings, 0.05)
+    assert ca[0]["gpus"] == 2 and ca[0]["per_gpu"] == round(145000 / 730 * 0.05 / 2, 4)  # not the MIG slices
+    assert "a month" in ca[0]["sku"] and "/ 730" in ca[0]["sku"]
+    ha = gpu_prices.hostafrica_best((FIX / "gpu_hostafrica.html").read_text(), settings, 0.05)
+    assert ha[0]["sku"].startswith("Neural 96, R35,000") and ha[0]["per_gpu"] == round(35000 / 730 * 0.05, 4)  # the whole card
+
+
+def test_coreweave_machines_and_lambda_on_demand(settings):
+    cw = {r["gpu"]: r for r in gpu_prices.coreweave_best((FIX / "gpu_coreweave.html").read_text(), settings)}
+    assert cw["H100"]["gpus"] == 8 and cw["H100"]["per_gpu"] == round(49.24 / 8, 4)
+    assert cw["GB200"]["gpus"] == 4 and cw["GB200"]["per_gpu"] == 10.5
+    lam = {r["gpu"]: r["per_gpu"] for r in gpu_prices.lambda_best((FIX / "gpu_lambda.html").read_text(), settings)}
+    assert lam == {"H100": 4.59, "B200": 7.69, "A100": 3.19}  # the on-demand table, not the reserved "2 weeks – 1 year" plans
+
+
+def test_google_parts_found_by_machine_family_when_the_exact_pattern_misses(settings):
+    skus = [gcp_sku("Nvidia H200 GPU running in Americas", ["us-east5"], 10.0),            # not "H200 141GB GPU"
+            gcp_sku("A3Ultra Cores running in Americas", ["us-east5"], 0.03),             # not "A3 Ultra Instance Core"
+            gcp_sku("A3 Ultra Memory running in Americas", ["us-east5"], 0.004),
+            gcp_sku("A3 Ultra Spot Cores running in Americas", ["us-east5"], 0.001, usage="Preemptible")]
+    rows, notes = gpu_prices.gcp_best(skus, settings)
+    h200 = next(r for r in rows if r["gpu"] == "H200")
+    assert h200["machine_hour"] == round(8 * 10.0 + 224 * 0.03 + 2952 * 0.004, 4)
+    assert any(n.startswith("H200 core found by family: A3Ultra Cores running in Americas") for n in notes)
+
+
+# -- Alibaba Cloud (Benjamin's read-only key, 2026-11-30) ------------------------------------------------------------
+
+def test_acs3_matches_alibabas_published_example():
+    h = gpu_prices.acs3("POST", "ecs.cn-shanghai.aliyuncs.com",
+                        {"ImageId": "win2019_1809_x64_dtc_zh-cn_40G_alibase_20230811.vhd", "RegionId": "cn-shanghai"},
+                        {"x-acs-action": "RunInstances", "x-acs-version": "2014-05-26", "x-acs-date": "2023-10-26T10:22:32Z",
+                         "x-acs-signature-nonce": "3156853299f313e23d1673dc12e1703d"}, b"", "YourAccessKeyId", "YourAccessKeySecret")
+    assert h["authorization"] == ("ACS3-HMAC-SHA256 Credential=YourAccessKeyId,SignedHeaders=host;x-acs-action;x-acs-content-sha256;"
+                                  "x-acs-date;x-acs-signature-nonce;x-acs-version,"
+                                  "Signature=06563a9e1b43f5dfe96b81484da74bceab24a1d853912eee15083a6f0f3283c0")
+    assert gpu_prices.acs3_query({"a b": "x*y~"}) == "a%20b=x%2Ay~"
+
+
+def alibaba(settings, seen, sold=("ap-southeast-1", "cn-hongkong")):
+    types = [{"InstanceTypeId": "ecs.gn7e-c16g1.4xlarge", "GPUSpec": "NVIDIA A100", "GPUAmount": 1},
+             {"InstanceTypeId": "ecs.ebmgn7e.32xlarge", "GPUSpec": "NVIDIA A100", "GPUAmount": 8},
+             {"InstanceTypeId": "ecs.gn8v.48xlarge", "GPUSpec": "NVIDIA H20", "GPUAmount": 8}]
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(400)
+        seen.append(request)
+        action, region = request.headers["x-acs-action"], request.url.params["RegionId"]
+        if action == "DescribeInstanceTypes":
+            return httpx.Response(200, json={"InstanceTypes": {"InstanceType": types}})
+        if region not in sold:
+            return httpx.Response(400, json={"Code": "InvalidInstanceType.NotFound"})
+        usd = {"ap-southeast-1": 24.0, "cn-hongkong": 22.0}[region]
+        return httpx.Response(200, json={"PriceInfo": {"Price": {"TradePrice": usd, "OriginalPrice": usd, "Currency": "USD"}}})
+    return Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None)
+
+
+def test_alibaba_prices_the_type_with_the_most_gpus_in_each_region(settings):
+    seen = []
+    rows, notes = gpu_prices.alibaba_best(alibaba(settings, seen), settings, "LTAIexample", "secret-example", None)
+    a100 = next(r for r in rows if r["gpu"] == "A100")
+    assert a100["gpus"] == 8 and a100["region"] == "cn-hongkong" and a100["per_gpu"] == 2.75 and set(a100["regions"]) == {"ap-southeast-1", "cn-hongkong"}
+    assert notes[0] == "Alibaba GPU models: NVIDIA A100, NVIDIA H20"  # so new models can be mapped
+    for r in seen:  # the key and secret never travel in the URL; the signature is in the header
+        assert "LTAIexample" not in str(r.url) and "secret-example" not in str(r.url) + str(r.headers)
+        assert r.headers["authorization"].startswith("ACS3-HMAC-SHA256 Credential=LTAIexample,")
+        assert r.method == "POST" and r.url.host.startswith("ecs.") and r.url.host.endswith(".aliyuncs.com")
+
+
+def test_alibaba_without_its_key_is_not_asked(settings, no_keys, monkeypatch):
+    monkeypatch.delenv("ALIBABA_ACCESS_KEY_ID", raising=False)
+    seen = []
+    note = gpu_prices.update(Store(":memory:"), clouds(settings, seen=seen), settings, NOW)
+    assert "Alibaba Cloud: no key" in note and not any("aliyuncs" in r.url.host for r in seen)
+
+
+
+# -- Tencent Cloud (Benjamin's read-only key, 2026-11-30) ------------------------------------------------------------
+
+def test_tc3_canonical_request_matches_tencents_published_example(monkeypatch):
+    # Tencent's example masks its SecretKey, so its signature can't be reproduced; the canonical request can.
+    seen = {}
+    real = gpu_prices.hashlib.sha256
+
+    def spy(data=b""):
+        h = real(data)
+        if data.startswith(b"POST\n/\n"):
+            seen["canonical"] = h.hexdigest()
+        return h
+    monkeypatch.setattr(gpu_prices.hashlib, "sha256", spy)
+    payload = b'{"Limit": 1, "Filters": [{"Values": ["unnamed"], "Name": "instance-name"}]}'
+    h = gpu_prices.tc3("cvm.tencentcloudapi.com", "cvm", "DescribeInstances", "2017-03-12", "ap-guangzhou", payload, 1551113065,
+                       "AKIDEXAMPLE", "secret")
+    assert seen["canonical"] == "2815843035062fffda5fd6f2a44ea8a34818b0dc46f024b8b3786976a3adda7a"
+    assert h["Authorization"].startswith("TC3-HMAC-SHA256 Credential=AKIDEXAMPLE/2019-02-25/cvm/tc3_request, SignedHeaders=content-type;host, Signature=")
+    assert h["X-TC-Timestamp"] == "1551113065" and h["X-TC-Region"] == "ap-guangzhou"
+
+
+def tencent_http(settings, seen, error_region=None):
+    items = [{"Zone": "ap-singapore-3", "InstanceType": "GT4.41XLARGE948", "InstanceFamily": "GT4", "GpuCount": 8, "Gpu": 8,
+              "Remark": "NVIDIA A100", "Status": "SELL", "Price": {"UnitPrice": 28.0, "ChargeUnit": "HOUR"}},
+             {"Zone": "ap-singapore-3", "InstanceType": "GT4.4XLARGE96", "InstanceFamily": "GT4", "GpuCount": 1, "Gpu": 1,
+              "Remark": "NVIDIA A100", "Status": "SELL", "Price": {"UnitPrice": 3.6, "ChargeUnit": "HOUR"}},
+             {"Zone": "ap-singapore-3", "InstanceType": "S5.LARGE8", "InstanceFamily": "S5", "GpuCount": 0, "Status": "SELL",
+              "Price": {"UnitPrice": 0.1, "ChargeUnit": "HOUR"}}]
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        seen.append(request)
+        region = request.headers["x-tc-region"]
+        if region == error_region:
+            return httpx.Response(200, json={"Response": {"Error": {"Code": "AuthFailure.SignatureFailure"}}})
+        return httpx.Response(200, json={"Response": {"InstanceTypeQuotaSet": items if region == "ap-singapore" else []}})
+    return Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None)
+
+
+def test_tencent_prices_the_type_with_the_most_gpus_and_reports_errors(settings, no_keys, monkeypatch):
+    monkeypatch.setenv("TENCENT_SECRET_ID", "AKIDexample")
+    monkeypatch.setenv("TENCENT_SECRET_KEY", "secret-example")
+    settings.gpu_prices.providers = [p for p in settings.gpu_prices.providers if p.key in ("azure", "tencent")]
+    store, seen = Store(":memory:"), []
+    note = gpu_prices.update(store, tencent_http(settings, seen, error_region="ap-tokyo"), settings, NOW)
+    assert "Tencent Cloud A100 $3.50 (ap-singapore)" in note  # $28 for 8
+    assert "Tencent GPU families: GT4: NVIDIA A100" in note and "not read: ap-tokyo Tencent AuthFailure.SignatureFailure" in note
+    for r in seen:
+        assert "secret-example" not in str(r.headers) + str(r.url) + r.content.decode() and "AKIDexample" not in str(r.url)
+
+
+
+# -- AWS without a key, Gcore, NAVER (2026-11-30) --------------------------------------------------------------------
+
+def test_aws_from_its_public_price_files_without_a_key(settings, no_keys):
+    store, seen = Store(":memory:"), []
+    note = gpu_prices.update(store, clouds(settings, seen=seen, aws_public=True), settings, NOW)
+    assert "AWS H100 $6.88 (US East (N. Virginia))" in note and "AWS: no key" not in note
+    assert not any(r.url.host == "api.pricing.us-east-1.amazonaws.com" for r in seen)  # the signed API isn't needed
+    b = gpu_prices.block(store, settings)
+    aws = b["providers"][[p["key"] for p in b["providers"]].index("aws")]
+    assert aws["has"] and aws["note"] == ""
+
+
+def test_gcore_on_demand_per_gpu_and_naver_only_where_priced(settings):
+    gc = {r["gpu"]: r["per_gpu"] for r in gpu_prices.gcore_best((FIX / "gpu_gcore.html").read_text(), settings)}
+    assert gc == {"H100": 3.0, "H200": 3.5, "B300": 6.6, "L40S": 1.4, "A100": 1.5}  # not the reserved prices after "/"
+    nv = gpu_prices.naver_best((FIX / "gpu_naver.html").read_text(), settings, 0.001)
+    assert [(r["gpu"], r["gpus"]) for r in nv] == [("L40S", 4)] and nv[0]["sku"].startswith("gp4ls64-g3")  # H100, A100: "-"

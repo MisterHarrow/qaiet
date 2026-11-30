@@ -144,6 +144,10 @@ def about_context(store: Store, settings: Settings, sources: SourcesConfig, acco
         "food_data": ({"desk": settings.food_data.desk,
                        "figures": [f.label for f in settings.food_data.cereals + settings.food_data.dairy + settings.food_data.fertiliser]}
                       if settings.food_data.enabled and any(d.key == settings.food_data.desk for d in settings.active_desks) else None),
+        "model_prices": ({"companies": [c.name for c in settings.model_prices.companies], "per_company": settings.model_prices.per_company,
+                          "change_days": settings.model_prices.change_days}
+                         if settings.model_prices.enabled and settings.model_prices.companies else None),
+        "gpu_prices": ([g.name or g.label for g in settings.gpu_prices.gpus] if settings.gpu_prices.enabled and settings.gpu_prices.gpus else None),
         "regions": [{"name": name, "n": sum(1 for f in news if f.country in codes)} for name, codes in REGIONS],
         "us_share": _us_share(store, settings, sources, now),
         "waiting": _waiting(news, now),

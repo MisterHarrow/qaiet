@@ -219,6 +219,60 @@ CREATE TABLE IF NOT EXISTS energy_daily (
     PRIMARY KEY (source, metric, zone, day)
 );
 
+-- The AI desk's model prices (pipeline/model_prices.py): one snapshot per day, USD per million tokens.
+CREATE TABLE IF NOT EXISTS model_prices (
+    day        TEXT NOT NULL,   -- Stockholm date of the snapshot
+    model_id   TEXT NOT NULL,   -- OpenRouter's id, e.g. anthropic/claude-fable-5.2
+    company    TEXT NOT NULL,
+    name       TEXT NOT NULL,
+    created    INTEGER,         -- when OpenRouter added it (unix seconds)
+    input      REAL NOT NULL,
+    output     REAL NOT NULL,
+    cache_read REAL,
+    context    INTEGER,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (day, model_id)
+);
+
+-- LMArena's leaderboard (pipeline/model_prices.py): one row per model per published leaderboard.
+CREATE TABLE IF NOT EXISTS model_rankings (
+    board      TEXT NOT NULL,   -- text
+    date       TEXT NOT NULL,   -- the leaderboard's publish date
+    name       TEXT NOT NULL,   -- as the arena writes it, e.g. "Claude Opus 5.5 (High)"
+    name_key   TEXT NOT NULL,   -- model_prices.name_key: letters and digits, no setting
+    organization TEXT,
+    rank       INTEGER NOT NULL,
+    rating     REAL,
+    votes      REAL,
+    updated_at TEXT NOT NULL,
+    PRIMARY KEY (board, date, name)
+);
+
+-- The AI desk's GPU prices (pipeline/gpu_prices.py): per day, provider and GPU, the cheapest region's price.
+CREATE TABLE IF NOT EXISTS gpu_prices (
+    day          TEXT NOT NULL,
+    provider     TEXT NOT NULL,   -- azure
+    gpu          TEXT NOT NULL,   -- H100 | H200 | GB200 | MI300X | A100
+    sku          TEXT NOT NULL,
+    region       TEXT,
+    machine_hour REAL NOT NULL,   -- USD per machine-hour
+    gpus         INTEGER NOT NULL,
+    per_gpu      REAL NOT NULL,   -- USD per GPU-hour
+    updated_at   TEXT NOT NULL,
+    PRIMARY KEY (day, provider, gpu)
+);
+
+-- Every region's GPU price per day (pipeline/gpu_prices.py): the regional view under the GPU table.
+CREATE TABLE IF NOT EXISTS gpu_region_prices (
+    day          TEXT NOT NULL,
+    provider     TEXT NOT NULL,
+    gpu          TEXT NOT NULL,
+    region       TEXT NOT NULL,
+    machine_hour REAL NOT NULL,
+    per_gpu      REAL NOT NULL,
+    PRIMARY KEY (day, provider, gpu, region)
+);
+
 -- Weekly or monthly figures beside a desk's news (pipeline/food_data.py): one value per metric and period.
 CREATE TABLE IF NOT EXISTS desk_figures (
     desk       TEXT NOT NULL,   -- food

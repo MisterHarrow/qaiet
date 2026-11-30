@@ -57,8 +57,9 @@
   {# Where the coverage comes from: outlets per region (one square per country), each region's sentiment in this view,
      and a dot map that lights up where they are. Hover or focus for the counts. #}
   {% set geo_label %}{{ geo.outlets }} outlet{{ "s" if geo.outlets != 1 }} in {{ geo.countries|length }} countr{{ "ies" if geo.countries|length != 1 else "y" }}: {% for c, n in geo.countries %}{{ country_names.get(c, c) }} {{ n }}{% if not loop.last %}, {% endif %}{% endfor %}{% endset %}
-  <div class="geo-box">
-  <p class="geo-head">Outlets and sentiment by region</p>
+  {# The box opens and closes (a <details>, so it works without JS); app.js remembers a closed map. #}
+  <details class="geo-box" open>
+  <summary class="geo-head">Outlets and sentiment by region</summary>
   <div class="geo" tabindex="0" role="img" aria-label="Where the coverage in this view comes from. {{ geo_label }}." style="--legend-h: {{ geo.legend_h }}">
     <ul class="geo-legend" aria-hidden="true">
       {% for r in geo.regions %}{% set v = (((e.sentiment or {}).get("places") or {}).get(r.name) or {}).get("values", {}).get("all") %}<li{% if not r.n %} class="geo-none"{% endif %}><span class="geo-region">{{ r.name }}</span><span class="geo-sqs">{% for c in r.countries %}<i class="geo-sq{% if c.n > 3 %} n3{% elif c.n > 1 %} n2{% elif c.n %} n1{% endif %}" title="{{ c.name }}: {{ c.n }} outlet{{ "s" if c.n != 1 }}"></i>{% endfor %}</span><b class="geo-sent{% if v is not none and v <= -0.15 %} crit{% elif v is not none and v >= 0.15 %} pos{% endif %}">{{ v|signed }}</b></li>{% endfor %}
@@ -66,18 +67,15 @@
     {{ geo.svg }}
     <span class="geo-tip" aria-hidden="true"><span class="tip-head">{{ geo.outlets }} outlet{{ "s" if geo.outlets != 1 }} · {{ geo.countries|length }} countr{{ "ies" if geo.countries|length != 1 else "y" }}</span>{% for c, n in geo.countries %}<span class="tip-row">{{ country_names.get(c, c) }}<b>{{ n }}</b></span>{% endfor %}</span>
   </div>
-  </div>
+  </details>
   {% endif %}
-  {# The day's line runs across the page under both. #}
+  {# Under both: the desk's price strips (energy, food), then the day's line across the page (Benjamin, 2026-11-29: map, prices, then the line). #}
   <div class="mb-lead">
   {% if frozen_date %}
   <p class="partial">The edition published on {{ frozen_date }} at {{ updated }} {{ tz_name }}. It no longer changes. <a href="{{ base or './' }}">Today's overview</a></p>
   {% endif %}
   {% if data_since and not frozen_date %}
   <p class="partial">Collecting since {{ data_since }}, so this view covers less than {{ period.label }} so far. It fills in as the days pass.</p>
-  {% endif %}
-  {% if e.weather %}
-  <p class="weather">{{ e.weather }}</p>
   {% endif %}
   {% if e.energy_data %}
   {# Figures beside the news (pipeline/energy_data.py): never labeled, never in the index. Ink only, no stance colors. #}
@@ -102,6 +100,67 @@
       {% endfor %}
     </ul>
   </section>
+  {% endif %}
+  {% if e.model_prices and e.model_prices.leaders %}
+  {# The AI desk's price strips under the map, like energy and food: each company's best-ranked model, then GPU rent.
+     The full model price section (sorting, statistics) stays further down the page. #}
+  {% set ml = e.model_prices %}
+  <section class="data-strip" aria-labelledby="mstrip-h">
+    <h2 class="eyebrow" id="mstrip-h">Model prices<span class="eyebrow-note">each company's best, by arena rank · $ per million tokens, in / out · <a href="#mp-h">all models</a></span></h2>
+    <ul class="prices">
+      {% for m in ml.leaders %}
+      <li title="{{ m.name }} ({{ m.company }}): arena rank {{ m.rank }}; {{ m.input|usd }} input, {{ m.output|usd }} output per million tokens"><span class="zone"><span class="rk">#{{ m.rank }}</span>{{ m.name }} <span class="co">{{ m.company }}</span></span><span class="pv">{{ m.input|usd_short }} / {{ m.output|usd_short }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if e.gpu_prices and e.gpu_prices.rows %}
+  {# GPU rent as a table (Benjamin, 2026-11-29): GPUs down the side, providers across. A cell is the price per GPU-hour
+     in that provider's cheapest region (hover for the region and machine); the row's cheapest is marked. #}
+  {% set gp2 = e.gpu_prices %}
+  <section class="data-strip" aria-labelledby="gpu-h">
+    <h2 class="eyebrow" id="gpu-h">GPU rent<span class="eyebrow-note">$ per GPU-hour, on demand, each provider's cheapest region, {{ gp2.day|day_label }}</span></h2>
+    <div class="gpu-wrap"><table class="gpu-table gpu-main">
+      <thead>{% if gp2.areas %}<tr class="gpu-areas"><td></td>{% for a in gp2.areas %}<th scope="colgroup" colspan="{{ a.span }}">{{ a.name }}</th>{% endfor %}</tr>{% endif %}<tr><th scope="col">GPU</th>{% for p in gp2.providers %}<th scope="col">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for r in gp2.rows %}
+        <tr>
+          <th scope="row" title="{{ r.name }}">{{ r.gpu }}</th>
+          {% for c in r.cells %}{% set p = gp2.providers[loop.index0] %}
+          {% if c %}<td{% if gp2.providers|selectattr("has")|list|length > 1 and c.per_gpu == gp2.cheapest[r.gpu] %} class="low"{% endif %} title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPU{{ 's' if c.gpus != 1 }} ({{ c.sku }})"><span class="cur">$</span>{{ "%.2f"|format(c.per_gpu) }}</td>
+          {% else %}{% set why = (r.why or [])[loop.index0] if r.why else p.note %}<td class="none"{% if why %} title="{{ p.name }}: {{ why }}"{% endif %}>–</td>{% endif %}
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table></div>
+    {% set waiting = gp2.providers|rejectattr("has")|list %}
+    {% set reg = gp2.rows|selectattr("regional")|list %}
+    {% if reg %}
+    {# Every region's price (Benjamin, 2026-11-29: "expandable to see regional prices and their statistics"): closed by
+       default, a <details> per GPU inside, so it works without JS. #}
+    <details class="gpu-regions">
+      <summary>Prices by region</summary>
+      {% for r in reg %}{% set g = r.regional %}
+      <details class="gpu-r">
+        <summary><b>{{ r.gpu }}</b> <span class="gpu-sum">{{ g.all.regions }} regions · {{ g.all.min|usd }} to {{ g.all.max|usd }}, median {{ g.all.median|usd }}{% if g.all.spread %} · dearest {{ g.all.spread }}× cheapest{% endif %}</span></summary>
+        <table class="gpu-table gpu-stats">
+          <thead><tr><th scope="col">Provider</th><th scope="col">Regions</th><th scope="col">Cheapest</th><th scope="col">Median</th><th scope="col">Dearest</th></tr></thead>
+          <tbody>{% for p in g.providers %}<tr><th scope="row">{{ p.provider }}</th><td>{{ p.regions }}</td><td>{{ p.min|usd }}</td><td>{{ p.median|usd }}</td><td>{{ p.max|usd }}</td></tr>{% endfor %}</tbody>
+        </table>
+        <table class="gpu-table gpu-list">
+          <thead><tr><th scope="col">Region</th><th scope="col">Provider</th><th scope="col">$/GPU-hour</th></tr></thead>
+          <tbody>{% for x in g.list %}<tr><th scope="row">{{ x.region }}</th><td class="pr">{{ x.provider }}</td><td title="{{ x.machine_hour|usd }} an hour for the machine">{{ x.per_gpu|usd }}</td></tr>{% endfor %}</tbody>
+        </table>
+      </details>
+      {% endfor %}
+    </details>
+    {% endif %}
+    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash in a row means that provider doesn't rent the GPU or has no price today; hover for which.{% set has = gp2.providers|selectattr("has")|map(attribute="key")|list %}{% if "ovh" in has or "e2e" in has or "hetzner" in has or "stackit" in has or "cloudafrica" in has or "hostafrica" in has or "naver" in has %} Euro, rand, rupee and won prices are converted at the ECB's daily rate, before VAT or GST.{% endif %}{% if "immers" in has or "vk" in has or "cloudru" in has %} Roubles at the daily rate from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>, before VAT; Immers prices the GPU alone, with processors and memory extra.{% endif %}{% if "gmi" in has or "latitude" in has %} GMI's and Latitude's are their "from" prices.{% endif %}{% if "cloudafrica" in has or "hostafrica" in has %} The African clouds sell by the month; their monthly price is shown per hour (divided by 730).{% else %} No cloud based in Africa publishes hourly GPU prices we can read.{% endif %}</p>
+  </section>
+  {% endif %}
+  {% if e.weather %}
+  <p class="weather">{{ e.weather }}</p>
   {% endif %}
   {% if listen %}
   {# The edition read aloud (qa bulletin). The native player works without JS; app.js adds the speed buttons. #}
@@ -377,6 +436,97 @@
     </div>
     {% endfor %}
   </div>
+</section>
+{% endif %}
+
+{% if e.model_prices %}
+{# What each company's API charges per token, model by model (pipeline/model_prices.py). Figures, not news:
+   never labeled, never in the index. Ink only. #}
+{% set mp = e.model_prices %}
+<section class="model-prices" aria-labelledby="mp-h">
+  <h2 id="mp-h">Model prices</h2>
+  <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a> of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
+  {% set st = mp.stats or {} %}
+  {% if st.market %}
+  {# Statistics over every priced model of the listed companies, not only the newest shown below. #}
+  {% set mk = st.market %}
+  <div class="mp-stats">
+    <ul class="mp-figs">
+      <li><span class="lbl">Models</span><span class="fig">{{ mk.models }}</span><span class="sub">from {{ mk.companies }} companies</span></li>
+      <li><span class="lbl">Median input</span><span class="fig">{{ mk.median_input|usd }}</span><span class="sub">per million tokens</span></li>
+      <li><span class="lbl">Median output</span><span class="fig">{{ mk.median_output|usd }}</span><span class="sub">{% if mk.output_ratio %}output costs {{ mk.output_ratio }}× input{% endif %}</span></li>
+      <li><span class="lbl">Cheapest</span><span class="fig">{{ mk.cheapest.input|usd }} / {{ mk.cheapest.output|usd }}</span><span class="sub">{{ mk.cheapest.name }}, {{ mk.cheapest.company }}</span></li>
+      <li><span class="lbl">Dearest</span><span class="fig">{{ mk.dearest.input|usd }} / {{ mk.dearest.output|usd }}</span><span class="sub">{{ mk.dearest.name }}, {{ mk.dearest.company }}</span></li>
+    </ul>
+    {% if st.value %}
+    <p class="mp-line"><span class="lbl">Best value by arena rank</span>{% for v in st.value %}<span class="mp-v">top {{ v.top }}: <b>{{ v.name }}</b> ({{ v.company }}, #{{ v.rank }}) {{ v.input|usd }} / {{ v.output|usd }}</span>{% endfor %}</p>
+    {% endif %}
+    {% set names = {30: "Past month", 91: "Past 3 months", 365: "Past 12 months", 0: "All time"} %}
+    <table class="mp mp-moves">
+      <caption class="eyebrow">Price moves</caption>
+      <thead><tr><th scope="col">Period</th><th scope="col">Cuts</th><th scope="col">Rises</th><th scope="col">Biggest cut</th><th scope="col">Biggest rise</th></tr></thead>
+      <tbody>
+        {% for m in st.moves %}
+        <tr><th scope="row">{{ names.get(m.days, m.days ~ " days") }} <span class="was">since {{ m.since|day_label }}</span></th><td>{{ m.cuts }}</td><td>{{ m.raises }}</td>
+          <td class="co">{% if m.biggest_cut %}{{ m.biggest_cut.name }} <span class="was">{{ m.biggest_cut.company }}, {{ m.biggest_cut.pct|pct }}</span>{% else %}–{% endif %}</td>
+          <td class="co">{% if m.biggest_rise %}{{ m.biggest_rise.name }} <span class="was">{{ m.biggest_rise.company }}, {{ m.biggest_rise.pct|pct }}</span>{% else %}–{% endif %}</td></tr>
+        {% else %}
+        <tr><td colspan="5" class="co">The site keeps a snapshot of these prices each day from {{ mp.day|day_label }} on; moves over the past month, 3 months, 12 months and all time show as the snapshots cover them.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    <details class="mp-co">
+      <summary>Statistics by company</summary>
+      <table class="mp">
+        <thead><tr><th scope="col">Company</th><th scope="col">Models</th><th scope="col">Median input</th><th scope="col">Median output</th><th scope="col">Cheapest</th></tr></thead>
+        <tbody>
+          {% for c in st.companies %}
+          <tr><th scope="row">{{ c.name }}</th><td>{{ c.models }}</td><td>{{ c.median_input|usd }}</td><td>{{ c.median_output|usd }}</td><td class="co">{{ c.cheapest.name }} <span class="was">{{ c.cheapest.input|usd }} / {{ c.cheapest.output|usd }}</span></td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    <p class="mp-foot">Over every model OpenRouter lists for these companies. "Cheapest" and "best value" compare a blended price: three parts input to one part output.</p>
+  </div>
+  {% endif %}
+  {# Sorting (app.js; hidden without JS, which keeps the tables by company): one list of every model above,
+     cheapest or best ranked first. Pressing the active button again reverses it. #}
+  <nav class="filters mp-sort" aria-label="Sort model prices" hidden>
+    <span class="periods-label">Sort</span>
+    <button type="button" data-sort="company" aria-pressed="true">By company</button>
+    <button type="button" data-sort="input" aria-pressed="false">Input price</button>
+    <button type="button" data-sort="output" aria-pressed="false">Output price</button>
+    {% if mp.arena %}<button type="button" data-sort="rank" aria-pressed="false">Arena rank</button>{% endif %}
+  </nav>
+  <div class="mp-groups">
+    {% for c in mp.companies %}
+    <table class="mp">
+      <caption class="eyebrow">{{ c.name }}</caption>
+      <thead><tr><th scope="col">Model</th><th scope="col">Input</th><th scope="col">Output</th>{% if mp.arena %}<th scope="col">Arena</th>{% endif %}</tr></thead>
+      <tbody>
+        {% for m in c.models %}
+        <tr>
+          <th scope="row">{{ m.name }}</th>
+          <td>{{ m.input|usd }}{% if m.was and m.was.input != m.input %}<span class="was">was {{ m.was.input|usd }}</span>{% endif %}</td>
+          <td>{{ m.output|usd }}{% if m.was and m.was.output != m.output %}<span class="was">was {{ m.was.output|usd }}</span>{% endif %}</td>
+          {% if mp.arena %}<td class="rk"{% if m.arena_name %} title="{{ m.arena_name }}{% if m.rating %}: rating {{ m.rating }}{% endif %}"{% endif %}>{{ m.rank or "–" }}</td>{% endif %}
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    {% endfor %}
+  </div>
+  <table class="mp mp-all" hidden>
+    <caption class="eyebrow">All {{ mp.companies|sum(attribute="models", start=[])|length }} models <span class="mp-order"></span></caption>
+    <thead><tr><th scope="col">Model</th><th scope="col">Company</th><th scope="col">Input</th><th scope="col">Output</th>{% if mp.arena %}<th scope="col">Arena</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for c in mp.companies %}{% for m in c.models %}
+      <tr data-input="{{ m.input }}" data-output="{{ m.output }}" data-rank="{{ m.rank or '' }}" data-name="{{ m.name }}">
+        <th scope="row">{{ m.name }}</th><td class="co">{{ c.name }}</td><td>{{ m.input|usd }}</td><td>{{ m.output|usd }}</td>{% if mp.arena %}<td class="rk">{{ m.rank or "–" }}</td>{% endif %}
+      </tr>
+      {% endfor %}{% endfor %}
+    </tbody>
+  </table>
 </section>
 {% endif %}
 </main>

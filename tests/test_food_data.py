@@ -100,3 +100,14 @@ def test_dry_run_build_shows_the_strip_on_the_food_desk_only(tmp_path):
     for page in ("index.html", "energy/index.html", "space/index.html"):
         assert "farm-h" not in (tmp_path / page).read_text(), page
     assert "Agri-food Data Portal</a> under CC BY 4.0" in (tmp_path / "about" / "index.html").read_text()
+
+
+def test_masthead_order_is_map_then_prices_then_the_days_line(tmp_path):
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    for desk, strip in (("food", 'id="farm-h"'), ("energy", 'id="prices-h"')):
+        page = (tmp_path / desk / "index.html").read_text()
+        at_map, at_strip = page.index('<details class="geo-box" open>'), page.index(strip)
+        assert at_map < at_strip, desk
+        if 'class="weather"' in page:
+            assert at_strip < page.index('class="weather"'), desk
