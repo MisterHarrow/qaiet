@@ -546,3 +546,91 @@ def test_gcore_on_demand_per_gpu_and_naver_only_where_priced(settings):
     assert gc == {"H100": 3.0, "H200": 3.5, "B300": 6.6, "L40S": 1.4, "A100": 1.5}  # not the reserved prices after "/"
     nv = gpu_prices.naver_best((FIX / "gpu_naver.html").read_text(), settings, 0.001)
     assert [(r["gpu"], r["gpus"]) for r in nv] == [("L40S", 4)] and nv[0]["sku"].startswith("gp4ls64-g3")  # H100, A100: "-"
+
+
+# -- Gaps found on the live table (2026-12-01) -----------------------------------------------------------------------
+
+def test_google_catalog_keeps_family_names_written_without_a_space(settings):
+    skus = [gcp_sku("Nvidia H200 GPU running in Americas", ["us-east5"], 10.0),
+            gcp_sku("A3Ultra Instance Core running in Americas", ["us-east5"], 0.03),
+            gcp_sku("A3Ultra Instance Ram running in Americas", ["us-east5"], 0.004),
+            gcp_sku("Some Unrelated Thing running in Americas", ["us-east5"], 1.0)]
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(404)
+        return httpx.Response(200, json={"skus": skus})
+    kept = gpu_prices.gcp_skus(Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None), settings, "k")
+    assert {s["description"] for s in kept} >= {"A3Ultra Instance Core running in Americas", "A3Ultra Instance Ram running in Americas"}
+    rows, _ = gpu_prices.gcp_best(kept, settings)
+    assert any(r["gpu"] == "H200" for r in rows)
+
+
+def test_google_names_its_candidates_when_a_family_part_is_missing(settings):
+    skus = [gcp_sku("Nvidia H200 GPU running in Americas", ["us-east5"], 10.0),
+            gcp_sku("A3 Mega Cores running in Americas", ["us-east5"], 0.03)]
+    _, notes = gpu_prices.gcp_best(skus, settings)
+    assert any(n.startswith("H200 candidates: A3 Mega Cores") for n in notes)
+
+
+def test_aws_instance_gpu_count_can_differ_from_azures(settings):
+    l40s = next(g for g in settings.gpu_prices.gpus if g.label == "L40S")
+    assert l40s.aws_type == "g6e.48xlarge" and l40s.aws_gpus == 8
+
+
+def test_alibaba_mainland_prices_in_yuan_are_converted(settings):
+    seen = []
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            return httpx.Response(400)
+        seen.append(request)
+        if request.headers["x-acs-action"] == "DescribeInstanceTypes":
+            return httpx.Response(200, json={"InstanceTypes": {"InstanceType": [{"InstanceTypeId": "ecs.gn7e.32xlarge", "GPUSpec": "NVIDIA A100", "GPUAmount": 8}]}})
+        if request.url.params["RegionId"] != "cn-hangzhou":
+            return httpx.Response(400, json={"Code": "InvalidInstanceType.NotFound"})
+        return httpx.Response(200, json={"PriceInfo": {"Price": {"TradePrice": 160.0, "Currency": "CNY"}}})
+    rows, _ = gpu_prices.alibaba_best(Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None),
+                                      settings, "LTAIx", "sx", 0.14)
+    a100 = next(r for r in rows if r["gpu"] == "A100")
+    assert a100["region"] == "cn-hangzhou" and a100["per_gpu"] == round(160.0 * 0.14 / 8, 4)
+
+
+# -- The grids: where the data centre is, and where the company is based (2026-12-01) --------------------------------
+
+def test_regions_map_to_continents():
+    p = gpu_prices.place
+    assert p("US East") == "North America" and p("ZA North") == "Africa" and p("AE North") == "Middle East"
+    assert p("Africa (Cape Town)") == "Africa" and p("Asia Pacific (Sydney)") == "Oceania" and p("Asia Pacific (Tokyo)") == "Asia"
+    assert p("europe-west4") == "Europe" and p("us-central1") == "North America" and p("cn-hangzhou") == "Asia"
+    assert p("FIN-01") == "Europe" and p("BR South") == "South America" and p("Russia") == "Russia"
+    assert p("Gcore regions") == "Location not stated" and p("Exoscale zones", "Europe") == "Europe"
+
+
+def test_location_grid_puts_a_price_where_the_data_centre_is_not_where_the_company_is(settings, no_keys):
+    store = Store(":memory:")
+    gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    g = b["grids"]
+    assert [grp["name"] for grp in g["groups"]][:2] == ["Frontier", "Workhorse"]
+    loc = {r["name"]: dict(zip(g["chips"], r["cells"])) for r in g["location"]["rows"]}
+    base = {r["name"]: dict(zip(g["chips"], r["cells"])) for r in g["base"]["rows"]}
+    # Azure (a US company) prices the H100 in West Europe: it counts in Europe by location, in the US by base.
+    eu = store.conn.execute("SELECT 1 FROM gpu_region_prices WHERE provider = 'azure' AND gpu = 'H100' AND region = 'Westeurope'").fetchone()
+    assert eu and loc["Europe"]["H100"]  # Azure's West Europe price is in the Europe row
+    assert "Azure" not in [base["Europe"]["H100"]["provider"]] and base["United States"]["H100"]
+    # Clouds with one price for all their places sit in their own row.
+    assert "Location not stated" in loc and loc["Location not stated"]["H100"]["provider"] in ("Latitude", "GMI", "Gcore", "Nebius", "Hyperstack", "CoreWeave", "Lambda", "OVH")
+    h100 = g["world"][g["chips"].index("H100")]
+    assert h100["per_gpu"] == min(c["per_gpu"] for c in (r[g["chips"].index("H100")] for r in [x["cells"] for x in g["location"]["rows"]]) if c)
+    assert b["headline"]["gpu"] == "H100" and b["headline"]["count"] == h100["count"]
+
+
+def test_grids_render_location_first_and_fold_the_rest(tmp_path, no_keys):
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    front = (tmp_path / "index.html").read_text()
+    at_loc, at_base, at_all = front.index("Data centre in"), front.index("By where the company is based"), front.index("<summary>All providers</summary>")
+    assert at_loc < at_base < at_all
+    assert '<details class="gpu-fold">\n      <summary>By where the company is based</summary>' in front  # closed
+    assert '<tr class="gg-unplaced"><th scope="row">Location not stated</th>' in front

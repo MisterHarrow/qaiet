@@ -114,12 +114,37 @@
     </ul>
   </section>
   {% endif %}
+{% macro gpu_grid(g, grid, first, label) %}
+    <div class="gpu-wrap"><table class="gg">
+      <thead><tr class="gg-groups"><td></td>{% for grp in g.groups %}<th scope="colgroup" colspan="{{ grp.gpus|length }}">{{ grp.name }}</th>{% endfor %}</tr>
+      <tr><th scope="col">{{ first }}</th>{% for c in g.chips %}<th scope="col">{{ c }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        <tr class="gg-world"><th scope="row">World</th>{% for c in g.world %}{{ gg_cell(c, "World", g.chips[loop.index0]) }}{% endfor %}</tr>
+        {% for r in grid.rows %}<tr{% if r.name == "Location not stated" %} class="gg-unplaced"{% endif %}><th scope="row">{{ r.name }}</th>{% for c in r.cells %}{{ gg_cell(c, r.name, g.chips[loop.index0], label) }}{% endfor %}</tr>
+        {% endfor %}
+        <tr class="gg-median"><th scope="row">Median</th>{% for c in g.world %}<td>{% if c %}{{ "%.2f"|format(c.median) }}{% else %}–{% endif %}</td>{% endfor %}</tr>
+      </tbody>
+    </table></div>
+{% endmacro %}
+{% macro gg_cell(c, where, chip, label="") %}{% if c %}<td title="{{ where }}: {{ chip }} from {{ c.per_gpu|usd }} at {{ c.provider }} ({{ c.region }}); median {{ c.median|usd }} across {{ c.count }} provider{{ 's' if c.count != 1 }}"><span class="v">{{ "%.2f"|format(c.per_gpu) }}</span><span class="who">{{ c.provider }}{% if c.count > 1 %} <span class="more">+{{ c.count - 1 }}</span>{% endif %}</span></td>{% else %}<td class="none" title="{% if where == 'World' %}No price for {{ chip }}{% else %}{{ label }} {{ where }}: no {{ chip }} price{% endif %}">–</td>{% endif %}{% endmacro %}
   {% if e.gpu_prices and e.gpu_prices.rows %}
   {# GPU rent as a table (Benjamin, 2026-11-29): GPUs down the side, providers across. A cell is the price per GPU-hour
      in that provider's cheapest region (hover for the region and machine); the row's cheapest is marked. #}
   {% set gp2 = e.gpu_prices %}
   <section class="data-strip" aria-labelledby="gpu-h">
-    <h2 class="eyebrow" id="gpu-h">GPU rent<span class="eyebrow-note">$ per GPU-hour, on demand, each provider's cheapest region, {{ gp2.day|day_label }}</span></h2>
+    <h2 class="eyebrow" id="gpu-h">GPU rent<span class="eyebrow-note">$ per GPU-hour, on demand, the cheapest place to rent each chip, {{ gp2.day|day_label }}</span></h2>
+    {% if gp2.headline %}{% set h = gp2.headline %}<p class="gg-head">{{ h.gpu }} from {{ h.low.per_gpu|usd }} ({{ h.low.provider }}) to {{ h.high.per_gpu|usd }} ({{ h.high.provider }}), median {{ h.median|usd }} across {{ h.count }} clouds</p>{% endif %}
+    {% if gp2.grids %}
+    {# Benjamin, 2026-12-01: rows are where the data centre is, so an empty cell means nobody lists that chip there;
+       who runs it (where the company is based) and every provider fold below. #}
+    {{ gpu_grid(gp2.grids, gp2.grids.location, "Data centre in", "In") }}
+    <details class="gpu-fold">
+      <summary>By where the company is based</summary>
+      {{ gpu_grid(gp2.grids, gp2.grids.base, "Company based in", "Clouds based in") }}
+    </details>
+    {% endif %}
+    <details class="gpu-fold"{% if not gp2.grids %} open{% endif %}>
+      <summary>All providers</summary>
     <div class="gpu-wrap"><table class="gpu-table gpu-main">
       <thead>{% if gp2.areas %}<tr class="gpu-areas"><td></td>{% for a in gp2.areas %}<th scope="colgroup" colspan="{{ a.span }}">{{ a.name }}</th>{% endfor %}</tr>{% endif %}<tr><th scope="col">GPU</th>{% for p in gp2.providers %}<th scope="col">{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>{% endfor %}</tr></thead>
       <tbody>
@@ -134,6 +159,7 @@
         {% endfor %}
       </tbody>
     </table></div>
+    </details>
     {% set waiting = gp2.providers|rejectattr("has")|list %}
     {% set reg = gp2.rows|selectattr("regional")|list %}
     {% if reg %}
@@ -156,7 +182,7 @@
       {% endfor %}
     </details>
     {% endif %}
-    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash in a row means that provider doesn't rent the GPU or has no price today; hover for which.{% set has = gp2.providers|selectattr("has")|map(attribute="key")|list %}{% if "ovh" in has or "e2e" in has or "hetzner" in has or "stackit" in has or "cloudafrica" in has or "hostafrica" in has or "naver" in has %} Euro, rand, rupee and won prices are converted at the ECB's daily rate, before VAT or GST.{% endif %}{% if "immers" in has or "vk" in has or "cloudru" in has %} Roubles at the daily rate from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>, before VAT; Immers prices the GPU alone, with processors and memory extra.{% endif %}{% if "gmi" in has or "latitude" in has %} GMI's and Latitude's are their "from" prices.{% endif %}{% if "cloudafrica" in has or "hostafrica" in has %} The African clouds sell by the month; their monthly price is shown per hour (divided by 730).{% else %} No cloud based in Africa publishes hourly GPU prices we can read.{% endif %}</p>
+    <p class="gpu-note">{% if waiting %}{% for p in waiting %}{{ p.name }}{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}: {{ waiting[0].note or "no prices yet" }}. {% endif %}A dash means no cloud lists that chip there; hover a price for the provider, the region and the median. "Location not stated": clouds with one price for all their data centres.{% set has = gp2.providers|selectattr("has")|map(attribute="key")|list %}{% if "ovh" in has or "e2e" in has or "hetzner" in has or "stackit" in has or "cloudafrica" in has or "hostafrica" in has or "naver" in has %} Euro, rand, rupee and won prices are converted at the ECB's daily rate, before VAT or GST.{% endif %}{% if "immers" in has or "vk" in has or "cloudru" in has %} Roubles at the daily rate from <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>, before VAT; Immers prices the GPU alone, with processors and memory extra.{% endif %}{% if "gmi" in has or "latitude" in has %} GMI's and Latitude's are their "from" prices.{% endif %}{% if "cloudafrica" in has or "hostafrica" in has %} The African clouds sell by the month; their monthly price is shown per hour (divided by 730).{% else %} No cloud based in Africa publishes hourly GPU prices we can read.{% endif %}</p>
   </section>
   {% endif %}
   {% if e.weather %}

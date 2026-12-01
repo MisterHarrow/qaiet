@@ -31,6 +31,31 @@ Benjamin's call.
 The console addresses were taken from each provider's documentation and not opened; if one has moved, the provider's
 "API keys" or "access keys" documentation page names the current one.
 
+## How the page shows it (Benjamin, 2026-12-01)
+
+The default view is a grid of chips (grouped as Frontier, Workhorse, Previous, Inference, AMD) against where the data
+centre is (North America, South America, Europe, Russia, Middle East, Africa, Asia, Oceania). Each cell is the
+cheapest price to rent that chip there, from any company, with the provider under it and how many others list it. A
+region name is placed by `gpu_prices.place`; a cloud in one place has a `location` in settings; clouds that publish one
+price for all their data centres (OVH, Gcore, Nebius, Hyperstack, CoreWeave, Lambda, GMI, Latitude) sit in "Location
+not stated" rather than being guessed. Below it, folded: the same grid by where the company is based, and the full
+provider table with prices by region.
+
+## Why a cell is empty (checked 2026-12-01)
+
+Most dashes mean the provider doesn't rent that GPU at all: Hetzner only RTX PRO cards; Azure no B200, B300 or L40S;
+the Russian and Chinese clouds no B-series (export controls), and Alibaba none of H100, H200 or L40S (its own list:
+A100, A800, A10, L20N, "GPU H", MI308X); Tencent's international regions only older T4 and V100 machines (mainland
+regions are now asked too). The rest:
+
+- **Rented, but no public price:** NAVER H100 and A100 (a "-" on its page; its API with a key might show them),
+  Exoscale B300, GB300 at CoreWeave, GMI and Gcore ("contact sales").
+- **Rented, not mapped yet:** Azure's RTX PRO 6000 machines (NC…RTXPRO6000BSE_v6), because their GPU counts aren't
+  confirmed.
+- **Filled on 2026-12-01:** AWS L40S (g6e.48xlarge), B300 (p6-b300.48xlarge) and RTX PRO 6000 (g7e.48xlarge);
+  Google's H200 (the catalog filter dropped "A3Ultra" names written without a space) and B200 (A4), which show on
+  the first publish with the key; the run log names Google's candidates if a part still doesn't match.
+
 ## Open and in use (no key)
 
 | Column | Where | Source | Notes |
