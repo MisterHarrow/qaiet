@@ -706,3 +706,21 @@ def test_the_variant_reaches_the_grid_and_the_page(settings, no_keys, tmp_path):
     front = (tmp_path / "index.html").read_text()
     assert '<span class="var">PCIe</span>' in front and '<span class="var">Max-Q</span>' in front
     assert 'title="H100: SXM unless marked"' in front and "version not stated" in front
+
+
+def test_google_gpu_slice_is_the_whole_price_per_gpu(settings):
+    # From the live catalog (2026-12-01): A4 has no core or RAM SKUs; its GPU SKU is a slice with both included.
+    skus = [gcp_sku("A4 Nvidia B200 (1 gpu slice) running in Americas", ["us-central1"], 11.0),
+            gcp_sku("B200 (1 gpu slice) attached to DWS Defined Duration VMs running in Americas", ["us-central1"], 6.0)]
+    rows, notes = gpu_prices.gcp_best(skus, settings)
+    b200 = next(r for r in rows if r["gpu"] == "B200")
+    assert b200["per_gpu"] == 11.0 and "per GPU slice" in b200["sku"] and "B200: priced per GPU slice" in notes
+
+
+def test_google_gpu_found_by_its_name_without_the_word_gpu(settings):
+    skus = [gcp_sku("Nvidia RTX PRO 6000 running in Belgium", ["europe-west1"], 4.0),
+            gcp_sku("G4 Instance Core running in Belgium", ["europe-west1"], 0.03),
+            gcp_sku("G4 Instance Ram running in Belgium", ["europe-west1"], 0.004)]
+    rows, _ = gpu_prices.gcp_best(skus, settings)
+    rtx = next(r for r in rows if r["gpu"] == "RTX PRO 6000")
+    assert rtx["machine_hour"] == round(8 * 4.0 + 384 * 0.03 + 1440 * 0.004, 4)

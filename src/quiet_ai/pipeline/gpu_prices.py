@@ -193,7 +193,10 @@ def _gcp_fallback(g, part: str):
     """A matcher for a part by machine family when its exact pattern finds nothing (see GpuMachine.gcp_family)."""
     fam = r"\s*".join(re.escape(w) for w in g.gcp_family.lower().split())
     if part == "gpu":
-        return re.compile(rf"\b{re.escape(g.label.lower())}\b.*\bgpu\b")
+        # Every word of the chip's name, in any order ("RTX PRO 6000", "RTX 6000 Pro"), not a core or memory SKU; Google's
+        # GPU SKUs don't always say "GPU" (2026-12-01).
+        words = "".join(rf"(?=.*\b{re.escape(w)}\b)" for w in g.label.lower().split())
+        return re.compile(rf"^{words}(?!.*\b(cores?|cpus?|vcpus?|ram|memory)\b)")
     word = r"(cores?|cpus?|vcpus?)" if part == "core" else r"(ram|memory)"
     return re.compile(rf"\b{fam}\b.*\b{word}\b")
 
@@ -238,6 +241,15 @@ def gcp_best(skus: list[dict], settings: Settings) -> tuple[list[dict], list[str
                     flexed.append(part)
                     notes.append(f"{g.label} {part} from flex-start: {'; '.join(sorted(used))[:200]}")
             parts[part] = found
+        # A "gpu slice" SKU is one GPU with its share of the machine's processors and memory (Google's A4: "A4 Nvidia
+        # B200 (1 gpu slice)"), so it is the whole price per GPU and no core or RAM parts are needed.
+        sliced = bool(parts["gpu"]) and not (parts["core"] and parts["ram"]) and \
+            any("gpu slice" in d for s_, d, _ in usable if _gcp_fallback(g, "gpu").search(d) or (g.gcp_gpu_sku and g.gcp_gpu_sku.lower() in d))
+        if sliced:
+            out.append(_best_row(g.label, GCP, f"{g.gcp_gpus}x {g.label} (Google bills it per GPU slice, processors and memory included)",
+                                 g.gcp_gpus, {r: v * g.gcp_gpus for r, v in parts["gpu"].items()}))
+            notes.append(f"{g.label}: priced per GPU slice")
+            continue
         regions = set(parts["gpu"]) & set(parts["core"]) & set(parts["ram"])
         if not regions:
             notes.append(f"{g.label}: no region with all of " + ", ".join(f"{k} ({len(v)} regions)" for k, v in parts.items()))
