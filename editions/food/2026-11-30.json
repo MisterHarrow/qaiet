@@ -1,0 +1,3043 @@
+{
+ "generated_at": "2026-11-30T14:09:32+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Economics-led day, with drought losses for tree growers, December sugar and beef pricing, soybean trade and fertiliser and nitrate rules in focus.",
+ "terms": [
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 6,
+   "size": 4
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "england",
+   "label": "England",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "republicans",
+   "label": "Republicans",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "south africa",
+   "label": "South Africa",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "thailand",
+   "label": "Thailand",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "wheat",
+   "label": "wheat",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "7,000 farms",
+   "label": "7,000 farms",
+   "outlets": 1,
+   "size": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-aabb37a87e",
+   "rank": 1,
+   "momentum": 0.3483,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Christmas tree growers report hardship, with summer drought killing up to four-fifths of young trees in places.",
+   "track": "economic",
+   "summary": {
+    "headline": "Christmas tree growers report hardship, with summer drought killing up to four-fifths of young trees in places.",
+    "track": "economic",
+    "coverage": "Two outlets, one in Canada and one in Hungary, cover it. Radio-Canada stresses the hardship for growers, while Telex reports the drought losses.",
+    "frames": [
+     {
+      "frame": "Stress the hard times facing Christmas tree growers",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "frame": "Report drought killing most young trees in places",
+      "outlets": [
+       "Telex"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Radio-Canada",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Les temps sont durs pour les producteurs de sapins de Noël",
+       "title_en": "Hard times for Christmas tree growers",
+       "url": "https://ici.radio-canada.ca/videos/1-10821814/temps-sont-durs-pour-producteurs-sapins-noel",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Les temps sont durs pour les producteurs",
+        "leurs marges de profit seront réduites cette année"
+       ],
+       "rationale": "Describes tough times and shrinking margins for Christmas tree growers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Helyenként a karácsonyfának szánt facsemeték négyötöde is elpusztult a nyári szárazság miatt",
+       "title_en": "In places, up to four-fifths of the young trees intended as Christmas trees died due to summer drought",
+       "url": "https://telex.hu/gazdasag/2026/11/30/helyenkent-a-karacsonyfanak-szant-facsemetek-negyotode-is-elpusztult-a-nyari-szarazsag-miatt",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "négyötöde is elpusztult a nyári szárazság miatt",
+        "nagyon meg is drágítaná a termesztést"
+       ],
+       "rationale": "Reports severe tree losses from drought and the high cost of irrigation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "HU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Telex",
+    "url": "https://telex.hu/gazdasag/2026/11/30/helyenkent-a-karacsonyfanak-szant-facsemetek-negyotode-is-elpusztult-a-nyari-szarazsag-miatt",
+    "title": "In places, up to four-fifths of the young trees intended as Christmas trees died due to summer drought",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Nouvelle-Écosse"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-2a6b943079",
+   "rank": 2,
+   "momentum": 0.3441,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Radio-Canada reported on grocers' animal welfare certification claims, while Globo Rural named Grupo Mateus best in wholesale and retail.",
+   "track": "economic",
+   "summary": {
+    "headline": "Radio-Canada reported on grocers' animal welfare certification claims, while Globo Rural named Grupo Mateus best in wholesale and retail.",
+    "track": "economic",
+    "coverage": "The two outlets cover different angles. Radio-Canada in Canada is critical of grocers' welfare claims, while Globo Rural in Brazil praises a retailer's growth.",
+    "frames": [
+     {
+      "frame": "Criticize grocers for shifting responsibility for animal welfare claims to suppliers",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "frame": "Celebrate a retailer's award and strong revenue growth",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 5,
+      "0": 9,
+      "1": 20,
+      "2": 2,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 5,
+    "0": 9,
+    "1": 20,
+    "2": 2,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Radio-Canada",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "« Certifié bien-être animal » : les épiciers se cachent derrière leurs fournisseurs",
+       "title_en": "\"Certified animal welfare\": grocers hide behind their suppliers",
+       "url": "https://ici.radio-canada.ca/article/info/2303635/animaux-cruaute-epicerie-eleveurs-cochons-certification",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "les épiciers se cachent derrière leurs fournisseurs",
+        "refusent de préciser comment ils vérifient"
+       ],
+       "rationale": "Criticizes grocers for not disclosing animal welfare verification.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "A melhor do agronegócio em Atacado e Varejo: Grupo Mateus",
+       "title_en": "Best in agribusiness in Wholesale and Retail: Grupo Mateus",
+       "url": "https://globorural.globo.com/especiais/melhores-do-agronegocio/noticia/2026/11/a-melhor-do-agronegocio-em-atacado-e-varejo-grupo-mateus.ghtml",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "alta anual de 19,8% na receita líquida"
+       ],
+       "rationale": "Promotional award piece touting strong revenue growth for the retailer.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/especiais/melhores-do-agronegocio/noticia/2026/11/a-melhor-do-agronegocio-em-defensivos-agricolas-ihara.ghtml",
+    "title": "Best in agribusiness in Crop Protection: Ihara",
+    "official": false
+   },
+   "items": 41,
+   "entities": [
+    "3corações",
+    "ART SOLUTION EAS",
+    "Abiove",
+    "Abras",
+    "Agro France",
+    "Agrícola Famosa",
+    "América Latina",
+    "André Pessôa",
+    "Anec",
+    "Associação Brasileira das Indústrias de Óleos Vegetais",
+    "Associação Brasileira de Supermercados",
+    "Associação Nacional dos Exportadores de Cereais",
+    "BHP",
+    "BTG",
+    "Ballagro",
+    "Belgo Arames",
+    "Boa Safra",
+    "Brasil",
+    "CTC",
+    "Canadá",
+    "Carlos Arturo Mallorquin Junior",
+    "Cassiano Ribeiro",
+    "Cepea",
+    "Certifié bien-être animal",
+    "Colina (SP)",
+    "Cremona",
+    "El Niño",
+    "Eloizo Gomes Afonso Durães",
+    "Equador",
+    "Esalq/USP",
+    "Fazenda Senepol 3M",
+    "Filipinas",
+    "Ford",
+    "Gilberto",
+    "Globo Rural",
+    "Goiás",
+    "Grupo Mateus",
+    "Grupo Piracanjuba",
+    "Ihara",
+    "Inpasa",
+    "Irineu Boff",
+    "Itaú BBA",
+    "JBS",
+    "José Carlos Geraldo",
+    "Laticínios Bela Vista",
+    "Luiz Felipe do Valle Silva do Quental de Menezes",
+    "Melhores do Agronegócio",
+    "Novo Atacarejo",
+    "Oleoplan",
+    "Paraguai",
+    "Piracanjuba",
+    "Projeto Jansen",
+    "R$ 19 o quilo",
+    "Rainforest Alliance",
+    "SLC Agrícola",
+    "Serasa Experian",
+    "União Europeia",
+    "Zootecniche",
+    "agroindústria brasileira",
+    "cana-de-açúcar",
+    "suinocultura brasileira"
+   ],
+   "terms": [
+    "el niño"
+   ],
+   "narrative": {
+    "id": "s-2a6b943079",
+    "days": 5,
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "outlets": 2,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.75
+     }
+    ],
+    "stance": {
+     "-2": 1,
+     "-1": 5,
+     "0": 9,
+     "1": 20,
+     "2": 2,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "mean": 0.46
+   }
+  },
+  {
+   "id": "s-9f75d03028",
+   "rank": 3,
+   "momentum": 0.2195,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "India's government allocated a sugar quota of 25 lakh tonnes for domestic sales in December.",
+   "track": "economic",
+   "summary": {
+    "headline": "India's government allocated a sugar quota of 25 lakh tonnes for domestic sales in December.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It reports the allocation plainly.",
+    "frames": [
+     {
+      "frame": "Report the higher December sugar quota plainly",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/markets/commodities/indian-govt-allocates-higher-sugar-quota-of-25-lakh-tonnes-for-domestic-sales-in-dec/article71761260.ece",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "The Centre discontinues the fortnightly release of the sales quota"
+       ],
+       "rationale": "Plain reporting of a government sugar quota decision.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/markets/commodities/indian-govt-allocates-higher-sugar-quota-of-25-lakh-tonnes-for-domestic-sales-in-dec/article71761260.ece",
+    "title": "Indian govt allocates higher sugar quota of 25 lakh tonnes for domestic sales in Dec",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Centre",
+    "Indian govt"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-597e87ad32",
+   "rank": 4,
+   "momentum": 0.2191,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Irish beef factories issued price quotes for December, with offers reported as steady at best",
+   "track": "economic",
+   "summary": {
+    "headline": "Irish beef factories issued price quotes for December, with offers reported as steady at best",
+    "track": "economic",
+    "coverage": "Only one outlet, Agriland in Ireland, covered the story. It reports the price quotes in a plain market-update style.",
+    "frames": [
+     {
+      "frame": "Report beef price offers plainly as steady heading into December",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Factory quotes: Where are beef price offers heading this December?",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/factory-quotes-where-are-beef-price-offers-heading-this-december",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "beef price offers heading into December looking steady at best"
+       ],
+       "rationale": "Descriptive market reporting on beef price offers with no strong judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/factory-quotes-where-are-beef-price-offers-heading-this-december",
+    "title": "Factory quotes: Where are beef price offers heading this December?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-37a2b3abd5",
+   "rank": 5,
+   "momentum": 0.2188,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ghana's Minority demanded a government apology to cocoa farmers over alleged distribution of expired fertiliser.",
+   "track": "political",
+   "summary": {
+    "headline": "Ghana's Minority demanded a government apology to cocoa farmers over alleged distribution of expired fertiliser.",
+    "track": "political",
+    "coverage": "Only one outlet, MyJoyOnline in Ghana, covered the story. It reports the opposition Minority's demand for an apology and frames it as a call for government accountability.",
+    "frames": [
+     {
+      "frame": "Report the Minority's demand for a government apology over alleged expired fertiliser",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gov’t must apologise to cocoa farmers over alleged expired fertiliser distribution – Minority",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "demanded an immediate and unqualified public apology from the government",
+        "expired and untested fertilisers were distributed to them"
+       ],
+       "rationale": "Opposition demands accountability over allegedly expired and untested fertiliser distribution to farmers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/govt-must-apologise-to-cocoa-farmers-over-alleged-expired-fertiliser-distribution-minority",
+    "title": "Gov’t must apologise to cocoa farmers over alleged expired fertiliser distribution – Minority",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "COCOBOD",
+    "Ghana Cocoa Board",
+    "Minority in Parliament"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ea5d546e92",
+   "rank": 6,
+   "momentum": 0.2178,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A group urged political leaders to show compassion to needy people on World Charity Day.",
+   "track": "political",
+   "summary": {
+    "headline": "A group urged political leaders to show compassion to needy people on World Charity Day.",
+    "track": "political",
+    "coverage": "Only one outlet, Premium Times in Nigeria, covered the story. It presents the appeal as a call on leaders to act with compassion.",
+    "frames": [
+     {
+      "frame": "Report a call for leaders to show compassion to the needy",
+      "outlets": [
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "World Charity Day: Group urges political leaders to show compassion to needy",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/news/more-news/929032-world-charity-day-group-urges-political-leaders-to-show-compassion-to-needy.html",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "a world capable of commiting billions of dollars to finding a way…"
+       ],
+       "rationale": "Urges political leaders to commit more resources to ending hunger, an argument for more policy action.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Premium Times",
+    "url": "https://www.premiumtimesng.com/news/more-news/929032-world-charity-day-group-urges-political-leaders-to-show-compassion-to-needy.html",
+    "title": "World Charity Day: Group urges political leaders to show compassion to needy",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Mars",
+    "World Charity Day"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e184719edc",
+   "rank": 7,
+   "momentum": 0.2172,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ten German state environment ministers oppose easing rules for farmers in nitrate-polluted red zones.",
+   "track": "political",
+   "summary": {
+    "headline": "Ten German state environment ministers oppose easing rules for farmers in nitrate-polluted red zones.",
+    "track": "political",
+    "coverage": "Only one outlet, the German trade outlet agrarheute, covered the story. It frames the dispute as a regulatory fight in which ministers warn of new EU penalties.",
+    "frames": [
+     {
+      "frame": "Stress ministers' opposition to easing rules and warnings of new EU penalties",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Rote Gebiete: Zehn Landesumweltminister sind gegen Lockerungen für Landwirte",
+       "title_en": "Red zones: Ten state environment ministers oppose easing rules for farmers",
+       "url": "https://www.agrarheute.com/politik/rote-gebiete-diese-umweltminister-gegen-lockerungen-fuer-landwirte-644242",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "warnen vor allem grüne Vertreter vor neuen EU-Strafen",
+        "Sie fordern mehr Tempo und Auflagen"
+       ],
+       "rationale": "Environment ministers oppose easing rules and call for more stringent requirements.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/politik/rote-gebiete-diese-umweltminister-gegen-lockerungen-fuer-landwirte-644242",
+    "title": "Red zones: Ten state environment ministers oppose easing rules for farmers",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "EU",
+    "Landesumweltminister"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d771fbd437",
+   "rank": 8,
+   "momentum": 0.217,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Milk prices are forecast to rise by about 10% next year in an outlook for 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Milk prices are forecast to rise by about 10% next year in an outlook for 2027.",
+    "track": "economic",
+    "coverage": "Only one outlet, Agriland in Ireland, covered the story. It reports the forecast in a neutral, upbeat tone.",
+    "frames": [
+     {
+      "frame": "Report the forecast of a 10% milk price rise plainly",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Outlook 2027: Milk price forecast to rise by 10%",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/outlook-2027-milk-price-forecast-to-rise-by-10",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Milk price looks set to increase by about 10% next year",
+        "grass growth in 2026 was below the five-year average"
+       ],
+       "rationale": "Forecasts higher milk prices while noting weather-hit grass growth, largely neutral.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/outlook-2027-dairy-farm-incomes-set-to-average-e105000-in-2027",
+    "title": "Outlook 2027: Dairy farm incomes set to average €105,000 in 2027",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Teagasc"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-cef1ee1a44",
+   "rank": 9,
+   "momentum": 0.217,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A propane-powered tractor prototype has been built as diesel prices reach 32-year highs, Farm Progress reported.",
+   "track": "technical",
+   "summary": {
+    "headline": "A propane-powered tractor prototype has been built as diesel prices reach 32-year highs, Farm Progress reported.",
+    "track": "technical",
+    "coverage": "Only one outlet, the US-based Farm Progress, covered the story. It reports the propane tractor plainly, alongside high diesel prices.",
+    "frames": [
+     {
+      "frame": "Report the propane tractor prototype plainly against high diesel prices",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Propane tractors could return to farms after 52 years",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/tv-and-radio/propane-tractors-could-return-to-farms-after-52-years",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Propane tractor prototype as diesel prices hit 32-year highs"
+       ],
+       "rationale": "Reports a propane tractor prototype and field trial plans plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/tv-and-radio/propane-tractors-could-return-to-farms-after-52-years",
+    "title": "Propane tractors could return to farms after 52 years",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Farm Progress America",
+    "PERC",
+    "Southwest Research Institute"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-98ce70dbbf",
+   "rank": 10,
+   "momentum": 0.2168,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A conference in Seoul will examine how cities can build healthier, more sustainable food systems, from tradition to technology.",
+   "track": "technical",
+   "summary": {
+    "headline": "A conference in Seoul will examine how cities can build healthier, more sustainable food systems, from tradition to technology.",
+    "track": "technical",
+    "coverage": "Only The Korea Times, a South Korean outlet, covered the story. It reports the event plainly.",
+    "frames": [
+     {
+      "frame": "Report the conference plainly as an event on food systems",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Seoul conference to explore future of food from tradition to technology",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261130/seoul-conference-to-explore-future-of-food-from-tradition-to-technology",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "will examine how cities can build healthier, more sustainable food systems"
+       ],
+       "rationale": "Descriptive announcement of a conference agenda.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/lifestyle/people-events/20261130/seoul-conference-to-explore-future-of-food-from-tradition-to-technology",
+    "title": "Seoul conference to explore future of food from tradition to technology",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Seoul",
+    "Seoul Metropolitan Government"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-cf7c73ec22",
+   "rank": 11,
+   "momentum": 0.2162,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China has bought 88% of its US soybean purchase target for the 2026/27 marketing year, an agency said.",
+   "track": "economic",
+   "summary": {
+    "headline": "China has bought 88% of its US soybean purchase target for the 2026/27 marketing year, an agency said.",
+    "track": "economic",
+    "coverage": "Only one outlet, Globo Rural in Brazil, covered the story. It reports the purchase figure plainly, with a mildly positive tone.",
+    "frames": [
+     {
+      "frame": "Report China's soybean purchases against the US target plainly",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China já comprou 88% da meta de soja dos EUA para o ano comercial 2026/27, diz agência",
+       "title_en": "China Has Already Bought 88% of US Soybean Target for 2026/27 Marketing Year, Agency Says",
+       "url": "https://globorural.globo.com/agricultura/soja/noticia/2026/11/china-ja-comprou-88percent-da-meta-de-soja-dos-eua-para-o-ano-comercial-202627-diz-agencia.ghtml",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China já comprou 88% da meta de soja dos EUA"
+       ],
+       "rationale": "Factual report on purchase progress toward a target, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/agricultura/soja/noticia/2026/11/china-ja-comprou-88percent-da-meta-de-soja-dos-eua-para-o-ano-comercial-202627-diz-agencia.ghtml",
+    "title": "China Has Already Bought 88% of US Soybean Target for 2026/27 Marketing Year, Agency Says",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Casa Branca",
+    "China",
+    "Estados Unidos"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-00e2d839f9",
+   "rank": 12,
+   "momentum": 0.216,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farmer's Weekly reports that growth in South African agricultural exports will benefit growers only if it pays its way.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farmer's Weekly reports that growth in South African agricultural exports will benefit growers only if it pays its way.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Africa's Farmer's Weekly, covered the story. It frames export growth in terms of whether growers actually benefit.",
+    "frames": [
+     {
+      "frame": "Focus on whether export growth actually benefits South African growers",
+      "outlets": [
+       "Farmer's Weekly"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Farmer's Weekly (South Africa)",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Export growth must pay its way for growers",
+       "title_en": null,
+       "url": "https://www.farmersweekly.co.za/agri-news/south-africa/export-growth-must-pay-its-way-for-growers",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Expanding agricultural exports will only benefit South African growers"
+       ],
+       "rationale": "Balanced discussion of export economics for growers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farmer's Weekly (South Africa)",
+    "url": "https://www.farmersweekly.co.za/agri-news/south-africa/export-growth-must-pay-its-way-for-growers",
+    "title": "Export growth must pay its way for growers",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "South Africa"
+   ],
+   "terms": [
+    "south africa"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 4.8585,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 5,
+  "items": [
+   {
+    "id": "s-134a1b5c1e",
+    "headline": "FAO and WFP warned that El Niño and conflict are adding hunger hotspots and raising famine risk worldwide.",
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 7,
+    "countries": 7,
+    "mean": -1.29,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-2a6b943079",
+    "headline": "Radio-Canada reported on grocers' animal welfare certification claims, while Globo Rural named Grupo Mateus best in wholesale and retail.",
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": 0.46,
+    "first_mean": 0.89,
+    "last_mean": -0.75,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 5,
+     "0": 9,
+     "1": 20,
+     "2": 2,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.75
+     }
+    ]
+   },
+   {
+    "id": "s-2619d19d33",
+    "headline": "Food glut threatens Ghana’s future food security – Minority Chief Whip",
+    "first": "2026-11-27",
+    "last": "2026-11-30",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -1.17,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 3,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-2e889fd8ec",
+    "headline": "Cyclone and cold front lower temperatures and keep rain in Brazil this Thursday",
+    "first": "2026-11-25",
+    "last": "2026-11-29",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 5,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-16",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 209.19,
+    "change_pct": -5.3,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 208.16
+     },
+     {
+      "date": "2026-09-07",
+      "value": 211.53
+     },
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 224.78,
+    "change_pct": 1.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 219.13
+     },
+     {
+      "date": "2026-09-07",
+      "value": 230.97
+     },
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 179.19,
+    "change_pct": -0.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 176.32
+     },
+     {
+      "date": "2026-09-07",
+      "value": 179.46
+     },
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 407.68,
+    "change_pct": 0.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 410.77
+     },
+     {
+      "date": "2026-09-07",
+      "value": 420.06
+     },
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 358.95,
+    "change_pct": 5.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 306.09
+     },
+     {
+      "date": "2026-09-07",
+      "value": 308.19
+     },
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-09-01",
+    "monthly": true,
+    "value": 469.0,
+    "change_pct": 3.3,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-10-01",
+      "value": 366.0
+     },
+     {
+      "date": "2025-11-01",
+      "value": 396.0
+     },
+     {
+      "date": "2025-12-01",
+      "value": 397.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 416.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 519.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 554.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 541.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 486.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 451.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 454.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 469.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.37,
+   "technical": -0.08,
+   "political": -0.18,
+   "economic": -0.43
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-11-30",
+  "outlets": 33,
+  "places": {
+   "North America": {
+    "values": {
+     "all": -0.64,
+     "technical": null,
+     "political": -0.6,
+     "economic": -0.58
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.36,
+     "technical": 0.12,
+     "political": 0.03,
+     "economic": -0.67
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": 0.15,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.96,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": -0.37,
+     "technical": null,
+     "political": -0.33,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": -1.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": -0.61,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-30",
+  "at": "2026-12-01T07:00:18+00:00"
+ }
+}

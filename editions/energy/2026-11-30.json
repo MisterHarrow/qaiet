@@ -1,0 +1,3816 @@
+{
+ "generated_at": "2026-11-30T14:09:32+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Mixed day, with politics and prices both in view: OPEC+ output decisions, stalled climate talks, falling oil prices and worries over European gas storage.",
+ "terms": [
+  {
+   "key": "opec+",
+   "label": "OPEC+",
+   "outlets": 13,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "saudi arabia",
+   "label": "Saudi Arabia",
+   "outlets": 7,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 6,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "strait of hormuz",
+   "label": "Strait of Hormuz",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "cop31",
+   "label": "COP31",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 4,
+   "size": 2,
+   "stories": 3
+  },
+  {
+   "key": "iraq",
+   "label": "Iraq",
+   "outlets": 4,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "opec",
+   "label": "Opec",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "hd hydrogen",
+   "label": "HD Hydrogen",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "uae",
+   "label": "UAE",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-de678533f3",
+   "rank": 1,
+   "momentum": 0.3025,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Seven OPEC+ countries agreed in principle to keep oil output targets unchanged for the first quarter of 2027.",
+   "track": "political",
+   "summary": {
+    "headline": "Seven OPEC+ countries agreed in principle to keep oil output targets unchanged for the first quarter of 2027.",
+    "track": "political",
+    "coverage": "Outlets split between plain reports of the output decision, reports focused on disagreement over capacity limits, and reports tying it to supply disruption and fuel prices. Exame (Brazil) and The Economic Times (India) stress supply strain and prices.",
+    "frames": [
+     {
+      "frame": "Report the unchanged output decision plainly",
+      "outlets": [
+       "Free Malaysia Today",
+       "La Tercera"
+      ]
+     },
+     {
+      "frame": "Focus on member disputes over production limits and quotas",
+      "outlets": [
+       "Het Financieele Dagblad",
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Link the decision to Gulf supply disruption and fuel price pressure",
+      "outlets": [
+       "The Economic Times",
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "disruptions to Gulf exports due to the Iran war"
+       ],
+       "rationale": "Notes supply disruption from the Iran war behind unchanged output targets.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Opep+ defende estabilidade do petróleo: ‘No Brasil será complicado segurar o preço do diesel’",
+       "title_en": "OPEC+ defends oil stability: 'In Brazil it will be difficult to hold the diesel price'",
+       "url": "https://exame.com/mundo/opep-reafirma-compromisso-com-estabilidade-do-mercado-de-petroleo-em-meio-a-tensoes-geopoliticas",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "No Brasil será complicado segurar o preço do diesel",
+        "pressões inflacionárias"
+       ],
+       "rationale": "Warns of difficulty holding diesel prices and inflationary pressure, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Het Financieele Dagblad",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Opec+ ruziet verder over maximale olieproductie",
+       "title_en": "Opec+ keeps arguing over maximum oil production",
+       "url": "https://fd.nl/bedrijfsleven/1620920/opec-bevriest-olieproductie-in-eerste-kwartaal",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Onenigheid over toegestane limieten voorlopig niet opgelost"
+       ],
+       "rationale": "Neutral report of continued OPEC+ disagreement over output limits.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Opec+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "agreement in principle to keep output targets unchanged"
+       ],
+       "rationale": "Plain report of production target decision.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "failed to agree on further targets"
+       ],
+       "rationale": "Plain report of a deadlocked OPEC+ production quota decision.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "NL",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Siete países de la OPEP+ acuerdan mantener estable la producción de petróleo durante el primer trimestre de 2027",
+       "title_en": "Seven OPEC+ countries agree to keep oil production stable during the first quarter of 2027 | Saudi Arabia, Russia and five other producers decided to maintain their extraction levels amid uncertainty in the energy market. They also warned about the effects of the blockade of routes",
+       "url": "https://www.latercera.com/pulso/noticia/siete-paises-de-la-opep-acuerdan-mantener-estable-la-produccion-de-petroleo-durante-el-primer-trimestre-de-2027",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports the OPEC+ decision while flagging blockades and attacks on oil facilities, mildly worried.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CL",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist/articleshow/136263005.cms",
+    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Arabia Saudita",
+    "Brasil",
+    "Iran",
+    "Iraq",
+    "Kazakhstan",
+    "OPEC+",
+    "Opec+",
+    "Rusia"
+   ],
+   "terms": [
+    "iran",
+    "iraq",
+    "opec+"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c870196a02",
+   "rank": 2,
+   "momentum": 0.2901,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "COP31 climate talks ended without agreement on fossil fuel language, and the EU did not back the final draft.",
+   "track": "political",
+   "summary": {
+    "headline": "COP31 climate talks ended without agreement on fossil fuel language, and the EU did not back the final draft.",
+    "track": "political",
+    "coverage": "Most outlets across Europe, Asia, the Americas and Australia call COP31 a failure or deadlock, often over fossil fuel wording. Some add angles: the EU's role (Daily Sabah, TASS), energy markets moving faster than diplomacy (OilPrice.com, Taipei Times), or a balanced review (El Comercio).",
+    "frames": [
+     {
+      "frame": "Report the talks as a failure over fossil fuel language",
+      "outlets": [
+       "la Repubblica",
+       "NPR",
+       "CNN Indonesia",
+       "Exame",
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Criticize the process and argue climate diplomacy is failing or fading",
+      "outlets": [
+       "Scroll.in",
+       "The Sydney Morning Herald",
+       "OilPrice.com",
+       "Taipei Times"
+      ]
+     },
+     {
+      "frame": "Blame the EU for blocking the deal or weakening its climate rules",
+      "outlets": [
+       "Daily Sabah",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Review outcomes or discuss them with a regional focus",
+      "outlets": [
+       "El Comercio",
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 8,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 3,
+    "-1": 8,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 9,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fallimento della Cop 31 sui combustibili fossili, la Ue non vota la bozza",
+       "title_en": "Cop 31 fails on fossil fuels as the EU does not vote on the draft",
+       "url": "https://www.repubblica.it/esteri/2026/11/22/news/cop31_negoziati_fallimento_scontro_combustibili_fossili_plenaria-425741337",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Fallimento della Cop 31 sui combustibili fossili",
+        "Un passo falso: la scienza parla chiaro"
+       ],
+       "rationale": "Reports a failure and Guterres's sharp criticism.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP 31 and the Greek tragedy of climate diplomacy",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097313/cop-31-and-the-greek-tragedy-of-climate-diplomacy",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "the machinery of global diplomacy could not bring itself to name the…"
+       ],
+       "rationale": "Critical and alarmed tone toward climate diplomacy's failure to address fossil fuels.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "COP31 Berakhir Buntu, Paus Leo Desak Komitmen Iklim",
+       "title_en": "COP31 ends in deadlock, Pope Leo urges climate commitment | Pope Leo XIV urged world leaders to commit to fighting the climate crisis after COP31 ended",
+       "url": "https://www.cnnindonesia.com/teknologi/20261127094718-641-1432164/cop31-berakhir-buntu-paus-leo-desak-komitmen-iklim",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "COP31 berakhir buntu",
+        "mendesak pemimpin dunia"
+       ],
+       "rationale": "Reports the climate talks ending in deadlock and a call for commitment, a critical tone without policy argument.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU eases its own climate rules while rejecting COP31 deal",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/energy/eu-eases-its-own-climate-rules-while-rejecting-cop31-deal",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU's rejection of a final deal",
+        "absence of explicit language on transitioning away from fossil fuels"
+       ],
+       "rationale": "Critical account of the EU easing climate rules and the weakened climate deal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "COP31: interesse global pela agenda climática mais que dobra, mas negociações frustram expectativas",
+       "title_en": "COP31: global interest in the climate agenda more than doubles, but negotiations disappoint expectations",
+       "url": "https://exame.com/esg/cop31-interesse-global-pela-agenda-climatica-mais-que-dobra-mas-negociacoes-frustram-expectativas",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "negociações frustram expectativas"
+       ],
+       "rationale": "Reports global climate interest rising while noting negotiations disappointed expectations, a mildly critical tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NPR",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+       "title_en": null,
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "U.N. climate talks collapsed over whether to mention fossil fuels"
+       ],
+       "rationale": "Reports a collapsed climate negotiation, a plainly negative outcome with no stated judgement of blame.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "ended in a stalemate",
+        "unable to reach agreement on climate action"
+       ],
+       "rationale": "Reports the summit's failure and critics' complaints about the impasse.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Sydney Morning Herald",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 was the last gasp of the climate crusades",
+       "title_en": null,
+       "url": "https://www.smh.com.au/environment/climate-change/cop31-was-the-last-gasp-of-the-climate-crusades-20261129-p61hoa.html",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "COP31 was the last gasp of the climate crusades",
+        "scaremongering"
+       ],
+       "rationale": "Dismisses climate policy push as scaremongering and argues for abundance over emissions cuts, a critical tone toward the transition.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
+       "title_en": null,
+       "url": "https://tass.com/politics/2226037",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "EU may go down in history as main obstacle of climate efforts"
+       ],
+       "rationale": "Russian ministry blames the EU for climate failures, a critical and rivalrous framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why is COP31 perceived to be a failure? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-is-cop31-perceived-to-be-a-failure-explained/article71749253.ece",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Why is COP31 perceived to be a failure?",
+        "this fund is practically underfunded"
+       ],
+       "rationale": "Explainer on climate talks, framed around perceived failure and underfunding.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "AU",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "El Comercio",
+       "country": "PE",
+       "kind": "news",
+       "lang": "es",
+       "title": "El balance final de la COP 31: qué avanzó y qué retrocedió en la lucha contra la crisis climática global",
+       "title_en": "The final balance of COP 31: what advanced and what regressed in the fight against the global climate crisis",
+       "url": "https://elcomercio.pe/tecnologia/ecologia/el-balance-final-de-la-cop-31-que-avanzo-y-que-retrocedio-en-la-lucha-contra-la-crisis-climatica-global-noticia",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "qué avanzó y qué retrocedió en la lucha contra la crisis climática…"
+       ],
+       "rationale": "Balanced summary of climate conference outcomes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Playback: The Probe discussed COP31 and climate justice for Ghana, Africa",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/playback-the-probe-discussed-cop31-and-climate-justice-for-ghana-africa",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "will tonight examine whether global climate commitments can deliver meaningful outcomes"
+       ],
+       "rationale": "Preview of a programme examining climate commitments, balanced framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ],
+      [
+       "PE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "The fossil fuel endgame does not require a COP consensus",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868609",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "The fossil fuel endgame does not require a COP consensus"
+       ],
+       "rationale": "Argues the fossil fuel phase-out can proceed without consensus, a policy claim with mostly flat wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TW",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+    "official": false
+   },
+   "items": 15,
+   "entities": [
+    "Adaptation Fund",
+    "Africa",
+    "Article 6.4",
+    "Brussels",
+    "COP",
+    "COP 31",
+    "COP31",
+    "Cop 31",
+    "E.U.",
+    "EU",
+    "Ghana",
+    "Guterres",
+    "JoyNews",
+    "Maria Zakharova",
+    "Paris Agreement",
+    "Pope Leo XIV",
+    "Quaest",
+    "Russian Foreign Ministry",
+    "The Probe",
+    "Turchia",
+    "Turkey",
+    "Turquia",
+    "Türkiye",
+    "U.N.",
+    "Ue",
+    "United Nations"
+   ],
+   "terms": [
+    "cop31",
+    "eu"
+   ],
+   "narrative": {
+    "id": "s-c870196a02",
+    "days": 6,
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "outlets": 13,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ],
+    "stance": {
+     "-2": 3,
+     "-1": 8,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -1.08
+   }
+  },
+  {
+   "id": "s-c5148d16d2",
+   "rank": 3,
+   "momentum": 0.2702,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oil prices gained but were on track for their first monthly loss in five months amid Middle East export disruptions.",
+   "track": "economic",
+   "summary": {
+    "headline": "Oil prices gained but were on track for their first monthly loss in five months amid Middle East export disruptions.",
+    "track": "economic",
+    "coverage": "Outlets in Ghana and Ireland (MyJoyOnline, RTÉ) tie the price move to attacks on tankers and supply risk. CNA in Singapore reports the price move plainly.",
+    "frames": [
+     {
+      "frame": "Link the oil price drop to attacks on tankers and supply risk",
+      "outlets": [
+       "MyJoyOnline",
+       "RTÉ"
+      ]
+     },
+     {
+      "frame": "Report the oil price move and monthly loss plainly",
+      "outlets": [
+       "CNA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil heads for first loss in five months on Middle East exports",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-heads-for-first-loss-in-five-months-on-middle-east-exports",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "attacks on tankers in the Strait of Hormuz"
+       ],
+       "rationale": "Oil markets reported amid attacks on tankers and energy facilities, with concern about supply.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil gains, but heads for first monthly loss in five",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1130/1601112-oil-gains-but-heads-for-first-monthly-loss-in-five",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "attacks on tankers in the Strait of Hormuz and hits on Saudi…"
+       ],
+       "rationale": "Describes attacks on tankers and facilities amid supply risk, a critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ],
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil gains but heads for first monthly loss since June on Middle East exports",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/oil-gains-heads-first-monthly-loss-june-middle-east-exports-6591711",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil gains but heads for first monthly loss since June"
+       ],
+       "rationale": "Plain market movement reporting.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1130/1601112-oil-gains-but-heads-for-first-monthly-loss-in-five",
+    "title": "Oil gains, but heads for first monthly loss in five",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Middle East",
+    "Saudi Arabia",
+    "Strait of Hormuz"
+   ],
+   "terms": [
+    "saudi arabia",
+    "strait of hormuz"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-72e5628638",
+   "rank": 4,
+   "momentum": 0.2539,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "HD Hydrogen secured 400 billion won ($301 million) in investment from South Korea's National Growth Fund for expansion.",
+   "track": "economic",
+   "summary": {
+    "headline": "HD Hydrogen secured 400 billion won ($301 million) in investment from South Korea's National Growth Fund for expansion.",
+    "track": "economic",
+    "coverage": "All three outlets are South Korean and report the funding in much the same way. The Korea Herald stresses the state backing slightly more.",
+    "frames": [
+     {
+      "frame": "Report the funding plainly as a National Growth Fund investment",
+      "outlets": [
+       "The Korea Times",
+       "The Elec"
+      ]
+     },
+     {
+      "frame": "Present the funding as a state-backed investment win",
+      "outlets": [
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "HD Hydrogen secures $301 mil. for expansion from National Growth Fund",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261130/hd-hydrogen-secures-301-mil-for-expansion-from-national-growth-fund",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "has secured 400 billion won ($301 million)"
+       ],
+       "rationale": "Factual report of an investment award to a hydrogen company.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Elec",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "HD Hydrogen Secures 400 Billion Won Investment From National Growth Fund",
+       "title_en": null,
+       "url": "https://www.thelec.net/news/articleView.html?idxno=16013",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "has secured 400 billion won in investment"
+       ],
+       "rationale": "Plain factual report of the hydrogen investment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "HD Hydrogen secures W400b in state-backed investment",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10953932",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "secured 400 billion won",
+        "National Growth Fund"
+       ],
+       "rationale": "Factual report of state-backed investment with mildly positive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Elec",
+    "url": "https://www.thelec.net/news/articleView.html?idxno=16013",
+    "title": "HD Hydrogen Secures 400 Billion Won Investment From National Growth Fund",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "HD Hydrogen",
+    "HD Hyundai",
+    "HD Korea Shipbuilding & Offshore Engineering",
+    "National Growth Fund",
+    "South Korea"
+   ],
+   "terms": [
+    "hd hydrogen"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2686a54623",
+   "rank": 5,
+   "momentum": 0.2359,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Egypt's former oil minister said the country's gas sector still attracts investors despite a drop in production.",
+   "track": "economic",
+   "summary": {
+    "headline": "Egypt's former oil minister said the country's gas sector still attracts investors despite a drop in production.",
+    "track": "economic",
+    "coverage": "Both outlets, one Saudi and one American, report the story the same way. They stress continued investor interest despite lower output.",
+    "frames": [
+     {
+      "frame": "Report continued investor interest in Egypt's gas despite lower output",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt Still Attractive to Gas Investors Despite Output Slump, Ex-Oil Minister Says",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347259",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Still Attractive to Gas Investors"
+       ],
+       "rationale": "Balanced reporting on investor interest despite an output slump.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt’s Gas Sector Remains Attractive Despite Production Drop",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Investors are still interested in Egypt’s upstream natural gas sector"
+       ],
+       "rationale": "Reports investor interest alongside production decline in neutral terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
+    "title": "Egypt’s Gas Sector Remains Attractive Despite Production Drop",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Egypt",
+    "Reuters",
+    "Tarek El Molla"
+   ],
+   "terms": [
+    "egypt"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e862ffd89c",
+   "rank": 6,
+   "momentum": 0.2345,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iraq is considering suspending its OPEC membership amid a dispute over production capacity, according to sources.",
+   "track": "political",
+   "summary": {
+    "headline": "Iraq is considering suspending its OPEC membership amid a dispute over production capacity, according to sources.",
+    "track": "political",
+    "coverage": "Both outlets, one Swedish and one South Korean, report the same development. Dagens industri ties it to a conflict with Saudi Arabia, while The Korea Times reports the consideration more neutrally and cites sources.",
+    "frames": [
+     {
+      "frame": "Link Iraq's possible suspension to a conflict with Saudi Arabia",
+      "outlets": [
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Report Iraq's consideration of suspension, citing sources and a capacity clash",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Irak överväger suspendera medlemskap i Opec",
+       "title_en": "Iraq considers suspending membership in Opec",
+       "url": "https://www.di.se/live/irak-overvager-suspendera-medlemskap-i-opec",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "en konflikt med Saudiarabien"
+       ],
+       "rationale": "Reports a rift between producers, framed as conflict between countries.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iraq considers suspending OPEC membership amid capacity clash, sources say",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261130/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Iraq is considering suspending its OPEC membership"
+       ],
+       "rationale": "Reports a serious internal OPEC dispute with a critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261130/iraq-considers-suspending-opec-membership-amid-capacity-clash-sources-say",
+    "title": "Iraq considers suspending OPEC membership amid capacity clash, sources say",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Irak",
+    "Iraq",
+    "OPEC",
+    "Opec",
+    "Reuters",
+    "Saudi Arabia",
+    "Saudiarabien"
+   ],
+   "terms": [
+    "iraq",
+    "opec",
+    "saudi arabia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-be5ab67247",
+   "rank": 7,
+   "momentum": 0.229,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Fuel pump prices are forecast to fall in the Philippines, the UAE and Ghana ahead of December.",
+   "track": "economic",
+   "summary": {
+    "headline": "Fuel pump prices are forecast to fall in the Philippines, the UAE and Ghana ahead of December.",
+    "track": "economic",
+    "coverage": "All three outlets report expected pump price cuts. BusinessWorld (Philippines) gives the size of the drop, Gulf News (UAE) asks about a price threshold, and MyJoyOnline (Ghana) relays an expert's forecast of a major decline.",
+    "frames": [
+     {
+      "frame": "Report expected pump price cuts plainly, with figures",
+      "outlets": [
+       "BusinessWorld"
+      ]
+     },
+     {
+      "frame": "Pose the coming price change as a question for motorists",
+      "outlets": [
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Present the drop as a major decline, citing an expert",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fuel prices to drop by as much as P3.90/liter",
+       "title_en": null,
+       "url": "https://bworldonline.com/economy/2026/11/30/797653/fuel-prices-to-drop-by-as-much-as-p3-90-liter",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "guidance on fuel prices at the pump points to decreases"
+       ],
+       "rationale": "Factual report of expected fuel price decreases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "UAE fuel prices out today: Will petrol drop below Dh4 in December?",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/energy/uae-fuel-prices-out-today-will-petrol-drop-below-dh4-in-december-1.500765197",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Will petrol drop below Dh4 in December?"
+       ],
+       "rationale": "Plain price-tracking question about fuel prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "PH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Petrol could drop to GH¢13 in December as fuel prices set for major decline – Energy expert",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/petrol-could-drop-to-gh%c2%a213-in-december-as-fuel-prices-set-for-major-decline-energy-expert",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "fuel prices set for major decline",
+        "offering consumers some relief"
+       ],
+       "rationale": "Projects falling fuel prices, a hopeful outlook for consumers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessWorld",
+    "url": "https://bworldonline.com/economy/2026/11/30/797653/fuel-prices-to-drop-by-as-much-as-p3-90-liter",
+    "title": "Fuel prices to drop by as much as P3.90/liter",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Benjamin Nsiah",
+    "COMAC",
+    "Department of Energy",
+    "Ghana",
+    "JOYBUSINESS",
+    "NPA",
+    "UAE"
+   ],
+   "terms": [
+    "uae"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5b04b59c3b",
+   "rank": 8,
+   "momentum": 0.2226,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "IEA head Fatih Birol called European gas storage levels worrying, while Gazprom reported record withdrawals in Germany and France in cold weather.",
+   "track": "economic",
+   "summary": {
+    "headline": "IEA head Fatih Birol called European gas storage levels worrying, while Gazprom reported record withdrawals in Germany and France in cold weather.",
+    "track": "economic",
+    "coverage": "Both outlets, one Saudi and one Russian, frame the story as a gas supply squeeze in Europe. Asharq Al-Awsat quotes the IEA's warning, while TASS cites Gazprom's withdrawal figures.",
+    "frames": [
+     {
+      "frame": "Stress worry over low European gas storage, quoting the IEA chief",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Report record gas withdrawals in Germany and France as cold weather bites",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 6,
+      "-1": 5,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 6,
+    "-1": 5,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA’s Birol: European Gas Storage Levels Are ‘Not Comforting at All’",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347262",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "'Not Comforting at All'"
+       ],
+       "rationale": "Quotes an official voicing concern about low gas storage levels.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gazprom reports record gas withdrawals in Germany, France due to cold weather",
+       "title_en": null,
+       "url": "https://tass.com/economy/2224857",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "record gas withdrawals in Germany, France due to cold weather"
+       ],
+       "rationale": "Reports record withdrawals and falling storage levels, a worrying supply picture.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2226827",
+    "title": "Europe withdraws 20% of gas volumes injected into UGS facilities in summer",
+    "official": false
+   },
+   "items": 12,
+   "entities": [
+    "Birol",
+    "Europe",
+    "European Union",
+    "Federal Network Agency",
+    "France",
+    "Gazprom",
+    "Germany",
+    "IEA",
+    "LNG",
+    "La Repubblica",
+    "Russia",
+    "TASS",
+    "UGS"
+   ],
+   "terms": [
+    "eu",
+    "europe",
+    "russia"
+   ],
+   "narrative": {
+    "id": "s-5b04b59c3b",
+    "days": 6,
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "outlets": 2,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     }
+    ],
+    "stance": {
+     "-2": 6,
+     "-1": 5,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -1.42
+   }
+  },
+  {
+   "id": "s-9a92094828",
+   "rank": 9,
+   "momentum": 0.2123,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "BYD prepared a deal for its first car plant in Europe as the region tightened rules on local production.",
+   "track": "economic",
+   "summary": {
+    "headline": "BYD prepared a deal for its first car plant in Europe as the region tightened rules on local production.",
+    "track": "economic",
+    "coverage": "Both outlets, Rappler in the Philippines and RTÉ in Ireland, tell the story of how BYD planned the deal. Rappler stresses pressure from policymakers in Brussels, while RTÉ reports it more neutrally.",
+    "frames": [
+     {
+      "frame": "Stress rising pressure from Brussels policymakers on Chinese carmakers",
+      "outlets": [
+       "Rappler"
+      ]
+     },
+     {
+      "frame": "Report how the plant deal was planned as European rules tightened",
+      "outlets": [
+       "RTÉ"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Rappler",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "How China’s BYD laid groundwork for first European car plant deal",
+       "title_en": null,
+       "url": "https://www.rappler.com/technology/how-china-byd-laid-groundwork-europe-car-plant-deal",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "face rising pressure from policymakers in Brussels"
+       ],
+       "rationale": "Frames Chinese carmakers' inroads as a regional rivalry with overcapacity concerns.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "How China's BYD planned first European car plant deal",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1130/1601094-how-chinas-byd-laid-base-for-first-european-car-plant",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "As Europe moved to tighten rules on local car production earlier this…"
+       ],
+       "rationale": "Reports BYD's move to buy a European plant amid EU rules on Chinese imports, framed as competition between regions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1130/1601094-how-chinas-byd-laid-base-for-first-european-car-plant",
+    "title": "How China's BYD planned first European car plant deal",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "BYD",
+    "Brussels",
+    "China",
+    "Europe"
+   ],
+   "terms": [
+    "china",
+    "europe"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-68a51a1679",
+   "rank": 10,
+   "momentum": 0.2074,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oil prices were set for their first monthly decline since June as OPEC+ members showed divisions at a meeting.",
+   "track": "economic",
+   "summary": {
+    "headline": "Oil prices were set for their first monthly decline since June as OPEC+ members showed divisions at a meeting.",
+    "track": "economic",
+    "coverage": "Both outlets are US-based and report the monthly price drop in a neutral way. CNBC links it to OPEC+ rifts, while OilPrice.com notes it came despite Middle East tensions.",
+    "frames": [
+     {
+      "frame": "Report the monthly price decline alongside OPEC+ meeting rifts",
+      "outlets": [
+       "CNBC"
+      ]
+     },
+     {
+      "frame": "Report the monthly loss despite rising Middle East tensions",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "on track to fall about 20% in November"
+       ],
+       "rationale": "Factual price movement reported without evaluation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil prices were set for a monthly loss"
+       ],
+       "rationale": "Descriptive market report of oil price movements.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+    "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brent",
+    "OPEC+",
+    "WTI",
+    "West Texas Intermediate"
+   ],
+   "terms": [
+    "opec+"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-807e29e0a2",
+   "rank": 11,
+   "momentum": 0.2031,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "European power suppliers called for lower taxes on electricity bills, while a study examined how tax cuts affect energy costs.",
+   "track": "economic",
+   "summary": {
+    "headline": "European power suppliers called for lower taxes on electricity bills, while a study examined how tax cuts affect energy costs.",
+    "track": "economic",
+    "coverage": "Both outlets are German and cover the story as economic news. pv magazine stresses the suppliers' call to strip non-energy costs from bills, while heise online stresses the study's finding that a tax cut helps only a little.",
+    "frames": [
+     {
+      "frame": "Report the suppliers' call to cut non-energy costs from bills",
+      "outlets": [
+       "pv magazine (global)"
+      ]
+     },
+     {
+      "frame": "Stress that an electricity tax cut brings only a small benefit",
+      "outlets": [
+       "heise online"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "European power suppliers call for lower taxes on electricity bills",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "European governments should strip non-energy costs from electricity bills"
+       ],
+       "rationale": "Industry association advocacy for lower bill costs, mildly critical of current policy.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Studie: Strom senkt Energiekosten stark, eine Stromsteuersenkung ein bisschen",
+       "title_en": "Study: Electricity cuts energy costs a lot, cutting electricity tax only a little",
+       "url": "https://www.heise.de/news/Studie-Strom-senkt-Energiekosten-stark-eine-Stromsteuersenkung-ein-bisschen-11542180.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "nur ein kleiner Vorteil"
+       ],
+       "rationale": "Balanced study report on electricity tax cuts and energy costs.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/11/30/european-power-suppliers-call-for-lower-taxes-on-electricity-bills",
+    "title": "European power suppliers call for lower taxes on electricity bills",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brussels",
+    "Deutschland",
+    "EU",
+    "Eurelectric"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-bf8e448717",
+   "rank": 12,
+   "momentum": 0.1928,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Irish manufacturers report rising energy costs are hurting factories and slowing their growth",
+   "track": "economic",
+   "summary": {
+    "headline": "Irish manufacturers report rising energy costs are hurting factories and slowing their growth",
+    "track": "economic",
+    "coverage": "Both outlets are Irish news outlets and cover the story the same way, centering on the cost burden on manufacturers. The Irish Times stresses the hit to factories, while RTÉ stresses the effect on growth.",
+    "frames": [
+     {
+      "frame": "Present rising energy costs as a growing burden on manufacturers",
+      "outlets": [
+       "The Irish Times",
+       "RTÉ"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "The Irish Times",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Soaring energy costs hit factories",
+       "title_en": null,
+       "url": "https://www.irishtimes.com/business/2026/11/30/soaring-energy-costs-hit-factories",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Soaring energy costs hit factories"
+       ],
+       "rationale": "Reports soaring energy costs harming manufacturers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rising energy bills impacting growth - manufacturers",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1130/1601114-ibec-manufacturing-report-2026",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "rising energy costs are already negatively impacting their growth"
+       ],
+       "rationale": "Manufacturers report rising energy costs harming growth, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1130/1601114-ibec-manufacturing-report-2026",
+    "title": "Rising energy bills impacting growth - manufacturers",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Ireland"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 4.8585,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 4,
+  "items": [
+   {
+    "id": "s-c870196a02",
+    "headline": "COP31 climate talks ended without agreement on fossil fuel language, and the EU did not back the final draft.",
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 13,
+    "countries": 11,
+    "mean": -1.08,
+    "first_mean": -1.2,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 8,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-5b04b59c3b",
+    "headline": "Gazprom reported record gas withdrawals from storage in Germany and France during cold weather.",
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": -1.42,
+    "first_mean": -2.0,
+    "last_mean": -1.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 6,
+     "-1": 5,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     }
+    ]
+   },
+   {
+    "id": "s-232a5f21ee",
+    "headline": "Power restored in parts of Tawau, Semporna, Sandakan, Lahad Datu",
+    "first": "2026-11-26",
+    "last": "2026-11-29",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.75,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 0,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-11-30",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 73.58,
+    "min": 33.1,
+    "max": 137.81,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 54.11
+     },
+     {
+      "date": "2026-11-25",
+      "value": 96.16
+     },
+     {
+      "date": "2026-11-26",
+      "value": 264.65
+     },
+     {
+      "date": "2026-11-27",
+      "value": 132.34
+     },
+     {
+      "date": "2026-11-28",
+      "value": 68.19
+     },
+     {
+      "date": "2026-11-29",
+      "value": 36.65
+     },
+     {
+      "date": "2026-11-30",
+      "value": 73.58
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 71.49,
+    "min": 32.08,
+    "max": 147.77,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 47.91
+     },
+     {
+      "date": "2026-11-25",
+      "value": 95.1
+     },
+     {
+      "date": "2026-11-26",
+      "value": 264.18
+     },
+     {
+      "date": "2026-11-27",
+      "value": 134.63
+     },
+     {
+      "date": "2026-11-28",
+      "value": 65.88
+     },
+     {
+      "date": "2026-11-29",
+      "value": 36.43
+     },
+     {
+      "date": "2026-11-30",
+      "value": 71.49
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 177.3,
+    "min": 91.4,
+    "max": 260.23,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 191.4
+     },
+     {
+      "date": "2026-11-25",
+      "value": 218.5
+     },
+     {
+      "date": "2026-11-26",
+      "value": 282.72
+     },
+     {
+      "date": "2026-11-27",
+      "value": 276.6
+     },
+     {
+      "date": "2026-11-28",
+      "value": 154.8
+     },
+     {
+      "date": "2026-11-29",
+      "value": 106.33
+     },
+     {
+      "date": "2026-11-30",
+      "value": 177.3
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 213.73,
+    "min": 116.9,
+    "max": 298.83,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 249.11
+     },
+     {
+      "date": "2026-11-25",
+      "value": 268.93
+     },
+     {
+      "date": "2026-11-26",
+      "value": 297.03
+     },
+     {
+      "date": "2026-11-27",
+      "value": 315.89
+     },
+     {
+      "date": "2026-11-28",
+      "value": 186.64
+     },
+     {
+      "date": "2026-11-29",
+      "value": 136.9
+     },
+     {
+      "date": "2026-11-30",
+      "value": 213.73
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 117.31,
+    "min": 50.0,
+    "max": 222.9,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 94.8
+     },
+     {
+      "date": "2026-11-25",
+      "value": 136.58
+     },
+     {
+      "date": "2026-11-26",
+      "value": 264.59
+     },
+     {
+      "date": "2026-11-27",
+      "value": 200.68
+     },
+     {
+      "date": "2026-11-28",
+      "value": 99.5
+     },
+     {
+      "date": "2026-11-29",
+      "value": 53.64
+     },
+     {
+      "date": "2026-11-30",
+      "value": 117.31
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 252.27,
+    "min": 179.8,
+    "max": 319.93,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 254.15
+     },
+     {
+      "date": "2026-11-25",
+      "value": 246.29
+     },
+     {
+      "date": "2026-11-26",
+      "value": 291.77
+     },
+     {
+      "date": "2026-11-27",
+      "value": 301.82
+     },
+     {
+      "date": "2026-11-28",
+      "value": 191.77
+     },
+     {
+      "date": "2026-11-29",
+      "value": 190.01
+     },
+     {
+      "date": "2026-11-30",
+      "value": 252.27
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 241.39,
+    "min": 179.8,
+    "max": 301.02,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 245.27
+     },
+     {
+      "date": "2026-11-25",
+      "value": 255.17
+     },
+     {
+      "date": "2026-11-26",
+      "value": 289.44
+     },
+     {
+      "date": "2026-11-27",
+      "value": 299.05
+     },
+     {
+      "date": "2026-11-28",
+      "value": 201.26
+     },
+     {
+      "date": "2026-11-29",
+      "value": 203.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 241.39
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 264.8,
+    "min": 107.82,
+    "max": 421.83,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 230.32
+     },
+     {
+      "date": "2026-11-25",
+      "value": 310.98
+     },
+     {
+      "date": "2026-11-26",
+      "value": 302.98
+     },
+     {
+      "date": "2026-11-27",
+      "value": 310.41
+     },
+     {
+      "date": "2026-11-28",
+      "value": 231.39
+     },
+     {
+      "date": "2026-11-29",
+      "value": 113.38
+     },
+     {
+      "date": "2026-11-30",
+      "value": 264.8
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 222.06,
+    "min": 185.0,
+    "max": 287.59,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-24",
+      "value": 210.13
+     },
+     {
+      "date": "2026-11-25",
+      "value": 110.87
+     },
+     {
+      "date": "2026-11-26",
+      "value": 194.35
+     },
+     {
+      "date": "2026-11-27",
+      "value": 221.92
+     },
+     {
+      "date": "2026-11-28",
+      "value": 211.39
+     },
+     {
+      "date": "2026-11-29",
+      "value": 208.88
+     },
+     {
+      "date": "2026-11-30",
+      "value": 222.06
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.09,
+   "technical": 0.35,
+   "political": -0.32,
+   "economic": -0.23
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-11-30",
+  "outlets": 68,
+  "places": {
+   "North America": {
+    "values": {
+     "all": -0.32,
+     "technical": null,
+     "political": -0.75,
+     "economic": -0.19
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.38,
+     "technical": 0.21,
+     "political": -0.73,
+     "economic": -0.85
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": 0.39,
+     "technical": null,
+     "political": null,
+     "economic": 0.38
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": -0.2,
+     "economic": -0.65
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.28,
+     "technical": 0.4,
+     "political": null,
+     "economic": 0.2
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.31,
+     "technical": 0.67,
+     "political": null,
+     "economic": 0.29
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.07,
+     "technical": null,
+     "political": -0.07,
+     "economic": -0.05
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": -0.03,
+     "technical": 0.14,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": -0.32,
+     "technical": null,
+     "political": -0.75,
+     "economic": -0.19
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": -0.15,
+     "technical": 0.45,
+     "political": null,
+     "economic": -0.5
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": 0.14,
+     "technical": null,
+     "political": 0.0,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "ZA": {
+    "values": {
+     "all": -0.5,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "CN": {
+    "values": {
+     "all": 0.33,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.11,
+     "technical": null,
+     "political": null,
+     "economic": 0.2
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": 0.58,
+     "technical": 0.67,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-30",
+  "at": "2026-12-01T07:00:18+00:00"
+ }
+}

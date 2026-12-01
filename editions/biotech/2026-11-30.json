@@ -1,0 +1,2977 @@
+{
+ "generated_at": "2026-11-30T14:09:32+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Technical day overall, with HIV coverage, cancer drug and therapy news in focus, while the Ebola toll in Congo drew the widest political coverage.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "congo",
+   "label": "Congo",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "ebola",
+   "label": "Ebola",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "hiv",
+   "label": "HIV",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "anvisa",
+   "label": "Anvisa",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "cleveland clinic abu dhabi",
+   "label": "Cleveland Clinic Abu Dhabi",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "semaglutida",
+   "label": "semaglutida",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "alzheimer",
+   "label": "Alzheimer",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "americans",
+   "label": "Americans",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "celltrion",
+   "label": "Celltrion",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "democratic republic of congo",
+   "label": "Democratic Republic of Congo",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "diabetes",
+   "label": "diabetes",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 2,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-b8751c999f",
+   "rank": 1,
+   "momentum": 0.3393,
+   "features": {
+    "outlets": 8,
+    "countries": 8,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Congo's government data show more than 6,000 deaths in the Ebola outbreak, as attacks and fighting hamper health workers.",
+   "track": "technical",
+   "summary": {
+    "headline": "Congo's government data show more than 6,000 deaths in the Ebola outbreak, as attacks and fighting hamper health workers.",
+    "track": "technical",
+    "coverage": "Most outlets, from South Africa, Germany, Malaysia, Ghana, Ireland and India, report the death toll itself. France 24 and Observador stress attacks and fighting that disrupt the response, while Al Jazeera, Folha and TASS cover a vaccine trial, lab research and response costs.",
+    "frames": [
+     {
+      "frame": "Report the death toll passing 6,000 from government data",
+      "outlets": [
+       "Daily Maverick",
+       "Frankfurter Allgemeine",
+       "Free Malaysia Today",
+       "MyJoyOnline",
+       "RTÉ",
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Focus on attacks and fighting that disrupt the health response",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "France 24",
+       "Observador"
+      ]
+     },
+     {
+      "frame": "Cover the vaccine trial, lab research and response cost",
+      "outlets": [
+       "Al Jazeera",
+       "Folha de S.Paulo",
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 2,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 8,
+   "stance": {
+    "-2": 7,
+    "-1": 2,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 3,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347257",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks"
+       ],
+       "rationale": "Reports deaths and attacks on health workers, an alarming situation stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "has killed more than 6,000 people",
+        "continues to outpace containment efforts"
+       ],
+       "rationale": "Reports the rising Ebola death toll and that containment is struggling, in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Kongo: Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+       "title_en": "Congo: more than 6,000 dead so far in Ebola epidemic",
+       "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/ebola-epidemie-im-kongo-mehr-als-6000-tote-accg-201728890.html",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+        "Die Todesrate bei dem Ausbruch"
+       ],
+       "rationale": "Reports the death toll and case fatality rate plainly, though the subject is grave.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, govt data show",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/ebola-deaths-in-congo-exceed-6-000-government-data-show",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the outbreak has been spreading and killing twice as quickly",
+        "more than 60% of deaths continue to happen outside treatment centres"
+       ],
+       "rationale": "Reports official data on accelerating Ebola deaths and gaps in treatment without editorializing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The Ebola outbreak in the Democratic Republic of Congo has killed more…"
+       ],
+       "rationale": "Reports a grave death toll plainly; the severity itself makes the tone alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fighting in eastern Congo forces Ebola workers to evacuate, disrupts outbreak response",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261126-fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-disrupts-outbreak-response",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Fighting in eastern Congo forces Ebola workers to evacuate",
+        "disrupted efforts to contain the deadliest outbreak"
+       ],
+       "rationale": "Reports disruption of Ebola response with worried tone but largely factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ataques a equipas de saúde agravam surto de Ébola no Congo",
+       "title_en": "Attacks on health teams worsen Ebola outbreak in Congo",
+       "url": "https://observador.pt/2026/11/30/ataques-a-equipas-de-saude-agravam-surto-de-ebola-no-congo",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ataques a equipas de saúde agravam surto de Ébola no Congo"
+       ],
+       "rationale": "Plainly reports attacks worsening an Ebola outbreak, a grave but descriptive event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The trial targets the less common Bundibugyo strain"
+       ],
+       "rationale": "Factually reports a vaccine trial launch without overstating results.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Estudo explica por que vírus Ebola é muito mais letal em pessoas",
+       "title_en": "Study explains why Ebola virus is much more lethal in people",
+       "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/estudo-explica-por-que-virus-ebola-e-muito-mais-letal-em-pessoas.shtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "parte da explicação para isso pode estar nos agregados"
+       ],
+       "rationale": "Reports a research finding with hedged explanation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in DR Congo exceed 6,000, govt data shows",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Democratic Republic of ‌Congo ⁠has recorded more than 6,000 deaths"
+       ],
+       "rationale": "Reports the Ebola death toll from government data without editorial judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "African Union, WHO estimate cost of Ebola response in Africa at nearly $1.6 billion",
+       "title_en": null,
+       "url": "https://tass.com/society/2224841",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The current outbreak is the largest on record caused by the Bundibugyo…"
+       ],
+       "rationale": "Plainly reports cost estimates and outbreak size without editorial judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/ebola-deaths-in-congo-exceed-6000-government-data-show/article71760748.ece",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "several health workers were trapped inside a hospital for three days amid…"
+       ],
+       "rationale": "Reports health workers trapped amid fighting, an alarming humanitarian event stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/ebola-deaths-in-congo-exceed-6-000-government-data-show",
+    "title": "Ebola deaths in Congo exceed 6,000, govt data show",
+    "official": false
+   },
+   "items": 15,
+   "entities": [
+    "Africa",
+    "African Union",
+    "Augustin Muhindo",
+    "Bundibugyo virus",
+    "Butembo",
+    "Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Demokratische Republik Kongo",
+    "Ebola",
+    "Ituri",
+    "Kivu do Norte",
+    "Ministry of Health",
+    "Reuters",
+    "Uganda",
+    "WHO",
+    "World Health Organization",
+    "mRNA",
+    "vírus Ebola"
+   ],
+   "terms": [
+    "congo",
+    "democratic republic of congo",
+    "ebola"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ef7b8d4d41",
+   "rank": 2,
+   "momentum": 0.2495,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in several countries report on HIV: Fiji's outbreak, Rwanda's lower prevalence, lenacapavir, and prevention messaging.",
+   "track": "technical",
+   "summary": {
+    "headline": "Outlets in several countries report on HIV: Fiji's outbreak, Rwanda's lower prevalence, lenacapavir, and prevention messaging.",
+    "track": "technical",
+    "coverage": "Coverage varies by country and focus. New Zealand's 1News stresses concern over Fiji's crisis, while Anadolu Agency and The Hindu stress progress and calls for investment. Deutsche Welle and ANSA report neutrally on the drug and on language.",
+    "frames": [
+     {
+      "frame": "Report progress and press for more prevention and treatment investment",
+      "outlets": [
+       "Anadolu Agency",
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Warn about the impact of Fiji's HIV crisis",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     },
+     {
+      "frame": "Explain lenacapavir's promise and the limits of a cure",
+      "outlets": [
+       "Deutsche Welle"
+      ]
+     },
+     {
+      "frame": "Focus on changing the language used about HIV",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 2,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 2,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Concern about 'significant impact' of Fiji's HIV crisis",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/11/29/concern-about-significant-impact-of-fijis-hiv-crisis",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Concern about 'significant impact' of Fiji's HIV crisis"
+       ],
+       "rationale": "Expresses concern over an HIV crisis and calls for education and testing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Da 'categorie a rischio' a 'condanna', manifesto Anlaids per parlare di Hiv",
+       "title_en": "From 'risk categories' to 'condemnation', Anlaids manifesto to talk about HIV | \"Changing the words we use to describe the virus promotes prevention and\"",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/29/da-categorie-a-rischio-a-condanna-manifesto-anlaids-per-parlare-di-hiv_90dd2630-c3e6-46e0-90c3-8e55ed18aed5.html",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Cambiare le parole con cui raccontiamo il virus",
+        "favorisce la prevenzione e i test"
+       ],
+       "rationale": "Describes a manifesto argument about language and prevention in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Lenacapavir: HIV's 'game changer' — but a cure remains elusive",
+       "title_en": null,
+       "url": "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the same drug can't reach the virus once it's hiding in the…"
+       ],
+       "rationale": "Balanced explanation of what lenacapavir can and cannot do.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rwanda reduces HIV prevalence to 2.2%",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/health/rwanda-reduces-hiv-prevalence-to-22-/4142803",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Rwanda reduces HIV prevalence to 2.2%"
+       ],
+       "rationale": "Reports a public health improvement with factual wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment",
+       "title_en": null,
+       "url": "https://www.thehindu.com/news/cities/chennai/aids-society-seeks-sustained-investment-in-hiv-prevention-diagnosis-treatment/article71757280.ece",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Calls for introduction of long-acting injectable lenacapavir"
+       ],
+       "rationale": "Advocates for adopting a new long-acting HIV drug and more investment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu",
+    "url": "https://www.thehindu.com/news/cities/chennai/aids-society-seeks-sustained-investment-in-hiv-prevention-diagnosis-treatment/article71757280.ece",
+    "title": "AIDS Society seeks sustained investment in HIV prevention, diagnosis, treatment",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "AIDS Society",
+    "Africa",
+    "Anlaids",
+    "Fiji",
+    "HIV",
+    "Rwanda",
+    "US",
+    "lenacapavir"
+   ],
+   "terms": [
+    "hiv",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-279935a25e",
+   "rank": 3,
+   "momentum": 0.1855,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brazil's health regulator Anvisa approved registration of two new injectable pens based on semaglutide and liraglutide.",
+   "track": "political",
+   "summary": {
+    "headline": "Brazil's health regulator Anvisa approved registration of two new injectable pens based on semaglutide and liraglutide.",
+    "track": "political",
+    "coverage": "All three outlets are Brazilian and report the approval in a similar way. Exame stresses the first synthetic semaglutide drug approved for weight loss, while g1 adds that a prescription and monitoring are needed.",
+    "frames": [
+     {
+      "frame": "Report the approval plainly, noting prescription and monitoring needs",
+      "outlets": [
+       "g1 (Globo)",
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Highlight the first synthetic semaglutide drug approved for weight loss",
+      "outlets": [
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa aprova duas novas canetas à base de semaglutida e liraglutida; veja quais",
+       "title_en": "Anvisa approves two new pens based on semaglutide and liraglutide; see which | Use of weight-loss pens should require prescription and professional monitoring | Farma Conde The National Health Surveillance Agency (Anvisa) approved registration of two new drugs",
+       "url": "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "aprovou o registro de dois novos medicamentos injetáveis"
+       ],
+       "rationale": "Factual report of two drug registrations with a prescription caution.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa aprova duas novas canetas emagrecedoras; veja quais são e para que servem",
+       "title_en": "Anvisa approves two new weight-loss pens; see which they are and what they are for | One is the first semaglutide-based drug using synthetic semaglutide approved by Anvisa for weight loss and control",
+       "url": "https://exame.com/brasil/anvisa-aprova-duas-novas-canetas-emagrecedoras-veja-quais-sao-e-para-que-servem",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Um deles é o primeiro medicamento à base de semaglutida sintética aprovado…"
+       ],
+       "rationale": "Reports the regulatory approval of two new drugs plainly, with mild positive tone toward the new option.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa aprova duas novas canetas para diabetes e obesidade",
+       "title_en": "Anvisa approves two new pens for diabetes and obesity | Anvisa (National Health Surveillance Agency) approved two new pens based on semaglutide and liraglutide. The resolutions were published in the DOU (Official Gazette of the Union) this",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/anvisa-aprova-duas-novas-canetas-para-diabetes-e-obesidade.shtml",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Factual report of a regulatory approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "g1 (Globo)",
+    "url": "https://g1.globo.com/saude/noticia/2026/11/30/anvisa-aprova-duas-novas-canetas-veja-quais.ghtml",
+    "title": "Anvisa approves two new pens based on semaglutide and liraglutide; see which | Use of weight-loss pens should require prescription and professional monitoring | Farma Conde The National Health Surveillance Agency (Anvisa) approved registration of two new drugs",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Anvisa",
+    "DOU",
+    "liraglutida",
+    "semaglutida"
+   ],
+   "terms": [
+    "anvisa",
+    "semaglutida"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4c3ee408e5",
+   "rank": 4,
+   "momentum": 0.1831,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Cleveland Clinic Abu Dhabi began construction of the Middle East's first heavy-ion therapy centre for cancer treatment.",
+   "track": "technical",
+   "summary": {
+    "headline": "Cleveland Clinic Abu Dhabi began construction of the Middle East's first heavy-ion therapy centre for cancer treatment.",
+    "track": "technical",
+    "coverage": "All three outlets are based in the UAE and report the groundbreaking. Gulf News and Sky News Arabia present it as a milestone, while The National describes it as progress toward delivering the therapy.",
+    "frames": [
+     {
+      "frame": "Present the groundbreaking as a notable regional first and milestone",
+      "outlets": [
+       "Gulf News",
+       "Sky News Arabia"
+      ]
+     },
+     {
+      "frame": "Describe the project as a step toward offering the therapy",
+      "outlets": [
+       "The National"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cleveland Clinic Abu Dhabi breaks ground on Middle East’s first heavy-ion therapy centre",
+       "title_en": null,
+       "url": "https://gulfnews.com/uae/health/cleveland-clinic-abu-dhabi-breaks-ground-on-middle-easts-first-heavy-ion-therapy-centre-1.500766235",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Cleveland Clinic Abu Dhabi breaks ground on Middle East’s first heavy-ion therapy…"
+       ],
+       "rationale": "Factual report of a groundbreaking with a positive but plain tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Sky News Arabia",
+       "country": "AE",
+       "kind": "news",
+       "lang": "ar",
+       "title": "كليفلاند كلينك أبوظبي يؤسس أول مركز للعلاج بالأيونات الثقيلة",
+       "title_en": "Cleveland Clinic Abu Dhabi establishes first heavy ion therapy center",
+       "url": "https://www.skynewsarabia.com/technology/1908133-%D9%83%D9%84%D9%8A%D9%81%D9%84%D8%A7%D9%86%D8%AF-%D9%83%D9%84%D9%8A%D9%86%D9%83-%D8%A3%D8%A8%D9%88%D8%B8%D8%A8%D9%8A-%D9%8A%D8%A4%D8%B3%D8%B3-%D9%85%D8%B1%D9%83%D8%B2-%D9%84%D9%84%D8%B9%D9%84%D8%A7%D8%AC-%D8%A8%D8%A7%D9%84%D8%A3%D9%8A%D9%88%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AB%D9%82%D9%8A%D9%84%D8%A9",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "سجّل مستشفى كليفلاند كلينك أبوظبي محطة بارزة"
+       ],
+       "rationale": "Promotes a hospital milestone as a notable achievement, mildly enthusiastic.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cleveland Clinic Abu Dhabi a step closer to delivering heavy-ion cancer therapy",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/uae/2026/11/30/cleveland-clinic-abu-dhabi-a-step-closer-to-delivering-heavy-ion-cancer-therapy",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Cleveland Clinic Abu Dhabi a step closer to delivering heavy-ion cancer therapy"
+       ],
+       "rationale": "Reports progress on a new therapy facility with mildly positive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/uae/2026/11/30/cleveland-clinic-abu-dhabi-a-step-closer-to-delivering-heavy-ion-cancer-therapy",
+    "title": "Cleveland Clinic Abu Dhabi a step closer to delivering heavy-ion cancer therapy",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Cleveland Clinic Abu Dhabi",
+    "Middle East"
+   ],
+   "terms": [
+    "cleveland clinic abu dhabi"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5cd5909623",
+   "rank": 5,
+   "momentum": 0.1573,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Portugal reported 961 new HIV infections in 2025, and Brazil is preparing to test a cancer vaccine.",
+   "track": "technical",
+   "summary": {
+    "headline": "Portugal reported 961 new HIV infections in 2025, and Brazil is preparing to test a cancer vaccine.",
+    "track": "technical",
+    "coverage": "The two outlets cover different events. Observador in Portugal stresses late HIV diagnosis, while Folha de S.Paulo in Brazil presents an upcoming cancer vaccine study in a hopeful light.",
+    "frames": [
+     {
+      "frame": "Stress that more than half of HIV cases were diagnosed late",
+      "outlets": [
+       "Observador"
+      ]
+     },
+     {
+      "frame": "Present the Brazilian cancer vaccine study as promising, aimed at lymphomas and stomach tumors",
+      "outlets": [
+       "Folha de S.Paulo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Mais de metade dos casos de VIH foram diagnosticados tarde",
+       "title_en": "More than half of HIV cases were diagnosed late | Portugal recorded 961 new HIV infections in 2025, more than half of which were also diagnosed",
+       "url": "https://observador.pt/2026/11/30/oms-mais-de-metade-dos-97-mil-casos-de-vih-foram-diagnosticados-tardiamente",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Portugal registou 961 novos casos de infeção por VIH em 2025",
+        "mais de metade dos quais também foram diagnosticados tardiamente"
+       ],
+       "rationale": "Reports case numbers and late diagnosis factually with mild concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Vacina contra câncer em estudo no Brasil vai mirar linfomas e tumores de estômago",
+       "title_en": "Cancer vaccine in study in Brazil will target lymphomas and stomach tumors",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/vacina-contra-cancer-em-estudo-no-brasil-vai-mirar-linfomas-e-tumores-de-estomago.shtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "A vacina contra o câncer que deve ser testada no Brasil"
+       ],
+       "rationale": "Neutral-to-positive reporting on a planned cancer vaccine trial with Oxford.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Folha de S.Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/11/mais-velha-populacao-com-hiv-exige-cuidado-personalizado-e-desafia-tratamento-pelo-sus.shtml",
+    "title": "Older, the HIV population demands personalized care and challenges treatment through SUS | Brazil recorded an increase in AIDS and HIV diagnoses among people over 50. From 2014 to 2024, new cases among women in this age group rose from 11% to 17%, and of",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Brasil",
+    "Covid",
+    "Epstein-Barr",
+    "Ministério da Saúde",
+    "Portugal",
+    "SUS",
+    "Universidade de Oxford",
+    "VIH"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-1c833f97e2",
+   "rank": 6,
+   "momentum": 0.156,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Argentine health authorities confirmed a measles case in Neuquén in a man who had traveled abroad.",
+   "track": "technical",
+   "summary": {
+    "headline": "Argentine health authorities confirmed a measles case in Neuquén in a man who had traveled abroad.",
+    "track": "technical",
+    "coverage": "Both outlets are Argentine news sites and report the case plainly. La Nación adds the patient's age, the trip to Mexico and the response steps, while Infobae notes the national alert.",
+    "frames": [
+     {
+      "frame": "Report the confirmed case with the national epidemiological alert",
+      "outlets": [
+       "Infobae"
+      ]
+     },
+     {
+      "frame": "Report the case with the containment protocol and vaccination appeal",
+      "outlets": [
+       "La Nación"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Confirmaron un caso de sarampión en Neuquén: el paciente había viajado al exterior",
+       "title_en": "Measles case confirmed in Neuquén: the patient had traveled abroad",
+       "url": "https://www.infobae.com/salud/2026/11/29/confirmaron-un-caso-de-sarampion-en-neuquen-el-paciente-habia-viajado-al-exterior",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Ministerio de Salud de la Nación emitió una alerta epidemiológica"
+       ],
+       "rationale": "Plain report of a confirmed measles case and the official health alert.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Confirmaron en Neuquén un caso de sarampión en un hombre de 51 años que viajó a México",
+       "title_en": "A measles case confirmed in Neuquén in a 51-year-old man who traveled to Mexico | An epidemiological blocking protocol was activated to prevent the spread of the virus; the population is urged to complete vaccination schedules with the triple vaccine",
+       "url": "https://www.lanacion.com.ar/sociedad/confirmaron-en-neuquen-un-caso-de-sarampion-en-una-persona-que-viajo-a-mexico-nid29112026",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Se activó un protocolo de bloqueo epidemiológico"
+       ],
+       "rationale": "Reports a confirmed measles case and the epidemiological response plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "La Nación",
+    "url": "https://www.lanacion.com.ar/sociedad/que-se-sabe-del-caso-de-sarampion-en-neuquen-se-activo-protocolo-de-bloqueo-epidemiologico-y-piden-nid30112026",
+    "title": "What is known about the measles case in Neuquén: epidemiological blocking protocol activated and vaccinations being checked",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Ministerio de Salud de la Nación",
+    "Ministerio de Salud de la provincia",
+    "México",
+    "Neuquén",
+    "vacuna triple viral"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9ddb2d3b49",
+   "rank": 7,
+   "momentum": 0.1533,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Summit Therapeutics said its experimental lung cancer drug ivonescimab beat Merck's Keytruda in a global phase 3 head-to-head trial.",
+   "track": "technical",
+   "summary": {
+    "headline": "Summit Therapeutics said its experimental lung cancer drug ivonescimab beat Merck's Keytruda in a global phase 3 head-to-head trial.",
+    "track": "technical",
+    "coverage": "Both outlets are US-based and cover the trial result as good news. STAT centers on the trial finding, while Bloomberg centers on Summit's share price jump.",
+    "frames": [
+     {
+      "frame": "Report the trial win over Keytruda as a clinical result",
+      "outlets": [
+       "STAT"
+      ]
+     },
+     {
+      "frame": "Focus on Summit's stock rising after the trial win",
+      "outlets": [
+       "Bloomberg"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Summit Therapeutics said its experimental drug ivonescimab beat Merck’s megablockbuster Keytruda"
+       ],
+       "rationale": "Presents a company's head-to-head win over a blockbuster in promotional terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Summit Soars After Cancer Drug Beats Keytruda in Phase 3 Study",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-11-30/summit-soars-after-cancer-drug-beats-keytruda-in-phase-3-study",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Summit Soars After Cancer Drug Beats Keytruda",
+        "boosting the prospects of a type of next-generation cancer therapy"
+       ],
+       "rationale": "Headline and summary celebrate the stock jump and investment prospects around a drug that beat a blockbuster.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results",
+    "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "China",
+    "Keytruda",
+    "Merck",
+    "Merck & Co.",
+    "Summit Therapeutics",
+    "Summit Therapeutics Inc.",
+    "ivonescimab"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-daf2dbfa3b",
+   "rank": 8,
+   "momentum": 0.1346,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Samsung Bioepis is pursuing drug development technology cooperation with a Chinese biotech startup focused on targeted protein degradation.",
+   "track": "economic",
+   "summary": {
+    "headline": "Samsung Bioepis is pursuing drug development technology cooperation with a Chinese biotech startup focused on targeted protein degradation.",
+    "track": "economic",
+    "coverage": "All three outlets are South Korean and report the partnership plainly. Electronic Times and Korea Biomedical Review stress the protein degradation technology, while The Korea Herald stresses the wider global R&D network.",
+    "frames": [
+     {
+      "frame": "Report the technology cooperation and protein degradation focus plainly",
+      "outlets": [
+       "Electronic Times (etnews)",
+       "Korea Biomedical Review"
+      ]
+     },
+     {
+      "frame": "Describe the deal as an expansion of the global R&D network",
+      "outlets": [
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "삼성바이오에피스, 中 바이오텍과 신약 개발 기술 협력…표적단백질 분해 기술 발굴",
+       "title_en": "Samsung Bioepis to pursue drug development technology cooperation with Chinese biotech; targeted protein degradation",
+       "url": "https://www.etnews.com/20261127000254",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "중국 바이오 벤처기업과 차세대 신약 개발 기술 협력을 추진한다",
+        "오픈이노베이션(개방형 혁신) 프로그램 대상 기업으로 이노타 테라퓨틱스를 선정했다고 밝혔다"
+       ],
+       "rationale": "Factual announcement of a partnership and selection with no evaluative tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Samsung Bioepis taps Chinese biotech for next-generation protein degradation technology",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34012",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Samsung Bioepis is extending its search for emerging drug development technologies"
+       ],
+       "rationale": "Neutral report of a partnership selection.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Samsung Bioepis taps Chinese biotech startup to expand global R&D network",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10951731",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Samsung Bioepis has selected a Chinese biotech startup"
+       ],
+       "rationale": "Factual report of a partnership selection without evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10951731",
+    "title": "Samsung Bioepis taps Chinese biotech startup to expand global R&D network",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Celltrion",
+    "China",
+    "InnoTar",
+    "InnoTar Therapeutics",
+    "Jiangsu province",
+    "Samsung Bioepis",
+    "Suzhou",
+    "삼성바이오에피스",
+    "아틀라틀 이노베이션 센터",
+    "이노타 테라퓨틱스"
+   ],
+   "terms": [
+    "celltrion",
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ffcfa3c469",
+   "rank": 9,
+   "momentum": 0.1211,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Experts project U.S. stroke cases will double, with nearly 20 million stroke survivors in the country by 2050.",
+   "track": "technical",
+   "summary": {
+    "headline": "Experts project U.S. stroke cases will double, with nearly 20 million stroke survivors in the country by 2050.",
+    "track": "technical",
+    "coverage": "Both outlets are American. The New York Post uses an alarmed tone, while Fox News gives the projected figure more plainly.",
+    "frames": [
+     {
+      "frame": "Warn of a looming brain condition crisis as cases double",
+      "outlets": [
+       "New York Post"
+      ]
+     },
+     {
+      "frame": "Report the projected number of stroke survivors by 2050",
+      "outlets": [
+       "Fox News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Major brain condition could impact millions of Americans as cases double, experts warn",
+       "title_en": null,
+       "url": "https://nypost.com/2026/11/29/health/major-brain-emergency-could-impact-20-million-americans-by-2050-experts-warn",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Major brain condition could impact millions of Americans as cases double"
+       ],
+       "rationale": "Alarmist framing of a projected surge in a brain condition.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Major brain emergency could impact 20 million Americans by 2050, experts warn",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/major-brain-emergency-could-impact-20-million-americans-2050-experts-warn",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "projects nearly 20 million U.S. stroke survivors by 2050"
+       ],
+       "rationale": "Reports a projection from a heart association report without editorial judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Fox News",
+    "url": "https://www.foxnews.com/health/major-brain-emergency-could-impact-20-million-americans-2050-experts-warn",
+    "title": "Major brain emergency could impact 20 million Americans by 2050, experts warn",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "American Heart Association",
+    "Americans",
+    "United States",
+    "diabetes",
+    "high-blood pressure",
+    "obesity"
+   ],
+   "terms": [
+    "americans",
+    "diabetes",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d808f3df69",
+   "rank": 10,
+   "momentum": 0.1136,
+   "features": {
+    "outlets": 0,
+    "countries": 0,
+    "hn_points": 317.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Hacker News users discussed reports that Ozempic indirectly raises fertility and has led to unplanned pregnancies.",
+   "track": "technical",
+   "summary": {
+    "headline": "Hacker News users discussed reports that Ozempic indirectly raises fertility and has led to unplanned pregnancies.",
+    "track": "technical",
+    "coverage": null,
+    "frames": [],
+    "builders": "A Hacker News thread on Ozempic indirectly boosting fertility and causing surprise pregnancies drew 317 points and 286 comments.",
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 0,
+   "countries": 0,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [],
+   "builders": {
+    "hn": [
+     {
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://news.ycombinator.com/item?id=50693701",
+      "points": 317,
+      "comments": 286
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 317 points, 286 comments",
+   "source": {
+    "outlet": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50693701",
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-b603cf5caf",
+   "rank": 11,
+   "momentum": 0.1099,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Colombia's drug regulator Invima issued an alert about joint pain relief products that lack health authorization.",
+   "track": "political",
+   "summary": {
+    "headline": "Colombia's drug regulator Invima issued an alert about joint pain relief products that lack health authorization.",
+    "track": "political",
+    "coverage": "Only one outlet, Colombia's Semana, covered the story. It presents the alert as a warning that the products have no health authority backing.",
+    "frames": [
+     {
+      "frame": "Warn readers that the joint pain products lack health backing",
+      "outlets": [
+       "Semana"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Invima lanza alerta por estos productos para aliviar dolores articulares: no tienen respaldo sanitario",
+       "title_en": "Invima issues alert over these products for relieving joint pain: they have no health authority backing",
+       "url": "https://www.semana.com/salud/articulo/invima-lanza-alerta-por-estos-productos-para-aliviar-dolores-articulares-no-tienen-respaldo-sanitario/202640",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Invima lanza alerta por estos productos",
+        "no tienen respaldo sanitario"
+       ],
+       "rationale": "Regulator issues a warning that products lack health authority backing, a critical stance toward them.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Semana",
+    "url": "https://www.semana.com/salud/articulo/invima-lanza-alerta-por-estos-productos-para-aliviar-dolores-articulares-no-tienen-respaldo-sanitario/202640",
+    "title": "Invima issues alert over these products for relieving joint pain: they have no health authority backing",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Invima"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-446bc7cd2f",
+   "rank": 12,
+   "momentum": 0.1092,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Italian orthopaedic society Siot issued a consensus with 18 recommendations on the correct use of painkillers.",
+   "track": "technical",
+   "summary": {
+    "headline": "Italian orthopaedic society Siot issued a consensus with 18 recommendations on the correct use of painkillers.",
+    "track": "technical",
+    "coverage": "Only one outlet, Italy's ANSA, covered the story. It reported the recommendations plainly, with no sign of a split.",
+    "frames": [
+     {
+      "frame": "Report the orthopaedists' painkiller guidance plainly",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Dagli ortopedici 18 consigli sull'uso corretto dei farmaci contro il dolore",
+       "title_en": "Orthopaedists offer 18 tips on the correct use of painkillers | Siot consensus recommends taking into account efficacy, risks and history of",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/dagli-ortopedici-18-consigli-sulluso-corretto-dei-farmaci-contro-il-dolore_b951de62-23d9-408a-8f33-c2df29e44072.html",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Consensus della Siot raccomanda di tenere conto di efficacia, rischi e storia…"
+       ],
+       "rationale": "Presents orthopaedic society guidance on painkillers in balanced, practical terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/11/30/dagli-ortopedici-18-consigli-sulluso-corretto-dei-farmaci-contro-il-dolore_b951de62-23d9-408a-8f33-c2df29e44072.html",
+    "title": "Orthopaedists offer 18 tips on the correct use of painkillers | Siot consensus recommends taking into account efficacy, risks and history of",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Siot"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 4.8585,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 0,
+  "items": []
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.24,
+   "technical": -0.1,
+   "political": -0.75,
+   "economic": 0.07
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-11-30",
+  "outlets": 55,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.03,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.15,
+     "technical": 0.1,
+     "political": -0.67,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.56,
+     "technical": -0.18,
+     "political": -1.12,
+     "economic": -0.67
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": 0.1,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": 0.03,
+     "technical": null,
+     "political": 0.0,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.06,
+     "technical": 0.1,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.1,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": -0.13,
+     "technical": -0.33,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": 0.17,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": 0.19,
+     "technical": 0.5,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": -0.83,
+     "technical": -0.5,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": -0.14,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": -0.23,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": -0.1,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-11-30",
+  "at": "2026-12-01T07:00:18+00:00"
+ }
+}
