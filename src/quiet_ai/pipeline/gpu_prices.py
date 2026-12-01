@@ -156,6 +156,8 @@ def gcp_skus(http: Http, settings: Settings, api_key: str) -> list[dict]:
     # log can show what Google calls them when nothing matches; "A3Ultra" has no space, which a plain substring missed).
     family = [_gcp_fallback(g, part) for g in cfg.gpus if g.gcp_family for part in ("gpu", "core", "ram")]
     loose = [re.compile(rf"\b{re.escape(g.gcp_family.split()[0].lower())}.*\b(cores?|cpus?|vcpus?|ram|memory)\b") for g in cfg.gpus if g.gcp_family]
+    # And, for the run log's candidates, anything naming a number from the chip's label ("6000" in RTX PRO 6000).
+    loose += [re.compile(rf"\b{re.escape(w)}\b") for g in cfg.gpus if g.gcp_family for w in g.label.lower().split() if re.search(r"\d", w)]
     out, token, page = [], None, 0
     while page < cfg.gcp_max_pages:
         params = {"currencyCode": "USD", "pageSize": 5000}
@@ -255,9 +257,10 @@ def gcp_best(skus: list[dict], settings: Settings) -> tuple[list[dict], list[str
             notes.append(f"{g.label}: no region with all of " + ", ".join(f"{k} ({len(v)} regions)" for k, v in parts.items()))
             if g.gcp_family:  # name the candidates, so the pattern can be pinned from the run log
                 first = g.gcp_family.split()[0].lower()
+                nums = [w for w in g.label.lower().split() if re.search(r"\d", w)]
                 seen = sorted({f"{(sk.get('description') or '').split(' running in ')[0]} [{(sk.get('category') or {}).get('usageType')}]"
-                               for sk, d, _ in every if (first in d or g.label.lower() in d)})
-                notes.append(f"{g.label} candidates: {'; '.join(seen)[:400] or 'none'}")
+                               for sk, d, _ in every if (first in d or g.label.lower() in d or any(re.search(rf"\b{re.escape(n)}\b", d) for n in nums))})
+                notes.append(f"{g.label} candidates: {'; '.join(seen)[:900] or 'none'}")
             continue
         def machine(r):
             return parts["gpu"][r] * g.gcp_gpus + parts["core"][r] * g.gcp_vcpus + parts["ram"][r] * g.gcp_ram_gb
