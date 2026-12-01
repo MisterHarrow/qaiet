@@ -386,6 +386,8 @@ class GpuMachine(_Model):
     ovh_model: str = ""    # OVHcloud's gpu model in the public catalog (e.g. "H100", "B300 HGX")
     e2e_slug: str = ""     # the end of E2E Networks' offer URL (e.g. "nvidia-h100")
     hetzner_gpu: str = ""  # the GPU as Hetzner's GPU server page names it, without ™ (e.g. "RTX PRO 6000")
+    variant: str = ""      # the row's main version (e.g. "SXM"); a provider renting another one is labelled
+    one_form: bool = False # the chip comes in one version only (L40S, MI300X): never "not stated"
     immers_key: str = ""   # Immers.cloud's rate key before "GPUPerHour" (e.g. "teslah100")
     vk_gpu: str = ""       # the GPU in VK Cloud's flavor names (e.g. "H200" in GPU-240-2048-H200-8)
     cloudru_gpu: str = ""  # the start of Cloud.ru's GPU text after "N GPU " (e.g. "H100 NVLink")
@@ -415,6 +417,22 @@ class GpuProvider(_Model):
     # Where its GPUs are, for the location grid, when its price doesn't name a region it can be placed by (a cloud in
     # one place, e.g. Hetzner: Europe). Empty for clouds with one price across many places: "Location not stated".
     location: str = ""
+
+
+class GpuVariant(_Model):
+    """Which version of a chip a provider rents (SXM, PCIe, Max-Q ...). Empty `variant` = the row's main one."""
+    provider: str
+    gpus: list[str] = Field(default_factory=list)
+    variant: str = ""
+    why: str = ""         # the evidence, e.g. "its catalog lists HBM2e memory, the PCIe card's"
+
+
+class GpuReserved(_Model):
+    """A chip a provider rents only by reservation (no public hourly price), shown as "reserved" instead of a dash."""
+    provider: str         # provider key, e.g. "gcp"
+    gpu: str              # GPU label, e.g. "GB200"
+    how: str              # e.g. "by reservation only (A4X)"
+    url: str = ""         # the page that says so
 
 
 class GpuGroup(_Model):
@@ -484,6 +502,8 @@ class GpuPricesSettings(_Model):
     gpus: list[GpuMachine] = Field(default_factory=list)
     providers: list[GpuProvider] = Field(default_factory=list)  # the table's columns, in order
     groups: list[GpuGroup] = Field(default_factory=list)        # the grids' columns: chip classes, in order
+    reserved: list[GpuReserved] = Field(default_factory=list)   # chips rented only by reservation (hand-kept, sourced)
+    variants: list[GpuVariant] = Field(default_factory=list)    # what each provider rents; unlisted = "not stated"
     # The location grid's rows (where the data centre is) and the company-base grid's rows (provider `area`).
     locations: list[str] = Field(default_factory=lambda: ["North America", "South America", "Europe", "Russia", "Middle East",
                                                            "Africa", "Asia", "Oceania"])

@@ -251,12 +251,13 @@ def test_a_days_regions_are_replaced_not_merged(settings, no_keys):
 
 
 def test_prices_by_region_render_closed(tmp_path, no_keys):
-    # The recorded price lists have the H200 in seventeen regions.
+    # The recorded price lists have the H200 in seventeen regions; each GPU is a sub-tab of "By region".
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    assert '<details class="gpu-regions">\n      <summary>Prices by region</summary>' in front  # closed: no "open"
-    assert '<summary><b>H200</b> <span class="gpu-sum">17 regions' in front  # Azure 3, AWS, CoreWeave, Verda 3, OVH, E2E, Immers, VK, GMI, Nebius, Hyperstack, Gcore, CloudAfrica
+    assert '<div class="tab-panel gpu-regions" data-tab="By region" id="gpu-tab-reg">' in front
+    assert '<div class="tabset sub" data-tabs>' in front and 'data-tab="H200" id="gpu-reg-h200"' in front
+    assert '<p class="gpu-sum">17 regions' in front and '<h4 class="tab-h">H200</h4>' in front
     assert front.index('class="gpu-table gpu-stats"') < front.index('class="gpu-table gpu-list"')
 
 
@@ -311,9 +312,10 @@ def test_the_table_groups_providers_by_where_they_are_based(tmp_path, no_keys):
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    assert '<tr class="gpu-areas"><td></td><th scope="colgroup" colspan="5">United States</th>' in front
-    assert '<th scope="colgroup" colspan="8">Europe</th><th scope="colgroup" colspan="3">Russia</th>' in front
-    assert '<th scope="colgroup" colspan="5">Asia</th><th scope="colgroup" colspan="1">South America</th><th scope="colgroup" colspan="2">Africa</th>' in front
+    assert '<tr class="gpu-areas"><td></td><th scope="colgroup" colspan="5" class="gs"><span>United States</span></th>' in front
+    assert '<th scope="colgroup" colspan="8" class="gs"><span>Europe</span></th><th scope="colgroup" colspan="3" class="gs"><span>Russia</span></th>' in front
+    assert '<span>Asia</span></th><th scope="colgroup" colspan="1" class="gs"><span>South America</span></th><th scope="colgroup" colspan="2" class="gs"><span>Africa</span></th>' in front
+    assert '<span class="info" tabindex="0" aria-describedby="gpu-info">' in front  # the notes sit in the info hover
     assert "converted at the ECB" in front and "ExchangeRate-API</a>" in front and "divided by 730" in front
 
 
@@ -626,11 +628,81 @@ def test_location_grid_puts_a_price_where_the_data_centre_is_not_where_the_compa
     assert b["headline"]["gpu"] == "H100" and b["headline"]["count"] == h100["count"]
 
 
-def test_grids_render_location_first_and_fold_the_rest(tmp_path, no_keys):
+def test_grids_render_as_tabs_location_first(tmp_path, no_keys):
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    at_loc, at_base, at_all = front.index("Data centre in"), front.index("By where the company is based"), front.index("<summary>All providers</summary>")
-    assert at_loc < at_base < at_all
-    assert '<details class="gpu-fold">\n      <summary>By where the company is based</summary>' in front  # closed
+    tabs = [front.index(f'data-tab="{t}"') for t in ("Data centre", "Company base", "All providers", "By region")]
+    assert tabs == sorted(tabs) and '<div class="tabset" data-tabs>' in front
+    assert '<h3 class="tab-h">Where the data centre is</h3>' in front  # the heading without JS
     assert '<tr class="gg-unplaced"><th scope="row">Location not stated</th>' in front
+    assert '<div class="ai-pair">' in front and front.index('<div class="ai-pair">') < front.index('id="mstrip-h"') < front.index('id="gpu-h"')
+
+
+
+def test_google_b200_falls_back_to_flex_start_parts_and_says_so(settings):
+    skus = [gcp_sku("Nvidia B200 GPU running in Americas", ["us-central1"], 9.0),
+            gcp_sku("A4 Instance Core running in Americas", ["us-central1"], 0.02, usage="DWS"),       # flex-start only
+            gcp_sku("A4 Instance Ram running in Americas", ["us-central1"], 0.002, usage="DWS"),
+            gcp_sku("A4 Spot Instance Core running in Americas", ["us-central1"], 0.001, usage="Preemptible")]
+    rows, notes = gpu_prices.gcp_best(skus, settings)
+    b200 = next(r for r in rows if r["gpu"] == "B200")
+    assert b200["machine_hour"] == round(8 * 9.0 + 224 * 0.02 + 3968 * 0.002, 4)
+    assert "flex-start price" in b200["sku"] and any(n.startswith("B200 core from flex-start") for n in notes)
+    h100 = [r for r in rows if r["gpu"] == "H100"]
+    assert not h100 or "flex-start" not in h100[0]["sku"]
+
+
+# -- Reservation-only chips and flex-start prices (2026-12-01) -------------------------------------------------------
+
+def test_reservation_only_chips_say_so_instead_of_a_dash(settings, no_keys, tmp_path):
+    store = Store(":memory:")
+    gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    cols = [p["key"] for p in b["providers"]]
+    gb200 = next(r for r in b["rows"] if r["gpu"] == "GB200")
+    assert gb200["why"][cols.index("gcp")].startswith("reserved: by reservation only (A4X")
+    assert gb200["why"][cols.index("aws")].startswith("reserved: by capacity reservation only")
+    chip = b["grids"]["chips"].index("GB200")
+    assert any("Google" in x for x in b["grids"]["reserved"][chip])
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    front = (tmp_path / "index.html").read_text()
+    assert '<sup class="rsv-mark" title="Also by reservation only: ' in front and '">reserved</td>' in front
+
+
+def test_a_flex_start_price_is_tagged_in_the_grid(settings):
+    store = Store(":memory:")
+    gpu_prices._save(store, settings, [gpu_prices._best_row("B200", "gcp", "8x B200 GPU, flex-start price (Google has no on-demand capacity for it)",
+                                                            8, {"us-central1": 80.0})], NOW)
+    b = gpu_prices.block(store, settings)
+    cell = next(r for r in b["rows"] if r["gpu"] == "B200")["cells"][[p["key"] for p in b["providers"]].index("gcp")]
+    assert cell["flex"]
+    loc = {r["name"]: r["cells"] for r in b["grids"]["location"]["rows"]}
+    assert loc["North America"][b["grids"]["chips"].index("B200")]["flex"]
+    assert b["grids"]["world"][b["grids"]["chips"].index("B200")]["flex"]
+
+
+# -- Chip versions (2026-12-01) --------------------------------------------------------------------------------------
+
+def test_variants_label_a_different_version_and_say_when_it_is_not_stated(settings):
+    gpus = {g.label: g for g in settings.gpu_prices.gpus}
+    v = gpu_prices.variant_of
+    assert v(settings, "ovh", gpus["H100"]) == {"variant": "PCIe", "odd": True, "why": v(settings, "ovh", gpus["H100"])["why"]}
+    assert "HBM2e" in v(settings, "ovh", gpus["H100"])["why"]
+    assert v(settings, "hetzner", gpus["RTX PRO 6000"])["variant"] == "Max-Q"
+    assert v(settings, "aws", gpus["H100"]) == {"variant": "SXM", "odd": False, "why": ""}
+    assert v(settings, "gmi", gpus["H100"])["variant"] == ""            # GMI doesn't say: "version not stated"
+    assert v(settings, "e2e", gpus["L40S"])["variant"] == "PCIe"        # the L40S comes in one version only
+
+
+def test_the_variant_reaches_the_grid_and_the_page(settings, no_keys, tmp_path):
+    store = Store(":memory:")
+    gpu_prices.update(store, clouds(settings), settings, NOW)
+    b = gpu_prices.block(store, settings)
+    cols = [p["key"] for p in b["providers"]]
+    h100 = next(r for r in b["rows"] if r["gpu"] == "H100")
+    assert h100["cells"][cols.index("ovh")]["odd"] and h100["main"] == "SXM"
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    front = (tmp_path / "index.html").read_text()
+    assert '<span class="var">PCIe</span>' in front and '<span class="var">Max-Q</span>' in front
+    assert 'title="H100: SXM unless marked"' in front and "version not stated" in front
