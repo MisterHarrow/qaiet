@@ -367,7 +367,8 @@ class GpuMachine(_Model):
     name: str = ""        # shown on hover, e.g. "NVIDIA H100 SXM (8 per machine)"
     azure_sku: str = ""   # Azure's armSkuName
     gpus: int = 1         # GPUs in that machine (Azure's and AWS's)
-    aws_type: str = ""    # AWS instance type, e.g. p5.48xlarge (same GPU count as gpus)
+    aws_type: str = ""    # AWS instance type, e.g. p5.48xlarge
+    aws_gpus: int = 0     # GPUs in that AWS instance when it differs from `gpus` (0 = same as gpus)
     # Google Cloud bills a GPU machine in parts: the GPUs, the vCPUs and the memory (SKU descriptions matched as
     # substrings, "... running in <region>"). The price per GPU is the whole machine's (gcp_gpus GPUs, gcp_vcpus vCPUs,
     # gcp_ram_gb GB) divided by its GPUs, so it compares with Azure's and AWS's; without all three parts, no price.
@@ -411,6 +412,14 @@ class GpuProvider(_Model):
     url: str = ""         # its price page
     note: str = ""        # shown when it has no prices yet, e.g. "needs a key"
     area: str = ""        # where the company is based (a heading over its columns), e.g. "Europe"
+    # Where its GPUs are, for the location grid, when its price doesn't name a region it can be placed by (a cloud in
+    # one place, e.g. Hetzner: Europe). Empty for clouds with one price across many places: "Location not stated".
+    location: str = ""
+
+
+class GpuGroup(_Model):
+    name: str             # a column group of the grids, e.g. "Frontier"
+    gpus: list[str] = Field(default_factory=list)  # GPU labels, in column order
 
 
 class GpuPricesSettings(_Model):
@@ -450,24 +459,35 @@ class GpuPricesSettings(_Model):
     # OpenAPI signed with ACS3-HMAC-SHA256, the AccessKey only in the Authorization header.
     alibaba_key_env: str = "ALIBABA_ACCESS_KEY_ID"
     alibaba_secret_env: str = "ALIBABA_ACCESS_KEY_SECRET"
-    alibaba_regions: list[str] = Field(default_factory=lambda: ["ap-southeast-1", "cn-hongkong", "eu-central-1", "us-east-1", "ap-northeast-1"])
+    # Mainland China regions too (Benjamin, 2026-12-01: "if there's a local price that is what we should show").
+    alibaba_regions: list[str] = Field(default_factory=lambda: ["ap-southeast-1", "cn-hongkong", "eu-central-1", "us-east-1", "ap-northeast-1",
+                                                                "cn-hangzhou", "cn-beijing", "cn-shanghai", "cn-shenzhen"])
     # Tencent Cloud (Benjamin's sub-user "qaiet", CVM read-only; keys in .env and the GitHub secrets, 2026-11-30): CVM
     # DescribeZoneInstanceConfigInfos (which carries each pay-as-you-go price), signed with TC3-HMAC-SHA256.
     tencent_key_env: str = "TENCENT_SECRET_ID"
     tencent_secret_env: str = "TENCENT_SECRET_KEY"
     tencent_host: str = "cvm.tencentcloudapi.com"
-    tencent_regions: list[str] = Field(default_factory=lambda: ["ap-singapore", "ap-hongkong", "eu-frankfurt", "na-siliconvalley", "ap-tokyo"])
+    tencent_regions: list[str] = Field(default_factory=lambda: ["ap-singapore", "ap-hongkong", "eu-frankfurt", "na-siliconvalley", "ap-tokyo",
+                                                                "ap-guangzhou", "ap-shanghai", "ap-beijing", "ap-chengdu"])
     # AWS without a key (2026-11-30): the price files behind its on-demand pricing page, one per region (~60 KB).
     aws_public_url: str = "https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/{region}/Linux/index.json"
     aws_public_regions: list[str] = Field(default_factory=lambda: [
         "US East (N. Virginia)", "US East (Ohio)", "US West (Oregon)", "Europe (Frankfurt)", "Europe (Ireland)", "Europe (Stockholm)",
-        "Asia Pacific (Tokyo)", "Asia Pacific (Singapore)", "Asia Pacific (Mumbai)", "South America (Sao Paulo)"])
+        "Asia Pacific (Tokyo)", "Asia Pacific (Singapore)", "Asia Pacific (Mumbai)", "South America (Sao Paulo)",
+        # For the location grid (2026-12-01): AWS's other continents.
+        "Africa (Cape Town)", "Asia Pacific (Hong Kong)", "Asia Pacific (Seoul)", "Asia Pacific (Jakarta)", "Asia Pacific (Sydney)",
+        "Middle East (UAE)", "Canada (Central)", "Europe (London)"])
     gcore_url: str = "https://gcore.com/pricing/ai"
     naver_url: str = "https://www.ncloud.com/product/compute/gpuServer"
     month_hours: float = 730  # a monthly package's price per hour = monthly price / this (CloudAfrica, HOSTAFRICA)
     fx_url: str = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
     gpus: list[GpuMachine] = Field(default_factory=list)
     providers: list[GpuProvider] = Field(default_factory=list)  # the table's columns, in order
+    groups: list[GpuGroup] = Field(default_factory=list)        # the grids' columns: chip classes, in order
+    # The location grid's rows (where the data centre is) and the company-base grid's rows (provider `area`).
+    locations: list[str] = Field(default_factory=lambda: ["North America", "South America", "Europe", "Russia", "Middle East",
+                                                           "Africa", "Asia", "Oceania"])
+    bases: list[str] = Field(default_factory=lambda: ["United States", "Europe", "Russia", "Asia", "South America", "Africa"])
     days: int = 30            # daily snapshots kept in the block
     max_pages: int = 5        # Azure and AWS pages (100 rows each) read at most
     gcp_max_pages: int = 10   # Google catalog pages (5,000 SKUs each) read at most

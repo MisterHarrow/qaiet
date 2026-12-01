@@ -142,7 +142,7 @@ def aws_best(http: Http, settings: Settings, key_id: str, secret: str, now: date
             continue
         regions = _by_region(aws_rows(http, settings, key_id, secret, g.aws_type, now))
         if regions:
-            out.append(_best_row(g.label, AWS, g.aws_type, g.gpus, regions))
+            out.append(_best_row(g.label, AWS, g.aws_type, g.aws_gpus or g.gpus, regions))
     return out
 
 
@@ -151,8 +151,11 @@ def aws_best(http: Http, settings: Settings, key_id: str, secret: str, now: date
 def gcp_skus(http: Http, settings: Settings, api_key: str) -> list[dict]:
     """Compute Engine's on-demand SKUs whose description holds any configured part (GPU, core, RAM)."""
     cfg = settings.gpu_prices
-    wanted = {w.lower() for g in cfg.gpus for w in (g.gcp_gpu_sku, g.gcp_core_sku, g.gcp_ram_sku, g.gcp_family) if w}
-    wanted |= {f"{g.label.lower()} " for g in cfg.gpus if g.gcp_family}  # the GPU by its name, for the family fallback
+    wanted = {w.lower() for g in cfg.gpus for w in (g.gcp_gpu_sku, g.gcp_core_sku, g.gcp_ram_sku) if w}
+    # The family fallback's matchers, and anything naming the family's first word beside cores or memory (so the run
+    # log can show what Google calls them when nothing matches; "A3Ultra" has no space, which a plain substring missed).
+    family = [_gcp_fallback(g, part) for g in cfg.gpus if g.gcp_family for part in ("gpu", "core", "ram")]
+    loose = [re.compile(rf"\b{re.escape(g.gcp_family.split()[0].lower())}.*\b(cores?|cpus?|vcpus?|ram|memory)\b") for g in cfg.gpus if g.gcp_family]
     out, token, page = [], None, 0
     while page < cfg.gcp_max_pages:
         params = {"currencyCode": "USD", "pageSize": 5000}
@@ -161,7 +164,7 @@ def gcp_skus(http: Http, settings: Settings, api_key: str) -> list[dict]:
         data = http.get(cfg.gcp_url, key=f"gpu:gcp:{page}", params=params, headers={"X-goog-api-key": api_key}).json()
         for s in data.get("skus") or []:
             d = (s.get("description") or "").lower()
-            if (s.get("category") or {}).get("usageType") == "OnDemand" and any(w in d for w in wanted):
+            if (s.get("category") or {}).get("usageType") == "OnDemand" and (any(w in d for w in wanted) or any(rx.search(d) for rx in family + loose)):
                 out.append(s)
         token, page = data.get("nextPageToken"), page + 1
         if not token:
@@ -220,6 +223,11 @@ def gcp_best(skus: list[dict], settings: Settings) -> tuple[list[dict], list[str
         regions = set(parts["gpu"]) & set(parts["core"]) & set(parts["ram"])
         if not regions:
             notes.append(f"{g.label}: no region with all of " + ", ".join(f"{k} ({len(v)} regions)" for k, v in parts.items()))
+            if g.gcp_family:  # name the candidates, so the pattern can be pinned from the run log
+                first = g.gcp_family.split()[0].lower()
+                seen = sorted({(sk.get("description") or "").split(" running in ")[0] for sk, d, _ in usable
+                               if first in d and re.search(r"\b(cores?|cpus?|ram|memory)\b", d)})
+                notes.append(f"{g.label} candidates: {'; '.join(seen)[:400] or 'none'}")
             continue
         def machine(r):
             return parts["gpu"][r] * g.gcp_gpus + parts["core"][r] * g.gcp_vcpus + parts["ram"][r] * g.gcp_ram_gb
@@ -701,7 +709,7 @@ def aws_public_best(http: Http, settings: Settings) -> list[dict]:
                     found[t].append((row.get("Location") or region, float(row["price"])))
     if not read:
         raise FetchError("no AWS price file could be read")
-    return [_best_row(g.label, AWS, t, g.gpus, _by_region(found[t])) for t, g in wanted.items() if found[t]]
+    return [_best_row(g.label, AWS, t, g.aws_gpus or g.gpus, _by_region(found[t])) for t, g in wanted.items() if found[t]]
 
 
 def gcore_best(html: str, settings: Settings) -> list[dict]:
@@ -862,7 +870,12 @@ def update(store: Store, http: Http, settings: Settings, now: datetime) -> str:
     ak, sk = os.environ.get(cfg.alibaba_key_env, "").strip(), os.environ.get(cfg.alibaba_secret_env, "").strip()
     if ALIBABA in names_all and ((ak and sk) or replay):
         try:
-            rows, notes = alibaba_best(http, settings, ak or "replay", sk or "replay", None)
+            try:  # mainland regions answer in yuan
+                ecb = ecb_rates(http, settings)
+                usd_per_cny = ecb["USD"] / ecb["CNY"] if ecb.get("CNY") and ecb.get("USD") else None
+            except Exception:
+                usd_per_cny = None
+            rows, notes = alibaba_best(http, settings, ak or "replay", sk or "replay", usd_per_cny)
             _save(store, settings, rows, now)
             lines.append(_line("Alibaba Cloud", rows) + (f" [{'; '.join(notes)}]" if notes else ""))
         except FetchError as e:
@@ -989,6 +1002,77 @@ def regional(store: Store, gpu: str, providers, latest: dict[str, str | None]) -
     return {"all": _stats([x["per_gpu"] for x in items]), "providers": per, "list": items}
 
 
+# -- The grids: where the GPUs are, and who runs them (Benjamin, 2026-12-01) -----------------------------------------
+
+NOT_STATED = "Location not stated"
+_PLACES = [  # (pattern on a provider's region name, continent); first match wins
+    (r"^(US|CA|MX)\b|^Canada\b|^Mexico\b|^(us|northamerica|na)-|GovCloud", "North America"),
+    (r"^BR\b|^South America\b|^(southamerica|sa)-", "South America"),
+    (r"^Russia\b", "Russia"),
+    (r"^(ZA)\b|^Africa\b|^africa-|South Africa|Johannesburg|Cape Town", "Africa"),
+    (r"^(AE|QA|IL|SA)\b|^Middle East\b|^Israel\b|^me-", "Middle East"),
+    (r"^(AU|NZ)\b|^Asia Pacific \((Sydney|Melbourne|Auckland)\)|^australia-", "Oceania"),
+    (r"^(EU|UK|FR|DE|CH|SE|NO|PL|ES|IT|AT|BE|DK|FI|GR|IE|NL)\b|^Europe\b|^europe-|^eu-|^EU\d|^FIN-\d", "Europe"),
+    (r"^(JA|JP|KR|IN|ID|MY|AP|SG|HK|TW)\b|^Asia Pacific\b|^asia-|^(cn|ap)-|^India$|^Korea$", "Asia"),
+]
+
+
+def place(region: str, default: str = "") -> str:
+    """The continent a provider's region name is in, or the provider's own location, or "Location not stated"."""
+    for pattern, where in _PLACES:
+        if re.search(pattern, region or ""):
+            return where
+    return default or NOT_STATED
+
+
+def _cell(items: list[tuple[float, str, str]]) -> dict | None:
+    """The cheapest of (per_gpu, provider, region) items, how many providers list it, and their median (each
+    provider counted once, at its cheapest)."""
+    if not items:
+        return None
+    best: dict[str, tuple[float, str]] = {}
+    for v, prov, region in items:
+        if prov not in best or v < best[prov][0]:
+            best[prov] = (v, region)
+    low_prov = min(best, key=lambda k: (best[k][0], k))
+    return {"per_gpu": best[low_prov][0], "provider": low_prov, "region": best[low_prov][1], "count": len(best),
+            "median": round(median(v for v, _ in best.values()), 4)}
+
+
+def grids(store: Store, settings: Settings, providers, latest: dict[str, str | None], labels: set[str]) -> dict | None:
+    """Two grids of chip columns (grouped by `groups`): rows by where the data centre is (`locations`, from every
+    region's price) and by where the company is based (`bases`). Each cell is the cheapest price with its provider,
+    the number of providers and their median; a "World" row and a median row come with each."""
+    cfg = settings.gpu_prices
+    groups = [{"name": grp.name, "gpus": [g for g in grp.gpus if g in labels]} for grp in cfg.groups]
+    groups = [grp for grp in groups if grp["gpus"]]
+    chips = [g for grp in groups for g in grp["gpus"]]
+    if not chips:
+        return None
+    loc: dict[str, dict[str, list]] = {}
+    base: dict[str, dict[str, list]] = {}
+    world: dict[str, list] = {c: [] for c in chips}
+    for p in providers:
+        day = latest.get(p.key)
+        if not day:
+            continue
+        for r in store.conn.execute("SELECT gpu, region, per_gpu FROM gpu_region_prices WHERE provider = ? AND day = ?", (p.key, day)):
+            if r["gpu"] not in world:
+                continue
+            item = (r["per_gpu"], p.name, r["region"])
+            loc.setdefault(place(r["region"], p.location), {}).setdefault(r["gpu"], []).append(item)
+            base.setdefault(p.area, {}).setdefault(r["gpu"], []).append(item)
+            world[r["gpu"]].append(item)
+
+    def grid(names: list[str], data: dict) -> dict:
+        names = names + [n for n in data if n not in names]  # a place not in the list still shows (at the end)
+        rows = [{"name": n, "cells": [_cell(data.get(n, {}).get(c, [])) for c in chips]} for n in names if n in data]
+        return {"rows": rows}
+    world_cells = [_cell(world[c]) for c in chips]
+    return {"groups": groups, "chips": chips, "world": world_cells,
+            "location": grid(list(cfg.locations), loc), "base": grid(list(cfg.bases), base)}
+
+
 def block(store: Store, settings: Settings) -> dict | None:
     """The AI edition's `gpu_prices`: a table with one row per configured GPU and one column per configured provider.
     A cell is that provider's latest price per GPU-hour (cheapest region), with the region and machine for its hover
@@ -1038,4 +1122,17 @@ def block(store: Store, settings: Settings) -> dict | None:
             areas.append({"name": c["area"], "span": 1})
     areas = areas if len(areas) > 1 else []
     cheapest = {r["gpu"]: min((c["per_gpu"] for c in r["cells"] if c), default=None) for r in rows}
-    return {"day": day, "unit": "USD per GPU-hour", "providers": cols, "areas": areas, "rows": rows, "cheapest": cheapest}
+    g = grids(store, settings, providers, latest, {r["gpu"] for r in rows})
+    head = None
+    if g and "H100" in g["chips"]:
+        h = [x for x in (regional(store, "H100", providers, latest) or {}).get("list", [])]
+        per = {}
+        for x in h:  # each provider at its cheapest
+            if x["provider"] not in per or x["per_gpu"] < per[x["provider"]]["per_gpu"]:
+                per[x["provider"]] = x
+        if per:
+            vals = sorted(per.values(), key=lambda x: x["per_gpu"])
+            head = {"gpu": "H100", "low": vals[0], "high": vals[-1], "median": round(median(x["per_gpu"] for x in vals), 4),
+                    "count": len(vals)}
+    return {"day": day, "unit": "USD per GPU-hour", "providers": cols, "areas": areas, "rows": rows, "cheapest": cheapest,
+            "grids": g, "headline": head}
