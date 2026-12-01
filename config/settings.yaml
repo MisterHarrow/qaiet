@@ -311,7 +311,7 @@ gpu_prices:
     - {label: B300, variant: "SXM", name: NVIDIA B300, aws_type: p6-b300.48xlarge, aws_gpus: 8, verda_model: B300, ovh_model: B300 HGX, latitude_gpu: B300, nebius_gpu: B300,
        hyperstack_gpu: B300, gcore_gpu: B300}
     - {label: RTX PRO 6000, variant: "Server Edition", name: NVIDIA RTX PRO 6000 Blackwell 96GB, azure_sku: Standard_NC288ds_xl_RTXPRO6000BSE_v6, gpus: 2,
-       aws_type: g7e.48xlarge, aws_gpus: 8, gcp_gpu_sku: RTX PRO 6000 GPU, gcp_family: G4, gcp_gpus: 8, gcp_vcpus: 384, gcp_ram_gb: 1440, verda_model: RTX PRO 6000, e2e_slug: nvidia-rtx-pro-6000,
+       aws_type: g7e.48xlarge, aws_gpus: 8, gcp_gpu_sku: RTX 6000 96GB, gcp_family: G4, gcp_gpus: 8, gcp_vcpus: 384, gcp_ram_gb: 1440, verda_model: RTX PRO 6000, e2e_slug: nvidia-rtx-pro-6000,
        hetzner_gpu: RTX PRO 6000, immers_key: rtx6000pro, latitude_gpu: RTX PRO 6000,
        nebius_gpu: RTX PRO 6000, hyperstack_gpu: RTX Pro 6000 SE, exoscale_key: rtx6000pro, hostafrica_gpu: RTX Pro 6000}
     - {label: L40S, variant: "PCIe", one_form: true, name: NVIDIA L40S 48GB, aws_type: g6e.48xlarge, aws_gpus: 8, verda_model: L40S, ovh_model: L40S, e2e_slug: nvidia-l40s, vk_gpu: L40S, nebius_gpu: L40S,

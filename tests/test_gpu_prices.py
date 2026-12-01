@@ -724,3 +724,14 @@ def test_google_gpu_found_by_its_name_without_the_word_gpu(settings):
     rows, _ = gpu_prices.gcp_best(skus, settings)
     rtx = next(r for r in rows if r["gpu"] == "RTX PRO 6000")
     assert rtx["machine_hour"] == round(8 * 4.0 + 384 * 0.03 + 1440 * 0.004, 4)
+
+
+def test_google_rtx_pro_6000_by_its_catalog_name(settings):
+    # Google's G4 GPU SKU is "RTX 6000 96GB" (from the run log, 2026-12-01); its flex-start twin is left out.
+    skus = [gcp_sku("RTX 6000 96GB running in Belgium", ["europe-west1"], 4.5),
+            gcp_sku("RTX 6000 96GB attached to DWS Defined Duration VMs running in Belgium", ["europe-west1"], 2.0),
+            gcp_sku("G4 Instance Core running in Belgium", ["europe-west1"], 0.03),
+            gcp_sku("G4 Instance Ram running in Belgium", ["europe-west1"], 0.004)]
+    rows, _ = gpu_prices.gcp_best(skus, settings)
+    rtx = next(r for r in rows if r["gpu"] == "RTX PRO 6000")
+    assert rtx["machine_hour"] == round(8 * 4.5 + 384 * 0.03 + 1440 * 0.004, 4) and "flex" not in rtx["sku"]
