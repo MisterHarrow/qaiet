@@ -314,6 +314,17 @@ button { font: inherit; }
 .tabset.is-tabbed .tab-h { display: none; }
 .tabset.is-tabbed .tab-panel[hidden] { display: none; }
 .tab-panel.gpu-regions { margin-top: 0; }
+/* Same-size panels (app.js, [data-even]): a panel taller than the first is cut with a fade, and "Show all" opens it. */
+.tab-clip.is-cut { overflow: hidden; -webkit-mask-image: linear-gradient(#000 calc(100% - 2.2rem), transparent); mask-image: linear-gradient(#000 calc(100% - 2.2rem), transparent); }
+.tab-more { display: block; border: 0; background: none; cursor: pointer; padding: 0.4rem 0 0.1rem; font: 0.62rem/1.2 var(--mono); letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); }
+.tab-more:hover { color: var(--signal); }
+.tab-more:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+/* All providers: an area's name over its providers. */
+.gpu-main .gp-area th { padding-top: 0.55rem; border-top: 0; font: 0.6rem/1.2 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--faint); position: static; }
+.gpu-main tbody th a { color: inherit; text-decoration-color: var(--rule); }
+.gpu-main tbody th a:hover { color: var(--signal); }
+.gpu-main td { font: 500 0.8rem/1.2 var(--mono); font-variant-numeric: tabular-nums; }
+.gpu-main td.low { text-decoration: underline; text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
 /* Sub-tabs (one per GPU under "By region"): a quieter row, no dividers. */
 .tabset.sub .tabs { border-bottom: 1px solid var(--wash); margin-top: 0; }
 .tabset.sub .tabs button { border-right: 0; padding: 0.35rem 0.6rem; font-size: 0.62rem; letter-spacing: 0.03em; }
@@ -389,21 +400,8 @@ button { font: inherit; }
 .gpu-list thead th:nth-child(2) { text-align: left; }
 @media (max-width: 38rem) { .gpu-r { margin-left: 0; } .gpu-stats, .gpu-list { margin-left: 0; } .gpu-sum { display: block; } }
 @media (max-width: 38rem) { .gpu-table { width: 100%; min-width: 0; } .gpu-table th, .gpu-table td { padding-left: 0.8rem; } }
-/* The GPU table has eighteen providers (2026-11-30): narrow gaps and no "$" in the cells at every width (the heading
-   says "$ per GPU-hour"); where it still doesn't fit, it scrolls inside its own box (never the page) with the GPU
-   names pinned. */
-.gpu-main th, .gpu-main td, .gpu-areas th, .gpu-areas th:first-of-type { padding-left: 0.55rem; }
-.gpu-main thead tr:last-child th { font-size: 0.6rem; letter-spacing: 0.01em; }
-.gpu-main th:first-child { padding-left: 0; }
-.gpu-main .cur { display: none; }
-.gpu-main tbody th, .gpu-main thead tr:last-child th:first-child, .gpu-areas td { position: sticky; left: 0; background: var(--paper); z-index: 1; padding-right: 0.4rem; }
-.gpu-areas th { padding-left: 0.55rem; }
-@media (max-width: 38rem) {
-  .gpu-main th, .gpu-main td, .gpu-areas th, .gpu-areas th:first-of-type { padding-left: 0.32rem; }
-  .gpu-main td { font-size: 0.74rem; }
-  .gpu-main th:first-child { padding-left: 0; }
-  .gpu-main tbody th { white-space: normal; min-width: 3.7rem; }
-}
+/* All providers on a phone: a provider's name may wrap, so the chips get the room. */
+@media (max-width: 38rem) { .gpu-main tbody th { white-space: normal; min-width: 4.2rem; } .gpu-main td { font-size: 0.74rem; } }
 @media (max-width: 38rem) { .prices { grid-template-columns: 1fr; } }
 .notice { max-width: 52rem; margin: 1.1rem 0 0; padding: 0.7rem 0.9rem; border-left: 3px solid var(--signal); background: var(--wash); font-size: 0.9rem; color: var(--muted); }
 
@@ -832,9 +830,9 @@ summary:hover { color: var(--ink); }
 
 .geo-box > summary::before { content: ""; position: absolute; inset: -0.6rem -0.35rem; }
 /* Hit areas: small controls get an invisible pad, so a finger finds them (about 44px tall) without anything moving. */
-.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary, .gpu-regions > summary, .gpu-r > summary, .gpu-fold > summary, .tabs button { position: relative; }
+.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary, .gpu-regions > summary, .gpu-r > summary, .gpu-fold > summary, .tabs button, .tab-more { position: relative; }
 .info::after { content: ""; position: absolute; inset: -0.7rem; }
-.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after, .gpu-regions > summary::after, .gpu-r > summary::after, .gpu-fold > summary::after, .tabs button::after {
+.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after, .gpu-regions > summary::after, .gpu-r > summary::after, .gpu-fold > summary::after, .tabs button::after, .tab-more::after {
   content: ""; position: absolute; inset: -0.6rem -0.35rem;
 }
 .card-foot summary::after { inset: -0.9rem -0.6rem -0.9rem -1.1rem; }

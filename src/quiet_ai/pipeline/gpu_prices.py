@@ -1233,5 +1233,19 @@ def block(store: Store, settings: Settings) -> dict | None:
             head = {"gpu": "H100", "low": vals[0], "high": vals[-1], "median": round(median(x["per_gpu"] for x in vals), 4),
                     "count": len(vals)}
     flex = sorted({r["gpu"] for r in rows for c in r["cells"] if c and "flex-start" in (c.get("sku") or "")})
+    # The provider table the same way round as the grids (Benjamin, 2026-12-01): providers down, grouped by where the
+    # company is based, chips across in the grids' order. Each cell: {"c": price or None, "why": why not, "low": the
+    # chip's cheapest, once two providers have prices}.
+    table = []
+    if g:
+        byg = {r["gpu"]: r for r in rows}
+        several = sum(1 for c in cols if c["has"]) > 1
+        for i, col in enumerate(cols):
+            cells = [{"c": byg[c]["cells"][i], "why": byg[c]["why"][i],
+                      "low": several and bool(byg[c]["cells"][i]) and byg[c]["cells"][i]["per_gpu"] == cheapest[c]}
+                     for c in g["chips"]]
+            if not table or table[-1]["area"] != col["area"]:
+                table.append({"area": col["area"], "providers": []})
+            table[-1]["providers"].append({**col, "cells": cells})
     return {"day": day, "unit": "USD per GPU-hour", "providers": cols, "areas": areas, "rows": rows, "cheapest": cheapest,
-            "grids": g, "headline": head, "flex": flex}
+            "grids": g, "headline": head, "flex": flex, "table": table}
