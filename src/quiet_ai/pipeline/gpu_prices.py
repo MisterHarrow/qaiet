@@ -156,6 +156,8 @@ def gcp_skus(http: Http, settings: Settings, api_key: str) -> list[dict]:
     # log can show what Google calls them when nothing matches; "A3Ultra" has no space, which a plain substring missed).
     family = [_gcp_fallback(g, part) for g in cfg.gpus if g.gcp_family for part in ("gpu", "core", "ram")]
     loose = [re.compile(rf"\b{re.escape(g.gcp_family.split()[0].lower())}.*\b(cores?|cpus?|vcpus?|ram|memory)\b") for g in cfg.gpus if g.gcp_family]
+    # And, for the run log's candidates, anything naming a number from the chip's label ("6000" in RTX PRO 6000).
+    loose += [re.compile(rf"\b{re.escape(w)}\b") for g in cfg.gpus if g.gcp_family for w in g.label.lower().split() if re.search(r"\d", w)]
     out, token, page = [], None, 0
     while page < cfg.gcp_max_pages:
         params = {"currencyCode": "USD", "pageSize": 5000}
@@ -164,7 +166,12 @@ def gcp_skus(http: Http, settings: Settings, api_key: str) -> list[dict]:
         data = http.get(cfg.gcp_url, key=f"gpu:gcp:{page}", params=params, headers={"X-goog-api-key": api_key}).json()
         for s in data.get("skus") or []:
             d = (s.get("description") or "").lower()
-            if (s.get("category") or {}).get("usageType") == "OnDemand" and (any(w in d for w in wanted) or any(rx.search(d) for rx in family + loose)):
+            usage = (s.get("category") or {}).get("usageType") or ""
+            # On-demand SKUs of any configured part; for a machine family, also its other non-spot, non-commitment
+            # SKUs (flex-start / DWS), since Google sells A4 and A3 Ultra without on-demand capacity (2026-12-01).
+            fam_hit = any(rx.search(d) for rx in family + loose)
+            if (usage == "OnDemand" and (any(w in d for w in wanted) or fam_hit)) or \
+                    (fam_hit and usage not in ("Preemptible",) and not usage.startswith("Commit")):
                 out.append(s)
         token, page = data.get("nextPageToken"), page + 1
         if not token:
@@ -188,7 +195,10 @@ def _gcp_fallback(g, part: str):
     """A matcher for a part by machine family when its exact pattern finds nothing (see GpuMachine.gcp_family)."""
     fam = r"\s*".join(re.escape(w) for w in g.gcp_family.lower().split())
     if part == "gpu":
-        return re.compile(rf"\b{re.escape(g.label.lower())}\b.*\bgpu\b")
+        # Every word of the chip's name, in any order ("RTX PRO 6000", "RTX 6000 Pro"), not a core or memory SKU; Google's
+        # GPU SKUs don't always say "GPU" (2026-12-01).
+        words = "".join(rf"(?=.*\b{re.escape(w)}\b)" for w in g.label.lower().split())
+        return re.compile(rf"^{words}(?!.*\b(cores?|cpus?|vcpus?|ram|memory)\b)")
     word = r"(cores?|cpus?|vcpus?)" if part == "core" else r"(ram|memory)"
     return re.compile(rf"\b{fam}\b.*\b{word}\b")
 
@@ -198,16 +208,23 @@ def gcp_best(skus: list[dict], settings: Settings) -> tuple[list[dict], list[str
     per hour divided by its GPUs. A part whose exact pattern finds nothing is looked for by machine family (and named
     in the notes, so the pattern can be pinned). Also notes for the run log: what was missing."""
     out, notes = [], []
-    usable = [(s, (s.get("description") or "").lower(), _gcp_price(s)) for s in skus]
-    usable = [(s, d, p) for s, d, p in usable if p is not None and not any(x in d for x in _GCP_SKIP)]
+    every = [(s, (s.get("description") or "").lower(), _gcp_price(s)) for s in skus]
+    every = [(s, d, p) for s, d, p in every if p is not None]
+    usable = [(s, d, p) for s, d, p in every if (s.get("category") or {}).get("usageType", "OnDemand") == "OnDemand"
+              and not any(x in d for x in _GCP_SKIP)]
+    # Flex-start (DWS) prices: Google's way to rent A4 and A3 Ultra without a reservation; used only for a part that has
+    # no on-demand price, and the row says so.
+    flex = [(s, d, p) for s, d, p in every if (s not in [u[0] for u in usable]) and not any(x in d for x in ("spot", "preemptible", "commit"))
+            and (s.get("category") or {}).get("usageType") not in ("Preemptible",) and not ((s.get("category") or {}).get("usageType") or "").startswith("Commit")]
     for g in settings.gpu_prices.gpus:
         if not (g.gcp_vcpus and g.gcp_ram_gb and (g.gcp_family or (g.gcp_gpu_sku and g.gcp_core_sku and g.gcp_ram_sku))):
             continue
         parts: dict[str, dict[str, float]] = {}
+        flexed = []
         for part, pattern in (("gpu", g.gcp_gpu_sku), ("core", g.gcp_core_sku), ("ram", g.gcp_ram_sku)):
-            def collect(match):
+            def collect(match, pool=None):
                 found, used = {}, set()
-                for s, d, price in usable:
+                for s, d, price in (usable if pool is None else pool):
                     if match(d):
                         used.add(s.get("description"))
                         for region in s.get("serviceRegions") or []:
@@ -219,19 +236,36 @@ def gcp_best(skus: list[dict], settings: Settings) -> tuple[list[dict], list[str
                 found, used = collect(lambda d: bool(rx.search(d)) and not (part == "gpu" and "plus" in d))
                 if found:
                     notes.append(f"{g.label} {part} found by family: {'; '.join(sorted(used))[:200]}")
+            if not found and g.gcp_family:  # no on-demand price: the flex-start one, said so
+                rx = _gcp_fallback(g, part)
+                found, used = collect(lambda d, p=pattern: (bool(p) and p.lower() in d) or (bool(rx.search(d)) and not (part == "gpu" and "plus" in d)), flex)
+                if found:
+                    flexed.append(part)
+                    notes.append(f"{g.label} {part} from flex-start: {'; '.join(sorted(used))[:200]}")
             parts[part] = found
+        # A "gpu slice" SKU is one GPU with its share of the machine's processors and memory (Google's A4: "A4 Nvidia
+        # B200 (1 gpu slice)"), so it is the whole price per GPU and no core or RAM parts are needed.
+        sliced = bool(parts["gpu"]) and not (parts["core"] and parts["ram"]) and \
+            any("gpu slice" in d for s_, d, _ in usable if _gcp_fallback(g, "gpu").search(d) or (g.gcp_gpu_sku and g.gcp_gpu_sku.lower() in d))
+        if sliced:
+            out.append(_best_row(g.label, GCP, f"{g.gcp_gpus}x {g.label} (Google bills it per GPU slice, processors and memory included)",
+                                 g.gcp_gpus, {r: v * g.gcp_gpus for r, v in parts["gpu"].items()}))
+            notes.append(f"{g.label}: priced per GPU slice")
+            continue
         regions = set(parts["gpu"]) & set(parts["core"]) & set(parts["ram"])
         if not regions:
             notes.append(f"{g.label}: no region with all of " + ", ".join(f"{k} ({len(v)} regions)" for k, v in parts.items()))
             if g.gcp_family:  # name the candidates, so the pattern can be pinned from the run log
                 first = g.gcp_family.split()[0].lower()
-                seen = sorted({(sk.get("description") or "").split(" running in ")[0] for sk, d, _ in usable
-                               if first in d and re.search(r"\b(cores?|cpus?|ram|memory)\b", d)})
-                notes.append(f"{g.label} candidates: {'; '.join(seen)[:400] or 'none'}")
+                nums = [w for w in g.label.lower().split() if re.search(r"\d", w)]
+                seen = sorted({f"{(sk.get('description') or '').split(' running in ')[0]} [{(sk.get('category') or {}).get('usageType')}]"
+                               for sk, d, _ in every if (first in d or g.label.lower() in d or any(re.search(rf"\b{re.escape(n)}\b", d) for n in nums))})
+                notes.append(f"{g.label} candidates: {'; '.join(seen)[:900] or 'none'}")
             continue
         def machine(r):
             return parts["gpu"][r] * g.gcp_gpus + parts["core"][r] * g.gcp_vcpus + parts["ram"][r] * g.gcp_ram_gb
-        out.append(_best_row(g.label, GCP, f"{g.gcp_gpus}x {g.gcp_gpu_sku or g.label}", g.gcp_gpus, {r: machine(r) for r in regions}))
+        sku = f"{g.gcp_gpus}x {g.gcp_gpu_sku or g.label}" + (", flex-start price (Google has no on-demand capacity for it)" if flexed else "")
+        out.append(_best_row(g.label, GCP, sku, g.gcp_gpus, {r: machine(r) for r in regions}))
     return out, notes
 
 
@@ -1039,7 +1073,8 @@ def _cell(items: list[tuple[float, str, str]]) -> dict | None:
             "median": round(median(v for v, _ in best.values()), 4)}
 
 
-def grids(store: Store, settings: Settings, providers, latest: dict[str, str | None], labels: set[str]) -> dict | None:
+def grids(store: Store, settings: Settings, providers, latest: dict[str, str | None], labels: set[str],
+          flex_pairs: set | None = None, variants: dict | None = None) -> dict | None:
     """Two grids of chip columns (grouped by `groups`): rows by where the data centre is (`locations`, from every
     region's price) and by where the company is based (`bases`). Each cell is the cheapest price with its provider,
     the number of providers and their median; a "World" row and a median row come with each."""
@@ -1064,13 +1099,68 @@ def grids(store: Store, settings: Settings, providers, latest: dict[str, str | N
             base.setdefault(p.area, {}).setdefault(r["gpu"], []).append(item)
             world[r["gpu"]].append(item)
 
+    def flagged(cell, chip):
+        if cell:
+            cell["flex"] = (cell["provider"], chip) in flex_pairs
+            cell.update((variants or {}).get((cell["provider"], chip), {"variant": "", "odd": False, "why": ""}))
+        return cell
+
     def grid(names: list[str], data: dict) -> dict:
         names = names + [n for n in data if n not in names]  # a place not in the list still shows (at the end)
-        rows = [{"name": n, "cells": [_cell(data.get(n, {}).get(c, [])) for c in chips]} for n in names if n in data]
+        rows = [{"name": n, "cells": [flagged(_cell(data.get(n, {}).get(c, [])), c) for c in chips]} for n in names if n in data]
         return {"rows": rows}
     world_cells = [_cell(world[c]) for c in chips]
-    return {"groups": groups, "chips": chips, "world": world_cells,
+    flex_pairs = flex_pairs or set()
+    names = {p.key: p.name for p in providers}
+    # Who rents each chip only by reservation, unless that provider has a price for it today.
+    priced = {(prov, c) for c in chips for (_, prov, _) in world[c]}
+    reserved = {c: [f"{names.get(r.provider, r.provider)} {r.how}" for r in cfg.reserved if r.gpu == c and (names.get(r.provider), c) not in priced]
+                for c in chips}
+    starts = [i == 0 or any(grp["gpus"][0] == c for grp in groups) for i, c in enumerate(chips)]  # a group's first column
+    world_cells = [flagged(w, c) for w, c in zip(world_cells, chips)]
+    mains = {g.label: g.variant for g in cfg.gpus}
+    last = store.conn.execute("SELECT MAX(day) d FROM gpu_prices").fetchone()["d"]
+    trend = trends(store, settings, providers, chips, last) if last else [None] * len(chips)
+    return {"groups": groups, "chips": chips, "mains": [mains.get(c, "") for c in chips], "starts": starts,
+            "reserved": [reserved[c] for c in chips], "trends": trend, "world": world_cells,
             "location": grid(list(cfg.locations), loc), "base": grid(list(cfg.bases), base)}
+
+
+def trends(store: Store, settings: Settings, providers, chips: list[str], day: str) -> list[dict | None]:
+    """Per chip, its price trend over the last `days` days, like for like: each day, the median of every provider's
+    price relative to that provider's own first price in the window (so a provider joining or leaving doesn't move
+    the line). {"points": [{"date", "value": % change}], "change": the last %, "providers": how many}; None with fewer
+    than two days."""
+    cfg = settings.gpu_prices
+    since = (datetime.fromisoformat(day) - timedelta(days=cfg.days - 1)).date().isoformat()
+    keys = [p.key for p in providers]
+    out = []
+    for chip in chips:
+        rows = store.conn.execute(
+            f"SELECT day, provider, per_gpu FROM gpu_prices WHERE gpu = ? AND day >= ? AND day <= ? AND provider IN ({','.join('?' * len(keys))}) "
+            "ORDER BY day", (chip, since, day, *keys)).fetchall()
+        base: dict[str, float] = {}
+        by_day: dict[str, list[float]] = {}
+        for r in rows:
+            if r["per_gpu"] <= 0:
+                continue
+            base.setdefault(r["provider"], r["per_gpu"])
+            by_day.setdefault(r["day"], []).append(r["per_gpu"] / base[r["provider"]])
+        if len(by_day) < 2:
+            out.append(None)
+            continue
+        points = [{"date": d, "value": round((median(v) - 1) * 100, 2)} for d, v in sorted(by_day.items())]
+        out.append({"points": points, "change": points[-1]["value"], "providers": len(base), "days": len(points)})
+    return out
+
+
+def variant_of(settings: Settings, provider: str, g) -> dict:
+    """The version of chip `g` that `provider` rents: {"variant": "PCIe" or the row's main one or "", "odd": differs
+    from the row's main version, "why": the evidence}. "" = not stated by the provider."""
+    for v in settings.gpu_prices.variants:
+        if v.provider == provider and g.label in v.gpus:
+            return {"variant": v.variant or g.variant, "odd": bool(v.variant and v.variant != g.variant), "why": v.why}
+    return {"variant": g.variant if g.one_form else "", "odd": False, "why": ""}
 
 
 def block(store: Store, settings: Settings) -> dict | None:
@@ -1104,15 +1194,21 @@ def block(store: Store, settings: Settings) -> dict | None:
                    HOSTAFRICA: bool(g.hostafrica_gpu), COREWEAVE: bool(g.coreweave_gpu), LAMBDA: bool(g.lambda_gpu),
                    ALIBABA: bool(g.alibaba_gpu), TENCENT: bool(g.tencent_gpu or g.tencent_family),
                    GCORE: bool(g.gcore_gpu), NAVER: bool(g.naver_gpu)}
-        why = [None if c else ("not offered" if not offered.get(p.key, True) else (p.note if not latest[p.key] else "no price today"))
+        rsv = {r.provider: r for r in cfg.reserved if r.gpu == g.label}
+        why = [None if c else (f"reserved: {rsv[p.key].how}" if p.key in rsv else
+                               "not offered" if not offered.get(p.key, True) else (p.note if not latest[p.key] else "no price today"))
                for c, p in zip(cells, providers)]
+        for c, p in zip(cells, providers):
+            if c:
+                c["flex"] = "flex-start" in (c.get("sku") or "")
+                c.update(variant_of(settings, p.key, g))
         if any(cells):
-            rows.append({"gpu": g.label, "name": g.name or g.label, "cells": cells, "why": why,
+            rows.append({"gpu": g.label, "name": g.name or g.label, "main": g.variant, "cells": cells, "why": why,
                          "regional": regional(store, g.label, providers, latest)})
     if not rows:
         return None
     cols = [{"key": p.key, "name": p.name, "url": p.url, "note": p.note if not latest[p.key] else "", "has": bool(latest[p.key]),
-             "area": p.area} for p in providers]
+             "area": p.area, "start": i == 0 or p.area != providers[i - 1].area} for i, p in enumerate(providers)]
     # Headings over the columns, by where each company is based (Benjamin, 2026-11-29), once there are two areas.
     areas = []
     for c in cols:
@@ -1122,7 +1218,9 @@ def block(store: Store, settings: Settings) -> dict | None:
             areas.append({"name": c["area"], "span": 1})
     areas = areas if len(areas) > 1 else []
     cheapest = {r["gpu"]: min((c["per_gpu"] for c in r["cells"] if c), default=None) for r in rows}
-    g = grids(store, settings, providers, latest, {r["gpu"] for r in rows})
+    flex_pairs = {(p.name, r["gpu"]) for r in rows for c, p in zip(r["cells"], providers) if c and c.get("flex")}
+    variants = {(p.name, r["gpu"]): {k: c[k] for k in ("variant", "odd", "why")} for r in rows for c, p in zip(r["cells"], providers) if c}
+    g = grids(store, settings, providers, latest, {r["gpu"] for r in rows}, flex_pairs, variants)
     head = None
     if g and "H100" in g["chips"]:
         h = [x for x in (regional(store, "H100", providers, latest) or {}).get("list", [])]
@@ -1134,5 +1232,6 @@ def block(store: Store, settings: Settings) -> dict | None:
             vals = sorted(per.values(), key=lambda x: x["per_gpu"])
             head = {"gpu": "H100", "low": vals[0], "high": vals[-1], "median": round(median(x["per_gpu"] for x in vals), 4),
                     "count": len(vals)}
+    flex = sorted({r["gpu"] for r in rows for c in r["cells"] if c and "flex-start" in (c.get("sku") or "")})
     return {"day": day, "unit": "USD per GPU-hour", "providers": cols, "areas": areas, "rows": rows, "cheapest": cheapest,
-            "grids": g, "headline": head}
+            "grids": g, "headline": head, "flex": flex}

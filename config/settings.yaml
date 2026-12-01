@@ -291,34 +291,35 @@ gpu_prices:
   # Google's patterns were set without seeing its catalog (2026-11-29). With gcp_family set, a part the exact pattern
   # misses is found by machine family during the publish, and the run log names the SKU it used.
   gpus:
-    - {label: H100, name: NVIDIA H100 80GB, azure_sku: Standard_ND96isr_H100_v5, gpus: 8,
+    - {label: H100, variant: "SXM", name: NVIDIA H100 80GB, azure_sku: Standard_ND96isr_H100_v5, gpus: 8,
        aws_type: p5.48xlarge,
        gcp_gpu_sku: H100 80GB GPU, gcp_core_sku: A3 Instance Core, gcp_ram_sku: A3 Instance Ram, gcp_gpus: 8, gcp_vcpus: 208, gcp_ram_gb: 1872,
        verda_model: H100, ovh_model: H100, e2e_slug: nvidia-h100,
        immers_key: teslah100, cloudru_gpu: H100 NVLink, gmi_gpu: H100, latitude_gpu: H100 80GB,
        nebius_gpu: H100, hyperstack_gpu: H100 SXM, stackit_family: n3, coreweave_gpu: HGX H100, lambda_gpu: H100 80,
        tencent_gpu: H100, gcore_gpu: H100}
-    - {label: H200, name: NVIDIA H200 141GB, azure_sku: Standard_ND96isr_H200_v5, gpus: 8,
+    - {label: H200, variant: "SXM", name: NVIDIA H200 141GB, azure_sku: Standard_ND96isr_H200_v5, gpus: 8,
        aws_type: p5en.48xlarge,
        gcp_gpu_sku: H200 141GB GPU, gcp_core_sku: A3 Ultra Instance Core, gcp_ram_sku: A3 Ultra Instance Ram, gcp_gpus: 8, gcp_vcpus: 224, gcp_ram_gb: 2952,
        gcp_family: A3 Ultra,
        verda_model: H200, ovh_model: H200, e2e_slug: nvidia-h200,
        immers_key: teslah200, vk_gpu: H200, gmi_gpu: H200,
        nebius_gpu: H200, hyperstack_gpu: H200 SXM, cloudafrica_gpu: H200, coreweave_gpu: HGX H200, tencent_gpu: H200, gcore_gpu: H200}
-    - {label: B200, name: NVIDIA B200, gpus: 8, aws_type: p6-b200.48xlarge,
+    - {label: B200, variant: "SXM", name: NVIDIA B200, gpus: 8, aws_type: p6-b200.48xlarge,
        gcp_gpu_sku: B200 GPU, gcp_family: A4, gcp_gpus: 8, gcp_vcpus: 224, gcp_ram_gb: 3968, verda_model: B200, e2e_slug: nvidia-b200, gmi_gpu: B200,
        nebius_gpu: B200, hyperstack_gpu: B200, coreweave_gpu: HGX B200, lambda_gpu: B200 180}
-    - {label: B300, name: NVIDIA B300, aws_type: p6-b300.48xlarge, aws_gpus: 8, verda_model: B300, ovh_model: B300 HGX, latitude_gpu: B300, nebius_gpu: B300,
+    - {label: B300, variant: "SXM", name: NVIDIA B300, aws_type: p6-b300.48xlarge, aws_gpus: 8, verda_model: B300, ovh_model: B300 HGX, latitude_gpu: B300, nebius_gpu: B300,
        hyperstack_gpu: B300, gcore_gpu: B300}
-    - {label: RTX PRO 6000, name: NVIDIA RTX PRO 6000 Blackwell 96GB, aws_type: g7e.48xlarge, aws_gpus: 8, verda_model: RTX PRO 6000, e2e_slug: nvidia-rtx-pro-6000,
+    - {label: RTX PRO 6000, variant: "Server Edition", name: NVIDIA RTX PRO 6000 Blackwell 96GB, azure_sku: Standard_NC288ds_xl_RTXPRO6000BSE_v6, gpus: 2,
+       aws_type: g7e.48xlarge, aws_gpus: 8, gcp_gpu_sku: RTX 6000 96GB, gcp_family: G4, gcp_gpus: 8, gcp_vcpus: 384, gcp_ram_gb: 1440, verda_model: RTX PRO 6000, e2e_slug: nvidia-rtx-pro-6000,
        hetzner_gpu: RTX PRO 6000, immers_key: rtx6000pro, latitude_gpu: RTX PRO 6000,
        nebius_gpu: RTX PRO 6000, hyperstack_gpu: RTX Pro 6000 SE, exoscale_key: rtx6000pro, hostafrica_gpu: RTX Pro 6000}
-    - {label: L40S, name: NVIDIA L40S 48GB, aws_type: g6e.48xlarge, aws_gpus: 8, verda_model: L40S, ovh_model: L40S, e2e_slug: nvidia-l40s, vk_gpu: L40S, nebius_gpu: L40S,
+    - {label: L40S, variant: "PCIe", one_form: true, name: NVIDIA L40S 48GB, aws_type: g6e.48xlarge, aws_gpus: 8, verda_model: L40S, ovh_model: L40S, e2e_slug: nvidia-l40s, vk_gpu: L40S, nebius_gpu: L40S,
        stackit_family: n2, coreweave_gpu: L40S, tencent_gpu: L40S,
        gcore_gpu: L40S, naver_gpu: L40S}
-    - {label: GB200, name: NVIDIA GB200, azure_sku: Standard_ND128isr_NDR_GB200_v6, gpus: 4, gmi_gpu: GB200, coreweave_gpu: GB200 NVL72}
-    - {label: MI300X, name: AMD MI300X, azure_sku: Standard_ND96is_MI300X_v5, gpus: 8}
-    - {label: A100, name: NVIDIA A100 80GB, azure_sku: Standard_ND96amsr_A100_v4, gpus: 8,
+    - {label: GB200, variant: "NVL72", name: NVIDIA GB200, azure_sku: Standard_ND128isr_NDR_GB200_v6, gpus: 4, gmi_gpu: GB200, coreweave_gpu: GB200 NVL72}
+    - {label: MI300X, variant: "OAM", one_form: true, name: AMD MI300X, azure_sku: Standard_ND96is_MI300X_v5, gpus: 8}
+    - {label: A100, variant: "SXM 80GB", name: NVIDIA A100 80GB, azure_sku: Standard_ND96amsr_A100_v4, gpus: 8,
        aws_type: p4de.24xlarge,
        gcp_gpu_sku: A100 80GB GPU, gcp_core_sku: A2 Instance Core, gcp_ram_sku: A2 Instance Ram, gcp_gpus: 8, gcp_vcpus: 96, gcp_ram_gb: 1360,
        verda_model: A100 80GB, ovh_model: A100, e2e_slug: nvidia-a100-80gb,
@@ -365,6 +366,33 @@ gpu_prices:
     - {key: latitude, name: Latitude, area: South America, url: "https://www.latitude.sh/pricing", note: no prices yet}
     - {key: cloudafrica, name: CloudAfrica, area: Africa, url: "https://cloudafrica.net/gpu", note: no prices yet, location: Africa}
     - {key: hostafrica, name: HOSTAFRICA, area: Africa, url: "https://hostafrica.co.za/servers/gpu-servers/", note: no prices yet, location: Africa}
+  # Chips a provider rents only by reservation, with no public hourly price (Benjamin, 2026-12-01: show that they're
+  # available that way). Hand-kept from the providers' docs; a real price for the same cell overrules the entry.
+  reserved:
+    - {provider: gcp, gpu: GB200, how: "by reservation only (A4X machines)", url: "https://docs.cloud.google.com/compute/docs/accelerator-optimized-machines"}
+    - {provider: aws, gpu: GB200, how: "by capacity reservation only (P6e-GB200 UltraServers)", url: "https://aws.amazon.com/ec2/instance-types/p6/"}
+  # Which version of each chip a provider rents (Benjamin, 2026-12-01: "label the variants"). A row has a main
+  # version (`variant` on the GPU); a provider listed here without `variant` rents that one, one with `variant` rents
+  # another and is labelled; a provider not listed for a chip shows "version not stated" on hover. From the providers'
+  # own names (HGX, SXM, "S" in Verda's types, NVLink) or docs; `why` gives the evidence for a difference.
+  variants:
+    - {provider: azure, gpus: [H100, H200, A100, GB200, MI300X, RTX PRO 6000]}
+    - {provider: aws, gpus: [H100, H200, B200, B300, A100, L40S, RTX PRO 6000]}
+    - {provider: gcp, gpus: [H100, H200, B200, A100, RTX PRO 6000]}
+    - {provider: coreweave, gpus: [H100, H200, B200, GB200]}
+    - {provider: lambda, gpus: [H100, B200, A100]}
+    - {provider: verda, gpus: [H100, H200, B200, B300, A100, L40S]}
+    - {provider: nebius, gpus: [H100, H200, B200, B300, L40S]}
+    - {provider: hyperstack, gpus: [H100, H200, B200, B300, A100, RTX PRO 6000]}
+    - {provider: stackit, gpus: [H100, L40S]}
+    - {provider: gcore, gpus: [H100, H200, B300, A100, L40S]}
+    - {provider: cloudru, gpus: [H100, A100]}
+    - {provider: ovh, gpus: [L40S]}
+    - {provider: naver, gpus: [L40S]}
+    - {provider: hostafrica, gpus: [RTX PRO 6000]}
+    - {provider: latitude, gpus: [B300]}
+    - {provider: ovh, gpus: [H100], variant: PCIe, why: "OVH's catalog lists HBM2e memory, which only the PCIe H100 has (SXM: HBM3)"}
+    - {provider: hetzner, gpus: [RTX PRO 6000], variant: Max-Q, why: "Hetzner's GEX servers carry the RTX PRO 6000 Blackwell Max-Q (300 W) card"}
   # The grids' columns, by chip class (Benjamin, 2026-12-01). Rows are where the data centre is (default) and where
   # the company is based (folded); clouds with one price for many places are "Location not stated".
   groups:

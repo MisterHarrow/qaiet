@@ -860,3 +860,49 @@
   });
   nav.hidden = false;
 })();
+
+// Tabs (2026-12-01): a [data-tabs] block's .tab-panel children become one panel at a time, with a row of tabs named
+// by their data-tab, like the sources tray. Without JS every panel shows under its own heading.
+(function () {
+  var sets = document.querySelectorAll("[data-tabs]");
+  for (var i = 0; i < sets.length; i++) setup(sets[i]);
+  function setup(set) {
+    var panels = [];
+    for (var j = 0; j < set.children.length; j++) if (set.children[j].classList.contains("tab-panel")) panels.push(set.children[j]);
+    if (panels.length < 2) return;
+    var row = document.createElement("div");
+    row.className = "tabs";
+    row.setAttribute("role", "tablist");
+    var buttons = panels.map(function (p, k) {
+      var b = document.createElement("button");
+      b.type = "button";
+      b.id = (p.id || "tab-" + k) + "-tab";
+      b.textContent = p.getAttribute("data-tab");
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-controls", p.id);
+      p.setAttribute("role", "tabpanel");
+      p.setAttribute("aria-labelledby", b.id);
+      b.addEventListener("click", function () { show(k); });
+      b.addEventListener("keydown", function (e) {
+        var d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0;
+        if (!d) return;
+        e.preventDefault();
+        var n = (k + d + panels.length) % panels.length;
+        show(n);
+        buttons[n].focus();
+      });
+      row.appendChild(b);
+      return b;
+    });
+    set.insertBefore(row, set.firstChild);
+    set.classList.add("is-tabbed");
+    function show(k) {
+      panels.forEach(function (p, n) { p.hidden = n !== k; });
+      buttons.forEach(function (b, n) {
+        b.setAttribute("aria-selected", n === k ? "true" : "false");
+        b.tabIndex = n === k ? 0 : -1;
+      });
+    }
+    show(0);
+  }
+})();

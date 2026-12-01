@@ -38,8 +38,8 @@ centre is (North America, South America, Europe, Russia, Middle East, Africa, As
 cheapest price to rent that chip there, from any company, with the provider under it and how many others list it. A
 region name is placed by `gpu_prices.place`; a cloud in one place has a `location` in settings; clouds that publish one
 price for all their data centres (OVH, Gcore, Nebius, Hyperstack, CoreWeave, Lambda, GMI, Latitude) sit in "Location
-not stated" rather than being guessed. Below it, folded: the same grid by where the company is based, and the full
-provider table with prices by region.
+not stated" rather than being guessed. Beside it, tabs: the same grid by where the company is based, the full provider table, and prices by
+region.
 
 ## Why a cell is empty (checked 2026-12-01)
 
@@ -53,8 +53,9 @@ regions are now asked too). The rest:
 - **Rented, not mapped yet:** Azure's RTX PRO 6000 machines (NC…RTXPRO6000BSE_v6), because their GPU counts aren't
   confirmed.
 - **Filled on 2026-12-01:** AWS L40S (g6e.48xlarge), B300 (p6-b300.48xlarge) and RTX PRO 6000 (g7e.48xlarge);
-  Google's H200 (the catalog filter dropped "A3Ultra" names written without a space) and B200 (A4), which show on
-  the first publish with the key; the run log names Google's candidates if a part still doesn't match.
+  Google's H200 (the catalog filter dropped "A3Ultra" names written without a space; priced since 2026-12-01). Google's
+  B200 (A4) has no on-demand processor and memory prices, since Google sells A4 without on-demand capacity; its
+  flex-start parts are used instead and labelled.
 
 ## Open and in use (no key)
 
