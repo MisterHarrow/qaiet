@@ -1119,9 +1119,39 @@ def grids(store: Store, settings: Settings, providers, latest: dict[str, str | N
     starts = [i == 0 or any(grp["gpus"][0] == c for grp in groups) for i, c in enumerate(chips)]  # a group's first column
     world_cells = [flagged(w, c) for w, c in zip(world_cells, chips)]
     mains = {g.label: g.variant for g in cfg.gpus}
+    last = store.conn.execute("SELECT MAX(day) d FROM gpu_prices").fetchone()["d"]
+    trend = trends(store, settings, providers, chips, last) if last else [None] * len(chips)
     return {"groups": groups, "chips": chips, "mains": [mains.get(c, "") for c in chips], "starts": starts,
-            "reserved": [reserved[c] for c in chips], "world": world_cells,
+            "reserved": [reserved[c] for c in chips], "trends": trend, "world": world_cells,
             "location": grid(list(cfg.locations), loc), "base": grid(list(cfg.bases), base)}
+
+
+def trends(store: Store, settings: Settings, providers, chips: list[str], day: str) -> list[dict | None]:
+    """Per chip, its price trend over the last `days` days, like for like: each day, the median of every provider's
+    price relative to that provider's own first price in the window (so a provider joining or leaving doesn't move
+    the line). {"points": [{"date", "value": % change}], "change": the last %, "providers": how many}; None with fewer
+    than two days."""
+    cfg = settings.gpu_prices
+    since = (datetime.fromisoformat(day) - timedelta(days=cfg.days - 1)).date().isoformat()
+    keys = [p.key for p in providers]
+    out = []
+    for chip in chips:
+        rows = store.conn.execute(
+            f"SELECT day, provider, per_gpu FROM gpu_prices WHERE gpu = ? AND day >= ? AND day <= ? AND provider IN ({','.join('?' * len(keys))}) "
+            "ORDER BY day", (chip, since, day, *keys)).fetchall()
+        base: dict[str, float] = {}
+        by_day: dict[str, list[float]] = {}
+        for r in rows:
+            if r["per_gpu"] <= 0:
+                continue
+            base.setdefault(r["provider"], r["per_gpu"])
+            by_day.setdefault(r["day"], []).append(r["per_gpu"] / base[r["provider"]])
+        if len(by_day) < 2:
+            out.append(None)
+            continue
+        points = [{"date": d, "value": round((median(v) - 1) * 100, 2)} for d, v in sorted(by_day.items())]
+        out.append({"points": points, "change": points[-1]["value"], "providers": len(base), "days": len(points)})
+    return out
 
 
 def variant_of(settings: Settings, provider: str, g) -> dict:

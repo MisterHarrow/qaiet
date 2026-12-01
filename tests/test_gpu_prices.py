@@ -735,3 +735,27 @@ def test_google_rtx_pro_6000_by_its_catalog_name(settings):
     rows, _ = gpu_prices.gcp_best(skus, settings)
     rtx = next(r for r in rows if r["gpu"] == "RTX PRO 6000")
     assert rtx["machine_hour"] == round(8 * 4.5 + 384 * 0.03 + 1440 * 0.004, 4) and "flex" not in rtx["sku"]
+
+
+# -- Trends (2026-12-01) ---------------------------------------------------------------------------------------------
+
+def test_trend_is_like_for_like_so_a_new_provider_does_not_move_it(settings):
+    store = Store(":memory:")
+    day1, day2, day3 = NOW - timedelta(days=2), NOW - timedelta(days=1), NOW
+    row = lambda prov, usd: gpu_prices._best_row("H100", prov, "x", 1, {"r": usd})  # noqa: E731
+    gpu_prices._save(store, settings, [row("azure", 10.0), row("aws", 6.0)], day1)
+    gpu_prices._save(store, settings, [row("azure", 9.0), row("aws", 6.0), row("latitude", 1.0)], day2)  # a cheap newcomer
+    gpu_prices._save(store, settings, [row("azure", 9.0), row("aws", 5.4), row("latitude", 1.0)], day3)
+    providers = settings.gpu_prices.providers
+    (t,) = gpu_prices.trends(store, settings, providers, ["H100"], NOW.date().isoformat())
+    # Day 2: azure -10%, aws 0%, latitude 0% (its own first price) -> median 0%; day 3: -10%, -10%, 0% -> median -10%.
+    assert [p["value"] for p in t["points"]] == [0.0, 0.0, -10.0] and t["change"] == -10.0 and t["providers"] == 3
+    (none,) = gpu_prices.trends(store, settings, providers, ["B300"], NOW.date().isoformat())
+    assert none is None
+
+
+def test_trend_row_renders(tmp_path, no_keys):
+    res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
+    assert res.exit_code == 0, res.output
+    front = (tmp_path / "index.html").read_text()
+    assert '<tr class="gg-trend"><th scope="row"' in front and ">30-day trend</th>" in front

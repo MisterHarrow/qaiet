@@ -269,6 +269,7 @@ def _env() -> Environment:
     env.filters["narrative_chart"] = narrative_chart
     env.filters["seal"] = seal
     env.filters["price_spark"] = price_spark
+    env.filters["gpu_trend"] = gpu_trend
     env.filters["usd"] = usd
     env.filters["usd_short"] = usd_short
     env.filters["month_label"] = month_label
@@ -746,6 +747,28 @@ def price_spark(points: list[dict], label: str, unit: str = "€ per MWh", what:
                      f'<title>{escape(day_label(p["date"]) if step != "month" else month_label(p["date"]))}: {fmt(p["value"])} {tip_unit}</title></circle>')
     parts.append("</svg>")
     return Markup("".join(parts))
+
+
+def gpu_trend(t: dict | None, chip: str) -> Markup:
+    """A chip's like-for-like price trend (gpu_prices.trends) as a tiny ink line with the change beside it. Ink only:
+    a price is not a stance. Empty until there are two days."""
+    if not t:
+        return Markup('<span class="gt-none" title="A trend shows once two days of prices are stored">–</span>')
+    w, h, pad = 48, 14, 2
+    vals = [p["value"] for p in t["points"]]
+    lo, hi = min(vals + [0.0]), max(vals + [0.0])
+    span = (hi - lo) or 1.0
+    n = len(vals)
+    x = lambda i: pad + (w - 2 * pad) * (i / (n - 1))  # noqa: E731
+    y = lambda v: pad + (h - 2 * pad) * ((hi - v) / span)  # noqa: E731
+    pct = lambda v: (f"{v:+.1f}%" if abs(v) >= 0.05 else "0.0%").replace("-", "\u2212")  # noqa: E731
+    desc = (f"{chip}: {pct(t['change'])} over {t['days']} days, like for like across {t['providers']} provider"
+            f"{'s' if t['providers'] != 1 else ''} (each against its own first price)")
+    pts = " ".join(f"{x(i):.1f},{y(v):.1f}" for i, v in enumerate(vals))
+    svg = (f'<svg class="gt" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" aria-label="{escape(desc)}">'
+           f'<line class="gt-zero" x1="{pad}" x2="{w - pad}" y1="{y(0):.1f}" y2="{y(0):.1f}"/><polyline points="{pts}"/>'
+           f'<circle cx="{x(n - 1):.1f}" cy="{y(vals[-1]):.1f}" r="1.6"/></svg>')
+    return Markup(f'<span class="gt-cell" title="{escape(desc)}">{svg}<span class="gt-pct">{escape(pct(t["change"]))}</span></span>')
 
 
 def sparkline(points: list[dict], label: str) -> Markup:

@@ -271,6 +271,16 @@ button { font: inherit; }
 .gg-groups th, .gpu-areas th { border-bottom: 0 !important; padding-bottom: 0.15rem; }
 .gg-groups th > span, .gpu-areas th > span { display: block; border-bottom: 1px solid var(--rule); padding-bottom: 0.15rem; margin-left: 0.4rem; }
 .gg tbody .gs, .gg thead tr:last-child .gs, .gpu-main tbody .gs, .gpu-main thead tr:last-child .gs { padding-left: 0.9rem; }
+/* The grids' 30-day trend row (2026-12-01): a tiny ink line per chip, like for like, with the change beside it. */
+.gg-trend th, .gg-trend td { border-top: 1px solid var(--wash); font: 0.66rem/1.2 var(--mono); color: var(--muted); padding-top: 0.35rem; }
+.gt-cell { display: inline-flex; align-items: center; gap: 0.3rem; justify-content: flex-end; }
+.gt { overflow: visible; }
+.gt polyline { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.gt circle { fill: var(--ink); }
+.gt-zero { stroke: var(--rule); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.gt-pct { font-variant-numeric: tabular-nums; color: var(--ink); }
+.gt-none { color: var(--faint); }
+@media (max-width: 38rem) { .gt { width: 34px; } }
 /* Reservation-only and flex-start (2026-12-01): a word where a dash would be, a small R by the chip, a "flex" tag
    before a flex-start price. */
 .gg td.rsv, .gpu-main td.rsv { font: italic 0.66rem/1.2 var(--sans); color: var(--faint); }
