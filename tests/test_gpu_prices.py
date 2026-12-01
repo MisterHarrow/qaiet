@@ -94,7 +94,7 @@ def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
     if 'class="weather"' in front:
         assert at_gpu < front.index('class="weather"')
     assert '<a href="#mp-h">all models</a>' in front
-    assert '<table class="gpu-table gpu-main">' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
+    assert '<table class="gg gpu-main">' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
     assert "Google, Alibaba and Tencent: no prices yet." in front  # AWS comes from its public price files
     for desk in ("energy", "food"):
         page = (tmp_path / desk / "index.html").read_text()
@@ -255,7 +255,7 @@ def test_prices_by_region_render_closed(tmp_path, no_keys):
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    assert '<div class="tab-panel gpu-regions" data-tab="By region" id="gpu-tab-reg">' in front
+    assert '<div class="tab-panel gpu-regions" data-tab="By region" id="gpu-tab-reg" data-more="Show all regions">' in front
     assert '<div class="tabset sub" data-tabs>' in front and 'data-tab="H200" id="gpu-reg-h200"' in front
     assert '<p class="gpu-sum">17 regions' in front and '<h4 class="tab-h">H200</h4>' in front
     assert front.index('class="gpu-table gpu-stats"') < front.index('class="gpu-table gpu-list"')
@@ -312,9 +312,17 @@ def test_the_table_groups_providers_by_where_they_are_based(tmp_path, no_keys):
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    assert '<tr class="gpu-areas"><td></td><th scope="colgroup" colspan="5" class="gs"><span>United States</span></th>' in front
-    assert '<th scope="colgroup" colspan="8" class="gs"><span>Europe</span></th><th scope="colgroup" colspan="3" class="gs"><span>Russia</span></th>' in front
-    assert '<span>Asia</span></th><th scope="colgroup" colspan="1" class="gs"><span>South America</span></th><th scope="colgroup" colspan="2" class="gs"><span>Africa</span></th>' in front
+    # Providers down, grouped by base; chips across in the grids' order (the same way round as the other tabs).
+    table = front[front.index('id="gpu-tab-all"'):front.index('id="gpu-tab-reg"')]
+    areas = [a for a in ("United States", "Europe", "Russia", "Asia", "South America", "Africa")
+             if f'<tr class="gp-area"><th scope="rowgroup"' in table and f'>{a}</th></tr>' in table]
+    assert areas == ["United States", "Europe", "Russia", "Asia", "South America", "Africa"]
+    assert table.index(">United States</th></tr>") < table.index(">Azure</a></th>") < table.index(">Europe</th></tr>") < table.index(">Hetzner</a></th>")
+    head = table[:table.index("</thead>")]
+    grid = front[front.index('id="gpu-tab-loc"'):front.index('id="gpu-tab-base"')]
+    chips = lambda h: [c for c in ("B300", "B200", "GB200", "H200", "H100", "A100", "L40S", "RTX PRO 6000", "MI300X") if f">{c}<" in h]
+    assert chips(head) and sorted(chips(head), key=head.index) == sorted(chips(grid[:grid.index("</thead>")]), key=grid.index)
+    assert 'data-more="Show all 24 providers"' in front and "data-tabs data-even" in front
     assert '<span class="info" tabindex="0" aria-describedby="gpu-info">' in front  # the notes sit in the info hover
     assert "converted at the ECB" in front and "ExchangeRate-API</a>" in front and "divided by 730" in front
 
@@ -633,7 +641,7 @@ def test_grids_render_as_tabs_location_first(tmp_path, no_keys):
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
     tabs = [front.index(f'data-tab="{t}"') for t in ("Data centre", "Company base", "All providers", "By region")]
-    assert tabs == sorted(tabs) and '<div class="tabset" data-tabs>' in front
+    assert tabs == sorted(tabs) and '<div class="tabset" data-tabs data-even>' in front
     assert '<h3 class="tab-h">Where the data centre is</h3>' in front  # the heading without JS
     assert '<tr class="gg-unplaced"><th scope="row">Location not stated</th>' in front
     assert '<div class="ai-pair">' in front and front.index('<div class="ai-pair">') < front.index('id="mstrip-h"') < front.index('id="gpu-h"')

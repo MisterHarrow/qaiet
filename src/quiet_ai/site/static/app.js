@@ -904,5 +904,55 @@
       });
     }
     show(0);
+    if (set.hasAttribute("data-even")) even(set, panels);
+  }
+  // Every panel of a [data-even] tabset is the height of the first (Benjamin, 2026-12-01: "each tab is the same
+  // size"); a taller one is cut there with a fade and a "Show all" button under it. Without JS nothing is cut.
+  function even(set, panels) {
+    var open = panels.map(function () { return false; });
+    var clips = [], toggles = [];
+    panels.forEach(function (p, k) {
+      var clip = document.createElement("div");
+      clip.className = "tab-clip";
+      while (p.firstChild) clip.appendChild(p.firstChild);
+      p.appendChild(clip);
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "tab-more";
+      b.setAttribute("aria-controls", p.id);
+      b.addEventListener("click", function () {
+        open[k] = !open[k];
+        layout();
+        if (!open[k] && set.getBoundingClientRect().top < 0) set.scrollIntoView({ block: "start" });
+      });
+      p.appendChild(b);
+      clips.push(clip);
+      toggles.push(b);
+    });
+    function layout() {
+      var was = panels.map(function (p) { return p.hidden; });
+      panels.forEach(function (p) { p.hidden = false; });
+      clips.forEach(function (c) { c.style.maxHeight = ""; c.style.minHeight = ""; });
+      var h = clips[0].offsetHeight;
+      clips.forEach(function (c, k) {
+        var over = c.scrollHeight > h + 24;  // a few pixels more isn't worth a button
+        var cut = over && !open[k];
+        c.style.minHeight = h + "px";
+        c.style.maxHeight = cut ? h + "px" : "";
+        c.classList.toggle("is-cut", cut);
+        // The button's line is kept in every panel, so they all end at the same height.
+        toggles[k].style.visibility = over ? "" : "hidden";
+        toggles[k].textContent = open[k] ? "Show less" : panels[k].getAttribute("data-more") || "Show more";
+        toggles[k].setAttribute("aria-expanded", open[k] ? "true" : "false");
+      });
+      panels.forEach(function (p, k) { p.hidden = was[k]; });
+    }
+    layout();
+    // Sub-tabs (By region) change a panel's height; so does the width.
+    set.addEventListener("click", function (e) { if (e.target.closest(".tabset.sub [role=tab]")) layout(); });
+    set.addEventListener("keyup", function (e) { if (e.target.closest(".tabset.sub [role=tab]")) layout(); });
+    var t;
+    window.addEventListener("resize", function () { clearTimeout(t); t = setTimeout(layout, 150); });
+    window.addEventListener("load", layout);
   }
 })();
