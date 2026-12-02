@@ -81,9 +81,9 @@ def log_share(values: dict[str, float]) -> dict[str, float]:
     return {k: math.log1p(v) / math.log1p(top) for k, v in values.items()}
 
 
-def star_velocities(store: Store, item_ids: list[str], now: datetime, hours: float = 48) -> dict[str, float]:
-    """Stars gained per day, measured across runs once there are 6+ hours of snapshots inside
-    the window (at least 48h); before that, the lifetime average (stars per day since creation)."""
+def star_velocities(store: Store, item_ids: list[str], now: datetime, hours: float = 48, metric: str = "stars") -> dict[str, float]:
+    """Stars (or another figure: `metric`) gained per day, measured across runs once there are 6+ hours
+    of snapshots inside the window (at least 48h); before that, the lifetime average (per day since creation)."""
     if not item_ids:
         return {}
     snaps: dict[str, list[tuple[str, int]]] = defaultdict(list)
@@ -92,7 +92,7 @@ def star_velocities(store: Store, item_ids: list[str], now: datetime, hours: flo
         chunk = item_ids[i : i + 500]
         marks = ",".join("?" * len(chunk))
         for r in store.conn.execute(f"SELECT item_id, observed_at, metrics FROM metric_snapshots WHERE item_id IN ({marks}) ORDER BY observed_at", chunk):
-            stars = json.loads(r["metrics"]).get("stars")
+            stars = json.loads(r["metrics"]).get(metric)
             if stars is not None:
                 snaps[r["item_id"]].append((r["observed_at"], stars))
         created.update({r["id"]: r["published_at"] for r in store.conn.execute(f"SELECT id, published_at FROM items WHERE id IN ({marks})", chunk)})
@@ -263,9 +263,20 @@ def rising(store: Store, settings: Settings, now: datetime, hours: float | None 
         (*RISING_KINDS, since),
     ).fetchall()
     velocity = star_velocities(store, [r["id"] for r in rows if r["kind"] == "repo"], now, hours)
+    # Listings without a trending score (ModelScope, Hugging Face collections) are ranked on their own, by how
+    # fast one figure grows per day, with their own quota: their numbers aren't comparable with HF's trending score.
+    own = settings.rising.by_source
+    grown = {src: star_velocities(store, [r["id"] for r in rows if r["source"] == src], now, hours, o.metric) for src, o in own.items()}
     by_kind: dict[str, list[RisingItem]] = defaultdict(list)
+    by_source: dict[str, list[RisingItem]] = defaultdict(list)
     for r in rows:
         met = json.loads(r["metrics"] or "{}")
+        if r["source"] in own:
+            o, val = own[r["source"]], grown[r["source"]].get(r["id"], 0.0)
+            if val > 0:
+                by_source[r["source"]].append(RisingItem(r["id"], r["kind"], r["title"], r["url"], f"+{val:,.0f} {o.unit}/day on {o.where}",
+                                                         float(val), r["story_id"], json.loads(r["extra"] or "{}")))
+            continue
         if r["kind"] == "repo":
             val = velocity.get(r["id"], 0.0)
             signal = f"+{val:,.0f} stars/day ({met.get('stars', 0):,} total)"
@@ -282,4 +293,6 @@ def rising(store: Store, settings: Settings, now: datetime, hours: float | None 
     out = []
     for kind, quota in settings.rising.quota.items():
         out += sorted(by_kind.get(kind, []), key=lambda x: (x.score, x.item_id), reverse=True)[:quota]
+    for src, o in own.items():
+        out += sorted(by_source.get(src, []), key=lambda x: (x.score, x.item_id), reverse=True)[: o.quota]
     return out

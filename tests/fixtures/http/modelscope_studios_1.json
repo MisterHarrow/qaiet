@@ -1,0 +1,706 @@
+{
+ "success": true,
+ "request_id": "fde061b9-0bb3-493d-947f-5545aa223f2d",
+ "data": {
+  "studios": [
+   {
+    "id": "IndexTeam/IndexTTS-2-Demo",
+    "repo_name": "IndexTTS-2-Demo",
+    "display_name": "IndexTTS-2-Demo",
+    "owner": "IndexTeam",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_824f3565-2c66-4992-a100-115980da2998.png",
+    "likes": 3183,
+    "view_count": 903256,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2025-09-10T02:28:23.000Z",
+    "last_modified": "2026-05-18T07:26:34.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.42.0",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+    "license": "apache-2.0",
+    "host": "https://indexteam-indextts-2-demo.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+      "sdk_type": "gradio",
+      "sdk_version": "5.42.0"
+     },
+     "created_at": "2026-05-19T06:20:54.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "Kwai-Kolors/Kolors-Virtual-Try-On",
+    "repo_name": "Kolors-Virtual-Try-On",
+    "display_name": "可图AI试衣",
+    "owner": "Kwai-Kolors",
+    "description": "可图大模型再进化，实现AI试衣自由！",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_4d1c472a-d357-4941-907e-da6be0bafe74.png",
+    "likes": 2085,
+    "view_count": 907622,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2024-09-04T12:39:24.000Z",
+    "last_modified": "2024-09-13T11:57:48.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.38.1",
+    "hardware": "platform/8v-cpu-32g-mem",
+    "base_image": "ubuntu22.04-py310-torch2.3.0-modelscope1.16.1",
+    "license": "apache-2.0",
+    "host": "https://kwai-kolors-kolors-virtual-try-on.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/8v-cpu-32g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "4.38.1"
+     },
+     "created_at": "2024-09-12T14:44:37.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "Liudef/qwen-image-multiple-angles-3d-camera",
+    "repo_name": "qwen-image-multiple-angles-3d-camera",
+    "display_name": "Qwen-Image-Edit-2511-3D相机视角控制-图片编辑（48G显存版）",
+    "owner": "Liudef",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_b6caf3e9-eabe-4bfe-ae66-5ffb04a2a6f5.png",
+    "likes": 1808,
+    "view_count": 345942,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2026-02-11T14:51:36.000Z",
+    "last_modified": "2026-02-12T20:35:54.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "6.2.0",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-cuda12.4.0-py311-torch2.8.0-modelscope1.31.0-LLM",
+    "license": "",
+    "host": "https://liudef-qwen-image-multiple-angles-3d-camera.ms.show",
+    "mcp_support": true,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-cuda12.4.0-py311-torch2.8.0-modelscope1.31.0-LLM",
+      "sdk_type": "gradio",
+      "sdk_version": "6.2.0"
+     },
+     "created_at": "2026-03-20T01:27:29.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/ReplaceAnything",
+    "repo_name": "ReplaceAnything",
+    "display_name": "丹青-千变万换",
+    "owner": "iic",
+    "description": "保留图中任意一个或者多个物体（包括人，衣服，商品，背景等），对其他区域进行生成。",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_75432657-2a3b-49c3-a23c-ddeb3bf54015.jpg",
+    "likes": 1744,
+    "view_count": 549137,
+    "tags": [
+     "ReplaceAnything"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-12-20T02:59:15.000Z",
+    "last_modified": "2025-06-17T07:02:52.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.31.3",
+    "hardware": "platform/16v-cpu-128g-mem",
+    "base_image": "ubuntu22.04-py310-torch2.1.2-tf2.14.0-modelscope1.13.3",
+    "license": "Apache License 2.0",
+    "host": "https://iic-replaceanything.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/16v-cpu-128g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "4.31.3"
+     },
+     "created_at": "2025-06-17T07:54:26.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "WordArt/WordArt",
+    "repo_name": "WordArt",
+    "display_name": "锦书 - 创新艺术字",
+    "owner": "WordArt",
+    "description": "创意艺术字生成。通过自定义的概念，对文字进行变形和纹理生成，构建富有创意的个性化字形和纹理。",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_1a0ad944-0ef3-4e3c-b328-fa90afb563a9.jpg",
+    "likes": 1525,
+    "view_count": 1393282,
+    "tags": [
+     "图像生成",
+     "以图生图"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-09-27T16:55:20.000Z",
+    "last_modified": "2025-07-21T02:18:15.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.14.0",
+    "hardware": "platform/16v-cpu-128g-mem",
+    "base_image": "ubuntu22.04-py310-torch2.1.2-tf2.14.0-modelscope1.14.0",
+    "license": "Apache License 2.0",
+    "host": "https://wordart-wordart.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/16v-cpu-128g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "4.14.0"
+     },
+     "created_at": "2025-06-20T08:51:05.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "xmccln/IndexTTS-2-Demo",
+    "repo_name": "IndexTTS-2-Demo",
+    "display_name": "IndexTTS2，GPU加速版",
+    "owner": "xmccln",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_6f98f8e4-bcdc-4648-a696-bd1b200d953e.jpg",
+    "likes": 1523,
+    "view_count": 780267,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2025-09-10T15:27:25.000Z",
+    "last_modified": "2026-10-15T09:05:17.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.42.0",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+    "license": "apache-2.0",
+    "host": "https://xmccln-indextts-2-demo.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+      "sdk_type": "gradio",
+      "sdk_version": "5.42.0"
+     },
+     "created_at": "2026-11-27T05:01:22.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "chuanSir/index-tts-vllm",
+    "repo_name": "index-tts-vllm",
+    "display_name": "index-tts-vllm(1.5 & 2.0)",
+    "owner": "chuanSir",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/cover-presets/studio/D3_icon3_middle.jpg",
+    "likes": 1408,
+    "view_count": 959348,
+    "tags": [],
+    "visibility": "protected",
+    "private": true,
+    "status": "Running",
+    "created_at": "2025-07-20T13:29:29.000Z",
+    "last_modified": "2026-10-20T06:18:37.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.29.0",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+    "license": "Apache License 2.0",
+    "host": "https://chuansir-index-tts-vllm.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+      "sdk_type": "gradio",
+      "sdk_version": "5.29.0"
+     },
+     "created_at": "2026-11-16T15:55:35.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/CosyVoice2-0.5B",
+    "repo_name": "CosyVoice2-0.5B",
+    "display_name": "CosyVoice2-0.5B",
+    "owner": "iic",
+    "description": "CosyVoice2-0.5B",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_e3fbb4a1-7f5c-415e-8bd4-40a660e3c085.png",
+    "likes": 1261,
+    "view_count": 1084304,
+    "tags": [
+     "speech-synthesis",
+     "speech-recognition"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2024-12-12T08:18:57.000Z",
+    "last_modified": "2026-03-31T10:04:39.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.31.3",
+    "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+    "base_image": "ubuntu22.04-py310-torch2.3.0-modelscope1.18.0",
+    "license": "Apache License 2.0",
+    "host": "https://iic-cosyvoice2-0-5b.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+      "base_image": "ubuntu22.04-py310-torch2.3.0-modelscope1.18.0",
+      "sdk_type": "gradio",
+      "sdk_version": "4.31.3"
+     },
+     "created_at": "2026-06-16T08:28:30.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/ModelScopeGPT",
+    "repo_name": "ModelScopeGPT",
+    "display_name": "ModelScopeGPT",
+    "owner": "iic",
+    "description": "智能工具ModelScopeGPT（魔搭GPT），它能接收用户指令，通过“中枢模型”一键调用魔搭社区其他的AI模型，大小模型协同完成复杂任务。",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_8c602918-0d66-4b8f-897e-bf19c0a6cb31.png",
+    "likes": 1245,
+    "view_count": 418021,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-06-27T02:06:08.000Z",
+    "last_modified": "2023-12-04T13:50:47.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "3.29.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.31.0",
+    "license": "Apache License 2.0",
+    "host": "https://iic-modelscopegpt.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "3.29.0"
+     },
+     "created_at": "2024-08-29T17:00:08.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "Wan-AI/Wan2.2-Animate",
+    "repo_name": "Wan2.2-Animate",
+    "display_name": "Wan-Animate-2",
+    "owner": "Wan-AI",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_6cb39638-70ea-434a-ad38-96045ff75dbe.jpg",
+    "likes": 1067,
+    "view_count": 750472,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2025-09-18T12:05:29.000Z",
+    "last_modified": "2026-09-11T09:09:03.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.42.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+    "license": "Apache License 2.0",
+    "host": "https://wan-ai-wan2-2-animate.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+      "sdk_type": "gradio",
+      "sdk_version": "5.42.0"
+     },
+     "created_at": "2026-09-11T09:09:30.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "ljsabc/See-Through",
+    "repo_name": "See-Through",
+    "display_name": "See-Through: 一键式图层拆分PSD插件",
+    "owner": "ljsabc",
+    "description": "上传一张动漫角色插画，自动分解为具有深度排序的完整修复语义图层，并导出为分层 PSD 文件。",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_1a90fa95-9bd9-445c-8ab3-79abe7ed1c28.png",
+    "likes": 1044,
+    "view_count": 189314,
+    "tags": [
+     "layer-decomposition",
+     "anime",
+     "psd",
+     "background-removal"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2026-04-14T06:52:26.000Z",
+    "last_modified": "2026-10-05T18:31:44.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "6.2.0",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+    "license": "Apache License 2.0",
+    "host": "https://ljsabc-see-through.ms.show",
+    "mcp_support": true,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+      "sdk_type": "gradio",
+      "sdk_version": "6.2.0"
+     },
+     "created_at": "2026-10-05T18:32:44.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "Qwen/Qwen3-VL-Demo",
+    "repo_name": "Qwen3-VL-Demo",
+    "display_name": "Qwen3-VL-Demo",
+    "owner": "Qwen",
+    "description": "",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_a06ab376-85af-4a30-8bce-af335868a6de.png",
+    "likes": 1034,
+    "view_count": 339926,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2025-09-23T16:17:46.000Z",
+    "last_modified": "2026-04-29T06:22:27.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.29.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+    "license": "Apache License 2.0",
+    "host": "https://qwen-qwen3-vl-demo.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.25.0",
+      "sdk_type": "gradio",
+      "sdk_version": "5.29.0"
+     },
+     "created_at": "2026-06-05T05:59:05.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "IndexTeam/IndexTTS-2.5",
+    "repo_name": "IndexTTS-2.5",
+    "display_name": "IndexTTS-2.5",
+    "owner": "IndexTeam",
+    "description": "IndexTTS-2.5 多语言零样本语音合成：支持音色克隆、情感控制、语速控制与中英日西阿五语种。",
+    "cover_image": "https://resources.modelscope.cn/studio-cover-prod/studio-cover_0df64e2f-5a96-4f09-b308-ed9028e76226.png",
+    "likes": 981,
+    "view_count": 211143,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2026-08-12T07:16:22.000Z",
+    "last_modified": "2026-09-07T08:56:54.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "5.49.1",
+    "hardware": "xgpu/8v-cpu-64g-mem-48g",
+    "base_image": "ubuntu22.04-cuda12.4.0-py311-torch2.8.0-modelscope1.31.0-LLM",
+    "license": "other",
+    "host": "https://indexteam-indextts-2-5.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "xgpu/8v-cpu-64g-mem-48g",
+      "base_image": "ubuntu22.04-cuda12.4.0-py311-torch2.8.0-modelscope1.31.0-LLM",
+      "sdk_type": "gradio",
+      "sdk_version": "5.49.1"
+     },
+     "created_at": "2026-09-20T08:20:14.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "MiDd1Eye/BT7274-Bert-VITS2",
+    "repo_name": "BT7274-Bert-VITS2",
+    "display_name": "AI-BT7274",
+    "owner": "MiDd1Eye",
+    "description": "",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_66ad88d3-d957-4155-9e3b-0d12c6796e8c.png",
+    "likes": 858,
+    "view_count": 102171,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-11-26T09:08:59.000Z",
+    "last_modified": "2023-12-17T15:13:00.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "3.47.1",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.31.0",
+    "license": "Apache License 2.0",
+    "host": "https://midd1eye-bt7274-bert-vits2.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "3.47.1"
+     },
+     "created_at": "2024-08-29T17:00:21.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/PosterGenius",
+    "repo_name": "PosterGenius",
+    "display_name": "创意海报生成",
+    "owner": "iic",
+    "description": "创意海报生成，自由设计，瞬间点亮创意生活。",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_f8c814d7-13d5-40dc-9e36-a54fac61e8ee.jpg",
+    "likes": 779,
+    "view_count": 202371,
+    "tags": [
+     "文生图",
+     "Poster"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2024-01-31T07:09:58.000Z",
+    "last_modified": "2025-06-06T04:01:08.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.14.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py310-torch2.1.2-tf2.14.0-modelscope1.14.0",
+    "license": "Apache License 2.0",
+    "host": "https://iic-postergenius.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "4.14.0"
+     },
+     "created_at": "2025-06-06T03:20:38.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/CosyVoice-300M",
+    "repo_name": "CosyVoice-300M",
+    "display_name": "CosyVoice-300M",
+    "owner": "iic",
+    "description": "3秒极速复刻声音，精控情感如笑声、呼吸声，自然语音描述即可生成高级音色",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_f7cfff28-75cd-4d08-9f57-934312b6cb88.png",
+    "likes": 760,
+    "view_count": 540399,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2024-06-20T05:09:21.000Z",
+    "last_modified": "2025-01-03T00:36:08.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.31.3",
+    "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+    "base_image": "ubuntu20.04-py38-torch2.0.1-tf2.13.0-modelscope1.9.5",
+    "license": "Apache License 2.0",
+    "host": "https://iic-cosyvoice-300m.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+      "sdk_type": "gradio",
+      "sdk_version": "4.31.3"
+     },
+     "created_at": "2025-01-02T15:21:44.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "MiDd1Eye/DZ-Bert-VITS2",
+    "repo_name": "DZ-Bert-VITS2",
+    "display_name": "AI丁真",
+    "owner": "MiDd1Eye",
+    "description": "",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_0047dfa2-c8df-4422-9b0c-dd2cfa02982d.png",
+    "likes": 689,
+    "view_count": 372411,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-10-07T18:08:30.000Z",
+    "last_modified": "2023-11-22T09:30:54.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "3.39.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.31.0",
+    "license": "Apache License 2.0",
+    "host": "https://midd1eye-dz-bert-vits2.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "3.39.0"
+     },
+     "created_at": "2024-08-29T17:00:13.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/studio_anytext",
+    "repo_name": "studio_anytext",
+    "display_name": "AnyText图文融合",
+    "owner": "iic",
+    "description": "AnyText，一种基于扩散的多语言视觉文本生成和编辑模型，专注于在图像中渲染准确且连贯的文本。",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_0ad0a2ad-44a7-4f86-87db-b217c25afb67.png",
+    "likes": 563,
+    "view_count": 209726,
+    "tags": [
+     "文字生成",
+     "文字编辑",
+     "image-generation"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-12-28T03:08:45.000Z",
+    "last_modified": "2025-11-25T15:18:48.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "4.31.3",
+    "hardware": "platform/11v-cpu-85g-mem-v100-32g",
+    "base_image": "ubuntu22.04-py310-torch2.1.2-tf2.14.0-modelscope1.14.0",
+    "license": "Apache License 2.0",
+    "host": "https://iic-studio-anytext.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/11v-cpu-85g-mem-v100-32g",
+      "sdk_type": "gradio",
+      "sdk_version": "4.31.3"
+     },
+     "created_at": "2025-11-25T15:18:53.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "BlinkDL/RWKV-CHN",
+    "repo_name": "RWKV-CHN",
+    "display_name": "rwkv7-g1i-7.2b-20260805-ctx16384",
+    "owner": "BlinkDL",
+    "description": "RWKV语言模型（用纯100%RNN达到GPT能力，甚至更强）。模型介绍：https://rwkv.cn 在自己电脑玩：https://github.com/josStorer/RWKV-Runner/releases",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-prod%2Fstudio-cover_99131d25-0326-401b-b47b-41ebc0f02633.png",
+    "likes": 526,
+    "view_count": 231493,
+    "tags": [],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2023-03-10T20:17:51.000Z",
+    "last_modified": "2026-08-16T03:04:27.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "6.17.3",
+    "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+    "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+    "license": "Apache License 2.0",
+    "host": "https://blinkdl-rwkv-chn.ms.show",
+    "mcp_support": true,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/7v-cpu-26g-mem-a10-24g",
+      "base_image": "ubuntu22.04-py311-torch2.9.1-modelscope1.35.0",
+      "sdk_type": "gradio",
+      "sdk_version": "6.17.3"
+     },
+     "created_at": "2026-08-16T03:03:58.000Z"
+    },
+    "oauth_enabled": false
+   },
+   {
+    "id": "iic/Change_Image_Background",
+    "repo_name": "Change_Image_Background",
+    "display_name": "一键人像抠图换背景",
+    "owner": "iic",
+    "description": "输入一张人像照片和背景图片，本空间能生成抠图结果，并进行换背景，欢迎使用",
+    "cover_image": "https://modelscope-studios.oss-cn-zhangjiakou.aliyuncs.com/studio-cover-pre%2Fstudio-cover_559ef4c1-3c9c-4f49-a953-920cf023a6aa.png",
+    "likes": 513,
+    "view_count": 112710,
+    "tags": [
+     "一键换背景",
+     "人像抠图",
+     "分割",
+     "background-removal"
+    ],
+    "visibility": "public",
+    "private": false,
+    "status": "Running",
+    "created_at": "2022-12-01T07:32:06.000Z",
+    "last_modified": "2023-06-25T02:40:28.000Z",
+    "sdk_type": "gradio",
+    "sdk_version": "3.29.0",
+    "hardware": "platform/2v-cpu-16g-mem",
+    "base_image": "ubuntu22.04-py311-torch2.3.1-modelscope1.31.0",
+    "license": "Apache License 2.0",
+    "host": "https://iic-change-image-background.ms.show",
+    "mcp_support": false,
+    "runtime": {
+     "status": "Running",
+     "active_config": {
+      "hardware": "platform/2v-cpu-16g-mem",
+      "sdk_type": "gradio",
+      "sdk_version": "3.29.0"
+     },
+     "created_at": "2024-08-29T17:00:07.000Z"
+    },
+    "oauth_enabled": false
+   }
+  ],
+  "total_count": 4081,
+  "page_number": 1,
+  "page_size": 50
+ }
+}

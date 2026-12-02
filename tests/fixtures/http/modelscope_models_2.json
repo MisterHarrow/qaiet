@@ -1,0 +1,549 @@
+{
+ "success": true,
+ "request_id": "95d5cdfb-eaab-44dc-8246-abaeaca22d44",
+ "data": {
+  "models": [
+   {
+    "id": "iic/cv_vit-base_image-classification_Dailylife-labels",
+    "display_name": "ViT图像分类-中文-日常物品",
+    "description": "自建1300类常见物体标签体系，覆盖常见的日用品，动物，植物，家具，设备，食物等物体，标签从海量中文互联网社区语料进行提取，保留了出现频率较高的常见物体名称。模型结构采用最新的ViT-Base结构。",
+    "downloads": 5366283,
+    "likes": 124,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "image-classification"
+    ],
+    "created_at": "2022-08-03T21:29:58Z",
+    "last_modified": "2023-03-11T04:06:41Z",
+    "file_size": 347702956,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Transformer",
+     "library:pytorch",
+     "task:image-classification",
+     "custom_tag:Alibaba",
+     "custom_tag:Image classification",
+     "custom_tag:Transformer",
+     "custom_tag:Dailylife tags",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "display_name": "千问2.5-VL-7B-Instruct",
+    "description": "",
+    "downloads": 5319055,
+    "likes": 500,
+    "license": "apache-2.0",
+    "tasks": [
+     "image-text-to-text"
+    ],
+    "created_at": "2025-01-26T10:48:07Z",
+    "last_modified": "2025-04-06T22:17:05Z",
+    "file_size": 16595981359,
+    "params": 8292166656,
+    "tags": [
+     "license:apache-2.0",
+     "model_type:qwen2_5_vl",
+     "library:transformer",
+     "library:safetensors",
+     "library:pytorch",
+     "task:image-text-to-text",
+     "custom_tag:multimodal",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/nlp_corom_sentence-embedding_chinese-base-ecom",
+    "display_name": "CoROM文本向量-中文-电商领域-base",
+    "description": "基于CoROM-base预训练语言模型的电商领域中文文本表示模型，基于输入的句子产出对应的文本向量，文本向量可以使用在下游的文本检索、句子相似度计算、文本聚类等任务中。",
+    "downloads": 5295722,
+    "likes": 71,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "sentence-embedding"
+    ],
+    "created_at": "2022-12-30T07:41:02Z",
+    "last_modified": "2025-12-16T07:18:13Z",
+    "file_size": 406975405,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:bert",
+     "library:pytorch",
+     "task:sentence-embedding",
+     "custom_tag:text representation",
+     "custom_tag:text retrieval",
+     "custom_tag:passage retrieval",
+     "custom_tag:Transformer",
+     "custom_tag:ROM",
+     "custom_tag:文本相关性",
+     "custom_tag:文本相似度",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/cv_resnest101_general_recognition",
+    "display_name": "万物识别-中文-通用领域",
+    "description": "本模型是对包含主体物体的图像进行标签识别，无需任何额外输入，输出主体物体的类别标签，目前已经覆盖了5W多类的物体类别，几乎囊括了日常所有物体。",
+    "downloads": 5177119,
+    "likes": 218,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "general-recognition"
+    ],
+    "created_at": "2022-08-06T03:14:19Z",
+    "last_modified": "2022-10-24T06:10:00Z",
+    "file_size": 1260320140,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "library:pytorch",
+     "task:general-recognition",
+     "custom_tag:Alibaba",
+     "custom_tag:general recognition",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Valdemardi/DeepSeek-R1-Distill-Qwen-32B-AWQ",
+    "display_name": "DeepSeek-R1-Distill-Qwen-32B-AWQ",
+    "description": "",
+    "downloads": 5073408,
+    "likes": 26,
+    "license": "apache-2.0",
+    "tasks": [
+     "text-generation"
+    ],
+    "created_at": "2025-02-24T07:17:37Z",
+    "last_modified": "2025-02-24T07:27:10Z",
+    "file_size": 19341355755,
+    "params": 5733225472,
+    "tags": [
+     "license:apache-2.0",
+     "model_type:qwen2",
+     "library:safetensors",
+     "library:pytorch",
+     "task:text-generation",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Qwen/Qwen3-32B",
+    "display_name": "千问3-32B",
+    "description": "",
+    "downloads": 5063830,
+    "likes": 417,
+    "license": "apache-2.0",
+    "tasks": [
+     "text-generation"
+    ],
+    "created_at": "2025-04-28T10:08:08Z",
+    "last_modified": "2025-07-26T16:12:41Z",
+    "file_size": 65540299108,
+    "params": 32762123264,
+    "tags": [
+     "license:apache-2.0",
+     "model_type:qwen3",
+     "library:transformer",
+     "library:safetensors",
+     "library:pytorch",
+     "task:text-generation",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "stepfun-ai/Step-3.5-Flash",
+    "display_name": "Step-3.5-Flash",
+    "description": "",
+    "downloads": 5050151,
+    "likes": 56,
+    "license": "apache-2.0",
+    "tasks": [],
+    "created_at": "2026-02-02T02:38:35Z",
+    "last_modified": "2026-07-10T12:06:23Z",
+    "file_size": 398779650772,
+    "params": 199384301376,
+    "tags": [
+     "license:apache-2.0",
+     "model_type:step3p5",
+     "library:transformer",
+     "library:safetensors",
+     "library:pytorch"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_paraformer-large-contextual_asr_nat-zh-cn-16k-common-vocab8404-onnx",
+    "display_name": "Paraformer语音识别-中文-通用-16k-离线-large-热词版-onnx",
+    "description": "为FunASR软件包，中文离线文件转写服务使用的ASR热词模型",
+    "downloads": 4985346,
+    "likes": 30,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2023-08-18T05:21:07Z",
+    "last_modified": "2024-09-25T12:26:19Z",
+    "file_size": 905273033,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:onnx",
+     "task:auto-speech-recognition",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Kijai/WanVideo_comfy",
+    "display_name": "WanVideo_comfy",
+    "description": "",
+    "downloads": 4785717,
+    "likes": 131,
+    "license": "",
+    "tasks": [
+     "text-to-video-synthesis"
+    ],
+    "created_at": "2025-02-26T06:40:25Z",
+    "last_modified": "2026-06-18T09:37:59Z",
+    "file_size": 1522867746277,
+    "params": 997455958017,
+    "tags": [
+     "library:safetensors",
+     "library:pytorch",
+     "task:text-to-video-synthesis",
+     "custom_tag:diffusion-single-file",
+     "custom_tag:comfyui"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "ZhipuAI/glm-4-9b-chat-1m",
+    "display_name": "glm-4-9b-chat-1m",
+    "description": "",
+    "downloads": 4679189,
+    "likes": 72,
+    "license": "other",
+    "tasks": [
+     "nli"
+    ],
+    "created_at": "2024-06-04T09:11:25Z",
+    "last_modified": "2026-01-20T02:58:14Z",
+    "file_size": 18970512287,
+    "params": 9483857952,
+    "tags": [
+     "license:other",
+     "model_type:chatglm",
+     "library:pytorch",
+     "library:transformer",
+     "library:safetensors",
+     "task:nli",
+     "custom_tag:glm",
+     "custom_tag:chatglm",
+     "custom_tag:thudm",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/cv_manual_face-quality-assessment_fqa",
+    "display_name": "人脸质量模型FQA",
+    "description": "人脸质量模型FQA",
+    "downloads": 4658940,
+    "likes": 99,
+    "license": "MIT License",
+    "tasks": [
+     "face-quality-assessment"
+    ],
+    "created_at": "2023-01-11T15:44:30Z",
+    "last_modified": "2023-08-20T14:01:44Z",
+    "file_size": 1409824,
+    "params": 0,
+    "tags": [
+     "license:MIT License",
+     "library:pytorch",
+     "task:face-quality-assessment",
+     "custom_tag:facechain"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "tclf90/deepseek-r1-distill-qwen-32b-gptq-int4",
+    "display_name": "DeepSeek-R1-Distill-Qwen-32B-GPTQ-Int4",
+    "description": "",
+    "downloads": 4654670,
+    "likes": 25,
+    "license": "qwen",
+    "tasks": [
+     "text-generation"
+    ],
+    "created_at": "2025-01-21T15:00:38Z",
+    "last_modified": "2025-03-11T04:00:00Z",
+    "file_size": 19364811173,
+    "params": 5741155328,
+    "tags": [
+     "license:qwen",
+     "model_type:qwen2",
+     "library:safetensors",
+     "library:pytorch",
+     "task:text-generation",
+     "custom_tag:qwen2.5",
+     "custom_tag:gptq",
+     "custom_tag:int4",
+     "custom_tag:量化修复",
+     "custom_tag:vLLM",
+     "custom_tag:sglang",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Qwen/Qwen2.5-72B-Instruct",
+    "display_name": "千问2.5-72B-Instruct",
+    "description": "Qwen 2.5系列开源模型基于更大的训练数据集训练而成，在编程能力、数学能力以及指令遵循能力等方面都有显著提升。同时Qwen 2.5提供强大的多语言能力，包括了29种以上语言的支持。",
+    "downloads": 4629293,
+    "likes": 256,
+    "license": "other",
+    "tasks": [
+     "text-generation"
+    ],
+    "created_at": "2024-09-16T21:46:33Z",
+    "last_modified": "2025-03-07T08:19:00Z",
+    "file_size": 145424101606,
+    "params": 72706203648,
+    "tags": [
+     "license:other",
+     "model_type:qwen2",
+     "library:transformer",
+     "library:safetensors",
+     "task:text-generation",
+     "custom_tag:chat",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "Tencent-Hunyuan/HunyuanOCR",
+    "display_name": "HunyuanOCR",
+    "description": "",
+    "downloads": 4589524,
+    "likes": 102,
+    "license": "other",
+    "tasks": [
+     "image-text-to-text"
+    ],
+    "created_at": "2025-11-18T04:10:40Z",
+    "last_modified": "2025-11-25T06:46:15Z",
+    "file_size": 1998788351,
+    "params": 996208112,
+    "tags": [
+     "license:other",
+     "model_type:hunyuan_vl",
+     "library:pytorch",
+     "library:transformer",
+     "library:safetensors",
+     "task:image-text-to-text"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "BAAI/bge-small-zh-v1.5",
+    "display_name": "bge-small-zh-v1.5",
+    "description": "",
+    "downloads": 4441012,
+    "likes": 73,
+    "license": "mit",
+    "tasks": [
+     "feature-extraction"
+    ],
+    "created_at": "2024-09-13T04:33:16Z",
+    "last_modified": "2024-11-21T13:13:49Z",
+    "file_size": 192250194,
+    "params": 23954432,
+    "tags": [
+     "license:mit",
+     "model_type:bert",
+     "library:pytorch",
+     "library:transformer",
+     "library:safetensors",
+     "task:feature-extraction",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "unsloth/DeepSeek-R1-GGUF",
+    "display_name": "DeepSeek-R1-GGUF",
+    "description": "",
+    "downloads": 4277980,
+    "likes": 148,
+    "license": "mit",
+    "tasks": [],
+    "created_at": "2025-01-21T22:21:22Z",
+    "last_modified": "2025-02-03T08:00:35Z",
+    "file_size": 6126649187943,
+    "params": 671026419200,
+    "tags": [
+     "license:mit",
+     "model_type:deepseek_v3",
+     "library:gguf",
+     "library:pytorch",
+     "custom_tag:deepseek",
+     "custom_tag:unsloth",
+     "custom_tag:transformers",
+     "custom_tag:gguf",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/punc_ct-transformer_zh-cn-common-vad_realtime-vocab272727",
+    "display_name": "CT-Transformer标点-中文-通用-实时",
+    "description": "中文标点通用实时模型：可用于语音识别实时场景的标点预测。",
+    "downloads": 4245335,
+    "likes": 23,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "punctuation"
+    ],
+    "created_at": "2023-02-09T06:34:46Z",
+    "last_modified": "2024-01-24T09:34:09Z",
+    "file_size": 293023463,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:pytorch",
+     "task:punctuation",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer-vadRealtime",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/nlp_corom_sentence-embedding_chinese-base",
+    "display_name": "CoROM文本向量-中文-通用领域-base",
+    "description": "基于CoROM-base预训练语言模型的通用领域中文文本表示模型，基于输入的句子产出对应的文本向量，文本向量可以使用在下游的文本检索、句子相似度计算、文本聚类等任务中。",
+    "downloads": 4240034,
+    "likes": 130,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "sentence-embedding"
+    ],
+    "created_at": "2022-09-01T03:58:35Z",
+    "last_modified": "2023-02-08T09:10:41Z",
+    "file_size": 409343864,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:bert",
+     "library:pytorch",
+     "task:sentence-embedding",
+     "custom_tag:text representation",
+     "custom_tag:text retrieval",
+     "custom_tag:passage retrieval",
+     "custom_tag:Transformer",
+     "custom_tag:ROM",
+     "custom_tag:文本相关性",
+     "custom_tag:文本相似度",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "OpenVDN/vdn-minimax-h3-edge",
+    "display_name": "vdn-minimax-h3-edge",
+    "description": "",
+    "downloads": 4135976,
+    "likes": 4,
+    "license": "other",
+    "tasks": [
+     "text-to-video-synthesis"
+    ],
+    "created_at": "2026-09-14T05:39:31Z",
+    "last_modified": "2026-11-26T15:29:19Z",
+    "file_size": 160295654321,
+    "params": 92649166827,
+    "tags": [
+     "license:other",
+     "library:safetensors",
+     "library:pytorch",
+     "task:text-to-video-synthesis",
+     "custom_tag:freevideo",
+     "custom_tag:minimax-h3",
+     "custom_tag:vdn",
+     "custom_tag:fp8",
+     "custom_tag:image-to-video",
+     "custom_tag:video-generation",
+     "custom_tag:audio-generation",
+     "custom_tag:safetensors"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/cv_gpen_image-portrait-enhancement",
+    "display_name": "GPEN人像修复增强",
+    "description": "GPEN将预训练好的StyleGAN2网络作为decoder嵌入到人像修复模型中，并通过finetune的方式最终实现修复功能，在多项指标上达到行业领先的效果。",
+    "downloads": 3953741,
+    "likes": 344,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "image-portrait-enhancement"
+    ],
+    "created_at": "2022-08-03T22:23:41Z",
+    "last_modified": "2022-12-22T08:25:11Z",
+    "file_size": 1074911614,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:GAN",
+     "library:pytorch",
+     "task:image-portrait-enhancement",
+     "custom_tag:GPEN",
+     "custom_tag:Face enhancement",
+     "custom_tag:Face restoration",
+     "custom_tag:Old photo restoration",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   }
+  ],
+  "total_count": 300479,
+  "page_number": 2,
+  "page_size": 50
+ }
+}

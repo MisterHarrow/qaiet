@@ -18,6 +18,7 @@ FEED_SECTIONS = {
     "newsletters": "newsletter",
     "labs": "lab",
     "builder_feeds": "launch",
+    "builder_posts": "social",  # builder communities (V2EX, GeekNews, Zenn): posts, like Bluesky's
 }
 
 
@@ -114,6 +115,7 @@ class HuggingFaceSettings(_Model):
     trending_limit: int = 50
     papers_days: int = 2
     posts_limit: int = 50
+    collections_limit: int = 30
 
 
 class HackerNewsSettings(_Model):
@@ -129,6 +131,11 @@ class BlueskySettings(_Model):
 
 class OpenRouterSettings(_Model):
     max_age_days: int = 14
+
+
+class ModelScopeSettings(_Model):
+    models_limit: int = 100
+    studios_limit: int = 50
 
 
 class GdeltSettings(_Model):
@@ -181,9 +188,17 @@ class MomentumSettings(_Model):
     })
 
 
+class RisingSource(_Model):
+    metric: str           # the figure whose growth per day ranks it (downloads, likes)
+    unit: str             # how the signal names it ("downloads", "upvotes")
+    where: str            # "ModelScope", "Hugging Face"
+    quota: int = 2
+
+
 class RisingSettings(_Model):
     window_hours: int = 48
     quota: dict[str, int] = Field(default_factory=lambda: {"repo": 10, "model": 5, "space": 3, "dataset": 3, "paper": 5})
+    by_source: dict[str, RisingSource] = Field(default_factory=dict)
 
 
 class AnalysisSettings(_Model):
@@ -530,6 +545,7 @@ class Settings(_Model):
     hackernews: HackerNewsSettings = Field(default_factory=HackerNewsSettings)
     bluesky: BlueskySettings = Field(default_factory=BlueskySettings)
     openrouter: OpenRouterSettings = Field(default_factory=OpenRouterSettings)
+    modelscope: ModelScopeSettings = Field(default_factory=ModelScopeSettings)
     gdelt: GdeltSettings = Field(default_factory=GdeltSettings)
     relevance: RelevanceSettings = Field(default_factory=RelevanceSettings)
     embed: EmbedSettings = Field(default_factory=EmbedSettings)
