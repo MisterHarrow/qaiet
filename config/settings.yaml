@@ -99,6 +99,8 @@ cluster:
   strict_kinds: [repo, model, dataset, space, paper, launch]
   join_only_kinds: [recap]        # AINews X bullets: join a story by link or similarity, never start one
   merge_threshold: 0.76           # two stories this similar (and sharing a name or link) are merged
+  merge_min_median: 0.55          # ...only if their items are this similar to each other (median over
+  merge_sample: 60                # the latest 60 of each); 2026-12-02, docs/clustering-drift-proposal.md
   entity_boost: 0.03              # added per shared name (company, product, person), max 2
 
 momentum:

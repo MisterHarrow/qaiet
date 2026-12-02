@@ -8,7 +8,9 @@ Each run only places items that have no story yet, in time order:
    name), joining the best story above `join_threshold` (`strict_join_threshold` for repos,
    models, datasets, spaces, papers and launches, whose descriptions are generic).
 3. Otherwise the item starts a new story, whose ID derives from the item's ID.
-Then near-identical stories that share a name are merged into the older one.
+Then near-identical stories that share a name are merged into the older one, unless their
+members are far apart from each other (`merge_min_median`): two averages can look alike while
+the stories under them are about different things.
 A story belongs to one desk (AI, energy, ...): items join, and stories merge with, stories of their own desk only.
 """
 
@@ -126,6 +128,7 @@ class _Story:
     dirty: bool = False
     loose: bool = False  # has a member outside the strict kinds (news, HN, posts...)
     desk: str = "ai"
+    vecs: list = field(default_factory=list)  # member vectors in the window, oldest first, then this run's
 
     @property
     def unit(self) -> np.ndarray:
@@ -135,6 +138,7 @@ class _Story:
         self.loose = self.loose or loose
         self.mean = (self.mean * self.count + vec) / (self.count + 1)
         self.count += 1
+        self.vecs.append(vec)
         self.first_at, self.last_at = min(self.first_at, at), max(self.last_at, at)
         self.entities.update(ents)
         self.keys |= keys
@@ -188,6 +192,7 @@ def _load_stories(store: Store, model: str, since: str, members: dict[str, list[
             continue
         st = _Story(r["id"], mean, r["item_count"], r["first_item_at"], r["last_item_at"], r["created_at"], desk=r["desk"] or "ai")
         st.loose = any(not m["strict"] for m in mem)
+        st.vecs = [m["vec"] for m in mem]
         for m in mem:
             st.entities.update(m["ents"])
             st.keys |= m["keys"]
@@ -249,7 +254,8 @@ def run(store: Store, model: str, cfg: ClusterSettings, now: datetime) -> Cluste
         else:
             target = story_id_for(it["id"])
             stories[target] = _Story(target, it["vec"].copy(), 1, it["event_at"], it["event_at"], iso(now),
-                                     Counter(it["ents"]), set(it["keys"]), is_new=True, dirty=True, loose=not it["strict"], desk=it["desk"])
+                                     Counter(it["ents"]), set(it["keys"]), is_new=True, dirty=True, loose=not it["strict"], desk=it["desk"],
+                                     vecs=[it["vec"]])
             stats.new_stories += 1
         for k in it["keys"]:
             key_index.setdefault(k, set()).add(target)
@@ -282,7 +288,8 @@ def run(store: Store, model: str, cfg: ClusterSettings, now: datetime) -> Cluste
 
 
 def _merge(stories: dict[str, _Story], cfg: ClusterSettings) -> list[tuple[str, str]]:
-    """Merge pairs above merge_threshold that share a name or a link; newer joins older."""
+    """Merge pairs above merge_threshold that share a name or a link, and whose members are close
+    enough to each other (`members_close`); newer joins older."""
     ids = list(stories)
     if len(ids) < 2:
         return []
@@ -303,11 +310,14 @@ def _merge(stories: dict[str, _Story], cfg: ClusterSettings) -> list[tuple[str, 
         shared_link = bool(sx.keys & sy.keys)
         if not shared_link and (not (sx.loose and sy.loose) or not set(sx.entities) & set(sy.entities)):
             continue
+        if not members_close(sx, sy, cfg):
+            continue
         older, newer = (sx, sy) if (sx.first_at, sx.id) <= (sy.first_at, sy.id) else (sy, sx)
         older.mean = (older.mean * older.count + newer.mean * newer.count) / (older.count + newer.count)
         older.count += newer.count
         older.first_at, older.last_at = min(older.first_at, newer.first_at), max(older.last_at, newer.last_at)
         older.entities.update(newer.entities)
+        older.vecs += newer.vecs
         older.keys |= newer.keys
         older.loose = older.loose or newer.loose
         older.dirty = True
@@ -316,3 +326,16 @@ def _merge(stories: dict[str, _Story], cfg: ClusterSettings) -> list[tuple[str, 
     for g in gone:
         stories.pop(g)
     return merges
+
+
+def members_close(a: _Story, b: _Story, cfg: ClusterSettings) -> bool:
+    """The median similarity between the two stories' latest members (`merge_sample` of each) reaches
+    `merge_min_median`. A big story's average is generic, so it can sit above merge_threshold to a
+    different story's average: on 2026-12-01 a 253-item theme of AI-risk warnings merged into a market
+    sell-off story that way (median 0.47 between their items). Stories with fewer than 3 vectors in
+    the window are too small to judge and merge as before."""
+    if not cfg.merge_min_median or len(a.vecs) < 3 or len(b.vecs) < 3:
+        return True
+    n = cfg.merge_sample
+    cross = np.stack(a.vecs[-n:]) @ np.stack(b.vecs[-n:]).T
+    return float(np.median(cross)) >= cfg.merge_min_median

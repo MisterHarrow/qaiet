@@ -105,3 +105,29 @@ def test_active_view_counts_outlets():
     cluster.run(st, EMB.name, CFG, NOW)
     views = stories.active(st, SourcesConfig(feeds=[]), NOW, 72)
     assert len(views) == 1 and views[0].outlets == ["ft", "nyt"] and views[0].items == 2
+
+
+def test_merge_needs_members_close_not_just_averages():
+    """Two stories whose averages look alike but whose items don't (as on 2026-12-01, when a theme of AI-risk
+    warnings merged into a market sell-off story) stay apart; tight stories still merge."""
+    import numpy as np
+    from collections import Counter
+
+    def story(sid, first, members, at="2026-11-25T00:00:00+00:00"):
+        vecs = [v / np.linalg.norm(v) for v in members]
+        return cluster._Story(sid, np.mean(vecs, axis=0), len(vecs), first, at, at, Counter({"nvidia": 1}), loose=True, vecs=vecs)
+
+    basis = np.eye(64)
+    loose = lambda offset, w: [w * basis[0] + np.sqrt(1 - w * w) * basis[offset + i] for i in range(10)]
+    cfg = ClusterSettings()
+    # Members 0.36 to each other across stories, but the two averages are 0.85 alike.
+    apart = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.6)), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.6))}
+    assert float(apart["a"].unit @ apart["b"].unit) >= cfg.merge_threshold
+    assert cluster._merge(apart, cfg) == [] and set(apart) == {"a", "b"}
+    assert cluster._merge(apart, ClusterSettings(merge_min_median=0)) == [("b", "a")]  # the old rule merged them
+    close = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.95)), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.95))}
+    assert cluster._merge(close, cfg) == [("b", "a")] and len(close["a"].vecs) == 20
+    # Too few vectors in the window to judge: merge as before.
+    small = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.6)[:2]), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.6))}
+    small["a"].mean = small["b"].mean.copy()
+    assert cluster._merge(small, cfg) == [("b", "a")]
