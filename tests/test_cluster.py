@@ -105,3 +105,54 @@ def test_active_view_counts_outlets():
     cluster.run(st, EMB.name, CFG, NOW)
     views = stories.active(st, SourcesConfig(feeds=[]), NOW, 72)
     assert len(views) == 1 and views[0].outlets == ["ft", "nyt"] and views[0].items == 2
+
+
+def test_merge_needs_members_close_not_just_averages():
+    """Two stories whose averages look alike but whose items don't (as on 2026-12-01, when a theme of AI-risk
+    warnings merged into a market sell-off story) stay apart; tight stories still merge."""
+    import numpy as np
+    from collections import Counter
+
+    def story(sid, first, members, at="2026-11-25T00:00:00+00:00"):
+        vecs = [v / np.linalg.norm(v) for v in members]
+        return cluster._Story(sid, np.mean(vecs, axis=0), len(vecs), first, at, at, Counter({"nvidia": 1}), loose=True, vecs=vecs)
+
+    basis = np.eye(64)
+    loose = lambda offset, w: [w * basis[0] + np.sqrt(1 - w * w) * basis[offset + i] for i in range(10)]
+    cfg = ClusterSettings()
+    # Members 0.36 to each other across stories, but the two averages are 0.85 alike.
+    apart = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.6)), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.6))}
+    assert float(apart["a"].unit @ apart["b"].unit) >= cfg.merge_threshold
+    assert cluster._merge(apart, cfg) == [] and set(apart) == {"a", "b"}
+    assert cluster._merge(apart, ClusterSettings(merge_min_median=0)) == [("b", "a")]  # the old rule merged them
+    close = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.95)), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.95))}
+    assert cluster._merge(close, cfg) == [("b", "a")] and len(close["a"].vecs) == 20
+    # Too few vectors in the window to judge: merge as before.
+    small = {"a": story("a", "2026-11-21T10:00:00+00:00", loose(1, 0.6)[:2]), "b": story("b", "2026-11-21T10:30:00+00:00", loose(20, 0.6))}
+    small["a"].mean = small["b"].mean.copy()
+    assert cluster._merge(small, cfg) == [("b", "a")]
+
+
+def test_big_story_needs_neighbours_not_just_its_average():
+    """A big story's average is generic: an item can be close to it while close to none of its members.
+    Then it may not join; small stories, and big ones with too few vectors in the window, still judge by the average."""
+    import numpy as np
+    from collections import Counter
+
+    basis = np.eye(64)
+    members = [0.6 * basis[0] + 0.8 * basis[1 + i] for i in range(40)]  # a theme: each member about its own thing
+    big = cluster._Story("a", np.mean(members, axis=0), 40, "x", "x", "x", Counter(), vecs=members)
+    cfg = ClusterSettings()
+    generic = basis[0]                                   # 0.6 to every member, about 0.99 to the average
+    assert float(big.unit @ generic) > cfg.confident_threshold
+    assert not cluster.has_neighbours(big, generic, 0.0, cfg)
+    on_topic = 0.6 * basis[0] + 0.8 * (basis[1] + basis[2] + basis[3]) / np.sqrt(3)  # close to three members
+    on_topic /= np.linalg.norm(on_topic)
+    assert cluster.has_neighbours(big, on_topic, 0.0, cfg)
+    assert cluster.has_neighbours(big, generic, 0.1, cfg)  # a shared name counts, as in the join
+    big.count = 29
+    assert cluster.has_neighbours(big, generic, 0.0, cfg)  # below big_story_size: the average decides
+    big.count, big.vecs = 40, members[:2]
+    assert cluster.has_neighbours(big, generic, 0.0, cfg)  # too few vectors to judge
+    assert cluster.has_neighbours(cluster._Story("a", big.mean, 40, "x", "x", "x", vecs=members), generic, 0.0,
+                                  ClusterSettings(big_story_size=0))
