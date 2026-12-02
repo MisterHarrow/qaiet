@@ -97,3 +97,21 @@ The week and month views' own grouping (`period_merge_threshold`) may join some 
 - **Summaries:** split stories get new IDs, so their summaries are written fresh on the next publish. Only the top 12 per view are summarized, so that is within the normal daily spend.
 - **Old data:** stories already merged stay merged; the change applies from the next publish.
 - **Before merging:** replay with `scratchpad/replay_cluster.py` (not in the repo; it would become a test or a `qa` subcommand), then check the front page in `qa serve`.
+
+## Follow-up: small stories (2026-12-02)
+
+After the first publish with the guard, two copies of one event stayed apart on the energy desk ("the US House passed the permitting bill", 9 and 11 items). Their averages were 0.82 alike, but the median between their items was 0.526, under 0.55.
+
+A replay from 24 November, with the latest database, tested two fixes:
+
+- **Lowering the bar to 0.50 everywhere:**
+  - It allowed 29 more merges.
+  - About 12 of them rejoined real duplicates.
+  - About 10 let theme stories of 130–185 items take in small stories, and the Huang sub-stories merged back into one story of 518 items.
+- **A size-aware bar,** `merge_min_median_small: 0.50` when both stories are under `big_story_size` (30), and 0.55 otherwise:
+  - It allowed 11 more merges, all between small stories.
+  - About 6 were real duplicates: Gaia (twice), EU gas storage, the Dots rollout, the Huang-hearing pieces and a Wall Street session.
+  - About 5 are loose small groupings: Indonesia's energy policy, EV batteries, governing AI agents, health statistics, EU AI policy.
+  - It left the big stories unchanged: still 6 stories of 100 or more items, and the largest is still 234.
+
+The size-aware bar is in place.
