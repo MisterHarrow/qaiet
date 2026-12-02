@@ -264,6 +264,7 @@ def _env() -> Environment:
     env.filters["signed"] = lambda v: "–" if v is None else (f"{v:+.2f}".replace("-", "−"))
     env.filters["date_range"] = date_range
     env.filters["day_label"] = day_label
+    env.filters["long_day"] = long_day
     env.filters["story_countries"] = story_countries
     env.filters["frame_rows"] = frame_rows
     env.filters["narrative_chart"] = narrative_chart
@@ -298,6 +299,12 @@ def day_label(d: str) -> str:
     """'2026-11-21' -> 'Sat 21 Nov'."""
     dt = datetime.fromisoformat(d)
     return f"{dt:%a} {dt.day} {dt:%b}"
+
+
+def long_day(d: str) -> str:
+    """'2026-11-21' -> '21 November 2026'."""
+    dt = datetime.fromisoformat(d)
+    return f"{dt.day} {dt:%B %Y}"
 
 
 def month_label(d: str) -> str:
@@ -677,8 +684,9 @@ def render_archive(editions: list[dict], out_dir: Path, tz: str = "Europe/Stockh
 
 
 def render_narratives(narratives: list[dict], out_dir: Path, tz: str = "Europe/Stockholm", min_days: int = 4, desk: dict | None = None,
-                      desks: list[dict] | None = None) -> Path:
-    """<desk>/narratives/ (ongoing, then ended) and one page per narrative at <desk>/narratives/<story id>/."""
+                      desks: list[dict] | None = None, since: str | None = None) -> Path:
+    """<desk>/narratives/ (ongoing, then ended) and one page per narrative at <desk>/narratives/<story id>/.
+    `since`: the day collection began, which the page names."""
     env = _env()
     prefix = (desk or {}).get("prefix", "")
     page_dir = out_dir / prefix / "narratives"
@@ -697,7 +705,7 @@ def render_narratives(narratives: list[dict], out_dir: Path, tz: str = "Europe/S
     ongoing = [n for n in narratives if n["ongoing"]]
     ended = [n for n in narratives if not n["ongoing"]]
     root = "../" * (depth + 1)
-    html = env.get_template("narratives.html.j2").render(ongoing=ongoing, ended=ended, root=root, min_days=min_days, seal_defs=seal_defs(narratives),
+    html = env.get_template("narratives.html.j2").render(ongoing=ongoing, ended=ended, root=root, min_days=min_days, since=since, seal_defs=seal_defs(narratives),
                                                          **_desk_context(root, desk, desks))
     (page_dir / "index.html").write_text(html, encoding="utf-8")
     shutil.copytree(HERE / "static", out_dir / "static", dirs_exist_ok=True)

@@ -903,7 +903,9 @@
         b.tabIndex = n === k ? 0 : -1;
       });
     }
-    show(0);
+    // A panel marked data-default opens first (the GPU tabs open on All providers); otherwise the first.
+    var first = panels.findIndex(function (p) { return p.hasAttribute("data-default"); });
+    show(first < 0 ? 0 : first);
     if (set.hasAttribute("data-even")) even(set, panels);
   }
   // Every panel of a [data-even] tabset is the height of the first (Benjamin, 2026-12-01: "each tab is the same
@@ -956,3 +958,97 @@
     window.addEventListener("load", layout);
   }
 })();
+
+// Sortable tables (Benjamin, 2026-12-02: "add sort to each column in the GPU analysis table, all tabs"). A
+// table[data-sortable] gets a button in each column heading of its last heading row: the first click sorts
+// cheapest (or A to Z) first, the second dearest first, the third back to the page's order. A cell's data-v is its
+// value; without one its text is (numbers when it reads as one). Dashes and "reserved" go last either way. Rows
+// with data-pin stay where they are (World on top; Median and the trend below), and group rows (.gp-area) are
+// hidden while sorted, so the providers sort as one list. Tables sharing a data-sort-group (the two halves of a
+// region list) sort as one list, refilled in their own sizes. Without JS the tables keep the page's order.
+(function () {
+  var tables = Array.prototype.slice.call(document.querySelectorAll("table[data-sortable]"));
+  var groups = {};
+  tables.forEach(function (t) {
+    var key = t.getAttribute("data-sort-group");
+    if (key) (groups[key] = groups[key] || []).push(t); else setup([t]);
+  });
+  Object.keys(groups).forEach(function (k) { setup(groups[k]); });
+
+  function value(cell) {
+    if (!cell) return null;
+    var v = cell.getAttribute("data-v");
+    if (v !== null && v !== "") return parseFloat(v);
+    if (cell.classList.contains("none")) return null;
+    var text = cell.textContent.trim();
+    var n = parseFloat(text.replace(/[$,×]/g, ""));
+    return /^[$\d.,×\s-]+$/.test(text) && !isNaN(n) ? n : text.toLowerCase();
+  }
+  function setup(list) {
+    var spots = [];  // each sortable row's home: its tbody and place, to restore the page's order
+    var counts = list.map(function (t) {
+      var rows = Array.prototype.slice.call(t.tBodies).reduce(function (a, b) { return a.concat(Array.prototype.slice.call(b.rows)); }, []);
+      var movable = rows.filter(function (r) { return !r.hasAttribute("data-pin") && !r.classList.contains("gp-area"); });
+      movable.forEach(function (r) { spots.push({ row: r, body: r.parentNode, next: null }); });
+      return movable.length;
+    });
+    spots.forEach(function (s) { s.after = s.row.previousElementSibling; });
+    var areas = list.map(function (t) { return Array.prototype.slice.call(t.querySelectorAll(".gp-area")); })
+      .reduce(function (a, b) { return a.concat(b); }, []);
+    var heads = list.map(function (t) { var h = t.tHead; return h ? Array.prototype.slice.call(h.rows[h.rows.length - 1].cells) : []; });
+    var state = { col: -1, dir: 0 };
+    heads.forEach(function (cells) {
+      cells.forEach(function (th, col) {
+        if (th.tagName !== "TH") return;
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "sort-b";
+        while (th.firstChild) b.appendChild(th.firstChild);
+        var mark = document.createElement("span");
+        mark.className = "sort-i";
+        mark.setAttribute("aria-hidden", "true");
+        b.appendChild(mark);
+        th.appendChild(b);
+        b.addEventListener("click", function () {
+          if (state.col === col) state.dir = state.dir === 1 ? -1 : state.dir === -1 ? 0 : 1;
+          else { state.col = col; state.dir = 1; }
+          apply();
+        });
+      });
+    });
+    function apply() {
+      heads.forEach(function (cells) {
+        cells.forEach(function (th, col) {
+          if (state.dir && col === state.col) th.setAttribute("aria-sort", state.dir === 1 ? "ascending" : "descending");
+          else th.removeAttribute("aria-sort");
+        });
+      });
+      if (!state.dir) { restore(); return; }
+      var rows = spots.map(function (s) { return s.row; });
+      var sorted = rows.slice().sort(function (a, b) {
+        var x = value(a.cells[state.col]), y = value(b.cells[state.col]);
+        if (x === null && y === null) return rows.indexOf(a) - rows.indexOf(b);
+        if (x === null) return 1;
+        if (y === null) return -1;
+        var d = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y));
+        return state.dir * d || rows.indexOf(a) - rows.indexOf(b);
+      });
+      areas.forEach(function (a) { a.hidden = true; });
+      var k = 0;
+      list.forEach(function (t, n) {
+        var body = t.tBodies[0];
+        var pinEnd = Array.prototype.slice.call(body.rows).filter(function (r) { return r.hasAttribute("data-pin") && r.getAttribute("data-pin") !== "top"; })[0] || null;
+        sorted.slice(k, k + counts[n]).forEach(function (r) { body.insertBefore(r, pinEnd); });
+        k += counts[n];
+      });
+    }
+    function restore() {
+      areas.forEach(function (a) { a.hidden = false; });
+      spots.forEach(function (s) {
+        if (s.after && s.after.parentNode === s.body) s.body.insertBefore(s.row, s.after.nextSibling);
+        else s.body.insertBefore(s.row, s.body.firstChild);
+      });
+    }
+  }
+})();
+

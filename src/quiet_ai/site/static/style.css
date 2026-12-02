@@ -673,6 +673,7 @@ summary:hover { color: var(--ink); }
 .gap li:first-child, .rgroup li:first-child { border-top: 0; }
 .g-head { margin: 0; font-size: 0.95rem; overflow-wrap: anywhere; }
 .gap .num { margin: 0.2rem 0 0; }
+.g-about { margin: 0.2rem 0 0; font-size: 0.88rem; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
 
 .rising-filters { margin-top: 1rem; }
 /* Model prices: one small table per company, in columns like Rising. Numbers in mono, ink only. */
@@ -829,10 +830,19 @@ summary:hover { color: var(--ink); }
 .legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font: 0.7rem/1.5 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; }
 
 .geo-box > summary::before { content: ""; position: absolute; inset: -0.6rem -0.35rem; }
+/* Sortable tables (app.js): the column headings become buttons that look like the headings; an arrow shows the order. */
+.sort-b { all: unset; cursor: pointer; font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; white-space: nowrap; }
+.sort-b:hover { color: var(--ink); }
+.sort-b:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+.sort-i { display: inline-block; width: 0.7em; margin-left: 0.15em; text-align: left; }
+th[aria-sort] .sort-b { color: var(--ink); }
+th[aria-sort="ascending"] .sort-i::before { content: "↑"; }
+th[aria-sort="descending"] .sort-i::before { content: "↓"; }
+
 /* Hit areas: small controls get an invisible pad, so a finger finds them (about 44px tall) without anything moving. */
-.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary, .gpu-regions > summary, .gpu-r > summary, .gpu-fold > summary, .tabs button, .tab-more { position: relative; }
+.sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary, .gpu-regions > summary, .gpu-r > summary, .gpu-fold > summary, .tabs button, .tab-more, .sort-b { position: relative; }
 .info::after { content: ""; position: absolute; inset: -0.7rem; }
-.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after, .gpu-regions > summary::after, .gpu-r > summary::after, .gpu-fold > summary::after, .tabs button::after, .tab-more::after {
+.sitenav a::after, .theme-toggle::after, .periods a::after, .filters button::after, .card-foot summary::after, .open-source::after, .toc a::after, .tray-close::after, .speed button::after, .data-strip .eyebrow-note a::after, .mp-co summary::after, .gpu-regions > summary::after, .gpu-r > summary::after, .gpu-fold > summary::after, .tabs button::after, .tab-more::after, .sort-b::after {
   content: ""; position: absolute; inset: -0.6rem -0.35rem;
 }
 .card-foot summary::after { inset: -0.9rem -0.6rem -0.9rem -1.1rem; }

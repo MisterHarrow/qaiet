@@ -282,7 +282,8 @@ def _render_site(store: Store, settings, sources, now: datetime, editions: dict[
         folder = archive.desk_dir(ROOT / settings.site.editions_dir, d["key"])
         site_build.render_archive(archive.load_frozen(folder), out, tz, d, desks, spoken)
         site_build.render_sentiment(sentiment_mod.history(store, desk=d["key"]), out, tz, d, desks)
-        site_build.render_narratives(narratives_mod.detect(store, settings, sources, now, d["key"]), out, tz, settings.narratives.min_days, d, desks)
+        site_build.render_narratives(narratives_mod.detect(store, settings, sources, now, d["key"]), out, tz, settings.narratives.min_days, d, desks,
+                                     narratives_mod.tracked_since(store, settings))
     site_build.render_about(about_context(store, settings, sources, load_accounts(), now, gold=GOLD, crosscheck=crosscheck_path()), out, tz)
     site_build.render_404(out)
     site_build.write_host_config(out)

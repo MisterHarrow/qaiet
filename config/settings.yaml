@@ -134,7 +134,7 @@ analysis:
   news_prompt: news_label_v3      # prompt files in src/quiet_ai/llm/prompts/; the version is stored on each label
   builder_prompt: builder_label_v1
   summary_prompt: story_summary_v5    # v4 added frames; v5 (2026-12-02) dated headlines, one event, no false "as"
-  weather_prompt: weather_v4      # v4 (2026-12-02): says what happened, no "Policy-heavy day" label
+  weather_prompt: weather_v5      # v5 (2026-12-02): names the rising builder projects, not a category
   summarize_top: 12               # Sonnet summaries for the top stories only
   # Cost control: a big story gains items every run, so refresh its summary only when it grew by
   # about 30% (at least 3 items) or gained about 20% more outlets (at least 1), or its labels moved.

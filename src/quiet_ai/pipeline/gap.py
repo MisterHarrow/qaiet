@@ -38,10 +38,10 @@ def compute(store: Store, settings: Settings, sources: SourcesConfig, scores: li
     def entry(s: StoryScore, n: int) -> dict:
         e = story_entry(store, sources, s, n)
         b = e["builders"]
-        link = (b["hn"][0]["url"] if b["hn"] else b["repos"][0]["url"] if b["repos"] else
-                b["models"][0]["url"] if b["models"] else b["papers"][0]["url"] if b["papers"] else None)
+        lead = next((b[k][0] for k in ("hn", "repos", "models", "papers") if b.get(k)), None)
         return {"id": e["id"], "headline": e["headline"], "track": e["track"], "outlets": e["outlets"], "countries": e["countries"],
-                "stance_summary": e["stance_summary"], "builders_line": e["builders_line"], "link": link}
+                "stance_summary": e["stance_summary"], "builders_line": e["builders_line"],
+                "link": lead["url"] if lead else None, "about": lead.get("about") if lead else None}
 
     return {
         "builders_not_press": [entry(s, n) for n, s in enumerate(quiet_press[: g.max_items], 1)],
