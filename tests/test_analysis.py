@@ -161,6 +161,33 @@ def test_summary_material_withholds_opted_out_text(settings):
     assert "Hacker News: Nvidia reinstates Huang (300 points" in text
 
 
+def test_summary_material_dates_headlines_for_v5(settings):
+    entry = {"outlets": 2, "countries": 2, "builders": {"hn": [], "repos": [], "models": [], "papers": [], "official": [], "social": 0},
+             "coverage": [
+                 {"stance": "-1", "items": [{"outlet": "Later", "country": "SG", "kind": "news", "title": "Asian stocks fall", "title_en": None,
+                                             "published_at": "2026-11-25T08:00:00+00:00", "frame": None, "evidence": [], "llm_opt_out": False}]},
+                 {"stance": "1", "items": [{"outlet": "Earlier", "country": "US", "kind": "news", "title": "Nvidia shares soar 31%", "title_en": None,
+                                            "published_at": "2026-11-23T20:00:00+00:00", "frame": None, "evidence": [], "llm_opt_out": False}]},
+             ]}
+    plain = summarize.material(entry)
+    assert "2026-11" not in plain and plain.index("Later") < plain.index("Earlier")  # v4 and older: as before
+    text = summarize.material(entry, with_dates=True)
+    assert "Headlines from 2026-11-23 to 2026-11-25, oldest first" in text
+    assert text.index("- 2026-11-23 Earlier (US)") < text.index("- 2026-11-25 Later (SG)")
+    assert summarize.dated(settings.analysis.summary_prompt) and not summarize.dated("story_summary_v4")
+    # A big story: v5 shares the headlines out by stance; before, the critical groups filled them all.
+    item = lambda n, s: {"outlet": f"{s}{n}", "country": "US", "kind": "news", "title": "t", "title_en": None,
+                         "published_at": "2026-11-24T00:00:00+00:00", "frame": None, "evidence": [], "llm_opt_out": False}
+    entry["coverage"] = [{"stance": "-1", "items": [item(n, "crit") for n in range(60)]},
+                         {"stance": "1", "items": [item(n, "pos") for n in range(30)]},
+                         {"stance": "0", "items": [item(n, "neu") for n in range(2)]}]
+    assert summarize.material(entry).count("- pos") == 0
+    big = summarize.material(entry, with_dates=True)
+    assert (big.count("- 2026-11-24 crit"), big.count("- 2026-11-24 pos"), big.count("- 2026-11-24 neu")) == (26, 13, 1)
+    assert "40 of 92 outlets shown, each stance in proportion" in big
+    assert summarize.dated("story_summary_desk_v2") and not summarize.dated("story_summary_desk_v1")
+
+
 def test_budget_reached_skips_llm_but_still_ranks(settings):
     st = seeded_store(settings)
     fake = FakeAnthropic()
