@@ -101,6 +101,10 @@ cluster:
   merge_threshold: 0.76           # two stories this similar (and sharing a name or link) are merged
   merge_min_median: 0.55          # ...only if their items are this similar to each other (median over
   merge_sample: 60                # the latest 60 of each); 2026-12-02, docs/clustering-drift-proposal.md
+  big_story_size: 30              # an item joins a story this big only if at least `neighbours` of its
+  neighbours: 3                   # latest `neighbour_sample` members reach `neighbour_threshold` with it
+  neighbour_threshold: 0.70       # (plus the name boost); else the next-best story is tried
+  neighbour_sample: 200
   entity_boost: 0.03              # added per shared name (company, product, person), max 2
 
 momentum:

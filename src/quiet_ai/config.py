@@ -165,6 +165,10 @@ class ClusterSettings(_Model):
     merge_threshold: float = 0.76
     merge_min_median: float = 0.55  # 0 turns the members check off
     merge_sample: int = 60
+    big_story_size: int = 30        # 0 turns the neighbour check off
+    neighbours: int = 3
+    neighbour_threshold: float = 0.70
+    neighbour_sample: int = 200
     entity_boost: float = 0.03
 
 

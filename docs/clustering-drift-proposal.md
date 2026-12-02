@@ -1,15 +1,26 @@
 # Stopping stories from turning into themes (proposal, 2026-12-02)
 
-**Status:** step 1 (the merge guard, N) is in place: `cluster.merge_min_median: 0.55`, `merge_sample: 60`, `cluster.members_close`. It uses the member vectors in the 72-hour window. A story with fewer than 3 vectors there merges as before. Step 2 (M) is not done.
+**Status:** both steps are in place.
+- **Step 1, the merge guard (N):** `cluster.merge_min_median: 0.55`, `merge_sample: 60`, `cluster.members_close`.
+- **Step 2, the neighbour check (M):** `big_story_size: 30`, `neighbours: 3`, `neighbour_threshold: 0.70`, `neighbour_sample: 200`, `cluster.has_neighbours`. If the best story fails it, the next-best is tried.
+
+Both use the member vectors in the 72-hour window. A story with too few vectors there is judged as before.
 
 Replaying the real `cluster.run` over the 14 publishes since 24 November (on a copy of the database):
 
-| | Merges | Largest story | The 25 November sell-off |
-|---|---|---|---|
-| Old rule | 56 | 647 items: the Huang aftermath, the market slide, AI-risk warnings and OpenAI's limits together | Inside the 647 |
-| Merge guard | 24 | 520 items (the Huang story); AI-risk warnings 320 | Its own story of 24 items, all market headlines |
+| | Merges | Huang story | AI-risk warnings | The 25 Nov sell-off | Stories of 5+ items | Items alone |
+|---|---|---|---|---|---|---|
+| Old rules | 56 | 647, merged with the market slide, the AI-risk warnings and OpenAI's limits | (in the 647) | (in the 647) | 218 | 4,853 |
+| N | 24 | 520 | 320 | 24 items, all market headlines | 245 | 4,854 |
+| N + M | 32 | 529 | 108 | 26 | 259 | 4,924 |
 
-The 320-item AI-risk story grew by joining, not merging; that is what step 2 is for.
+Under N + M, Amodei's "human control" remarks (33 items) and OpenAI's proposed limits (23) are stories of their own.
+
+What M leaves loose:
+- The 108-item AI-risk story is still a mix of "AI at work and in society" pieces.
+- A 104-item Nvidia story mixes chip smuggling, Nvidia's cut to gamers' GPU supply and its executives.
+
+M doesn't split the Huang story in the real replay, unlike the earlier simulation: its items share "Nvidia" and "Huang", and the name boost counts toward the neighbour check as it does toward the join.
 
 ## The case
 

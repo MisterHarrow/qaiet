@@ -7,6 +7,9 @@ Each run only places items that have no story yet, in time order:
 2. Otherwise cosine similarity to existing story centroids (plus a small boost per shared
    name), joining the best story above `join_threshold` (`strict_join_threshold` for repos,
    models, datasets, spaces, papers and launches, whose descriptions are generic).
+   A big story (`big_story_size` items) also needs the item close to some of its actual
+   members (`has_neighbours`): its average is generic, so headlines about other things
+   reach it too. If the best story fails that, the next one is tried.
 3. Otherwise the item starts a new story, whose ID derives from the item's ID.
 Then near-identical stories that share a name are merged into the older one, unless their
 members are far apart from each other (`merge_min_median`): two averages can look alike while
@@ -241,9 +244,12 @@ def run(store: Store, model: str, cfg: ClusterSettings, now: datetime) -> Cluste
             shared = boost > 0
             gated = (sims + boost >= thresholds) & ((sims >= cfg.confident_threshold) | shared | (thresholds > cfg.join_threshold))
             margin = np.where(gated, sims + boost - thresholds, -1.0)
-            best = int(np.argmax(margin))
-            if margin[best] >= 0:
-                target, how = ids[best], "similarity"
+            for best in np.argsort(-margin, kind="stable"):
+                if margin[best] < 0:
+                    break
+                if has_neighbours(stories[ids[best]], it["vec"], float(boost[best]), cfg):
+                    target, how = ids[best], "similarity"
+                    break
         if not target and it["kind"] in join_only:
             stats.unplaced += 1
             continue
@@ -326,6 +332,16 @@ def _merge(stories: dict[str, _Story], cfg: ClusterSettings) -> list[tuple[str, 
     for g in gone:
         stories.pop(g)
     return merges
+
+
+def has_neighbours(st: _Story, vec: np.ndarray, boost: float, cfg: ClusterSettings) -> bool:
+    """For a story of `big_story_size` items or more: at least `neighbours` of its latest members
+    (`neighbour_sample`) reach `neighbour_threshold` with the item (plus the same name boost as the
+    join). Smaller stories, and big ones with too few vectors in the window to judge, pass."""
+    if not cfg.big_story_size or st.count < cfg.big_story_size or len(st.vecs) < cfg.neighbours:
+        return True
+    sims = np.stack(st.vecs[-cfg.neighbour_sample:]) @ vec + boost
+    return int((sims >= cfg.neighbour_threshold).sum()) >= cfg.neighbours
 
 
 def members_close(a: _Story, b: _Story, cfg: ClusterSettings) -> bool:
