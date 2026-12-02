@@ -164,6 +164,7 @@ class ClusterSettings(_Model):
     join_only_kinds: list[str] = Field(default_factory=lambda: ["recap"])  # join a story, never start one
     merge_threshold: float = 0.76
     merge_min_median: float = 0.55  # 0 turns the members check off
+    merge_min_median_small: float = 0.50  # when both stories are under big_story_size; 0: same as merge_min_median
     merge_sample: int = 60
     big_story_size: int = 30        # 0 turns the neighbour check off
     neighbours: int = 3

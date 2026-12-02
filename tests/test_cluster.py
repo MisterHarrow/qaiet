@@ -156,3 +156,23 @@ def test_big_story_needs_neighbours_not_just_its_average():
     assert cluster.has_neighbours(big, generic, 0.0, cfg)  # too few vectors to judge
     assert cluster.has_neighbours(cluster._Story("a", big.mean, 40, "x", "x", "x", vecs=members), generic, 0.0,
                                   ClusterSettings(big_story_size=0))
+
+
+def test_small_stories_merge_at_a_lower_median():
+    """Two small stories about one event (median ~0.52 between their items) merge; the same pair blocks once
+    either story is big, where a low median means a theme taking in a story."""
+    import numpy as np
+    from collections import Counter
+
+    basis = np.eye(64)
+    w = np.sqrt(0.52)  # members of the two stories meet at 0.52
+    def story(sid, first, offset, count):
+        vecs = [w * basis[0] + np.sqrt(1 - w * w) * basis[offset + i] for i in range(10)]
+        return cluster._Story(sid, np.mean(vecs, axis=0), count, first, first, first, Counter({"house": 1}), loose=True, vecs=vecs)
+
+    cfg = ClusterSettings()
+    pair = lambda na, nb: {"a": story("a", "2026-12-01T10:00:00+00:00", 1, na), "b": story("b", "2026-12-01T11:00:00+00:00", 20, nb)}
+    assert cluster._merge(pair(9, 11), cfg) == [("b", "a")]
+    assert cluster._merge(pair(9, 40), cfg) == []
+    assert cluster._merge(pair(9, 11), ClusterSettings(merge_min_median_small=0)) == []
+    assert cluster._merge(pair(9, 11), ClusterSettings(big_story_size=0)) == []

@@ -349,9 +349,15 @@ def members_close(a: _Story, b: _Story, cfg: ClusterSettings) -> bool:
     `merge_min_median`. A big story's average is generic, so it can sit above merge_threshold to a
     different story's average: on 2026-12-01 a 253-item theme of AI-risk warnings merged into a market
     sell-off story that way (median 0.47 between their items). Stories with fewer than 3 vectors in
-    the window are too small to judge and merge as before."""
+    the window are too small to judge and merge as before.
+    Two small stories (both under `big_story_size`) need only `merge_min_median_small`: same-event
+    duplicates split across a day sit around 0.50-0.55 (on 2026-12-02 two copies of "the US House
+    passed the permitting bill", 9 and 11 items, had 0.526), while the merges that grow themes all
+    involve a big story."""
     if not cfg.merge_min_median or len(a.vecs) < 3 or len(b.vecs) < 3:
         return True
+    small = bool(cfg.big_story_size) and max(a.count, b.count) < cfg.big_story_size
+    floor = min(cfg.merge_min_median, cfg.merge_min_median_small) if small and cfg.merge_min_median_small else cfg.merge_min_median
     n = cfg.merge_sample
     cross = np.stack(a.vecs[-n:]) @ np.stack(b.vecs[-n:]).T
-    return float(np.median(cross)) >= cfg.merge_min_median
+    return float(np.median(cross)) >= floor
