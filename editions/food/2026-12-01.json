@@ -1,0 +1,3510 @@
+{
+ "generated_at": "2026-12-01T07:00:18+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Economics-led day, with trade and commodity prices in focus, alongside aid cuts leaving Afghan families short of food and El Niño hunger warnings.",
+ "terms": [
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 5,
+   "size": 4
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "south africa",
+   "label": "South Africa",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "wheat",
+   "label": "wheat",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "afghanistan",
+   "label": "Afghanistan",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "barley",
+   "label": "barley",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "belarus",
+   "label": "Belarus",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 3,
+   "stories": 3
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-da9bc3f476",
+   "rank": 1,
+   "momentum": 0.2942,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Large cuts in international aid have left many Afghan families without enough food as winter begins.",
+   "track": "economic",
+   "summary": {
+    "headline": "Large cuts in international aid have left many Afghan families without enough food as winter begins.",
+    "track": "economic",
+    "coverage": "Both outlets, Dawn in Pakistan and Free Malaysia Today in Malaysia, run the same headline and report the story plainly. Coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report aid cuts and rising Afghan hunger plainly",
+      "outlets": [
+       "Dawn",
+       "Free Malaysia Today"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Massive aid cuts leave Afghan families going hungry",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2048302/massive-aid-cuts-leave-afghan-families-going-hungry",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Massive aid cuts leave Afghan families going hungry"
+       ],
+       "rationale": "Aid cuts and a hunger crisis are described with strong alarm about families going without food.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Massive aid cuts leave Afghan families going hungry",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/01/massive-aid-cuts-leave-afghan-families-going-hungry",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "hunger was worsening rapidly as the country entered the harsh winter months"
+       ],
+       "rationale": "WFP warns hunger is worsening rapidly, a strongly alarmed tone about food shortage.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2048302/massive-aid-cuts-leave-afghan-families-going-hungry",
+    "title": "Massive aid cuts leave Afghan families going hungry",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "AFP",
+    "Afghanistan",
+    "Ghazni",
+    "WFP"
+   ],
+   "terms": [
+    "afghanistan"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2a6b943079",
+   "rank": 2,
+   "momentum": 0.2894,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Three outlets report on grocer animal welfare labels, Grupo Mateus results, and Europe's soybean meal prices before its deforestation law.",
+   "track": "economic",
+   "summary": {
+    "headline": "Three outlets report on grocer animal welfare labels, Grupo Mateus results, and Europe's soybean meal prices before its deforestation law.",
+    "track": "economic",
+    "coverage": "The three outlets cover three different angles. Radio-Canada is critical of grocers, Globo Rural is upbeat about a retailer's growth, and g1 reports a price gap neutrally.",
+    "frames": [
+     {
+      "frame": "Criticize grocers for shifting animal welfare responsibility onto suppliers",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "frame": "Celebrate Grupo Mateus for strong revenue growth in wholesale and retail",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report the soybean meal price gap ahead of the EU law",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 7,
+      "0": 9,
+      "1": 21,
+      "2": 3,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 7,
+    "0": 9,
+    "1": 21,
+    "2": 3,
+    "unclear": 5,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Radio-Canada",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "« Certifié bien-être animal » : les épiciers se cachent derrière leurs fournisseurs",
+       "title_en": "\"Certified animal welfare\": grocers hide behind their suppliers",
+       "url": "https://ici.radio-canada.ca/article/info/2303635/animaux-cruaute-epicerie-eleveurs-cochons-certification",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "les épiciers se cachent derrière leurs fournisseurs",
+        "refusent de préciser comment ils vérifient"
+       ],
+       "rationale": "Criticizes grocers for not disclosing animal welfare verification.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "A melhor do agronegócio em Atacado e Varejo: Grupo Mateus",
+       "title_en": "Best in agribusiness in Wholesale and Retail: Grupo Mateus",
+       "url": "https://globorural.globo.com/especiais/melhores-do-agronegocio/noticia/2026/11/a-melhor-do-agronegocio-em-atacado-e-varejo-grupo-mateus.ghtml",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "alta anual de 19,8% na receita líquida"
+       ],
+       "rationale": "Promotional award piece touting strong revenue growth for the retailer.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
+       "title_en": "Europe pays more for Argentine soybean meal than Brazilian ahead of anti-deforestation law",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Europa paga mais pelo farelo de soja da Argentina que pelo do…"
+       ],
+       "rationale": "Compares Argentine and Brazilian soybean meal prices amid the anti-deforestation law, a rivalry angle with neutral tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/especiais/melhores-do-agronegocio/noticia/2026/11/a-melhor-do-agronegocio-em-defensivos-agricolas-ihara.ghtml",
+    "title": "Best in agribusiness in Crop Protection: Ihara",
+    "official": false
+   },
+   "items": 46,
+   "entities": [
+    "3corações",
+    "ART SOLUTION EAS",
+    "Abiove",
+    "Abras",
+    "AgResource Brasil",
+    "AgRural",
+    "Agro France",
+    "Agrícola Famosa",
+    "América Latina",
+    "André Pessôa",
+    "Anec",
+    "Argentina",
+    "Associação Brasileira das Indústrias de Óleos Vegetais",
+    "Associação Brasileira de Supermercados",
+    "Associação Nacional dos Exportadores de Cereais",
+    "BHP",
+    "BTG",
+    "Ballagro",
+    "Belgo Arames",
+    "Boa Safra",
+    "Brasil",
+    "CTC",
+    "Canadá",
+    "Carlos Arturo Mallorquin Junior",
+    "Cassiano Ribeiro",
+    "Cepea",
+    "Certifié bien-être animal",
+    "Colina (SP)",
+    "Conab",
+    "Cremona",
+    "El Niño",
+    "Eloizo Gomes Afonso Durães",
+    "Equador",
+    "Esalq/USP",
+    "Europa",
+    "Fazenda Senepol 3M",
+    "Filipinas",
+    "Ford",
+    "GWM",
+    "Gilberto",
+    "Globo Rural",
+    "Goiás",
+    "Grupo Mateus",
+    "Grupo Piracanjuba",
+    "Ihara",
+    "Inpasa",
+    "Irineu Boff",
+    "Itaú BBA",
+    "JBS",
+    "José Carlos Geraldo",
+    "José de Barros França",
+    "Laticínios Bela Vista",
+    "Luiz Felipe do Valle Silva do Quental de Menezes",
+    "MT",
+    "Matopiba",
+    "Melhores do Agronegócio",
+    "Novo Atacarejo",
+    "Oleoplan",
+    "Paraguai",
+    "Piracanjuba",
+    "Poer P30",
+    "Projeto Jansen",
+    "R$ 19 o quilo",
+    "Rainforest Alliance",
+    "SLC Agrícola",
+    "Serasa Experian",
+    "União Europeia",
+    "Zootecniche",
+    "agroindústria brasileira",
+    "agronegócio brasileiro",
+    "cana-de-açúcar",
+    "farelo de soja",
+    "soja",
+    "suinocultura brasileira"
+   ],
+   "terms": [
+    "argentina",
+    "brasil",
+    "el niño"
+   ],
+   "narrative": {
+    "id": "s-2a6b943079",
+    "days": 5,
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "outlets": 3,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.25
+     }
+    ],
+    "stance": {
+     "-2": 1,
+     "-1": 7,
+     "0": 9,
+     "1": 21,
+     "2": 3,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "mean": 0.44
+   }
+  },
+  {
+   "id": "s-3ee85a528c",
+   "rank": 3,
+   "momentum": 0.276,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agricultural commodity prices moved unevenly in late November, with sugar and wheat falling and soybean and rapeseed prices rebounding.",
+   "track": "economic",
+   "summary": {
+    "headline": "Agricultural commodity prices moved unevenly in late November, with sugar and wheat falling and soybean and rapeseed prices rebounding.",
+    "track": "economic",
+    "coverage": "Both outlets report market price moves plainly. Globo Rural (Brazil) looks at the monthly decline led by sugar and wheat, while Réussir (France) covers a daily rebound in oilseeds.",
+    "frames": [
+     {
+      "frame": "Report the monthly drop in sugar and wheat prices",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report the rebound in soybean and rapeseed prices",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Açúcar e trigo lideram quedas das commodities agrícolas em novembro",
+       "title_en": "Sugar and wheat lead declines in agricultural commodities in November",
+       "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/acucar-e-trigo-lideram-quedas-das-commodities-agricolas-em-novembro.ghtml",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "As maiores baixas foram do açúcar e do trigo, que caíram quase…"
+       ],
+       "rationale": "Descriptive market reporting of commodity price declines.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Marché des oléagineux du 27 novembre 2026 : Forte remontée des cours pour le soja sur le Cbot et pour le colza sur Euronext",
+       "title_en": "Oilseed market of November 27, 2026: strong rebound in soybean prices on the CBOT and rapeseed on Euronext",
+       "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-27-novembre-2026-forte-remontee-des-cours-pour-le-soja-sur-le",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Forte remontée des cours pour le soja sur le Cbot"
+       ],
+       "rationale": "Market update reporting a price rebound factually.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/marche-des-cereales-du-27-novembre-2026-prix-du-ble-et-du-mais-en-hausse-portes-par-la",
+    "title": "Cereal market of November 27, 2026: wheat and corn prices rise, driven by global demand and Black Sea tensions",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Cbot",
+    "Euronext",
+    "La Dépêche",
+    "açúcar",
+    "dólar",
+    "mer Noire",
+    "real",
+    "trigo"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6d899dbf71",
+   "rank": 4,
+   "momentum": 0.2511,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brazil pressed the EU for a technical decision on animal protein sales as its chicken exports to the bloc hit a record.",
+   "track": "economic",
+   "summary": {
+    "headline": "Brazil pressed the EU for a technical decision on animal protein sales as its chicken exports to the bloc hit a record.",
+    "track": "economic",
+    "coverage": "Coverage splits by country. Brazil's Globo Rural stresses the government's push for a technical EU decision, while France's Réussir reports record Brazilian chicken export volumes.",
+    "frames": [
+     {
+      "frame": "Stress Brazil's diplomatic push for a technical EU decision on animal proteins",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report record Brazilian chicken exports to the EU in plain terms",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Brasil cobra decisão técnica da UE sobre venda de proteínas animais",
+       "title_en": "Brazil demands technical decision from EU on animal protein sales",
+       "url": "https://globorural.globo.com/pecuaria/noticia/2026/11/brasil-cobra-decisao-tecnica-da-ue-sobre-venda-de-proteinas-animais.ghtml",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "O governo brasileiro tem insistido com diplomatas"
+       ],
+       "rationale": "Government pressure and criticism of EU delay on animal protein trade.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Poulet : jamais le Brésil n’a exporté autant vers l’UE qu’en 2026",
+       "title_en": "Chicken: Brazil has never exported as much to the EU as in 2026",
+       "url": "https://www.reussir.fr/articles/poulet-jamais-le-bresil-na-exporte-autant-vers-lue-quen-2026",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "jamais le Brésil n’a exporté autant vers l’UE"
+       ],
+       "rationale": "Factual trade data reported without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/pecuaria/noticia/2026/11/brasil-cobra-decisao-tecnica-da-ue-sobre-venda-de-proteinas-animais.ghtml",
+    "title": "Brazil demands technical decision from EU on animal protein sales",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brasil",
+    "Brésil",
+    "Union Européenne",
+    "União Europeia"
+   ],
+   "terms": [
+    "brasil"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-134a1b5c1e",
+   "rank": 5,
+   "momentum": 0.221,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets worldwide report on El Niño's expected effects on harvests, food security and hunger, with the UN and FAO warning of rising famine risk.",
+   "track": "economic",
+   "summary": {
+    "headline": "Outlets worldwide report on El Niño's expected effects on harvests, food security and hunger, with the UN and FAO warning of rising famine risk.",
+    "track": "economic",
+    "coverage": "Most outlets, in Africa, Asia, Latin America and the UN system, frame El Niño as a threat to food, farming or livelihoods. Daily Maverick in South Africa is the exception, noting an early crop boost from recent rain.",
+    "frames": [
+     {
+      "frame": "Warn of El Niño risks to harvests, food security and livestock",
+      "outlets": [
+       "Observador",
+       "BusinessWorld",
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Stress rising famine and hunger risk alongside conflict",
+      "outlets": [
+       "Al Jazeera",
+       "FAO"
+      ]
+     },
+     {
+      "frame": "Focus on wider climate effects such as drought, fire and migration",
+      "outlets": [
+       "Infobae",
+       "Scroll.in"
+      ]
+     },
+     {
+      "frame": "Report improved crop conditions despite El Niño fears",
+      "outlets": [
+       "Daily Maverick"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 5,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 5,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 4,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Famine expect to rise due to global conflict",
+        "El Nino"
+       ],
+       "rationale": "Warns of rising famine and hunger from conflict and El Nino.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "El Niño ameaça colheitas e segurança alimentar em Moçambique",
+       "title_en": "El Niño threatens harvests and food security in Mozambique",
+       "url": "https://observador.pt/2026/11/26/banco-mundial-diz-que-el-nino-ameaca-colheitas-em-mocambique-e-seguranca-alimentar",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "El Niño ameaça colheitas e segurança alimentar",
+        "Moçambique entre os países de maior risco"
+       ],
+       "rationale": "Warns of harvest threats and high food security risk from El Niño.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño puts agricultural workers, domestic animal herd at risk — DA",
+       "title_en": null,
+       "url": "https://bworldonline.com/economy/2026/11/29/797362/el-nino-puts-agricultural-workers-domestic-animal-herd-at-risk-da",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "extreme heat poses risks to the health of agricultural workers and livestock"
+       ],
+       "rationale": "Reports heat risks to workers and livestock from El Niño in a plain official warning.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "El Niño forte amplia pressão sobre agricultura, alimentos e adaptação climática",
+       "title_en": "Strong El Niño intensifies pressure on agriculture, food and climate adaptation",
+       "url": "https://globorural.globo.com/conteudo-de-marca/pulse-brand/noticia/2026/11/el-nino-forte-amplia-pressao-sobre-agricultura-alimentos-e-adaptacao-climatica-1.ghtml",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño forte amplia pressão sobre agricultura"
+       ],
+       "rationale": "Warns of pressure on agriculture from a strong El Niño, a worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El Niño amenaza con prolongar la sequía en la Amazonía y elevar el riesgo de incendios hasta 2027",
+       "title_en": "El Niño threatens to prolong drought in the Amazon and raise fire risk through 2027",
+       "url": "https://www.infobae.com/america/medio-ambiente/2026/11/28/el-nino-amenaza-con-prolongar-la-sequia-en-la-amazonia-y-elevar-el-riesgo-de-incendios-hasta-2027",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño amenaza con prolongar la sequía",
+        "elevar el riesgo de incendios"
+       ],
+       "rationale": "Warns of worsening drought and fire risk for the Amazon, a critical tone without overstatement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño climate effects will test political borders, highlight the right to migrate",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097250/el-nino-climate-effects-will-test-political-borders-highlight-the-right-to-migrate",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El Niño climate effects will test political borders"
+       ],
+       "rationale": "Analytical piece on climate-driven migration and pastoral strain, mildly concerned.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "PH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Agrinomics: SA’s crops get welcome early boost despite El Niño fears",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-11-30-sas-crops-get-welcome-early-boost-despite-el-nino-fears",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Recent rainfall across South Africa has improved soil moisture, dam levels and…"
+       ],
+       "rationale": "Reports improved conditions while noting the El Niño threat in balanced terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "FAO",
+       "country": "IT",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño adds new hunger hotspots as conflict continues to drive risk of famine, warn FAO and WFP",
+       "title_en": null,
+       "url": "https://www.fao.org/newsroom/detail/el-nino-adds-new-hunger-hotspots-as-conflict-continues-to-drive-risk-of-famine-warn-fao-and-wfp/en",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "conflict continues to drive risk of famine"
+       ],
+       "rationale": "Warns of famine and new hunger hotspots, a strongly alarmed outlook.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/11/27/famine-expect-to-rise-due-to-global-conflict-el-nino-warns-un",
+    "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Africa",
+    "Amazonía",
+    "Brasil",
+    "DA",
+    "El Nino",
+    "El Niño",
+    "FAO",
+    "Manaos",
+    "Moçambique",
+    "Organização Meteorológica Mundial (OMM)",
+    "Philippine government",
+    "South Africa",
+    "South Asia",
+    "U-Nichols A. Manalo",
+    "UN",
+    "WFP",
+    "West Asia",
+    "África austral"
+   ],
+   "terms": [
+    "africa",
+    "brasil",
+    "el niño",
+    "south africa"
+   ],
+   "narrative": {
+    "id": "s-134a1b5c1e",
+    "days": 5,
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -1.12
+   }
+  },
+  {
+   "id": "s-c5d9bcbc3c",
+   "rank": 6,
+   "momentum": 0.1933,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "141 associations and 300 scientists presented twelve proposals on healthy, sustainable food to French presidential candidates.",
+   "track": "political",
+   "summary": {
+    "headline": "141 associations and 300 scientists presented twelve proposals on healthy, sustainable food to French presidential candidates.",
+    "track": "political",
+    "coverage": "Both outlets are French and report the proposals in a similar, plain way. franceinfo and Réussir both stress the push for regulation, including limits on retailer and industry margins.",
+    "frames": [
+     {
+      "frame": "Report the food manifesto plainly, stressing regulatory proposals for candidates",
+      "outlets": [
+       "franceinfo",
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Des centaines de scientifiques et d'associations font des propositions aux candidats à la présidentielle pour une alimentation \"saine et durable\"",
+       "title_en": "Hundreds of scientists and associations make proposals to presidential candidates for \"healthy and sustainable\" food",
+       "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "l'encadrement des marges des distributeurs et des industriels"
+       ],
+       "rationale": "Proposals call for regulating margins and supply of healthy food, reported neutrally.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Présidentielle : 141 associations et 300 scientifiques présentent douze mesures pour une alimentation saine et durable",
+       "title_en": "Presidential election: 141 associations and 300 scientists present twelve measures for healthy and sustainable food",
+       "url": "https://www.reussir.fr/articles/presidentielle-141-associations-et-300-scientifiques-presentent-douze-mesures-pour-une",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "publié un manifeste intitulé « C’est l’heure de"
+       ],
+       "rationale": "Advocates a set of public policy measures for healthy, sustainable food, calling for policy action.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/alimentation/des-centaines-de-scientifiques-et-d-associations-font-des-propositions-aux-candidats-a-la-presidentielle-pour-une-alimentation-saine-et-durable_8306472.html",
+    "title": "Hundreds of scientists and associations make proposals to presidential candidates for \"healthy and sustainable\" food",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "141 associations",
+    "300 scientifiques",
+    "France"
+   ],
+   "terms": [
+    "france"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-be76c3bf8f",
+   "rank": 7,
+   "momentum": 0.1876,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "North Korea is experiencing inflation and currency instability after the state raised wages.",
+   "track": "economic",
+   "summary": {
+    "headline": "North Korea is experiencing inflation and currency instability after the state raised wages.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It presents the wage hikes as a cause of inflation and currency trouble.",
+    "frames": [
+     {
+      "frame": "Frame state-led wage hikes as driving inflation and currency turmoil",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "North Korea grapples with inflation, currency turmoil amid state-led wage hikes",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/north-korea-grapples-with-inflation-currency-turmoil-amid-state-led-wage-hikes",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "grapples with inflation, currency turmoil"
+       ],
+       "rationale": "Describes mounting price instability and inflation in North Korea, a serious economic shock.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261201/north-korea-grapples-with-inflation-currency-turmoil-amid-state-led-wage-hikes",
+    "title": "North Korea grapples with inflation, currency turmoil amid state-led wage hikes",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Bank of Korea",
+    "Kim Jong-un",
+    "North Korea"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-a45822529b",
+   "rank": 8,
+   "momentum": 0.1874,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dawn reported on a woman who has picked cotton in Bahawalnagar since age 12, questioning who picks cotton for lawn suits.",
+   "track": "economic",
+   "summary": {
+    "headline": "Dawn reported on a woman who has picked cotton in Bahawalnagar since age 12, questioning who picks cotton for lawn suits.",
+    "track": "economic",
+    "coverage": "Only one outlet, Dawn in Pakistan, covered the story. It frames cotton picking as a question of who does the work behind a consumer product.",
+    "frames": [
+     {
+      "frame": "Question who bears the labour of picking cotton for clothing",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Did someone like her pick the cotton for your lawn suit?",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2047889/did-someone-like-her-pick-the-cotton-for-your-lawn-suit",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "has been picking cotton in Bahawalnagar since she was 12 years old"
+       ],
+       "rationale": "Highlights child labour and low pay for cotton pickers, a critical labour concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2047889/did-someone-like-her-pick-the-cotton-for-your-lawn-suit",
+    "title": "Did someone like her pick the cotton for your lawn suit?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Bahawalnagar",
+    "Pakistan",
+    "Rs400"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f4526e3557",
+   "rank": 9,
+   "momentum": 0.1872,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Crows are damaging late-sown winter cereal crops, according to Agriland's report from Ireland.",
+   "track": "technical",
+   "summary": {
+    "headline": "Crows are damaging late-sown winter cereal crops, according to Agriland's report from Ireland.",
+    "track": "technical",
+    "coverage": "Only one outlet, Ireland's Agriland, covered the story. It treats the crow damage as a farming concern.",
+    "frames": [
+     {
+      "frame": "Treat crow damage to late-sown winter cereals as a concern",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Crow damage impacting on late-sown winter cereals",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/crow-damage-impacting-on-late-sown-winter-cereals",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "significant crow damage is an issue of concern",
+        "crows are very voracious at the present time"
+       ],
+       "rationale": "Reports pest damage to crops as a concern, with a critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/crow-damage-impacting-on-late-sown-winter-cereals",
+    "title": "Crow damage impacting on late-sown winter cereals",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Shay Phelan",
+    "Teagasc"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-569211d9cf",
+   "rank": 10,
+   "momentum": 0.1871,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Kerala Agricultural University and NABARD agreed to work together to promote agricultural startups in the state.",
+   "track": "economic",
+   "summary": {
+    "headline": "Kerala Agricultural University and NABARD agreed to work together to promote agricultural startups in the state.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It presents the tie-up as a positive step linking academia, industry and finance.",
+    "frames": [
+     {
+      "frame": "Present the partnership as a boost for agri-entrepreneurship",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kerala Agri Varsity, NABARD join hands to promote agri-startups",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/kerala-agri-varsity-nabard-join-hands-to-promote-agri-startups/article71764127.ece",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "to boost academia-industry-finance collaboration and foster agri-entrepreneurship"
+       ],
+       "rationale": "Promotes agri-startup growth and collaboration, an opportunity-focused framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/kerala-agri-varsity-nabard-join-hands-to-promote-agri-startups/article71764127.ece",
+    "title": "Kerala Agri Varsity, NABARD join hands to promote agri-startups",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "KAU-ABI",
+    "Kerala",
+    "Kerala Agri Varsity",
+    "NABARD"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-80928887ff",
+   "rank": 11,
+   "momentum": 0.1865,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "French food manufacturers and major supermarket chains began annual negotiations on the prices retailers pay for products.",
+   "track": "economic",
+   "summary": {
+    "headline": "French food manufacturers and major supermarket chains began annual negotiations on the prices retailers pay for products.",
+    "track": "economic",
+    "coverage": "Only one outlet, the French broadcaster franceinfo, covered the story. It presents the talks as likely to be tense and to end in higher prices.",
+    "frames": [
+     {
+      "frame": "Warn of tense talks likely to end in higher prices",
+      "outlets": [
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Les négociations débutent entre industriels et grandes enseignes et elles risquent d'être intenses",
+       "title_en": "Negotiations begin between manufacturers and major retailers, and they risk being intense | Starting Tuesday, December 1, manufacturers and the grocery sector will negotiate the prices at which supermarkets buy their products. These talks are expected to end in a price increase...",
+       "url": "https://www.franceinfo.fr/economie/commerce/les-negociations-debutent-entre-industriels-et-grandes-enseignes-et-elles-risquent-d-etre-intenses_8308110.html",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "une hausse des prix à partir de mars 2027"
+       ],
+       "rationale": "Signals tense price negotiations and an expected price rise, a worrying tone for consumers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "franceinfo",
+    "url": "https://www.franceinfo.fr/economie/commerce/les-negociations-debutent-entre-industriels-et-grandes-enseignes-et-elles-risquent-d-etre-intenses_8308110.html",
+    "title": "Negotiations begin between manufacturers and major retailers, and they risk being intense | Starting Tuesday, December 1, manufacturers and the grocery sector will negotiate the prices at which supermarkets buy their products. These talks are expected to end in a price increase...",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "grande distribution",
+    "industriels",
+    "supermarchés"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-7fdbc2798a",
+   "rank": 12,
+   "momentum": 0.1863,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agriland published guidance for sheep farmers on assessing the body condition of in-lamb ewes during winter.",
+   "track": "technical",
+   "summary": {
+    "headline": "Agriland published guidance for sheep farmers on assessing the body condition of in-lamb ewes during winter.",
+    "track": "technical",
+    "coverage": "Only one outlet, Ireland's Agriland, covered the story. It gave plain, practical advice to farmers on checking flock condition.",
+    "frames": [
+     {
+      "frame": "Offer practical advice on checking ewe body condition this winter",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Are your in-lamb ewes on track this winter?",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/are-your-in-lamb-ewes-on-track-this-winter",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "it is now a good time to assess flock body condition"
+       ],
+       "rationale": "Practical advice on sheep management delivered neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/are-your-in-lamb-ewes-on-track-this-winter",
+    "title": "Are your in-lamb ewes on track this winter?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Ciaran Lynch",
+    "Teagasc"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 0.7803,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 5,
+  "items": [
+   {
+    "id": "s-134a1b5c1e",
+    "headline": "FAO and WFP warned that El Niño and conflict are adding hunger hotspots and raising famine risk worldwide.",
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 8,
+    "mean": -1.12,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     }
+    ]
+   },
+   {
+    "id": "s-2a6b943079",
+    "headline": "Radio-Canada reported on grocers' animal welfare certification claims, while Globo Rural named Grupo Mateus best in wholesale and retail.",
+    "first": "2026-11-26",
+    "last": "2026-11-30",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 2,
+    "mean": 0.44,
+    "first_mean": 0.89,
+    "last_mean": -0.25,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 7,
+     "0": 9,
+     "1": 21,
+     "2": 3,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.25
+     }
+    ]
+   },
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Soybeans rise on the Chicago exchange with gains in meal and oil",
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.11,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 1,
+     "0": 8,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-2e889fd8ec",
+    "headline": "Friday (27) will have rain showers in much of Brazil",
+    "first": "2026-11-25",
+    "last": "2026-11-30",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 5,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-2619d19d33",
+    "headline": "Food glut threatens Ghana’s future food security – Minority Chief Whip",
+    "first": "2026-11-27",
+    "last": "2026-11-30",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -1.17,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 3,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-16",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 209.19,
+    "change_pct": -5.3,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 208.16
+     },
+     {
+      "date": "2026-09-07",
+      "value": 211.53
+     },
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 224.78,
+    "change_pct": 1.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 219.13
+     },
+     {
+      "date": "2026-09-07",
+      "value": 230.97
+     },
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 179.19,
+    "change_pct": -0.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 176.32
+     },
+     {
+      "date": "2026-09-07",
+      "value": 179.46
+     },
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 407.68,
+    "change_pct": 0.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 410.77
+     },
+     {
+      "date": "2026-09-07",
+      "value": 420.06
+     },
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-16",
+    "monthly": false,
+    "value": 358.95,
+    "change_pct": 5.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-08-31",
+      "value": 306.09
+     },
+     {
+      "date": "2026-09-07",
+      "value": 308.19
+     },
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-09-01",
+    "monthly": true,
+    "value": 469.0,
+    "change_pct": 3.3,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-10-01",
+      "value": 366.0
+     },
+     {
+      "date": "2025-11-01",
+      "value": 396.0
+     },
+     {
+      "date": "2025-12-01",
+      "value": 397.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 416.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 519.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 554.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 541.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 486.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 451.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 454.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 469.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.35,
+   "technical": -0.2,
+   "political": -0.25,
+   "economic": -0.38
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-01",
+  "outlets": 21,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.37,
+     "technical": -0.69,
+     "political": null,
+     "economic": -0.27
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.06,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-01",
+  "at": "2026-12-02T05:54:55+00:00"
+ }
+}
