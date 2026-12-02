@@ -125,8 +125,8 @@ analysis:
   label_batch_size: 20            # items per Haiku labeling call
   news_prompt: news_label_v3      # prompt files in src/quiet_ai/llm/prompts/; the version is stored on each label
   builder_prompt: builder_label_v1
-  summary_prompt: story_summary_v4    # v4 adds frames: each framing with its outlets
-  weather_prompt: weather_v3
+  summary_prompt: story_summary_v5    # v4 added frames; v5 (2026-12-02) dated headlines, one event, no false "as"
+  weather_prompt: weather_v4      # v4 (2026-12-02): says what happened, no "Policy-heavy day" label
   summarize_top: 12               # Sonnet summaries for the top stories only
   # Cost control: a big story gains items every run, so refresh its summary only when it grew by
   # about 30% (at least 3 items) or gained about 20% more outlets (at least 1), or its labels moved.
@@ -457,29 +457,29 @@ desks:
     subject: power generation, fuels, grids, storage and the energy transition
     stance: how alarmed or hopeful it is about energy supply and the transition
     news_prompt: news_label_energy_v1
-    summary_prompt: story_summary_desk_v1
-    weather_prompt: weather_desk_v1
+    summary_prompt: story_summary_desk_v2
+    weather_prompt: weather_desk_v2
   - key: biotech
     label: Biotech
     name: Biotech & health tech
     subject: drugs, vaccines, gene and cell therapy, medical devices, digital health, and the companies and regulators around them
     stance: how critical or enthusiastic it is about the medical technology or industry
     news_prompt: news_label_biotech_v1
-    summary_prompt: story_summary_desk_v1
-    weather_prompt: weather_desk_v1
+    summary_prompt: story_summary_desk_v2
+    weather_prompt: weather_desk_v2
   - key: space
     label: Space
     name: Space
     subject: launches, space agencies and missions, satellites, space stations, astronomy and space policy
     stance: how critical or enthusiastic it is about the space activity
     news_prompt: news_label_space_v1
-    summary_prompt: story_summary_desk_v1
-    weather_prompt: weather_desk_v1
+    summary_prompt: story_summary_desk_v2
+    weather_prompt: weather_desk_v2
   - key: food
     label: Food
     name: Agriculture & food supply
     subject: harvests, food prices, hunger, farming, fertilizer, fisheries and food trade
     stance: how alarmed or hopeful it is about the food supply
     news_prompt: news_label_food_v1
-    summary_prompt: story_summary_desk_v1
-    weather_prompt: weather_desk_v1
+    summary_prompt: story_summary_desk_v2
+    weather_prompt: weather_desk_v2

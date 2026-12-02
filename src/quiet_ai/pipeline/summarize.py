@@ -48,25 +48,43 @@ class SummaryStats:
     notes: list[str] = field(default_factory=list)
 
 
-def material(entry: dict, max_headlines: int = 40) -> str:
-    """What Sonnet sees for one story. Outlets that opted out of AI input appear by name only."""
+def dated(summary_prompt: str) -> bool:
+    """Whether a summary prompt reads the v5 material (story_summary_v5 and story_summary_desk_v2 on)."""
+    return summary_prompt not in UNDATED_PROMPTS
+
+
+UNDATED_PROMPTS = {"story_summary_v1", "story_summary_v2", "story_summary_v3", "story_summary_v4", "story_summary_desk_v1"}
+
+
+def material(entry: dict, max_headlines: int = 40, with_dates: bool = False) -> str:
+    """What Sonnet sees for one story. Outlets that opted out of AI input appear by name only.
+    `with_dates` (the v5 material) puts each headline's date first and lists them oldest first, so the
+    model can tell what happened when instead of joining events from different days; and when a story
+    has more outlets than `max_headlines`, each stance gets its share of them. Before, the groups were
+    taken most critical first, so a big story's positive and neutral headlines never reached the model."""
     lines = [f"Story covered by {entry['outlets']} outlets in {entry['countries']} countries."]
-    n = 0
-    withheld = []
-    for group in entry["coverage"]:
-        for c in group["items"]:
-            if c["llm_opt_out"]:
-                withheld.append(c["outlet"])
-                continue
-            if n >= max_headlines:
-                break
-            title = c["title"] + (f" (English: {c['title_en']})" if c["title_en"] and c["title_en"] != c["title"] else "")
-            label = STANCE_WORD.get(group["stance"], group["stance"])
-            if c["frame"]:
-                label += f", {c['frame']}"
-            ev = f'; evidence: "{c["evidence"][0]}"' if c["evidence"] else ""
-            lines.append(f"- {c['outlet']} ({c['country'] or '?'}), {c['kind']}: {title} [{label}{ev}]")
-            n += 1
+    withheld = [c["outlet"] for g in entry["coverage"] for c in g["items"] if c["llm_opt_out"]]
+    groups = [(g["stance"], [c for c in g["items"] if not c["llm_opt_out"]]) for g in entry["coverage"]]
+    if with_dates:
+        picked = [(s, c) for s, items in groups for c in items[:share(items, groups, max_headlines)]]
+    else:
+        picked = [(s, c) for s, items in groups for c in items][:max_headlines]
+    if with_dates:
+        days = sorted(d for _, c in picked if (d := (c.get("published_at") or "")[:10]))
+        if days:
+            span = days[0] if days[0] == days[-1] else f"{days[0]} to {days[-1]}"
+            total = sum(len(i) for _, i in groups)
+            sample = f"; {len(picked)} of {total} outlets shown, each stance in proportion" if len(picked) < total else ""
+            lines.append(f"Headlines from {span}, oldest first (one per outlet, its first on the story{sample}).")
+        picked.sort(key=lambda p: p[1].get("published_at") or "9999")
+    for stance, c in picked:
+        title = c["title"] + (f" (English: {c['title_en']})" if c["title_en"] and c["title_en"] != c["title"] else "")
+        label = STANCE_WORD.get(stance, stance)
+        if c["frame"]:
+            label += f", {c['frame']}"
+        ev = f'; evidence: "{c["evidence"][0]}"' if c["evidence"] else ""
+        when = f"{(c.get('published_at') or '')[:10] or 'undated'} " if with_dates else ""
+        lines.append(f"- {when}{c['outlet']} ({c['country'] or '?'}), {c['kind']}: {title} [{label}{ev}]")
     if withheld:
         lines.append(f"Also covered by (text withheld at the publisher's request): {', '.join(withheld)}")
     b = entry["builders"]
@@ -86,6 +104,15 @@ def material(entry: dict, max_headlines: int = 40) -> str:
     if not any((b["hn"], b["repos"], b["models"], b["papers"], b["social"])):
         lines.append("- none")
     return "\n".join(lines)
+
+
+def share(items: list, groups: list, cap: int) -> int:
+    """How many of one stance group's headlines fit when `cap` are shared out by group size:
+    at least one per group, rounded down, so the total never passes `cap` by more than the groups' count."""
+    total = sum(len(i) for _, i in groups)
+    if total <= cap:
+        return len(items)
+    return max(1, cap * len(items) // total) if items else 0
 
 
 def needs_refresh(prev, entry: dict, a, summary_prompt: str | None = None, news_prompt: str | None = None) -> bool:
@@ -127,7 +154,7 @@ def summarize_top(store: Store, settings: Settings, sources: SourcesConfig, llm:
             stats.unchanged += 1
             continue
         try:
-            out = llm.parse("story_summary", settings.llm.story_model, system, head + material(entry), StorySummary, max_tokens=2000, fallbacks=True)
+            out = llm.parse("story_summary", settings.llm.story_model, system, head + material(entry, with_dates=dated(summary_prompt)), StorySummary, max_tokens=2000, fallbacks=True)
         except LLMUnavailable as e:
             stats.notes.append(str(e))
             break

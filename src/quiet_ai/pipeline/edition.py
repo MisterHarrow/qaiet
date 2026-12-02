@@ -127,6 +127,7 @@ def story_entry(store: Store, sources: SourcesConfig, score: StoryScore, rank: i
             "title": m["title"],
             "title_en": m["title_en"],
             "url": m["url"],
+            "published_at": m["published_at"],
             "frame": m["frame"],
             "track": m["track"],
             "confidence": m["confidence"],
