@@ -2529,6 +2529,34 @@ builder_feeds:
   - https://www.producthunt.com/feed?category=artificial-intelligence
   notes: Consumer and indie AI launches.
   ai_focused: true
+# Builder communities outside the US (2026-12-02): people posting what they made. Their items are posts (kind
+# social, like Bluesky's): they show in a story's Builders line and count toward its social signal. Robots.txt
+# checked for each feed URL on 2026-12-02. Mixed-topic feeds go through the relevance step (keywords, then Haiku).
+builder_posts:
+- id: v2ex_create
+  name: V2EX 分享创造
+  country: CN
+  language: zh
+  feeds:
+  - https://www.v2ex.com/feed/create.xml
+  notes: V2EX's "share what you made" board, China's Show HN. Mixed topics.
+- id: geeknews
+  name: GeekNews
+  country: KR
+  language: ko
+  feeds:
+  - https://feeds.feedburner.com/geeknews-feed
+  notes: Korea's Hacker News (news.hada.io), including Show GN launches. news.hada.io/rss/news redirects here; it
+    sends Content-Signal ai-input=yes. Mixed topics.
+- id: zenn_ai
+  name: Zenn
+  country: JP
+  language: ja
+  feeds:
+  - https://zenn.dev/topics/llm/feed
+  - https://zenn.dev/topics/ai/feed
+  notes: Japanese developers' articles on LLMs and AI.
+  ai_focused: true
 dropped:
 - name: Axios
   country: US

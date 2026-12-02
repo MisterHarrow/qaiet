@@ -48,6 +48,7 @@ huggingface:
   trending_limit: 50
   papers_days: 2                  # today and yesterday
   posts_limit: 50
+  collections_limit: 30           # trending collections: labs' release bundles (models, datasets, spaces)
 
 hackernews:
   window_hours: 48
@@ -57,6 +58,13 @@ hackernews:
 bluesky:
   posts_per_account: 30
   only_active: true               # poll only accounts with bluesky_active: true
+
+modelscope:
+  # Alibaba's model hub (China), keyless OpenAPI (robots allows /openapi/; its llms.txt asks programs to use it).
+  # Sorted by newest it is mostly personal uploads, so the most downloaded models and the most liked studios
+  # (apps, like HF Spaces) are read, and Rising ranks them by growth per day.
+  models_limit: 100
+  studios_limit: 50
 
 openrouter:
   max_age_days: 14                # only models added in this window
@@ -128,6 +136,12 @@ rising:
   window_hours: 48                # builder items seen in a listing this recently
   # Candidates per listing; on the page they are grouped by what they are (agent, model, tool, ...).
   quota: {repo: 10, model: 5, space: 3, dataset: 3, paper: 5}
+  # Listings without a trending score, each ranked on its own by how fast one figure grows per day
+  # (from the snapshots of every collect run), with its own quota (2026-12-02).
+  by_source:
+    modelscope_models: {metric: downloads, unit: downloads, where: ModelScope, quota: 2}
+    modelscope_studios: {metric: likes, unit: likes, where: ModelScope, quota: 1}
+    hf_collections: {metric: likes, unit: upvotes, where: Hugging Face, quota: 2}
 
 analysis:
   label_batch_size: 20            # items per Haiku labeling call

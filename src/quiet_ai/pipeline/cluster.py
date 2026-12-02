@@ -89,7 +89,7 @@ def norm_key(url: str | None) -> str | None:
     if host == "huggingface.co":
         if segs[0] == "papers" and len(segs) >= 2:
             return "arxiv:" + re.sub(r"v\d+$", "", segs[1])
-        n = 3 if segs[0] in ("datasets", "spaces") else 2
+        n = 3 if segs[0] in ("datasets", "spaces", "collections") else 2
         return "huggingface.co/" + "/".join(segs[:n]).lower() if len(segs) >= n else None
     if host == "arxiv.org" and len(segs) >= 2 and segs[0] in ("abs", "pdf", "html"):
         return "arxiv:" + re.sub(r"(v\d+)?(\.pdf)?$", "", segs[1])

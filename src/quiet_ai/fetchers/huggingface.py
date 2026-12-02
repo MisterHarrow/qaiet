@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from datetime import timedelta
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 
 from quiet_ai.fetchers.base import Context, Task
 from quiet_ai.store.models import Item, Metrics
@@ -18,7 +19,56 @@ def tasks(ctx: Context) -> list[Task]:
     out = [Task(f"hf_{t}", NAME, lambda t=t: fetch_trending(ctx, t)) for t in _REPO_KIND]
     out.append(Task("hf_papers", NAME, lambda: fetch_papers(ctx)))
     out.append(Task("hf_posts", NAME, lambda: fetch_posts(ctx)))
+    out.append(Task("hf_collections", NAME, lambda: fetch_collections(ctx)))
     return out
+
+
+_ITEM_URL = {"model": "", "dataset": "datasets/", "space": "spaces/", "paper": "papers/"}
+
+
+def fetch_collections(ctx: Context) -> list[Item]:
+    """Trending collections: mostly labs' release bundles ("GigaChat 4": its models, datasets and demo). One item
+    per collection, of the kind most of its entries are; it links its entries, so it joins their stories.
+    Collections of papers only are reading lists, not builds, and are left out."""
+    r = ctx.http.get(f"{HUB}/api/collections", key="hf:collections",
+                     params={"sort": "trending", "limit": ctx.settings.huggingface.collections_limit})
+    items = []
+    for c in r.json():
+        entries = [e for e in c.get("items") or [] if e.get("type") in _ITEM_URL and e.get("id")]
+        kinds = Counter(e["type"] for e in entries if e["type"] != "paper")
+        if c.get("private") or not kinds or not c.get("slug"):
+            continue
+        owner = (c.get("owner") or {}).get("name") or c["slug"].split("/")[0]
+        n = Counter(e["type"] for e in entries)
+        listed = ", ".join(f"{v} {k}{'s' if v != 1 else ''}" for k, v in n.most_common())
+        desc = clean_text(c.get("description"), ctx.settings.ingest.summary_max_chars)
+        items.append(Item(
+            id=f"hf:collection:{c['slug'].lower()}",
+            source="hf_collections",
+            kind=kinds.most_common(1)[0][0],
+            url=f"{HUB}/collections/{c['slug']}",
+            title=clean_text(f"{(c.get('title') or '').strip() or c['slug']} ({owner} collection)", ctx.settings.ingest.title_max_chars),
+            lang="en",
+            published_at=_object_id_time(c["slug"]),
+            author=owner,
+            summary=clean_text(f"{desc + ' ' if desc else ''}A collection of {listed}.", ctx.settings.ingest.summary_max_chars),
+            metrics=Metrics(likes=c.get("upvotes")),
+            extra={"links": [f"{HUB}/{_ITEM_URL[e['type']]}{e['id']}" for e in entries][:40], "collection": True,
+                   "updated": c.get("lastUpdated")},
+            fetched_at=ctx.now,
+        ))
+    return items
+
+
+def _object_id_time(slug: str):
+    """A collection's slug ends in its MongoDB id, whose first 8 hex digits are when it was made."""
+    tail = slug.rsplit("-", 1)[-1]
+    if len(tail) >= 8:
+        try:
+            return datetime.fromtimestamp(int(tail[:8], 16), tz=timezone.utc)
+        except ValueError:
+            return None
+    return None
 
 
 def fetch_trending(ctx: Context, repo_type: str) -> list[Item]:

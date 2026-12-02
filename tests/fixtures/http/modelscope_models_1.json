@@ -1,0 +1,539 @@
+{
+ "success": true,
+ "request_id": "97768c64-9d48-425c-8f55-3b40856ee523",
+ "data": {
+  "models": [
+   {
+    "id": "iic/speech_fsmn_vad_zh-cn-16k-common-pytorch",
+    "display_name": "FSMN语音端点检测-中文-通用-16k",
+    "description": "FSMN-Monophone VAD模型，可用于检测长语音片段中有效语音的起止时间点。",
+    "downloads": 300754284,
+    "likes": 278,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "voice-activity-detection"
+    ],
+    "created_at": "2023-01-04T00:39:14Z",
+    "last_modified": "2026-06-18T19:40:50Z",
+    "file_size": 4033603,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:VAD model",
+     "library:pytorch",
+     "task:voice-activity-detection",
+     "custom_tag:FunASR",
+     "custom_tag:FSMN",
+     "custom_tag:Alibaba",
+     "custom_tag:Online",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_seaco_paraformer_large_asr_nat-zh-cn-16k-common-vocab8404-pytorch",
+    "display_name": "SeACoParaformer热词语音识别-中文-通用-16k-离线-large",
+    "description": "SeACoParaformer热词定制化模型，较ContextualParaformer有明显的效果提升。",
+    "downloads": 183143120,
+    "likes": 167,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2023-12-20T09:10:43Z",
+    "last_modified": "2026-06-18T21:09:37Z",
+    "file_size": 998940750,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Non-autoregressive",
+     "library:pytorch",
+     "task:auto-speech-recognition",
+     "custom_tag:FunASR",
+     "custom_tag:Paraformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP2024",
+     "custom_tag:Hotword"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/punc_ct-transformer_zh-cn-common-vocab272727-pytorch",
+    "display_name": "CT-Transformer标点-中文-通用-pytorch",
+    "description": "中文标点通用模型：可用于语音识别模型输出文本的标点预测。",
+    "downloads": 122014502,
+    "likes": 151,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "punctuation"
+    ],
+    "created_at": "2023-01-03T12:20:29Z",
+    "last_modified": "2026-06-18T22:39:52Z",
+    "file_size": 296363122,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:pytorch",
+     "task:punctuation",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-pytorch",
+    "display_name": "Paraformer语音识别-中文-通用-16k-离线-large-长音频版",
+    "description": "Paraformer-large长音频模型集成VAD、ASR、标点与时间戳功能，可直接对时长为数小时音频进行识别，并输出带标点文字与时间戳",
+    "downloads": 93861302,
+    "likes": 668,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2023-01-03T07:45:06Z",
+    "last_modified": "2026-06-20T12:38:53Z",
+    "file_size": 909595877,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Non-autoregressive",
+     "library:pytorch",
+     "task:auto-speech-recognition",
+     "custom_tag:FunASR",
+     "custom_tag:Paraformer",
+     "custom_tag:Alibaba",
+     "custom_tag:INTERSPEECH 2022"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_fsmn_vad_zh-cn-16k-common-onnx",
+    "display_name": "FSMN语音端点检测-中文-通用-16k-onnx",
+    "description": "为FunASR runtime-SDK，中文离线文件转写服务使用的VAD模型",
+    "downloads": 92218888,
+    "likes": 64,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "voice-activity-detection"
+    ],
+    "created_at": "2023-06-27T10:33:33Z",
+    "last_modified": "2024-06-21T11:25:18Z",
+    "file_size": 523305,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:VAD model",
+     "library:onnx",
+     "task:voice-activity-detection",
+     "custom_tag:FunASR",
+     "custom_tag:FSMN",
+     "custom_tag:Alibaba",
+     "custom_tag:Online",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "OpenDataLab/PDF-Extract-Kit-1.0",
+    "display_name": "PDF-Extract-Kit-1.0 模型仓库 (MinerU使用仓库)",
+    "description": "PDF-Extract-Kit 是一款功能强大的开源工具箱，旨在从复杂多样的 PDF 文档中高效提取高质量内容。使用方法请参考 [PDF-Extract-Kit-1.0](https://github.com/opendatalab/PDF-Extract-Kit)和[MinerU](https://github.com/opendatalab/MinerU)",
+    "downloads": 83524398,
+    "likes": 85,
+    "license": "",
+    "tasks": [
+     "ocr-detection"
+    ],
+    "created_at": "2024-10-11T06:31:49Z",
+    "last_modified": "2026-06-16T07:32:02Z",
+    "file_size": 15117630564,
+    "params": 1577824321,
+    "tags": [
+     "library:safetensors",
+     "library:onnx",
+     "library:pytorch",
+     "task:ocr-detection"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/SenseVoiceSmall",
+    "display_name": "SenseVoice多语言语音理解模型Small",
+    "description": "SenseVoice多语言音频理解模型，具有包括语音识别、语种识别、语音情感识别，声学事件检测能力。",
+    "downloads": 69269415,
+    "likes": 756,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2024-06-26T02:16:18Z",
+    "last_modified": "2026-06-20T11:40:57Z",
+    "file_size": 940019376,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "library:pytorch",
+     "task:auto-speech-recognition",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "thuduj12/fst_itn_zh",
+    "display_name": "基于FST的中文ITN",
+    "description": "基于规则的文本反正则（ITN）模型，由https://github.com/wenet-e2e/WeTextProcessing构建，可用于CPP-runtime。",
+    "downloads": 65027479,
+    "likes": 38,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "inverse-text-processing"
+    ],
+    "created_at": "2023-08-22T03:54:22Z",
+    "last_modified": "2023-09-14T06:02:29Z",
+    "file_size": 891638,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "library:c++",
+     "task:inverse-text-processing"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_campplus_sv_zh-cn_16k-common",
+    "display_name": "CAM++说话人确认-中文-通用-200k-Spkrs",
+    "description": "CAM++是基于密集连接时延神经网络的说话人识别模型。相比于ResNet34和ECAPA-TDNN，CAM++具有更准确的识别率和更快的推理速度。该模型可以用于说话人确认、说话人日志、语音合成、说话人风格转化等多项任务。",
+    "downloads": 63329446,
+    "likes": 288,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "speaker-verification"
+    ],
+    "created_at": "2023-04-18T07:16:29Z",
+    "last_modified": "2026-06-18T19:40:58Z",
+    "file_size": 28857970,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:CAM++",
+     "library:pytorch",
+     "task:speaker-verification",
+     "custom_tag:speaker verification",
+     "custom_tag:CAM++",
+     "custom_tag:中文模型"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_ngram_lm_zh-cn-ai-wesp-fst",
+    "display_name": "Ngram语言模型-中文-ai-wesp-fst",
+    "description": "",
+    "downloads": 55422575,
+    "likes": 21,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "language-score-prediction"
+    ],
+    "created_at": "2023-10-30T02:32:04Z",
+    "last_modified": "2023-12-12T03:45:02Z",
+    "file_size": 973897128,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:autoregressive",
+     "library:pytorch",
+     "task:language-score-prediction",
+     "custom_tag:FunASR",
+     "custom_tag:Ngram",
+     "custom_tag:Alibaba"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/emotion2vec_plus_large",
+    "display_name": "emotion2vec+large语音情感识别基座模型large模型",
+    "description": "",
+    "downloads": 50825523,
+    "likes": 111,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "emotion-recognition"
+    ],
+    "created_at": "2024-05-14T08:17:35Z",
+    "last_modified": "2026-06-18T19:41:01Z",
+    "file_size": 1948746389,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "library:pytorch",
+     "task:emotion-recognition",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "pengzhendong/wetext",
+    "display_name": "wetext",
+    "description": "",
+    "downloads": 44948076,
+    "likes": 12,
+    "license": "Apache License 2.0",
+    "tasks": [],
+    "created_at": "2024-07-07T13:14:10Z",
+    "last_modified": "2026-10-31T08:53:53Z",
+    "file_size": 315102807,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "library:other"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_paraformer-large-vad-punc_asr_nat-zh-cn-16k-common-vocab8404-onnx",
+    "display_name": "Paraformer语音识别-中文-通用-16k-离线-large-长音频版-onnx",
+    "description": "为FunASR服务软件包，中文离线文件转写服务使用的ASR长音频模型，带时间戳信息",
+    "downloads": 42310068,
+    "likes": 66,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2023-08-18T05:22:18Z",
+    "last_modified": "2024-09-25T12:04:09Z",
+    "file_size": 258471469,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:onnx",
+     "task:auto-speech-recognition",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/punc_ct-transformer_cn-en-common-vocab471067-large",
+    "display_name": "CT-Transformer标点-中英文-通用-large",
+    "description": "可用于语音识别模型输出文本的标点预测，支持中英文输入。",
+    "downloads": 37936837,
+    "likes": 51,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "punctuation"
+    ],
+    "created_at": "2023-07-25T06:11:35Z",
+    "last_modified": "2026-06-18T19:40:54Z",
+    "file_size": 1186775720,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:pytorch",
+     "task:punctuation",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-pytorch",
+    "display_name": "Paraformer语音识别-中文-通用-16k-离线-large-pytorch",
+    "description": "Paraformer是一种非自回归端到端语音识别模型。非自回归模型相比于目前主流的自回归模型，可以并行的对整条句子输出目标文字，特别适合利用GPU进行并行推理。Paraformer是目前已知的首个在工业大数据上可以获得和自回归端到端模型相同性能的非自回归模型。配合GPU推理，可以将推理效率提升10倍，从而将语音识别云服务的机器成本降低接近10倍。",
+    "downloads": 35988035,
+    "likes": 634,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2022-11-25T09:21:29Z",
+    "last_modified": "2026-06-18T22:39:49Z",
+    "file_size": 889147099,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Non-autoregressive",
+     "library:pytorch",
+     "task:auto-speech-recognition",
+     "custom_tag:FunASR",
+     "custom_tag:Paraformer",
+     "custom_tag:Alibaba",
+     "custom_tag:INTERSPEECH 2022",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/punc_ct-transformer_zh-cn-common-vad_realtime-vocab272727-onnx",
+    "display_name": "CT-Transformer标点-中文-通用-实时-onnx",
+    "description": "为FunASR软件包，中文实时听写服务使用的标点预测模型",
+    "downloads": 29443469,
+    "likes": 38,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "punctuation"
+    ],
+    "created_at": "2023-08-07T03:31:15Z",
+    "last_modified": "2024-09-25T12:56:13Z",
+    "file_size": 286093240,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:onnx",
+     "task:punctuation",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/speech_paraformer-large_asr_nat-zh-cn-16k-common-vocab8404-online-onnx",
+    "display_name": "Paraformer语音识别-中文-通用-16k-实时-large-onnx",
+    "description": "为FunASR软件包，中文实时听写服务使用的流式实时模型",
+    "downloads": 29178214,
+    "likes": 123,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "auto-speech-recognition"
+    ],
+    "created_at": "2023-08-07T05:22:01Z",
+    "last_modified": "2024-09-25T12:32:51Z",
+    "file_size": 238333633,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Non-autoregressive",
+     "library:onnx",
+     "task:auto-speech-recognition",
+     "custom_tag:Paraformer",
+     "custom_tag:Alibaba",
+     "custom_tag:INTERSPEECH 2022"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/punc_ct-transformer_cn-en-common-vocab471067-large-onnx",
+    "display_name": "CT-Transformer标点-中英文-通用-large-onnx",
+    "description": "",
+    "downloads": 26491384,
+    "likes": 23,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "punctuation"
+    ],
+    "created_at": "2023-10-16T06:08:27Z",
+    "last_modified": "2024-09-25T12:48:56Z",
+    "file_size": 1073473020,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:Classification",
+     "library:onnx",
+     "task:punctuation",
+     "custom_tag:FunASR",
+     "custom_tag:CT-Transformer",
+     "custom_tag:Alibaba",
+     "custom_tag:ICASSP 2020"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/cv_resnet50_face-detection_retinaface",
+    "display_name": "RetinaFace人脸检测关键点模型",
+    "description": "给定一张图片，返回图片中人脸区域的位置和五点关键点。RetinaFace为当前学术界和工业界精度较高的人脸检测和人脸关键点定位二合一的方法，被CVPR 2020 录取。该方法的主要贡献是: 引入关键点分支，可以在训练阶段引入关键点预测分支进行多任务学习，提供额外的互补特征，inference去掉关键点分支即可，并不会引入额外的计算量。",
+    "downloads": 20162250,
+    "likes": 176,
+    "license": "MIT License",
+    "tasks": [
+     "face-detection"
+    ],
+    "created_at": "2022-08-29T11:38:53Z",
+    "last_modified": "2023-02-15T02:28:55Z",
+    "file_size": 110649902,
+    "params": 0,
+    "tags": [
+     "license:MIT License",
+     "library:pytorch",
+     "task:face-detection",
+     "custom_tag:InsightFace",
+     "custom_tag:CVPR2020",
+     "deploy:swingdeploy"
+    ],
+    "private": false,
+    "gated": false
+   },
+   {
+    "id": "iic/cv_unet_universal-matting",
+    "display_name": "BSHM通用抠图",
+    "description": "",
+    "downloads": 19587893,
+    "likes": 288,
+    "license": "Apache License 2.0",
+    "tasks": [
+     "universal-matting"
+    ],
+    "created_at": "2023-01-31T07:39:21Z",
+    "last_modified": "2023-03-01T08:27:21Z",
+    "file_size": 214369506,
+    "params": 0,
+    "tags": [
+     "license:Apache License 2.0",
+     "model_type:universal matting",
+     "library:tensorflow",
+     "task:universal-matting",
+     "custom_tag:CVPR 2020",
+     "custom_tag:semantic human matting",
+     "custom_tag:Alibaba",
+     "custom_tag:segment",
+     "custom_tag:human segment",
+     "custom_tag:抠图",
+     "custom_tag:通用抠图",
+     "custom_tag:通用分割",
+     "custom_tag:商品分割",
+     "custom_tag:商品抠图",
+     "custom_tag:动物分割",
+     "custom_tag:动物抠图",
+     "custom_tag:植物分割",
+     "custom_tag:植物抠图",
+     "custom_tag:人像分割",
+     "custom_tag:汽车分割"
+    ],
+    "private": false,
+    "gated": false
+   }
+  ],
+  "total_count": 300479,
+  "page_number": 1,
+  "page_size": 50
+ }
+}

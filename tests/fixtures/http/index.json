@@ -653,6 +653,12 @@
   "status": 200,
   "url": "https://cloud.vk.ru/pricelist/"
  },
+ "hf:collections": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "hf_collections.json",
+  "status": 200,
+  "url": "https://huggingface.co/api/collections?sort=trending&limit=30"
+ },
  "hf:datasets": {
   "content_type": "application/json; charset=utf-8",
   "file": "hf_datasets.json",
@@ -700,6 +706,24 @@
   "file": "lmarena_text_0.json",
   "status": 200,
   "url": "https://datasets-server.huggingface.co/filter?dataset=lmarena-ai%2Fleaderboard-dataset&config=text&split=latest&where=%22category%22%3D%27overall%27&orderby=%22rank%22&offset=0&length=100"
+ },
+ "modelscope:models:1": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "modelscope_models_1.json",
+  "status": 200,
+  "url": "https://www.modelscope.cn/openapi/v1/models?sort=downloads&page_size=50&page_number=1"
+ },
+ "modelscope:models:2": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "modelscope_models_2.json",
+  "status": 200,
+  "url": "https://www.modelscope.cn/openapi/v1/models?sort=downloads&page_size=50&page_number=2"
+ },
+ "modelscope:studios:1": {
+  "content_type": "application/json; charset=utf-8",
+  "file": "modelscope_studios_1.json",
+  "status": 200,
+  "url": "https://www.modelscope.cn/openapi/v1/studios?sort=likes&page_size=50&page_number=1"
  },
  "openrouter:models": {
   "content_type": "application/json",
@@ -1492,6 +1516,12 @@
   "file": "rss_g1_3.xml",
   "status": 200,
   "url": "https://g1.globo.com/rss/g1/saude/"
+ },
+ "rss:geeknews:0": {
+  "content_type": "text/xml; charset=utf-8",
+  "file": "rss_geeknews_0.xml",
+  "status": 200,
+  "url": "https://feeds.feedburner.com/geeknews-feed"
  },
  "rss:genengnews:0": {
   "content_type": "application/rss+xml; charset=UTF-8",
@@ -2741,6 +2771,12 @@
   "status": 200,
   "url": "https://www.utilitydive.com/feeds/news/"
  },
+ "rss:v2ex_create:0": {
+  "content_type": "application/atom+xml;charset=UTF-8",
+  "file": "rss_v2ex_create_0.xml",
+  "status": 200,
+  "url": "https://www.v2ex.com/feed/create.xml"
+ },
  "rss:verge:0": {
   "content_type": "application/xml; charset=UTF-8",
   "file": "rss_verge_0.xml",
@@ -2848,6 +2884,18 @@
   "file": "rss_zdnetkr_0.xml",
   "status": 200,
   "url": "https://feeds.feedburner.com/zdkorea"
+ },
+ "rss:zenn_ai:0": {
+  "content_type": "text/xml; charset=utf-8",
+  "file": "rss_zenn_ai_0.xml",
+  "status": 200,
+  "url": "https://zenn.dev/topics/llm/feed"
+ },
+ "rss:zenn_ai:1": {
+  "content_type": "text/xml; charset=utf-8",
+  "file": "rss_zenn_ai_1.xml",
+  "status": 200,
+  "url": "https://zenn.dev/topics/ai/feed"
  },
  "rss:zitron:0": {
   "content_type": "application/rss+xml; charset=utf-8",
