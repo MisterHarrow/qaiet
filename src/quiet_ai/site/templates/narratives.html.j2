@@ -24,7 +24,7 @@
 </header>
 <main class="prose wide">
 <h1>{% if desk_label %}{{ desk_label }} narratives{% else %}Narratives{% endif %}</h1>
-<p class="lede">Stories the press has covered {{ min_days }} days or more in a row. Each one has a page that tells it day by day: the headlines, how many outlets wrote about it, and how the stance moved.</p>
+<p class="lede">Stories the press has covered {{ min_days }} days or more in a row. Each one has a page that tells it day by day: the headlines, how many outlets wrote about it, and how the stance moved.{% if since %} Tracked since {{ since|long_day }}, when collection began; days before that come from the feeds' backlog and are marked partial.{% endif %}</p>
 {% if ongoing or ended %}
 {% for title, group in [("Ongoing", ongoing), ("Ended", ended)] if group %}
 <section class="narratives-group">

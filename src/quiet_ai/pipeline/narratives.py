@@ -141,8 +141,7 @@ def detect(store: Store, settings: Settings, sources: SourcesConfig, now: dateti
     qualified = {sid: days for sid, days in per_story.items() if streak(sorted(days)) >= cfg.min_days}
     if not qualified:
         return []
-    started = data_since(store)
-    start_day = datetime.fromisoformat(started).astimezone(zone).date().isoformat() if started else None
+    start_day = tracked_since(store, settings)
     all_dates = {d for days in qualified.values() for d in days}
     fronts = _front_pages(store, all_dates, desk)
     out = []
@@ -192,6 +191,13 @@ def detect(store: Store, settings: Settings, sources: SourcesConfig, now: dateti
         })
     out.sort(key=lambda n: (n["ongoing"], n["last"], n["outlets"], n["id"]), reverse=True)
     return out
+
+
+def tracked_since(store: Store, settings: Settings) -> str | None:
+    """The local day collection began (`YYYY-MM-DD`): narratives are counted from then (days before it come
+    from the feeds' backlog and are marked partial)."""
+    started = data_since(store)
+    return datetime.fromisoformat(started).astimezone(ZoneInfo(settings.site.timezone)).date().isoformat() if started else None
 
 
 def compact(n: dict) -> dict:

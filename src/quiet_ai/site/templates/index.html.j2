@@ -120,19 +120,19 @@
   </section>
   {% endif %}
 {% macro gpu_grid(g, grid, first, label) %}
-    <div class="gpu-wrap"><table class="gg">
+    <div class="gpu-wrap"><table class="gg" data-sortable>
       <thead><tr class="gg-groups"><td></td>{% for grp in g.groups %}<th scope="colgroup" colspan="{{ grp.gpus|length }}" class="gs"><span>{{ grp.name }}</span></th>{% endfor %}</tr>
       <tr><th scope="col">{{ first }}</th>{% for c in g.chips %}{% set rv = g.reserved[loop.index0] %}<th scope="col"{% if g.starts[loop.index0] %} class="gs"{% endif %}{% if g.mains[loop.index0] %} title="{{ c }}: {{ g.mains[loop.index0] }} unless marked"{% endif %}>{{ c }}{% if rv %}<sup class="rsv-mark" title="Also by reservation only: {{ rv|join('; ') }}">R</sup>{% endif %}</th>{% endfor %}</tr></thead>
       <tbody>
-        <tr class="gg-world"><th scope="row">World</th>{% for c in g.world %}{{ gg_cell(c, "World", g.chips[loop.index0], "", g.starts[loop.index0], g.reserved[loop.index0]) }}{% endfor %}</tr>
+        <tr class="gg-world" data-pin="top"><th scope="row">World</th>{% for c in g.world %}{{ gg_cell(c, "World", g.chips[loop.index0], "", g.starts[loop.index0], g.reserved[loop.index0]) }}{% endfor %}</tr>
         {% for r in grid.rows %}<tr{% if r.name == "Location not stated" %} class="gg-unplaced"{% endif %}><th scope="row">{{ r.name }}</th>{% for c in r.cells %}{{ gg_cell(c, r.name, g.chips[loop.index0], label, g.starts[loop.index0]) }}{% endfor %}</tr>
         {% endfor %}
-        <tr class="gg-median"><th scope="row">Median</th>{% for c in g.world %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{% if c %}{{ "%.2f"|format(c.median) }}{% else %}–{% endif %}</td>{% endfor %}</tr>
-        <tr class="gg-trend"><th scope="row" title="Each provider's price against its own first price in the last 30 days; the median of those">30-day trend</th>{% for t in g.trends %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{{ t|gpu_trend(g.chips[loop.index0]) }}</td>{% endfor %}</tr>
+        <tr class="gg-median" data-pin><th scope="row">Median</th>{% for c in g.world %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{% if c %}{{ "%.2f"|format(c.median) }}{% else %}–{% endif %}</td>{% endfor %}</tr>
+        <tr class="gg-trend" data-pin><th scope="row" title="Each provider's price against its own first price in the last 30 days; the median of those">30-day trend</th>{% for t in g.trends %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{{ t|gpu_trend(g.chips[loop.index0]) }}</td>{% endfor %}</tr>
       </tbody>
     </table></div>
 {% endmacro %}
-{% macro gg_cell(c, where, chip, label="", gs=False, rv=[]) %}{% if c %}<td{% if gs %} class="gs"{% endif %} title="{{ where }}: {{ chip }} from {{ c.per_gpu|usd }} at {{ c.provider }} ({{ c.region }}){% if c.flex %}, a flex-start price (no on-demand capacity){% endif %}{% if c.variant %}, {{ c.variant }}{% else %}, version not stated{% endif %}{% if c.why %} ({{ c.why }}){% endif %}; median {{ c.median|usd }} across {{ c.count }} provider{{ 's' if c.count != 1 }}"><span class="v">{% if c.flex %}<span class="flex">flex</span>{% endif %}{{ "%.2f"|format(c.per_gpu) }}</span><span class="who">{{ c.provider }}{% if c.odd %} <span class="var">{{ c.variant }}</span>{% endif %}{% if c.count > 1 %} <span class="more">+{{ c.count - 1 }}</span>{% endif %}</span></td>{% elif rv %}<td class="none rsv{% if gs %} gs{% endif %}" title="{{ chip }}: no public hourly price; by reservation only at {{ rv|join('; ') }}">reserved</td>{% else %}<td class="none{% if gs %} gs{% endif %}" title="{% if where == 'World' %}No price for {{ chip }}{% else %}{{ label }} {{ where }}: no {{ chip }} price{% endif %}">–</td>{% endif %}{% endmacro %}
+{% macro gg_cell(c, where, chip, label="", gs=False, rv=[]) %}{% if c %}<td{% if gs %} class="gs"{% endif %} data-v="{{ c.per_gpu }}" title="{{ where }}: {{ chip }} from {{ c.per_gpu|usd }} at {{ c.provider }} ({{ c.region }}){% if c.flex %}, a flex-start price (no on-demand capacity){% endif %}{% if c.variant %}, {{ c.variant }}{% else %}, version not stated{% endif %}{% if c.why %} ({{ c.why }}){% endif %}; median {{ c.median|usd }} across {{ c.count }} provider{{ 's' if c.count != 1 }}"><span class="v">{% if c.flex %}<span class="flex">flex</span>{% endif %}{{ "%.2f"|format(c.per_gpu) }}</span><span class="who">{{ c.provider }}{% if c.odd %} <span class="var">{{ c.variant }}</span>{% endif %}{% if c.count > 1 %} <span class="more">+{{ c.count - 1 }}</span>{% endif %}</span></td>{% elif rv %}<td class="none rsv{% if gs %} gs{% endif %}" title="{{ chip }}: no public hourly price; by reservation only at {{ rv|join('; ') }}">reserved</td>{% else %}<td class="none{% if gs %} gs{% endif %}" title="{% if where == 'World' %}No price for {{ chip }}{% else %}{{ label }} {{ where }}: no {{ chip }} price{% endif %}">–</td>{% endif %}{% endmacro %}
   {% if e.gpu_prices and e.gpu_prices.rows %}
   {% set gp2 = e.gpu_prices %}
   <section class="data-strip gpu-strip" aria-labelledby="gpu-h">
@@ -148,7 +148,8 @@
     {% set reg = gp2.rows|selectattr("regional")|list %}
     {# Four views in tabs (Benjamin, 2026-12-01: "use tabs similar to how we use tabs when a user expands several
        sources"): app.js builds the tab row; without JS every panel shows under its own heading. Rows of the first are
-       where the data centre is, so an empty cell means nobody lists that chip there. #}
+       where the data centre is, so an empty cell means nobody lists that chip there. "All providers" opens first
+       (data-default; Benjamin, 2026-12-02), and every table sorts by any column (data-sortable, app.js). #}
     <div class="tabset" data-tabs data-even>
       {% if gp2.grids %}
       <div class="tab-panel" data-tab="Data centre" id="gpu-tab-loc">
@@ -163,9 +164,9 @@
       {% if gp2.table %}{% set g = gp2.grids %}
       {# Providers down (grouped by where the company is based), chips across in the grids' order (Benjamin, 2026-12-01:
          the same way round as the other tabs). A cell is that provider's cheapest region; the chip's cheapest is marked. #}
-      <div class="tab-panel" data-tab="All providers" id="gpu-tab-all" data-more="Show all {{ gp2.providers|length }} providers">
+      <div class="tab-panel" data-tab="All providers" id="gpu-tab-all" data-default data-more="Show all {{ gp2.providers|length }} providers">
         <h3 class="tab-h">All providers</h3>
-    <div class="gpu-wrap"><table class="gg gpu-main">
+    <div class="gpu-wrap"><table class="gg gpu-main" data-sortable>
       <thead><tr class="gg-groups"><td></td>{% for grp in g.groups %}<th scope="colgroup" colspan="{{ grp.gpus|length }}" class="gs"><span>{{ grp.name }}</span></th>{% endfor %}</tr>
       <tr><th scope="col">Provider</th>{% for c in g.chips %}<th scope="col"{% if g.starts[loop.index0] %} class="gs"{% endif %}{% if g.mains[loop.index0] %} title="{{ c }}: {{ g.mains[loop.index0] }} unless marked"{% endif %}>{{ c }}</th>{% endfor %}</tr></thead>
       {% for a in gp2.table %}
@@ -175,7 +176,7 @@
         <tr>
           <th scope="row"{% if not p.has and p.note %} title="{{ p.name }}: {{ p.note }}"{% endif %}>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</th>
           {% for x in p.cells %}{% set c = x.c %}{% set gs = g.starts[loop.index0] %}{% set cls = (["low"] if x.low else []) + (["gs"] if gs else []) %}
-          {% if c %}<td{% if cls %} class="{{ cls|join(' ') }}"{% endif %} title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPU{{ 's' if c.gpus != 1 }} ({{ c.sku }}); {% if c.variant %}{{ c.variant }}{% if c.why %}: {{ c.why }}{% endif %}{% else %}version not stated{% endif %}">{% if c.odd %}<span class="var">{{ c.variant }}</span>{% endif %}{% if c.flex %}<span class="flex">flex</span>{% endif %}{{ "%.2f"|format(c.per_gpu) }}</td>
+          {% if c %}<td{% if cls %} class="{{ cls|join(' ') }}"{% endif %} data-v="{{ c.per_gpu }}" title="{{ p.name }}, {{ c.region }}: {{ c.machine_hour|usd }} an hour for {{ c.gpus }} GPU{{ 's' if c.gpus != 1 }} ({{ c.sku }}); {% if c.variant %}{{ c.variant }}{% if c.why %}: {{ c.why }}{% endif %}{% else %}version not stated{% endif %}">{% if c.odd %}<span class="var">{{ c.variant }}</span>{% endif %}{% if c.flex %}<span class="flex">flex</span>{% endif %}{{ "%.2f"|format(c.per_gpu) }}</td>
           {% elif x.why and x.why.startswith("reserved") %}<td class="none rsv{% if gs %} gs{% endif %}" title="{{ p.name }} rents it {{ x.why[10:] }}; no public hourly price">reserved</td>
           {% else %}<td class="none{% if gs %} gs{% endif %}"{% if x.why %} title="{{ p.name }}: {{ x.why }}"{% endif %}>–</td>{% endif %}
           {% endfor %}
@@ -195,16 +196,16 @@
       <div class="tab-panel gpu-r" data-tab="{{ r.gpu }}" id="gpu-reg-{{ r.gpu|lower|replace(' ', '-') }}">
         <h4 class="tab-h">{{ r.gpu }}</h4>
         <p class="gpu-sum">{{ g.all.regions }} regions · {{ g.all.min|usd }} to {{ g.all.max|usd }}, median {{ g.all.median|usd }}{% if g.all.spread %} · dearest {{ g.all.spread }}× cheapest{% endif %}</p>
-        <table class="gpu-table gpu-stats">
+        <table class="gpu-table gpu-stats" data-sortable>
           <thead><tr><th scope="col">Provider</th><th scope="col">Regions</th><th scope="col">Cheapest</th><th scope="col">Median</th><th scope="col">Dearest</th></tr></thead>
-          <tbody>{% for p in g.providers %}<tr><th scope="row">{{ p.provider }}</th><td>{{ p.regions }}</td><td>{{ p.min|usd }}</td><td>{{ p.median|usd }}</td><td>{{ p.max|usd }}</td></tr>{% endfor %}</tbody>
+          <tbody>{% for p in g.providers %}<tr><th scope="row">{{ p.provider }}</th><td data-v="{{ p.regions }}">{{ p.regions }}</td><td data-v="{{ p.min }}">{{ p.min|usd }}</td><td data-v="{{ p.median }}">{{ p.median|usd }}</td><td data-v="{{ p.max }}">{{ p.max|usd }}</td></tr>{% endfor %}</tbody>
         </table>
         {# The regions cheapest first, in two columns side by side on wide screens (one on phones). #}
         <div class="gpu-lists">
         {% for half in g.list|slice(2) %}{% if half %}
-        <table class="gpu-table gpu-list">
+        <table class="gpu-table gpu-list" data-sortable data-sort-group="reg-{{ r.gpu|lower|replace(' ', '-') }}">
           <thead><tr><th scope="col">Region</th><th scope="col">Provider</th><th scope="col">$/GPU-hour</th></tr></thead>
-          <tbody>{% for x in half %}<tr><th scope="row">{{ x.region }}</th><td class="pr">{{ x.provider }}</td><td title="{{ x.machine_hour|usd }} an hour for the machine">{{ x.per_gpu|usd }}</td></tr>{% endfor %}</tbody>
+          <tbody>{% for x in half %}<tr><th scope="row">{{ x.region }}</th><td class="pr">{{ x.provider }}</td><td data-v="{{ x.per_gpu }}" title="{{ x.machine_hour|usd }} an hour for the machine">{{ x.per_gpu|usd }}</td></tr>{% endfor %}</tbody>
         </table>
         {% endif %}{% endfor %}
         </div>
@@ -433,7 +434,7 @@
   <h2 id="narr-h">Narratives</h2>
   <p class="section-note">Stories the press has covered {{ nv.min_days }} days or more in a row, and how their stance moved.</p>
   <ol class="narr-list">{% for n in nv["items"] %}{{ nar.row(n, base) }}{% endfor %}</ol>
-  <p class="num narr-more"><a href="{{ base }}narratives/">All narratives{% if nv.total > nv["items"]|length %}, {{ nv.total }} in all{% endif %}</a></p>
+  <p class="num narr-more"><a href="{{ base }}narratives/">All narratives{% if nv.total > nv["items"]|length %}, {{ nv.total }} in all{% endif %}</a>{% if nv.since %} · tracked since {{ nv.since|long_day }}{% endif %}</p>
 </section>
 {% endif %}
 
@@ -448,6 +449,7 @@
       {% if gp.builders_not_press %}
       <ol>{% for g in gp.builders_not_press %}
         <li><p class="g-head">{% if g.link %}<a href="{{ g.link }}" rel="noopener">{{ g.headline }}</a>{% else %}{{ g.headline }}{% endif %}</p>
+          {% if g.about %}<p class="g-about">{{ g.about }}</p>{% endif %}
           <p class="num">{{ g.builders_line }}{% if g.outlets %} · {{ g.outlets }} outlet{% else %} · no outlet coverage{% endif %}</p></li>
       {% endfor %}</ol>
       {% else %}<p class="muted">Nothing big that the press is missing.</p>{% endif %}

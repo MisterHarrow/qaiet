@@ -9,6 +9,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta
 from typing import Any
+from urllib.parse import urlsplit
 
 from quiet_ai.config import PeriodSettings, Settings, SourcesConfig
 from quiet_ai.pipeline import mentions as mentions_mod
@@ -59,7 +60,7 @@ def story_members(store: Store, story_ids: str | list[str]) -> list[dict]:
     """Items of one story, or of several stories shown together in a longer view."""
     ids = [story_ids] if isinstance(story_ids, str) else list(story_ids)
     rows = store.conn.execute(
-        "SELECT i.id, i.kind, i.source, i.url, i.title, i.title_en, i.lang, i.published_at, i.metrics, i.extra, "
+        "SELECT i.id, i.kind, i.source, i.url, i.title, i.title_en, i.lang, i.published_at, i.summary, i.metrics, i.extra, "
         "l.task, l.track, l.frame, l.stance, l.confidence, l.data AS label "
         f"FROM items i LEFT JOIN item_labels l ON l.item_id = i.id WHERE i.story_id IN ({','.join('?' * len(ids))}) "
         "AND i.relevant = 1 AND i.dup_of IS NULL ORDER BY i.published_at",
@@ -140,11 +141,13 @@ def story_entry(store: Store, sources: SourcesConfig, score: StoryScore, rank: i
     hn = [m for m in members if m["kind"] == "hn"]
     builders = {
         "hn": [{"title": m["title"], "url": m["extra"].get("hn_url", m["url"]), "points": m["metrics"].get("points", 0),
-                "comments": m["metrics"].get("comments", 0)} for m in sorted(hn, key=lambda m: -m["metrics"].get("points", 0))],
-        "repos": [{"title": m["title"], "url": m["url"], "stars": m["metrics"].get("stars", 0)} for m in members if m["kind"] == "repo"],
-        "models": [{"title": m["title"], "url": m["url"], "source": names.get(m["source"], m["source"])}
+                "comments": m["metrics"].get("comments", 0), "about": builder_about(m)} for m in sorted(hn, key=lambda m: -m["metrics"].get("points", 0))],
+        "repos": [{"title": m["title"], "url": m["url"], "stars": m["metrics"].get("stars", 0), "about": builder_about(m)}
+                  for m in members if m["kind"] == "repo"],
+        "models": [{"title": m["title"], "url": m["url"], "source": names.get(m["source"], m["source"]), "about": builder_about(m)}
                    for m in members if m["kind"] in ("model", "dataset", "space")],
-        "papers": [{"title": m["title"], "url": m["url"], "upvotes": m["metrics"].get("likes", 0)} for m in members if m["kind"] == "paper"],
+        "papers": [{"title": m["title"], "url": m["url"], "upvotes": m["metrics"].get("likes", 0), "about": builder_about(m)}
+                   for m in members if m["kind"] == "paper"],
         "social": sum(1 for m in members if m["kind"] == "social"),
         "official": [{"title": m["title"], "url": m["url"], "source": names.get(m["source"], m["source"])} for m in members if m["kind"] == "lab"],
         "digests": sorted({names.get(m["source"], m["source"]) for m in members if m["kind"] == "newsletter" and feeds.get(m["source"]) and feeds[m["source"]].role == "digest"}),
@@ -236,6 +239,42 @@ def stance_summary(stance: dict[str, int]) -> str | None:
     if mean >= 0.5:
         return "leans positive"
     return "mostly neutral"
+
+
+# Hugging Face tags that say nothing about what a model is: formats, libraries, licences, languages.
+_PLAIN_TAGS = {"transformers", "safetensors", "pytorch", "gguf", "onnx", "diffusers", "endpoints_compatible", "text-generation-inference",
+               "conversational", "autotrain_compatible", "custom_code", "mlx", "jax", "tf", "4-bit", "8-bit", "fp8", "bitsandbytes"}
+
+
+def _short(text: str, limit: int = 160) -> str:
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
+def builder_about(m: dict) -> str | None:
+    """One line on what a builder item is, without a model call: its builder label's `what` when it has
+    one (Rising labels the fastest risers), else its authors' own description; for a Hugging Face model
+    without one, its task and telling tags; for a Hacker News thread, where it links."""
+    what = (m.get("label") or {}).get("what")
+    if what:
+        return what
+    extra = m.get("extra") or {}
+    if m["kind"] == "hn":
+        if extra.get("ask_hn"):
+            return "An Ask HN question."
+        host = urlsplit(m.get("url") or "").netloc.lower().removeprefix("www.")
+        if not host or host == "news.ycombinator.com":
+            return None
+        return f"{'A Show HN project' if extra.get('show_hn') else 'A discussion of a post'} on {host}."
+    if m["kind"] in ("model", "dataset", "space") and extra.get("tags"):
+        tags = [t for t in extra["tags"] if ":" not in t and t not in _PLAIN_TAGS and len(t) > 2 and t != extra.get("pipeline_tag")]
+        task = (extra.get("pipeline_tag") or m["kind"]).replace("-", " ")
+        return _short(f"A {task} {m['kind'] if extra.get('pipeline_tag') else ''}".replace("  ", " ").strip()
+                      + (f" tagged {', '.join(tags[:4])}" if tags else "") + ".")
+    summary = m.get("summary")
+    return _short(summary) if summary else None
 
 
 def builders_line(b: dict) -> str:

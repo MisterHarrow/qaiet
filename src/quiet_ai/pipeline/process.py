@@ -152,6 +152,7 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
     narr = narratives.detect(store, settings, sources, now, desk) if narr is None else narr
     ongoing = [narratives.compact(n) for n in narr if n["ongoing"]][: settings.narratives.front_max]
     member_of = narratives.by_story(narr)
+    since = narratives.tracked_since(store, settings)
     energy_block = energy_data.block(store, settings, now) if desk == settings.energy_data.desk else None
     food_block = food_data.block(store, settings) if desk == settings.food_data.desk else None
     prices_block = model_prices.block(store, settings) if desk == "ai" else None
@@ -159,7 +160,7 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
     out = []
     for v in views.values():
         ed = edition.build(store, settings, sources, v.scores, v.rising, now, settings.analysis.top_stories, v.period, desk)
-        ed["narratives"] = {"min_days": settings.narratives.min_days, "total": len(narr), "items": ongoing}
+        ed["narratives"] = {"min_days": settings.narratives.min_days, "total": len(narr), "items": ongoing, "since": since}
         for st, sc in zip(ed["stories"], v.scores):  # which narrative a story (or a merged group) is part of
             st["narrative"] = next((member_of[m] for m in sc.members if m in member_of), None)
         ed["gap"] = gap.compute(store, settings, sources, v.scores) if builders else {}

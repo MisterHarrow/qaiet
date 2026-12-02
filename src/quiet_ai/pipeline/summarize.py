@@ -174,6 +174,24 @@ def summarize_top(store: Store, settings: Settings, sources: SourcesConfig, llm:
     return stats
 
 
+# Weather prompts that get builder projects by name only; from weather_v5 on, each comes with its
+# signal and what it is, so the line can name projects instead of a category ("agent tooling").
+BARE_BUILDER_WEATHER = {"weather_v1", "weather_v2", "weather_v3", "weather_v4"}
+
+
+def rising_detail(store: Store, r: RisingItem) -> str:
+    """` (+412 stars/day): what it is`, from its builder label, else its own description."""
+    row = store.conn.execute(
+        "SELECT i.summary, l.data FROM items i LEFT JOIN item_labels l ON l.item_id = i.id WHERE i.id = ?", (r.item_id,)
+    ).fetchone()
+    what = None
+    if row and row["data"]:
+        what = json.loads(row["data"]).get("what")
+    if not what and row and row["summary"]:
+        what = " ".join(row["summary"].split())[:200]
+    return (f" ({r.signal})" if r.signal else "") + (f": {what}" if what else "")
+
+
 def weather(store: Store, settings: Settings, sources: SourcesConfig, llm: LLM, scores: list[StoryScore], rising: list[RisingItem], top: int,
             now: datetime, period: PeriodSettings | None = None, desk: str = "ai") -> SummaryStats:
     """One sentence per view: regenerated when the view's top 3 stories change, or when the
@@ -203,8 +221,9 @@ def weather(store: Store, settings: Settings, sources: SourcesConfig, llm: LLM, 
         lines.append(f"- {e['headline']} [{e['track'] or 'unknown angle'}; {e['outlets']} outlets]")
     if settings.desk(desk).builders:
         lines.append("Rising builder projects:")
+        detailed = prompt not in BARE_BUILDER_WEATHER
         for r in rising[:10]:
-            lines.append(f"- {r.kind}: {r.title}")
+            lines.append(f"- {r.kind}: {r.title}" + (rising_detail(store, r) if detailed else ""))
     try:
         out = llm.parse("weather", settings.llm.story_model, load_prompt(prompt), "\n".join(lines), Weather, max_tokens=600, fallbacks=True)
     except LLMUnavailable as e:

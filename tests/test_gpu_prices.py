@@ -94,7 +94,7 @@ def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
     if 'class="weather"' in front:
         assert at_gpu < front.index('class="weather"')
     assert '<a href="#mp-h">all models</a>' in front
-    assert '<table class="gg gpu-main">' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
+    assert '<table class="gg gpu-main" data-sortable>' in front and 'id="gpu-tab-all" data-default' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
     assert "Google, Alibaba and Tencent: no prices yet." in front  # AWS comes from its public price files
     for desk in ("energy", "food"):
         page = (tmp_path / desk / "index.html").read_text()
@@ -766,4 +766,4 @@ def test_trend_row_renders(tmp_path, no_keys):
     res = CliRunner().invoke(app, ["build", "--dry-run", "--out", str(tmp_path)])
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
-    assert '<tr class="gg-trend"><th scope="row"' in front and ">30-day trend</th>" in front
+    assert '<tr class="gg-trend" data-pin><th scope="row"' in front and ">30-day trend</th>" in front

@@ -151,3 +151,18 @@ def test_sentiment_by_place_uses_only_that_places_outlets(settings):
     assert sentiment.place_value(daily["SE"], [today]) == {"values": dict.fromkeys(sentiment.TRACKS), "words": None, "days": 0}
     # Days outside the view don't count.
     assert sentiment.place_value(daily["Europe"], ["2026-11-01"])["values"]["all"] is None
+
+
+def test_builder_about_says_what_an_item_is_without_a_model():
+    from quiet_ai.pipeline.edition import builder_about
+    labeled = {"kind": "repo", "label": {"what": "A runtime for coding agents."}, "summary": "the runtime", "extra": {}}
+    assert builder_about(labeled) == "A runtime for coding agents."
+    assert builder_about({"kind": "repo", "label": None, "summary": "the runtime your coding agents live on", "extra": {}}) == "the runtime your coding agents live on"
+    hn = {"kind": "hn", "label": None, "url": "https://www.example.org/post", "extra": {"ask_hn": False, "show_hn": False}}
+    assert builder_about(hn) == "A discussion of a post on example.org."
+    assert builder_about(hn | {"extra": {"show_hn": True}}) == "A Show HN project on example.org."
+    assert builder_about(hn | {"url": "https://news.ycombinator.com/item?id=1"}) is None
+    model = {"kind": "model", "label": None, "summary": "text-generation, transformers",
+             "extra": {"pipeline_tag": "text-generation", "tags": ["transformers", "safetensors", "biology", "license:mit", "en", "single-cell"]}}
+    assert builder_about(model) == "A text generation model tagged biology, single-cell."
+    assert builder_about({"kind": "repo", "label": None, "summary": "word " * 60, "extra": {}}).endswith("…")
