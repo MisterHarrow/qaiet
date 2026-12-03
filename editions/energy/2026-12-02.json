@@ -1,0 +1,4420 @@
+{
+ "generated_at": "2026-12-02T19:57:28+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The US House passed a Trump-backed permitting reform bill and sent it to his desk, while the European Commission proposed letting EU gas storage targets expire.",
+ "terms": [
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 12,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 10,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 9,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "congress",
+   "label": "Congress",
+   "outlets": 8,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 7,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 7,
+   "size": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "house",
+   "label": "House",
+   "outlets": 6,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "strait of hormuz",
+   "label": "Strait of Hormuz",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "democrats",
+   "label": "Democrats",
+   "outlets": 5,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 5,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "opec",
+   "label": "OPEC",
+   "outlets": 5,
+   "size": 3
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 4,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-eafe29df1d",
+   "rank": 1,
+   "momentum": 0.3024,
+   "features": {
+    "outlets": 7,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US House passed a permitting reform bill backed by President Trump and sent it to his desk.",
+   "track": "political",
+   "summary": {
+    "headline": "The US House passed a permitting reform bill backed by President Trump and sent it to his desk.",
+    "track": "political",
+    "coverage": "Most US outlets report the House passage as a win for Trump and faster project approvals, with right-leaning ones like Breitbart and the Washington Examiner the most celebratory. The New Republic criticizes the bill, Politico looks ahead to the fights to come, and The Guardian is the only non-US outlet, reporting the vote plainly.",
+    "frames": [
+     {
+      "frame": "Present the passage as a landmark win that speeds up projects",
+      "outlets": [
+       "The Hill",
+       "The New York Times",
+       "Breitbart",
+       "Washington Examiner"
+      ]
+     },
+     {
+      "frame": "Report the House vote plainly and without comment",
+      "outlets": [
+       "The Guardian",
+       "Daily Caller"
+      ]
+     },
+     {
+      "frame": "Warn of political costs and divisions still ahead",
+      "outlets": [
+       "The New Republic",
+       "Politico"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 2,
+      "1": 2,
+      "2": 3,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 2,
+    "1": 2,
+    "2": 3,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 1,
+    "0": 2,
+    "1": 1,
+    "2": 3,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "The New Republic",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "The “Bipartisan” Permitting Reform Bill Is a Surrender to Trump",
+       "title_en": null,
+       "url": "https://newrepublic.com/article/218444/permitting-reform-bill-surrender-trump",
+       "published_at": "2026-12-01T11:00:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The “Bipartisan” Permitting Reform Bill Is a Surrender to Trump"
+       ],
+       "rationale": "Opinion piece condemning the bill as a capitulation, criticizing the rushed process.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Politico",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Permitting reform is headed to Trump. The fight’s just begun.",
+       "title_en": null,
+       "url": "https://www.politico.com/news/2026/12/02/democrats-permitting-reform-baaja-passage-01187939",
+       "published_at": "2026-12-02T09:45:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "foreshadows the deep ideological divisions awaiting them in the next Congress"
+       ],
+       "rationale": "Describes deep divisions ahead, a mildly critical framing of the political fight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Daily Caller",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "House Sends Major Permitting Reform Legislation To Trump’s Desk",
+       "title_en": null,
+       "url": "https://dailycaller.com/2026/12/01/house-passes-permitting-reform-baaja-energy-prices",
+       "published_at": "2026-12-01T22:56:34+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "House Sends Major Permitting Reform Legislation To Trump’s Desk"
+       ],
+       "rationale": "Plain reporting of a legislative step on permitting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "US House advances Trump-backed energy permitting bill",
+       "title_en": null,
+       "url": "https://www.theguardian.com/us-news/2026/dec/01/baaja-house-democrats-jeffries",
+       "published_at": "2026-12-01T20:09:20+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Lawmakers vote 213-210 to open debate on Baaja"
+       ],
+       "rationale": "Plain procedural report of a House vote on the bill.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "House Passes BAAJA Permitting Bill, Sending to Trump to Sign",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/01/climate/house-pass-baaja-permitting-energy.html",
+       "published_at": "2026-12-01T23:51:35+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "the biggest rewrite of environmental laws in a generation"
+       ],
+       "rationale": "Reports passage of a bill that loosens environmental constraints on permitting, framed as a sweeping rewrite.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "House passes landmark permitting reform bill, sending it to Trump's desk",
+       "title_en": null,
+       "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill",
+       "published_at": "2026-12-01T22:57:42+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "curtailing environmental challenges to such projects"
+       ],
+       "rationale": "Presents the bill as landmark progress that speeds energy and infrastructure projects.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "House Easily Passes Trump-Backed Permitting Reform Bill",
+       "title_en": null,
+       "url": "https://www.breitbart.com/politics/2026/12/01/house-easily-passes-trump-backed-permitting-reform-bill",
+       "published_at": "2026-12-02T00:52:48+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "delivering a huge win for President Donald Trump"
+       ],
+       "rationale": "Promotional framing of the bill as a major win that speeds projects and keeps energy dominant.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "White House celebrates passage of permitting reform bill ahead of Trump’s signing",
+       "title_en": null,
+       "url": "https://www.washingtonexaminer.com/policy/energy/4819918/white-house-permitting-reform-bill-power-lines-truly-historic-says-doug-burgum",
+       "published_at": "2026-12-02T17:18:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The White House cheered the passage of landmark bipartisan legislation"
+       ],
+       "rationale": "White House celebrating legislation that speeds approvals is promotional.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/energy-environment/6251636-house-passes-baaja-permitting-reform-bill",
+    "title": "House passes landmark permitting reform bill, sending it to Trump's desk",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "BAAJA",
+    "Congress",
+    "Democrats",
+    "Donald Trump",
+    "House",
+    "President Trump",
+    "Republican",
+    "Republicans",
+    "Trump",
+    "US House",
+    "White House"
+   ],
+   "terms": [
+    "congress",
+    "democrats",
+    "house",
+    "trump"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5b04b59c3b",
+   "rank": 2,
+   "momentum": 0.3008,
+   "features": {
+    "outlets": 5,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The European Commission proposed letting the EU's mandatory gas storage targets expire, with stocks at record lows ahead of winter.",
+   "track": "political",
+   "summary": {
+    "headline": "The European Commission proposed letting the EU's mandatory gas storage targets expire, with stocks at record lows ahead of winter.",
+    "track": "political",
+    "coverage": "Outlets split between plain reports on the storage rule change, warnings about low stocks and cold-weather withdrawals, and market-focused reports. A German paper covered a separate climate vote for industry.",
+    "frames": [
+     {
+      "frame": "Report the end of storage targets as a policy change",
+      "outlets": [
+       "Politico Europe",
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Warn of low stocks and heavy withdrawals this winter",
+      "outlets": [
+       "TASS",
+       "Asharq Al-Awsat (English)",
+       "EUobserver"
+      ]
+     },
+     {
+      "frame": "Focus on gas prices and LNG flows offsetting withdrawals",
+      "outlets": [
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Report a Parliament deal easing climate rules for industry",
+      "outlets": [
+       "Frankfurter Allgemeine"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 8,
+      "-1": 7,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 4,
+   "stance": {
+    "-2": 8,
+    "-1": 7,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 2,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "EUobserver",
+       "country": "BE",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU Commission scraps gas-storage target, despite record-low stocks ahead of winter",
+       "title_en": null,
+       "url": "https://euobserver.com/253074/eu-commission-scraps-gas-storage-target-despite-record-low-stocks-ahead-of-winter",
+       "published_at": "2026-12-02T13:41:25+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "record-low stocks ahead of winter",
+        "could find it hard to refill tanks"
+       ],
+       "rationale": "Alarming wording about record-low gas stocks and refilling risk before winter.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA’s Birol: European Gas Storage Levels Are ‘Not Comforting at All’",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347262",
+       "published_at": "2026-11-30T10:29:32+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "'Not Comforting at All'"
+       ],
+       "rationale": "Quotes an official voicing concern about low gas storage levels.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gazprom reports record gas withdrawals in Germany, France due to cold weather",
+       "title_en": null,
+       "url": "https://tass.com/economy/2224857",
+       "published_at": "2026-11-25T16:41:16+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "record gas withdrawals in Germany, France due to cold weather"
+       ],
+       "rationale": "Reports record withdrawals and falling storage levels, a worrying supply picture.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "European Gas Slips as LNG Flows Temper Heavy Storage Withdrawals",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-01/european-gas-slips-as-lng-flows-temper-heavy-storage-withdrawals",
+       "published_at": "2026-12-01T07:59:16+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "European natural gas slipped as rising LNG flows countered"
+       ],
+       "rationale": "Plain market reporting on gas prices and flows.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU-Klimapolitik: Europaparlament einigt sich auf weniger Klimavorgaben für Industrie",
+       "title_en": "EU climate policy: European Parliament agrees on fewer climate requirements for industry",
+       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/eu-parlament-einigt-sich-auf-weniger-klimavorgaben-fuer-die-industrie-201733664.html",
+       "published_at": "2026-12-02T14:23:33+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "will das EU-Parlament energieintensive Unternehmen entlasten"
+       ],
+       "rationale": "Reports weaker climate requirements for industry as relief, with otherwise neutral tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU Moves to Scrap Its 90% Gas Storage Mandate",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Scrap-Its-90-Gas-Storage-Mandate.html",
+       "published_at": "2026-12-02T17:30:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "proposed on Wednesday to let the EU's mandatory gas storage targets expire"
+       ],
+       "rationale": "Reports a Commission proposal to drop storage rules, stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Politico Europe",
+       "country": "BE",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU abandons winter gas storage rules in energy security overhaul",
+       "title_en": null,
+       "url": "https://www.politico.eu/article/eu-abandons-winter-gas-storage-rules-in-energy-security-overhaul",
+       "published_at": "2026-12-02T10:44:11+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Falling gas demand and increased LNG import capacity means domestic storage targets…"
+       ],
+       "rationale": "Plain reporting of a regulatory change justified by market conditions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "BE",
+       1
+      ],
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2225689",
+    "title": "Europe withdraws 10 bln cubic meters of gas from storage since heating season began",
+    "official": false
+   },
+   "items": 20,
+   "entities": [
+    "Antalya",
+    "Austria",
+    "Birol",
+    "Bloomberg",
+    "EU",
+    "EU Commission",
+    "EU-Parlament",
+    "Europe",
+    "European Commission",
+    "European Union",
+    "European storage facilities",
+    "Federal Network Agency",
+    "France",
+    "Gazprom",
+    "Germany",
+    "Hungary",
+    "IEA",
+    "Igor Dodon",
+    "LNG",
+    "La Repubblica",
+    "Middle East",
+    "Moldova",
+    "Russia",
+    "Slovakia",
+    "TASS",
+    "UGS",
+    "Ukraine"
+   ],
+   "terms": [
+    "eu",
+    "europe",
+    "germany"
+   ],
+   "narrative": {
+    "id": "s-5b04b59c3b",
+    "days": 8,
+    "first": "2026-11-25",
+    "last": "2026-12-02",
+    "outlets": 7,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.8
+     }
+    ],
+    "stance": {
+     "-2": 8,
+     "-1": 7,
+     "0": 5,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -1.15
+   }
+  },
+  {
+   "id": "s-3fd2c201bb",
+   "rank": 3,
+   "momentum": 0.2986,
+   "features": {
+    "outlets": 6,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US House passed an energy permitting reform bill, sending it through Congress, according to outlets on December 2.",
+   "track": "political",
+   "summary": {
+    "headline": "The US House passed an energy permitting reform bill, sending it through Congress, according to outlets on December 2.",
+    "track": "political",
+    "coverage": "Eight outlets, seven in the US and one in Germany, covered it. Most describe the bill as a win that speeds up building. Semafor and The Hill report the vote steps plainly.",
+    "frames": [
+     {
+      "frame": "Present the bill as a win that speeds up energy building",
+      "outlets": [
+       "Washington Examiner",
+       "Canary Media",
+       "OilPrice.com",
+       "National Review",
+       "Frankfurter Allgemeine"
+      ]
+     },
+     {
+      "frame": "Report the bill's progress through Congress plainly",
+      "outlets": [
+       "Semafor",
+       "The Hill"
+      ]
+     },
+     {
+      "frame": "Focus on the administration signaling it will stop blocking renewables",
+      "outlets": [
+       "CNBC"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 6,
+      "2": 2,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 6,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 6,
+    "2": 2,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 6,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "US energy permitting overhaul bill close to passing Congress",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/01/2026/us-energy-permitting-overhaul-bill-close-to-passing-congress",
+       "published_at": "2026-12-01T13:54:53+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "would have a new legal basis to challenge the administration’s blocking of…"
+       ],
+       "rationale": "Descriptive account of a bill's likely effects on permits.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Permitting reform bill passes key procedural test in the House",
+       "title_en": null,
+       "url": "https://thehill.com/policy/energy-environment/6250766-permitting-reform-bill-baaja-house",
+       "published_at": "2026-12-01T19:10:19+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "has cleared a key procedural hurdle in the House"
+       ],
+       "rationale": "Plain procedural report on a bill's progress.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Canary Media",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Major energy permitting reform bill clears Congress",
+       "title_en": null,
+       "url": "https://www.canarymedia.com/articles/policy-regulation/major-energy-permitting-reform-bill-clears-congress",
+       "published_at": "2026-12-01T23:20:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "President Donald Trump has praised the controversial legislation"
+       ],
+       "rationale": "Reports a long-awaited permitting bill clearing Congress and praise for it, implying faster buildout.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+       "published_at": "2026-12-02T19:20:34+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "signals it will stop blocking renewable energy after Congress passes permitting reform"
+       ],
+       "rationale": "Reports a shift toward fewer constraints on renewables, a positive buildout angle.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "SChneller mit deregulierung: USA erleichtern den Bau von Energieprojekten",
+       "title_en": "Faster with deregulation: US eases construction of energy projects",
+       "url": "https://www.faz.net/aktuell/wirtschaft/us-kongress-beschleunigt-genehmigungen-fuer-energieprojekte-201737622.html",
+       "published_at": "2026-12-02T17:21:37+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "beschleunigt den Bau von Windparks"
+       ],
+       "rationale": "Describes Congress speeding up energy construction through fewer constraints.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html",
+       "published_at": "2026-12-02T10:20:17+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "one of the most sweeping energy infrastructure-enabling pieces"
+       ],
+       "rationale": "Reports passage of permitting reform described as enabling infrastructure, a positive framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Congress should pass the permitting package",
+       "title_en": null,
+       "url": "https://www.washingtonexaminer.com/restoring-america/faith-freedom-self-reliance/4817813/congress-permitting-reform-package",
+       "published_at": "2026-11-30T19:25:40+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "would speed up the federal permitting process",
+        "in desperate need of expanding its power"
+       ],
+       "rationale": "Argues for faster permitting and expanded power buildout, a positive push for acceleration.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       4
+      ],
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "National Review",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Congress Lets America Build Again",
+       "title_en": null,
+       "url": "https://www.nationalreview.com/article/congress-lets-america-build-again",
+       "published_at": "2026-12-02T11:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Congress Lets America Build Again",
+        "the most sweeping deregulatory effort in decades"
+       ],
+       "rationale": "Headline and summary celebrate sweeping deregulation as a positive achievement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Semafor",
+    "url": "https://www.semafor.com/article/12/01/2026/congress-passes-sweeping-energy-permitting-overhaul",
+    "title": "Congress passes sweeping energy permitting overhaul",
+    "official": false
+   },
+   "items": 11,
+   "entities": [
+    "America",
+    "American Affordability and Jobs Act",
+    "BAAJA",
+    "Bipartisan American Affordability and Jobs Act",
+    "Congress",
+    "Donald Trump",
+    "House",
+    "Kongress",
+    "National Energy Dominance Council",
+    "Senate",
+    "Trump",
+    "Trump administration",
+    "U.S. House of Representatives",
+    "US Congress",
+    "USA",
+    "White House"
+   ],
+   "terms": [
+    "congress",
+    "house",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c870196a02",
+   "rank": 4,
+   "momentum": 0.2478,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "COP31 climate talks in Turkey ended without a final agreement after dispute over naming fossil fuels in the text.",
+   "track": "political",
+   "summary": {
+    "headline": "COP31 climate talks in Turkey ended without a final agreement after dispute over naming fossil fuels in the text.",
+    "track": "political",
+    "coverage": "Most outlets, across all regions, report the talks as a failure or deadlock, often over fossil fuel language and the EU's refusal to back the draft. Some outlets give neutral roundups or side events, and a few opinion pieces say the energy transition can go on without a COP deal.",
+    "frames": [
+     {
+      "frame": "Report the summit as a failed or deadlocked negotiation",
+      "outlets": [
+       "Scroll.in",
+       "CNN Indonesia",
+       "The Hindu",
+       "Exame",
+       "la Repubblica",
+       "NPR",
+       "El País"
+      ]
+     },
+     {
+      "frame": "Blame the EU for weakening climate rules and blocking a deal",
+      "outlets": [
+       "Daily Sabah",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Argue the transition proceeds without or beyond COP consensus",
+      "outlets": [
+       "OilPrice.com",
+       "Taipei Times",
+       "The Sydney Morning Herald"
+      ]
+     },
+     {
+      "frame": "Cover side events, balance sheets or sector angles plainly",
+      "outlets": [
+       "El Comercio",
+       "MyJoyOnline",
+       "The Korea Times",
+       "World Nuclear News",
+       "Daily Maverick"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 12,
+      "0": 4,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 3,
+    "-1": 12,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 11,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fallimento della Cop 31 sui combustibili fossili, la Ue non vota la bozza",
+       "title_en": "Cop 31 fails on fossil fuels as the EU does not vote on the draft",
+       "url": "https://www.repubblica.it/esteri/2026/11/22/news/cop31_negoziati_fallimento_scontro_combustibili_fossili_plenaria-425741337",
+       "published_at": "2026-11-27T16:35:32+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Fallimento della Cop 31 sui combustibili fossili",
+        "Un passo falso: la scienza parla chiaro"
+       ],
+       "rationale": "Reports a failure and Guterres's sharp criticism.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP 31 and the Greek tragedy of climate diplomacy",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097313/cop-31-and-the-greek-tragedy-of-climate-diplomacy",
+       "published_at": "2026-11-25T16:04:27+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "the machinery of global diplomacy could not bring itself to name the…"
+       ],
+       "rationale": "Critical and alarmed tone toward climate diplomacy's failure to address fossil fuels.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "COP31 Berakhir Buntu, Paus Leo Desak Komitmen Iklim",
+       "title_en": "COP31 ends in deadlock, Pope Leo urges climate commitment | Pope Leo XIV urged world leaders to commit to fighting the climate crisis after COP31 ended",
+       "url": "https://www.cnnindonesia.com/teknologi/20261127094718-641-1432164/cop31-berakhir-buntu-paus-leo-desak-komitmen-iklim",
+       "published_at": "2026-11-27T03:30:16+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "COP31 berakhir buntu",
+        "mendesak pemimpin dunia"
+       ],
+       "rationale": "Reports the climate talks ending in deadlock and a call for commitment, a critical tone without policy argument.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "HEALTH EMERGENCY OP-ED: While COP fails, here’s how the WHO can act on the climate crisis",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-01-while-cop-fails-heres-how-the-who-can-act-on-the-climate-crisis",
+       "published_at": "2026-12-01T22:12:25+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "While COP fails",
+        "as traditional COP consensus structures fail"
+       ],
+       "rationale": "Argues international climate talks are failing and calls for stronger binding action.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU eases its own climate rules while rejecting COP31 deal",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/energy/eu-eases-its-own-climate-rules-while-rejecting-cop31-deal",
+       "published_at": "2026-11-26T10:49:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU's rejection of a final deal",
+        "absence of explicit language on transitioning away from fossil fuels"
+       ],
+       "rationale": "Critical account of the EU easing climate rules and the weakened climate deal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Claves de la reunión que busca sacar de la parálisis al IPCC: la ciencia climática se juega su futuro",
+       "title_en": "Key points of the meeting seeking to unblock the IPCC: climate science's future at stake",
+       "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-02/claves-de-la-reunion-que-busca-sacar-de-la-paralisis-al-ipcc-la-ciencia-climatica-se-juega-su-futuro.html",
+       "published_at": "2026-12-02T04:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tras el fracaso de la cumbre de Turquía"
+       ],
+       "rationale": "Describes a stalled climate process as a failure, a critical tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "COP31: interesse global pela agenda climática mais que dobra, mas negociações frustram expectativas",
+       "title_en": "COP31: global interest in the climate agenda more than doubles, but negotiations disappoint expectations",
+       "url": "https://exame.com/esg/cop31-interesse-global-pela-agenda-climatica-mais-que-dobra-mas-negociacoes-frustram-expectativas",
+       "published_at": "2026-11-27T16:01:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "negociações frustram expectativas"
+       ],
+       "rationale": "Reports global climate interest rising while noting negotiations disappointed expectations, a mildly critical tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NPR",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+       "title_en": null,
+       "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+       "published_at": "2026-11-28T14:28:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "U.N. climate talks collapsed over whether to mention fossil fuels"
+       ],
+       "rationale": "Reports a collapsed climate negotiation, a plainly negative outcome with no stated judgement of blame.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
+       "published_at": "2026-11-29T16:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "ended in a stalemate",
+        "unable to reach agreement on climate action"
+       ],
+       "rationale": "Reports the summit's failure and critics' complaints about the impasse.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Sydney Morning Herald",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "COP31 was the last gasp of the climate crusades",
+       "title_en": null,
+       "url": "https://www.smh.com.au/environment/climate-change/cop31-was-the-last-gasp-of-the-climate-crusades-20261129-p61hoa.html",
+       "published_at": "2026-11-28T18:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "COP31 was the last gasp of the climate crusades",
+        "scaremongering"
+       ],
+       "rationale": "Dismisses climate policy push as scaremongering and argues for abundance over emissions cuts, a critical tone toward the transition.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU may go down in history as main obstacle of climate efforts — Russian Foreign Ministry",
+       "title_en": null,
+       "url": "https://tass.com/politics/2226037",
+       "published_at": "2026-11-27T15:03:08+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "EU may go down in history as main obstacle of climate efforts"
+       ],
+       "rationale": "Russian ministry blames the EU for climate failures, a critical and rivalrous framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why is COP31 perceived to be a failure? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/energy-and-environment/why-is-cop31-perceived-to-be-a-failure-explained/article71749253.ece",
+       "published_at": "2026-11-27T05:14:55+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Why is COP31 perceived to be a failure?",
+        "this fund is practically underfunded"
+       ],
+       "rationale": "Explainer on climate talks, framed around perceived failure and underfunding.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "AU",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "TR",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "El Comercio",
+       "country": "PE",
+       "kind": "news",
+       "lang": "es",
+       "title": "El balance final de la COP 31: qué avanzó y qué retrocedió en la lucha contra la crisis climática global",
+       "title_en": "The final balance of COP 31: what advanced and what regressed in the fight against the global climate crisis",
+       "url": "https://elcomercio.pe/tecnologia/ecologia/el-balance-final-de-la-cop-31-que-avanzo-y-que-retrocedio-en-la-lucha-contra-la-crisis-climatica-global-noticia",
+       "published_at": "2026-11-28T00:56:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "qué avanzó y qué retrocedió en la lucha contra la crisis climática…"
+       ],
+       "rationale": "Balanced summary of climate conference outcomes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kookmin University-led environmental consortium shares climate adaptation cases at COP31",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/southkorea/education/20261201/kookmin-university-led-environmental-consortium-shares-climate-adaptation-cases-at-cop31",
+       "published_at": "2026-12-01T06:52:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "shared climate adaptation cases from Korea and abroad"
+       ],
+       "rationale": "Plain event reporting on a conference side event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Playback: The Probe discussed COP31 and climate justice for Ghana, Africa",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/playback-the-probe-discussed-cop31-and-climate-justice-for-ghana-africa",
+       "published_at": "2026-11-29T20:03:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "will tonight examine whether global climate commitments can deliver meaningful outcomes"
+       ],
+       "rationale": "Preview of a programme examining climate commitments, balanced framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "World Nuclear News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "All you need to know about COP31 and nuclear energy - podcast",
+       "title_en": null,
+       "url": "https://www.world-nuclear-news.org/articles/all-you-need-to-know-about-cop31-and-nuclear-energy-podcast",
+       "published_at": "2026-12-02T11:10:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "There was no agreed overall cover statement at the end of COP31"
+       ],
+       "rationale": "Describes outcomes of a climate conference in balanced, descriptive terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "PE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "The fossil fuel endgame does not require a COP consensus",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/editorials/archives/2026/11/30/2003868609",
+       "published_at": "2026-11-30T00:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "The fossil fuel endgame does not require a COP consensus"
+       ],
+       "rationale": "Argues the fossil fuel phase-out can proceed without consensus, a policy claim with mostly flat wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TW",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+    "official": false
+   },
+   "items": 21,
+   "entities": [
+    "Adaptation Fund",
+    "Africa",
+    "Antalya",
+    "Antalya Pact",
+    "Antalya, Turkey",
+    "Article 6.4",
+    "Belém",
+    "Brussels",
+    "COP",
+    "COP 31",
+    "COP31",
+    "Cop 31",
+    "E.U.",
+    "EU",
+    "Ghana",
+    "Guterres",
+    "IPCC",
+    "Jonathan Cobb",
+    "JoyNews",
+    "Kookmin University",
+    "Maria Zakharova",
+    "Paris Agreement",
+    "Pope Leo XIV",
+    "Quaest",
+    "Russian Foreign Ministry",
+    "The Probe",
+    "Turchia",
+    "Turkey",
+    "Turquia",
+    "Turquía",
+    "Türkiye",
+    "U.N.",
+    "UNFCCC",
+    "Ue",
+    "United Nations",
+    "WHO",
+    "World Nuclear Association"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": {
+    "id": "s-c870196a02",
+    "days": 8,
+    "first": "2026-11-25",
+    "last": "2026-12-02",
+    "outlets": 17,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     }
+    ],
+    "stance": {
+     "-2": 3,
+     "-1": 12,
+     "0": 4,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.95
+   }
+  },
+  {
+   "id": "s-a5c7c2e518",
+   "rank": 5,
+   "momentum": 0.1948,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The German government plans to make it easier for offshore wind developers to return awarded project sites.",
+   "track": "political",
+   "summary": {
+    "headline": "The German government plans to make it easier for offshore wind developers to return awarded project sites.",
+    "track": "political",
+    "coverage": "Both outlets report the same German plan. The German paper stresses rising costs, while the US outlet presents it as an exit for developers such as BP and TotalEnergies.",
+    "frames": [
+     {
+      "frame": "Stress rising costs behind the move to ease returns",
+      "outlets": [
+       "Frankfurter Allgemeine"
+      ]
+     },
+     {
+      "frame": "Present the change as an exit route for developers",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Auf hoher See: Bundesregierung will Rückgabe von Windprojekten erleichtern",
+       "title_en": "At sea: German government wants to make it easier to return offshore wind projects",
+       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/bundesregierung-will-rueckgabe-von-windprojekten-erleichtern-201738019.html",
+       "published_at": "2026-12-02T13:44:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "wird immer teurer",
+        "Ausweg aus der Krise"
+       ],
+       "rationale": "Notes offshore wind costs rising and a crisis needing an exit route.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
+       "published_at": "2026-12-02T18:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "giving BP and TotalEnergies a way out"
+       ],
+       "rationale": "Factual report of a cabinet decision on offshore wind lease exits.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Moves-to-Give-Offshore-Wind-Developers-a-Way-Out-of-Costly-Leases.html",
+    "title": "Germany Moves to Give Offshore Wind Developers a Way Out of Costly Leases",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "BP",
+    "Germany",
+    "Katherina Reiche",
+    "SPD",
+    "TotalEnergies",
+    "Union"
+   ],
+   "terms": [
+    "germany"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c14ceb8911",
+   "rank": 6,
+   "momentum": 0.1871,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Electricity prices rose sharply in southern Sweden, near a historic record, according to Swedish outlets.",
+   "track": "economic",
+   "summary": {
+    "headline": "Electricity prices rose sharply in southern Sweden, near a historic record, according to Swedish outlets.",
+    "track": "economic",
+    "coverage": "All three outlets are Swedish and frame the price rises as a shortage problem. Ny Teknik reports southern Sweden prices, Svenska Dagbladet points to German prices in windless weather, and Dagens Nyheter adds higher fuel prices.",
+    "frames": [
+     {
+      "frame": "Warn of soaring electricity prices in southern Sweden",
+      "outlets": [
+       "Ny Teknik"
+      ]
+     },
+     {
+      "frame": "Link Swedish prices to German power spikes in windless weather",
+      "outlets": [
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Describe a double fossil fuel and power price shock",
+      "outlets": [
+       "Dagens Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 4,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Peter Alestig: Dubbel fossilchock slår mot Sverige – här är orsaken",
+       "title_en": "Peter Alestig: Double fossil shock hits Sweden – here is the cause",
+       "url": "https://www.dn.se/ekonomi/peter-alestig-dubbel-fossilchock-slar-mot-sverige-har-ar-orsaken",
+       "published_at": "2026-12-02T10:53:17+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nu höjs priset på bensin och diesel med tre kronor",
+        "Detta är den fossila chock som experterna varnat för"
+       ],
+       "rationale": "Warns of fuel and electricity price shocks with alarmed wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Ny Teknik",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Elpriset skenade i södra Sverige – nära historiskt rekord",
+       "title_en": "Electricity prices soared in southern Sweden – near historic record",
+       "url": "https://www.nyteknik.se/energi/elpriset-skenade-i-soedra-sverige-naera-historiskt-rekord/4518366",
+       "published_at": "2026-12-01T11:10:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Elpriset skenade i södra Sverige",
+        "nära historiskt rekord"
+       ],
+       "rationale": "Price spike near record framed as alarming shortage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Tyska elpriser skenar – påverkar Sverige",
+       "title_en": "German electricity prices soar – affecting Sweden | German electricity prices are soaring in the coming days during windless weather. Individual peaks of over 10",
+       "url": "https://www.svd.se/a/KLyj9E/tyska-elpriser-skenar-smittar-sydsverige",
+       "published_at": "2026-12-02T13:26:12+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tyska elpriser skenar de närmaste dagarna i vindstilla väder"
+       ],
+       "rationale": "Reports soaring power prices in windless weather with alarming wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Ny Teknik",
+    "url": "https://www.nyteknik.se/energi/tyska-elpriser-skenar-dunkelflaute-smittar-av-sig-pa-sydsverige/4519036",
+    "title": "German electricity prices soar – 'Dunkelflaute' spreads to southern Sweden",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Ny Teknik",
+    "Peter Alestig",
+    "Sverige",
+    "Sydsverige",
+    "Tyskland",
+    "södra Sverige"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-32448867f3",
+   "rank": 7,
+   "momentum": 0.1865,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Lucid set a new electric SUV range record of 1,003 km on one charge during a drive in France.",
+   "track": "technical",
+   "summary": {
+    "headline": "Lucid set a new electric SUV range record of 1,003 km on one charge during a drive in France.",
+    "track": "technical",
+    "coverage": "Two outlets covered two separate stories, both about electric cars and both framed positively. France 24 in France reports on sales share. Der Standard in Austria reports on a range record.",
+    "frames": [
+     {
+      "frame": "Report a range record for an electric SUV set in France",
+      "outlets": [
+       "Der Standard"
+      ]
+     },
+     {
+      "frame": "Focus on electric cars reaching nearly half of French new car sales",
+      "outlets": [
+       "France 24"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Der Standard",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "1003 km mit einer Ladung: Lucid stellt neuen E-SUV-Rekord auf",
+       "title_en": "1003 km on one charge: Lucid sets new electric SUV record | The California manufacturer beats the previous top value by nearly 68 on a drive in France",
+       "url": "https://www.derstandard.at/story/3000000352127/1003-km-mit-einer-ladung-lucid-stellt-neuen-e-suv-rekord-auf",
+       "published_at": "2026-12-02T16:15:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Lucid stellt neuen E-SUV-Rekord auf"
+       ],
+       "rationale": "Reports a range record plainly with mildly positive wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nearly one in two new cars sold in France is electric",
+       "title_en": null,
+       "url": "https://www.france24.com/en/tv-shows/business/20261201-nearly-one-in-two-new-cars-sold-in-france-is-electric",
+       "published_at": "2026-12-01T21:50:25+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nearly one in two new cars sold in France is electric",
+        "surpassed internal combustion engine cars"
+       ],
+       "rationale": "Highlights strong EV sales growth positively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/tv-shows/business/20261201-nearly-one-in-two-new-cars-sold-in-france-is-electric",
+    "title": "Nearly one in two new cars sold in France is electric",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Chinese automakers",
+    "France",
+    "Lucid",
+    "Tesla"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-69024537d4",
+   "rank": 8,
+   "momentum": 0.1844,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oil prices rose for a second day on attacks on shipping in the Strait of Hormuz",
+   "track": "economic",
+   "summary": {
+    "headline": "Oil prices rose for a second day on attacks on shipping in the Strait of Hormuz",
+    "track": "economic",
+    "coverage": "The three outlets, in the US, Ireland and Ghana, all report the price rise as a supply story tied to attacks on shipping in the Strait of Hormuz. OilPrice.com names Iran as the attacker, while RTÉ also notes supply glut concerns.",
+    "frames": [
+     {
+      "frame": "Link rising oil prices to Iranian attacks on tankers",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Show disruptions outweighing supply glut worries as prices rise",
+      "outlets": [
+       "RTÉ"
+      ]
+     },
+     {
+      "frame": "Report prices extending gains as shipping attacks stoke supply concerns",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz",
+       "published_at": "2026-12-02T04:05:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "attacks on shipping in the Strait of Hormuz ​stoked supply concerns"
+       ],
+       "rationale": "Oil prices jump on supply concerns from attacks, framed as shortage risk.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
+       "published_at": "2026-12-01T06:00:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran stepped up attacks on tankers in the Strait of Hormuz, deepening…"
+       ],
+       "rationale": "Alarming report of attacks and deepening supply disruption fears driving prices up.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil rises 3% as disruptions counter supply glut concerns",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1201/1601248-oil-prices",
+       "published_at": "2026-12-01T07:47:29+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "attacks on shipping in the Strait of Hormuz"
+       ],
+       "rationale": "Oil rises on shipping attacks, signaling supply disruption and worry.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
+    "title": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Brent",
+    "EIA",
+    "Iran",
+    "Strait of Hormuz",
+    "U.S. Energy Information Administration",
+    "West Texas Intermediate"
+   ],
+   "terms": [
+    "iran",
+    "strait of hormuz"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-67eee06a8e",
+   "rank": 9,
+   "momentum": 0.169,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "OCI Holdings signed a long-term polysilicon supply agreement with SK Siltron, valued at W806 billion.",
+   "track": "economic",
+   "summary": {
+    "headline": "OCI Holdings signed a long-term polysilicon supply agreement with SK Siltron, valued at W806 billion.",
+    "track": "economic",
+    "coverage": "Coverage is uniform. A South Korean daily and a German trade outlet both report the deal plainly, with the Korean outlet giving the won value and the German outlet the dollar value.",
+    "frames": [
+     {
+      "frame": "Report the supply deal plainly, with its value",
+      "outlets": [
+       "The Korea Herald",
+       "pv magazine (global)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "OCI signs W806b polysilicon supply deal with SK Siltron",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10956865",
+       "published_at": "2026-12-02T05:52:58+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "OCI said Wednesday it has signed a long-term supply agreement"
+       ],
+       "rationale": "Plain reporting of a company supply deal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "OCI Holdings signs long-term polysilicon supply deal",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/02/oci-holdings-signs-long-term-polysilicon-supply-deal",
+       "published_at": "2026-12-02T11:08:11+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "has inked a six-year $609 million polysilicon supply deal"
+       ],
+       "rationale": "Factual report of a supply contract with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/02/oci-holdings-signs-long-term-polysilicon-supply-deal",
+    "title": "OCI Holdings signs long-term polysilicon supply deal",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "OCI",
+    "OCI Holdings",
+    "SK Siltron",
+    "SK siltron"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8dde65b08a",
+   "rank": 10,
+   "momentum": 0.1606,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "President Tinubu performed the groundbreaking for a 660MW coal-fired power plant in Enugu State.",
+   "track": "economic",
+   "summary": {
+    "headline": "President Tinubu performed the groundbreaking for a 660MW coal-fired power plant in Enugu State.",
+    "track": "economic",
+    "coverage": "All three outlets are Nigerian and report the groundbreaking in a favourable tone. BusinessDay stresses the pitch to investors, and Techeconomy stresses praise for power sector reforms.",
+    "frames": [
+     {
+      "frame": "Report the groundbreaking plainly and favourably",
+      "outlets": [
+       "Premium Times"
+      ]
+     },
+     {
+      "frame": "Highlight the governor's promise of round-the-clock power to attract investors",
+      "outlets": [
+       "BusinessDay"
+      ]
+     },
+     {
+      "frame": "Credit the governor for using power sector reforms",
+      "outlets": [
+       "Techeconomy"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tinubu performs groundbreaking for Enugu State’s 660MW coal-fired power plant",
+       "title_en": null,
+       "url": "https://businessday.ng/news/article/tinubu-performs-groundbreaking-for-enugu-states-660mw-coal-fired-power-plant",
+       "published_at": "2026-12-02T04:08:10+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Mbah woos investors with 24/7 power in 18 to 24 months"
+       ],
+       "rationale": "Promotes a timeline for new power capacity to attract investors.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tinubu performs groundbreaking for Enugu State’s 660MW coal-fired power plant",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/promoted/929395-tinubu-performs-groundbreaking-for-enugu-states-660mw-coal-fired-power-plant.html",
+       "published_at": "2026-12-01T21:48:01+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tinubu performs groundbreaking for Enugu State’s 660MW coal-fired power plant"
+       ],
+       "rationale": "Presidential groundbreaking for new capacity, supportive of buildout.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Techeconomy",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tinubu Performs Groundbreaking for Enugu State’s 660MW Coal-fired Power Plant",
+       "title_en": null,
+       "url": "https://techeconomy.ng/tinubu-performs-groundbreaking-for-enugu-states-660mw-coal-fired-power-plant",
+       "published_at": "2026-12-02T06:05:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Commends Mbah for leveraging power sector reforms",
+        "Mbah woos investors with 24/7 power in 18 to 24 months"
+       ],
+       "rationale": "Reports groundbreaking and praises reforms with a positive buildout tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/news/article/tinubu-performs-groundbreaking-for-enugu-states-660mw-coal-fired-power-plant",
+    "title": "Tinubu performs groundbreaking for Enugu State’s 660MW coal-fired power plant",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "660MW",
+    "Enugu State",
+    "Mbah",
+    "Tinubu"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-7014938cb7",
+   "rank": 11,
+   "momentum": 0.159,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Germany plans a fuel price cap that is set to extend maximum prices to motorway petrol stations",
+   "track": "political",
+   "summary": {
+    "headline": "Germany plans a fuel price cap that is set to extend maximum prices to motorway petrol stations",
+    "track": "political",
+    "coverage": "Both outlets are German and cover the fuel price cap. heise online stresses that prices will rise, while Frankfurter Allgemeine reports the extension to motorway stations in neutral terms.",
+    "frames": [
+     {
+      "frame": "Warn that the price cap will bring higher fuel prices",
+      "outlets": [
+       "heise online"
+      ]
+     },
+     {
+      "frame": "Report the cap's extension to motorway stations plainly",
+      "outlets": [
+       "Frankfurter Allgemeine"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Spritpreise: Deckel kommt, Preise werden steigen",
+       "title_en": "Fuel prices: price cap is coming, prices will rise",
+       "url": "https://www.heise.de/news/Spritpreise-Deckel-kommt-Preise-werden-steigen-11545285.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-02T08:05:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Spritpreise: Deckel kommt, Preise werden steigen",
+        "gibt es weiter Kritik"
+       ],
+       "rationale": "Signals rising fuel prices and ongoing criticism of the cap.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Spritpreisdeckel: Höchstpreise bald auch an Autobahntankstellen",
+       "title_en": "Fuel price cap: Maximum prices soon also at motorway petrol stations",
+       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/spritpreisdeckel-diese-wichtigen-aenderungen-gelten-ab-januar-2027-accg-201736568.html",
+       "published_at": "2026-12-02T09:03:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "sinken die Belastungen für Autofahrer"
+       ],
+       "rationale": "Reports details of the fuel price cap in plain terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Frankfurter Allgemeine",
+    "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/spritpreisdeckel-diese-wichtigen-aenderungen-gelten-ab-januar-2027-accg-201736568.html",
+    "title": "Fuel price cap: Maximum prices soon also at motorway petrol stations",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Bundesregierung",
+    "F.A.Z.",
+    "Klingbeil",
+    "RWI",
+    "Regierung",
+    "Reiche",
+    "Spritpreisdeckel"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-3c14813412",
+   "rank": 12,
+   "momentum": 0.1537,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "pv magazine outlets report on US solar, covering domestic manufacturing in 2026 and solar nearing 10% of electricity generation.",
+   "track": "economic",
+   "summary": {
+    "headline": "pv magazine outlets report on US solar, covering domestic manufacturing in 2026 and solar nearing 10% of electricity generation.",
+    "track": "economic",
+    "coverage": "Both outlets are pv magazine editions based in Germany. Both take a positive tone on US solar, one on manufacturing and one on generation share.",
+    "frames": [
+     {
+      "frame": "Describe a growing US silicon-based solar manufacturing ecosystem",
+      "outlets": [
+       "pv magazine (global)"
+      ]
+     },
+     {
+      "frame": "Focus on solar passing 10% of US electricity generation",
+      "outlets": [
+       "pv magazine Latinoamérica"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "The US solar manufacturing landscape in 2026",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/11/30/the-us-solar-manufacturing-landscape-in-2026",
+       "published_at": "2026-11-30T17:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "the United States is finally making moves to create a silicon-based ecosystem"
+       ],
+       "rationale": "Descriptive overview of US solar manufacturing growth with mildly positive wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine Latinoamérica",
+       "country": "DE",
+       "kind": "news",
+       "lang": "es",
+       "title": "Estados Unidos superará el 10% de generación eléctrica a partir de energía solar en los próximos meses",
+       "title_en": "United States to exceed 10% of electricity generation from solar power in the coming months",
+       "url": "https://www.pv-magazine-latam.com/2026/12/02/estados-unidos-superara-el-10-de-generacion-electrica-a-partir-de-energia-solar-en-los-proximos-meses",
+       "published_at": "2026-12-02T13:10:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "superará el 10% de generación eléctrica a partir de energía solar"
+       ],
+       "rationale": "Reports a rising solar share of generation in a positive but descriptive way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/01/the-u-s-will-break-10-of-electricity-from-solar-in-the-coming-months",
+    "title": "The U.S. will break 10% of electricity from solar in the coming months",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "China",
+    "Estados Unidos",
+    "Finlay Colville",
+    "Intertek CEA",
+    "U.S.",
+    "United States"
+   ],
+   "terms": [
+    "china",
+    "us"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 3.4993,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 6,
+  "items": [
+   {
+    "id": "s-c870196a02",
+    "headline": "COP31 climate talks ended without an agreement after delegates failed to settle language on fossil fuels and the EU declined to vote on the draft.",
+    "first": "2026-11-25",
+    "last": "2026-12-02",
+    "days": 8,
+    "covered": 8,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 17,
+    "countries": 15,
+    "mean": -0.95,
+    "first_mean": -1.2,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 12,
+     "0": 4,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     }
+    ]
+   },
+   {
+    "id": "s-5b04b59c3b",
+    "headline": "IEA head Fatih Birol called European gas storage levels worrying, while Gazprom reported record withdrawals in Germany and France in cold weather.",
+    "first": "2026-11-25",
+    "last": "2026-12-02",
+    "days": 8,
+    "covered": 8,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 7,
+    "countries": 5,
+    "mean": -1.15,
+    "first_mean": -2.0,
+    "last_mean": -0.8,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 8,
+     "-1": 7,
+     "0": 5,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.8
+     }
+    ]
+   },
+   {
+    "id": "s-0cecefd68b",
+    "headline": "Iran's Revolutionary Guards say three oil tankers struck naval mines near the Strait of Hormuz, off Oman.",
+    "first": "2026-11-29",
+    "last": "2026-12-02",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -2.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 4,
+     "-1": 0,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-b8b4e70c7b",
+    "headline": "Houthi forces attacked Saudi energy facilities, including a gas plant and a Jizan refinery, according to Saudi and coalition reports.",
+    "first": "2026-11-26",
+    "last": "2026-12-01",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -1.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ]
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-02",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 20.73,
+    "min": 11.12,
+    "max": 34.61,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 264.65
+     },
+     {
+      "date": "2026-11-27",
+      "value": 132.34
+     },
+     {
+      "date": "2026-11-28",
+      "value": 68.19
+     },
+     {
+      "date": "2026-11-29",
+      "value": 36.65
+     },
+     {
+      "date": "2026-11-30",
+      "value": 73.58
+     },
+     {
+      "date": "2026-12-01",
+      "value": 64.24
+     },
+     {
+      "date": "2026-12-02",
+      "value": 20.73
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 17.97,
+    "min": 6.79,
+    "max": 35.1,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 264.18
+     },
+     {
+      "date": "2026-11-27",
+      "value": 134.63
+     },
+     {
+      "date": "2026-11-28",
+      "value": 65.88
+     },
+     {
+      "date": "2026-11-29",
+      "value": 36.43
+     },
+     {
+      "date": "2026-11-30",
+      "value": 71.49
+     },
+     {
+      "date": "2026-12-01",
+      "value": 70.43
+     },
+     {
+      "date": "2026-12-02",
+      "value": 17.97
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 128.39,
+    "min": 84.09,
+    "max": 176.47,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 282.72
+     },
+     {
+      "date": "2026-11-27",
+      "value": 276.6
+     },
+     {
+      "date": "2026-11-28",
+      "value": 154.8
+     },
+     {
+      "date": "2026-11-29",
+      "value": 106.33
+     },
+     {
+      "date": "2026-11-30",
+      "value": 177.3
+     },
+     {
+      "date": "2026-12-01",
+      "value": 125.46
+     },
+     {
+      "date": "2026-12-02",
+      "value": 128.39
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 201.26,
+    "min": 110.13,
+    "max": 292.5,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 297.03
+     },
+     {
+      "date": "2026-11-27",
+      "value": 315.89
+     },
+     {
+      "date": "2026-11-28",
+      "value": 186.64
+     },
+     {
+      "date": "2026-11-29",
+      "value": 136.9
+     },
+     {
+      "date": "2026-11-30",
+      "value": 213.73
+     },
+     {
+      "date": "2026-12-01",
+      "value": 148.38
+     },
+     {
+      "date": "2026-12-02",
+      "value": 201.26
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 26.15,
+    "min": 18.98,
+    "max": 61.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 264.59
+     },
+     {
+      "date": "2026-11-27",
+      "value": 200.68
+     },
+     {
+      "date": "2026-11-28",
+      "value": 99.5
+     },
+     {
+      "date": "2026-11-29",
+      "value": 53.64
+     },
+     {
+      "date": "2026-11-30",
+      "value": 117.31
+     },
+     {
+      "date": "2026-12-01",
+      "value": 86.66
+     },
+     {
+      "date": "2026-12-02",
+      "value": 26.15
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 237.84,
+    "min": 168.96,
+    "max": 324.44,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 291.77
+     },
+     {
+      "date": "2026-11-27",
+      "value": 301.82
+     },
+     {
+      "date": "2026-11-28",
+      "value": 191.77
+     },
+     {
+      "date": "2026-11-29",
+      "value": 190.01
+     },
+     {
+      "date": "2026-11-30",
+      "value": 252.27
+     },
+     {
+      "date": "2026-12-01",
+      "value": 217.58
+     },
+     {
+      "date": "2026-12-02",
+      "value": 237.84
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 251.24,
+    "min": 176.88,
+    "max": 338.21,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 289.44
+     },
+     {
+      "date": "2026-11-27",
+      "value": 299.05
+     },
+     {
+      "date": "2026-11-28",
+      "value": 201.26
+     },
+     {
+      "date": "2026-11-29",
+      "value": 203.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 241.39
+     },
+     {
+      "date": "2026-12-01",
+      "value": 229.63
+     },
+     {
+      "date": "2026-12-02",
+      "value": 251.24
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 262.76,
+    "min": 105.1,
+    "max": 543.49,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 302.98
+     },
+     {
+      "date": "2026-11-27",
+      "value": 310.41
+     },
+     {
+      "date": "2026-11-28",
+      "value": 231.39
+     },
+     {
+      "date": "2026-11-29",
+      "value": 113.38
+     },
+     {
+      "date": "2026-11-30",
+      "value": 264.8
+     },
+     {
+      "date": "2026-12-01",
+      "value": 247.88
+     },
+     {
+      "date": "2026-12-02",
+      "value": 262.76
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 223.28,
+    "min": 186.39,
+    "max": 300.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-11-26",
+      "value": 194.35
+     },
+     {
+      "date": "2026-11-27",
+      "value": 221.92
+     },
+     {
+      "date": "2026-11-28",
+      "value": 211.39
+     },
+     {
+      "date": "2026-11-29",
+      "value": 208.88
+     },
+     {
+      "date": "2026-11-30",
+      "value": 222.06
+     },
+     {
+      "date": "2026-12-01",
+      "value": 227.08
+     },
+     {
+      "date": "2026-12-02",
+      "value": 223.28
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.07,
+   "technical": 0.09,
+   "political": 0.12,
+   "economic": -0.25
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-02",
+  "outlets": 81,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.76,
+     "technical": 0.5,
+     "political": 0.85,
+     "economic": 0.03
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.21,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.47,
+     "technical": -0.11,
+     "political": -0.24,
+     "economic": -0.62
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": -0.27,
+     "technical": null,
+     "political": null,
+     "economic": 0.17
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": -0.23,
+     "technical": 0.33,
+     "political": -0.43,
+     "economic": -0.23
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.07,
+     "technical": -0.12,
+     "political": 0.19,
+     "economic": 0.2
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.34,
+     "technical": null,
+     "political": null,
+     "economic": 0.33
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.03,
+     "technical": null,
+     "political": null,
+     "economic": -0.17
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": -0.35,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": 0.65,
+     "technical": 0.5,
+     "political": 0.75,
+     "economic": -0.3
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": 0.11,
+     "technical": -0.52,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": 0.07,
+     "technical": null,
+     "political": 0.36,
+     "economic": -0.16
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": -1.32,
+     "technical": null,
+     "political": null,
+     "economic": -1.75
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": 0.1,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "ZA": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.26,
+     "technical": null,
+     "political": 0.29,
+     "economic": 0.0
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-02",
+  "at": "2026-12-03T07:27:00+00:00"
+ }
+}
