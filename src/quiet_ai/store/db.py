@@ -366,12 +366,13 @@ class Store:
                 metrics = it.metrics.nonempty()
                 self.conn.execute(
                     """
-                    INSERT INTO items (id, source, kind, url, title, original_title, lang, published_at, author,
+                    INSERT INTO items (id, source, kind, url, title, original_title, title_en, lang, published_at, author,
                                        summary, metrics, extra, content_hash, first_seen_at, last_seen_at)
-                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                     ON CONFLICT(id) DO UPDATE SET
                         title        = excluded.title,
                         original_title = COALESCE(excluded.original_title, items.original_title),
+                        title_en     = COALESCE(items.title_en, excluded.title_en),
                         summary      = COALESCE(excluded.summary, items.summary),
                         author       = COALESCE(items.author, excluded.author),
                         published_at = COALESCE(items.published_at, excluded.published_at),
@@ -381,7 +382,7 @@ class Store:
                         last_seen_at = excluded.last_seen_at
                     """,
                     (
-                        it.id, it.source, it.kind, it.url, it.title, it.original_title, it.lang,
+                        it.id, it.source, it.kind, it.url, it.title, it.original_title, it.title_en, it.lang,
                         iso(it.published_at), it.author, it.summary, json.dumps(metrics, sort_keys=True),
                         json.dumps(it.extra, sort_keys=True, default=str), it.content_hash, seen, seen,
                     ),

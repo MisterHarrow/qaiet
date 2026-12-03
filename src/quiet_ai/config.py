@@ -129,6 +129,36 @@ class BlueskySettings(_Model):
     only_active: bool = True
 
 
+class XInboxSettings(_Model):
+    """X posts an outside agent posts to the X inbox server (fetchers/x_inbox.py, deploy/x-inbox/)."""
+    enabled: bool = True
+    url: str = ""                    # the inbox server's base URL; empty until it is deployed
+    days: int = 2                    # read the runs the server received in the last N days
+    desks: list[str] = Field(default_factory=lambda: ["ai"])  # posts for other desks stay in the inbox
+    max_posts: int = 300             # per run file
+    # A post linking one of these hosts (a paper, repository, model card, filing...) may start a story if it has some
+    # reach: an account of one of `start_kinds`, or at least `start_min_likes` likes or `start_min_reposts` reposts
+    # (quotes included). Others only join one.
+    start_kinds: list[str] = Field(default_factory=lambda: ["lab", "company", "official"])
+    start_min_likes: int = 20
+    start_min_reposts: int = 5
+    # An organisation's own announcement may start a story without a primary-source link once it is widely shared.
+    org_start_kinds: list[str] = Field(default_factory=lambda: ["lab", "company", "official"])
+    org_start_types: list[str] = Field(default_factory=lambda: ["announcement", "release", "product", "paper"])
+    org_start_min_likes: int = 200
+    org_start_min_reposts: int = 50
+    primary_hosts: list[str] = Field(default_factory=lambda: [
+        "arxiv.org", "biorxiv.org", "medrxiv.org", "doi.org", "openreview.net", "aclanthology.org", "proceedings.mlr.press",
+        "proceedings.neurips.cc", "ssrn.com", "pubmed.ncbi.nlm.nih.gov", "clinicaltrials.gov",
+        "nature.com/articles/s", "science.org/doi/", "cell.com", "thelancet.com/journals/", "nejm.org/doi/", "pnas.org/doi/",
+        "jamanetwork.com/journals/", "bmj.com/content/", "journals.plos.org", "sciencedirect.com/science/article/",
+        "link.springer.com/article/", "onlinelibrary.wiley.com/doi/", "academic.oup.com", "ieeexplore.ieee.org/document/",
+        "dl.acm.org/doi/",
+        "github.com", "huggingface.co", "modelscope.cn", "kaggle.com",
+        "sec.gov", "courtlistener.com", "federalregister.gov", "eur-lex.europa.eu", "regulations.gov",
+    ])
+
+
 class OpenRouterSettings(_Model):
     max_age_days: int = 14
 
@@ -544,6 +574,7 @@ class Settings(_Model):
     huggingface: HuggingFaceSettings = Field(default_factory=HuggingFaceSettings)
     hackernews: HackerNewsSettings = Field(default_factory=HackerNewsSettings)
     bluesky: BlueskySettings = Field(default_factory=BlueskySettings)
+    x_inbox: XInboxSettings = Field(default_factory=XInboxSettings)
     openrouter: OpenRouterSettings = Field(default_factory=OpenRouterSettings)
     modelscope: ModelScopeSettings = Field(default_factory=ModelScopeSettings)
     gdelt: GdeltSettings = Field(default_factory=GdeltSettings)

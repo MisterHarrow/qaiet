@@ -114,6 +114,7 @@ def about_context(store: Store, settings: Settings, sources: SourcesConfig, acco
     g, s = settings.gap, settings.sentiment
     return {
         "ainews_x": ainews_x_accounts(),
+        "x_inbox_since": (store.conn.execute("SELECT MIN(first_seen_at) FROM items WHERE source = 'x_inbox'").fetchone()[0] or "")[:10] or None,
         "gap": {"quiet_max_outlets": g.quiet_max_outlets, "builder_min_pct": round(g.builder_min_rank * 100),
                 "loud_min_outlets": g.loud_min_outlets, "floors": g.builder_floors},
         "sentiment": {"min_outlets": s.min_outlets, "medium_weight": s.confidence_weights.get("medium")},

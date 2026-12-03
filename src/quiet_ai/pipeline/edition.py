@@ -194,6 +194,9 @@ def story_entry(store: Store, sources: SourcesConfig, score: StoryScore, rank: i
                 b0 = builders[key][0]
                 sources_out.append({"outlet": outlet or b0.get("source", ""), "url": b0[url_key], "title": b0["title"], "official": False})
                 break
+    if not sources_out and builders["x"]:  # a story an X post started (it linked a primary source): that post
+        p0 = builders["x"][0]
+        sources_out.append({"outlet": f"X, @{p0['account']}", "url": p0["url"], "title": f"@{p0['account']}", "official": False})
     return {
         "id": score.story_id,
         "rank": rank,

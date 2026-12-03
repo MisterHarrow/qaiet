@@ -56,7 +56,21 @@ def dated(summary_prompt: str) -> bool:
 UNDATED_PROMPTS = {"story_summary_v1", "story_summary_v2", "story_summary_v3", "story_summary_v4", "story_summary_desk_v1"}
 
 
-def material(entry: dict, max_headlines: int = 40, with_dates: bool = False) -> str:
+def x_posts(store: Store, story_id: str, limit: int = 8) -> list[str]:
+    """The story's X inbox posts for the summary material, oldest first: "@handle: text" (a story an X post started has
+    no headlines, so these are all the model has to go on)."""
+    rows = store.conn.execute(
+        "SELECT author, title, title_en, summary FROM items WHERE story_id = ? AND source = 'x_inbox' AND relevant = 1 "
+        "ORDER BY published_at, id LIMIT ?", (story_id, limit)).fetchall()
+    out = []
+    for r in rows:
+        text = (r["summary"] or r["title"] or "")[:300]
+        english = f" (English: {r['title_en']})" if r["title_en"] else ""
+        out.append(f"@{r['author']}: {text}{english}")
+    return out
+
+
+def material(entry: dict, max_headlines: int = 40, with_dates: bool = False, x: list[str] | None = None) -> str:
     """What Sonnet sees for one story. Outlets that opted out of AI input appear by name only.
     `with_dates` (the v5 material) puts each headline's date first and lists them oldest first, so the
     model can tell what happened when instead of joining events from different days; and when a story
@@ -101,7 +115,9 @@ def material(entry: dict, max_headlines: int = 40, with_dates: bool = False) -> 
         lines.append(f"- Official post ({o['source']}): {o['title']}")
     if b["social"]:
         lines.append(f"- {b['social']} posts on Bluesky / Hugging Face")
-    if not any((b["hn"], b["repos"], b["models"], b["papers"], b["social"])):
+    for post in x or []:
+        lines.append(f"- X post {post}")
+    if not any((b["hn"], b["repos"], b["models"], b["papers"], b["social"], x)):
         lines.append("- none")
     return "\n".join(lines)
 
@@ -154,7 +170,7 @@ def summarize_top(store: Store, settings: Settings, sources: SourcesConfig, llm:
             stats.unchanged += 1
             continue
         try:
-            out = llm.parse("story_summary", settings.llm.story_model, system, head + material(entry, with_dates=dated(summary_prompt)), StorySummary, max_tokens=2000, fallbacks=True)
+            out = llm.parse("story_summary", settings.llm.story_model, system, head + material(entry, with_dates=dated(summary_prompt), x=x_posts(store, score.story_id)), StorySummary, max_tokens=2000, fallbacks=True)
         except LLMUnavailable as e:
             stats.notes.append(str(e))
             break

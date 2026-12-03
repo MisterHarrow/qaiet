@@ -14,7 +14,7 @@ from quiet_ai.store.db import Store, iso
 BUILDER_SOURCES = {
     "github": "GitHub", "hackernews": "Hacker News", "bluesky": "Bluesky", "openrouter": "OpenRouter",
     "hf_models": "Hugging Face", "hf_datasets": "Hugging Face", "hf_spaces": "Hugging Face",
-    "hf_papers": "HF Papers", "hf_posts": "HF Posts",
+    "hf_papers": "HF Papers", "hf_posts": "HF Posts", "x_inbox": "X search",
 }
 # Which member's headline represents the story: press first, then the rest.
 _KIND_RANK = {"news": 0, "aggregator": 1, "newsletter": 2, "lab": 3, "hn": 4, "paper": 5, "social": 6, "launch": 7, "recap": 8}

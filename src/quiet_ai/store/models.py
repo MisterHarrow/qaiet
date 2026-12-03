@@ -21,7 +21,7 @@ ItemKind = Literal[
     "paper",
     "hn",          # Hacker News story
     "social",      # Bluesky post or Hugging Face post
-    "recap",       # one bullet of a recap newsletter about X posts (AINews); joins stories, never starts one
+    "recap",       # one bullet of a recap newsletter about X posts (AINews), or one X post from the inbox; joins stories, never starts one
 ]
 
 
@@ -33,7 +33,7 @@ class Metrics(BaseModel):
     reposts: int | None = None
     downloads: int | None = None
     trending_score: float | None = None
-    posts: int | None = None  # recap items: X posts the bullet links
+    posts: int | None = None  # recap items: X posts the bullet links (1 for an inbox post)
 
     def nonempty(self) -> dict[str, Any]:
         return self.model_dump(exclude_none=True)
@@ -46,6 +46,7 @@ class Item(BaseModel):
     url: str
     title: str
     original_title: str | None = None  # set for non-English items; title becomes the translation (M2)
+    title_en: str | None = None  # an English title the source already gives (the X inbox); spares the translation call
     lang: str | None = None
     published_at: datetime | None = None
     author: str | None = None

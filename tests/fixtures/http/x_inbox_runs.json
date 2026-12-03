@@ -1,0 +1,97 @@
+{
+ "runs": [
+  {
+   "schema": "qaiet-x/1",
+   "run_id": "2026-11-26T06:00:00Z",
+   "posts": []
+  },
+  {
+   "schema": "qaiet-x/1",
+   "run_id": "2026-11-26T12:00:00Z",
+   "window": {
+    "from": "2026-11-26T06:00:00Z",
+    "to": "2026-11-26T12:00:00Z"
+   },
+   "posts": [
+    {
+     "id": "1861000000000000001",
+     "url": "https://x.com/examplelab/status/1861000000000000001",
+     "posted_at": "2026-11-26T09:10:00Z",
+     "account": {
+      "handle": "examplelab",
+      "name": "Example Lab",
+      "kind": "lab",
+      "followers": 120000,
+      "verified": "org"
+     },
+     "lang": "en",
+     "text": "We're releasing Example-3, an open-weights language model.\nModel card and paper: https://huggingface.co/examplelab/example-3",
+     "title_en": null,
+     "links": [
+      "https://huggingface.co/examplelab/example-3",
+      "https://arxiv.org/abs/2611.00001?utm_source=x",
+      "https://t.co/abc"
+     ],
+     "type": "release",
+     "desk": "ai",
+     "in_reply_to": null,
+     "quotes": null,
+     "thread_root": null,
+     "metrics": {
+      "likes": 5400,
+      "reposts": 1200,
+      "replies": 310,
+      "quotes": 180,
+      "views": 910000,
+      "measured_at": "2026-11-26T11:59:00Z"
+     },
+     "why": "Lab's own release post with model card and paper."
+    },
+    {
+     "id": "1861000000000000002",
+     "url": "https://x.com/exampleforscher/status/1861000000000000002",
+     "posted_at": "2026-11-26T10:00:00Z",
+     "account": {
+      "handle": "exampleforscher",
+      "name": "Example Forscher",
+      "kind": "researcher"
+     },
+     "lang": "de",
+     "text": "Neue Studie zu Sprachmodellen in Behörden: https://example.org/studie",
+     "title_en": "New study on language models in public agencies",
+     "links": [
+      "https://example.org/studie"
+     ],
+     "type": "paper",
+     "desk": "ai",
+     "metrics": {
+      "likes": 800,
+      "reposts": 90,
+      "replies": 12,
+      "quotes": 5,
+      "views": null,
+      "measured_at": "2026-11-26T11:59:00Z"
+     },
+     "why": "Author posts the study link."
+    },
+    {
+     "id": "1861000000000000003",
+     "url": "https://x.com/examplegrid/status/1861000000000000003",
+     "posted_at": "2026-11-26T10:30:00Z",
+     "account": {
+      "handle": "examplegrid",
+      "name": "Example Grid",
+      "kind": "company"
+     },
+     "lang": "en",
+     "text": "New battery storage site connected.",
+     "links": [],
+     "type": "news",
+     "desk": "energy",
+     "metrics": {},
+     "why": "Energy desk."
+    }
+   ]
+  }
+ ]
+}
