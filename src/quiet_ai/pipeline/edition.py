@@ -253,6 +253,12 @@ def _short(text: str, limit: int = 160) -> str:
     return text[:limit].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
+def article(word: str) -> str:
+    """"An" before a vowel sound ("an image text to text model"), else "A"; by the first letter, which fits
+    Hugging Face's task names."""
+    return "An" if word[:1].lower() in "aeiou" else "A"
+
+
 def builder_about(m: dict) -> str | None:
     """One line on what a builder item is, without a model call: its builder label's `what` when it has
     one (Rising labels the fastest risers), else its authors' own description; for a Hugging Face model
@@ -271,7 +277,7 @@ def builder_about(m: dict) -> str | None:
     if m["kind"] in ("model", "dataset", "space") and extra.get("tags"):
         tags = [t for t in extra["tags"] if ":" not in t and t not in _PLAIN_TAGS and len(t) > 2 and t != extra.get("pipeline_tag")]
         task = (extra.get("pipeline_tag") or m["kind"]).replace("-", " ")
-        return _short(f"A {task} {m['kind'] if extra.get('pipeline_tag') else ''}".replace("  ", " ").strip()
+        return _short(f"{article(task)} {task} {m['kind'] if extra.get('pipeline_tag') else ''}".replace("  ", " ").strip()
                       + (f" tagged {', '.join(tags[:4])}" if tags else "") + ".")
     summary = m.get("summary")
     return _short(summary) if summary else None
