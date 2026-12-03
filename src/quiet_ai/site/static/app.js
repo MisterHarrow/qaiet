@@ -962,7 +962,8 @@
 // Sortable tables (Benjamin, 2026-12-02: "add sort to each column in the GPU analysis table, all tabs"). A
 // table[data-sortable] gets a button in each column heading of its last heading row: the first click sorts
 // cheapest (or A to Z) first, the second dearest first, the third back to the page's order. A cell's data-v is its
-// value; without one its text is (numbers when it reads as one). Dashes and "reserved" go last either way. Rows
+// value (a number, or a name: a place's full name, whatever its short form on phones); without one its text is
+// (numbers when it reads as one). Dashes and "reserved" go last either way. Rows
 // with data-pin stay where they are (World on top; Median and the trend below), and group rows (.gp-area) are
 // hidden while sorted, so the providers sort as one list. Tables sharing a data-sort-group (the two halves of a
 // region list) sort as one list, refilled in their own sizes. Without JS the tables keep the page's order.
@@ -978,7 +979,7 @@
   function value(cell) {
     if (!cell) return null;
     var v = cell.getAttribute("data-v");
-    if (v !== null && v !== "") return parseFloat(v);
+    if (v !== null && v !== "") { var f = parseFloat(v); return isNaN(f) ? v.toLowerCase() : f; }
     if (cell.classList.contains("none")) return null;
     var text = cell.textContent.trim();
     var n = parseFloat(text.replace(/[$,×]/g, ""));
