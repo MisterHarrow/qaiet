@@ -90,6 +90,14 @@ def _waiting(news: list, now: datetime) -> dict | None:
     return {"n": len(dates), "until": f"{last.day} {last:%B}"}
 
 
+def _by_area(providers: list) -> list[dict]:
+    """GPU clouds grouped by where the company is based, in the table's order."""
+    areas: dict[str, list[str]] = {}
+    for p in providers:
+        areas.setdefault(p.area or "Elsewhere", []).append(p.name)
+    return [{"area": a, "names": n} for a, n in areas.items()]
+
+
 def about_context(store: Store, settings: Settings, sources: SourcesConfig, accounts: list[Account], now: datetime,
                   gold: Path | None = None, crosscheck: Path | None = None) -> dict:
     names = source_names(sources)
@@ -149,6 +157,7 @@ def about_context(store: Store, settings: Settings, sources: SourcesConfig, acco
                           "change_days": settings.model_prices.change_days}
                          if settings.model_prices.enabled and settings.model_prices.companies else None),
         "gpu_prices": ([g.name or g.label for g in settings.gpu_prices.gpus] if settings.gpu_prices.enabled and settings.gpu_prices.gpus else None),
+        "gpu_providers": _by_area(settings.gpu_prices.providers),
         "regions": [{"name": name, "n": sum(1 for f in news if f.country in codes)} for name, codes in REGIONS],
         "us_share": _us_share(store, settings, sources, now),
         "waiting": _waiting(news, now),
