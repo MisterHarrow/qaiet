@@ -59,6 +59,41 @@ bluesky:
   posts_per_account: 30
   only_active: true               # poll only accounts with bluesky_active: true
 
+x_inbox:
+  # X posts an outside agent (a Grok bot) collects and posts to the X inbox server (2026-12-03; deploy/x-inbox/,
+  # fetchers/x_inbox.py, the agent's prompt is docs/x-agent-prompt.md). We never fetch x.com. Read with X_INBOX_TOKEN
+  # (the server's read key, in a header); without it or without `url` the source is skipped. Posts become recap
+  # items: they join a story, count toward the social signal, and no model labels or translates them.
+  enabled: true
+  url: https://x-inbox.b3njamin.ai   # Ankra Cloud VM in Stockholm, Caddy + systemd (deploy/x-inbox/README.md)
+  days: 2                         # runs received in the last two days
+  desks: [ai]                     # posts for other desks are kept on the server but not read yet
+  max_posts: 300                  # per run
+  # A post linking one of these may start a story (Benjamin, 2026-12-03: news that breaks on X can surface before the
+  # press) if it has some reach (below); any other post only joins a story that already exists.
+  # Reach (Benjamin, 2026-12-03, after a test run where 8 of 18 such posts had 3 likes or fewer): an account the agent
+  # calls one of start_kinds, or at least start_min_likes likes or start_min_reposts reposts + quotes when collected.
+  # A post below it starts a story in a later run once its counts pass. The same floor is in the agent's prompt.
+  start_kinds: [lab, company, official]
+  start_min_likes: 20
+  start_min_reposts: 5
+  # An organisation's own announcement may start a story without a primary-source link (Benjamin, 2026-12-03: a lab's
+  # own post is itself the primary source; OpenAI's SpaceX deal and "Claude on premises" linked nothing) once it has
+  # org_start_min_likes likes or org_start_min_reposts reposts + quotes. Kind and type are the agent's labels.
+  org_start_kinds: [lab, company, official]
+  org_start_types: [announcement, release, product, paper]
+  org_start_min_likes: 200
+  org_start_min_reposts: 50
+  primary_hosts: [arxiv.org, biorxiv.org, medrxiv.org, doi.org, openreview.net, aclanthology.org, proceedings.mlr.press,
+                  proceedings.neurips.cc, ssrn.com, pubmed.ncbi.nlm.nih.gov, clinicaltrials.gov, github.com, huggingface.co,
+                  modelscope.cn, kaggle.com, sec.gov, courtlistener.com, federalregister.gov, eur-lex.europa.eu, regulations.gov,
+                  # Journals (2026-12-03). A path after the host limits it to research papers where the same site
+                  # also carries news (nature.com/articles/d... is news, /s... research; science.org/content/ is news).
+                  nature.com/articles/s, science.org/doi/, cell.com, thelancet.com/journals/, nejm.org/doi/, pnas.org/doi/,
+                  jamanetwork.com/journals/, bmj.com/content/, journals.plos.org, sciencedirect.com/science/article/,
+                  link.springer.com/article/, onlinelibrary.wiley.com/doi/, academic.oup.com, ieeexplore.ieee.org/document/,
+                  dl.acm.org/doi/]
+
 modelscope:
   # Alibaba's model hub (China), keyless OpenAPI (robots allows /openapi/; its llms.txt asks programs to use it).
   # Sorted by newest it is mostly personal uploads, so the most downloaded models and the most liked studios
@@ -81,7 +116,7 @@ gdelt:
 relevance:
   # Always about AI: builder items from AI-specific listings, and sources marked ai_focused in sources.yaml.
   always_kinds: [repo, model, dataset, space, paper, launch]
-  always_sources: [hf_posts]
+  always_sources: [hf_posts, x_inbox]   # x_inbox: only AI-desk posts are read (x_inbox.desks)
   llm_batch_size: 25              # ambiguous items per Haiku call
   prompt: relevance_v3            # src/quiet_ai/llm/prompts/<prompt>.md; v3 (2026-11-26) returns a desk, not about_ai
   # The relevance call often leaves title_en empty (and its cached answer is never asked again). A translation-only
@@ -105,7 +140,8 @@ cluster:
   confident_threshold: 0.72       # ...below this, only when the item shares a name with the story
   strict_join_threshold: 0.8      # for repos, models, datasets, spaces, papers, launches
   strict_kinds: [repo, model, dataset, space, paper, launch]
-  join_only_kinds: [recap]        # AINews X bullets: join a story by link or similarity, never start one
+  join_only_kinds: [recap]        # AINews X bullets and X inbox posts join a story by link or similarity and never start one,
+                                  # except an X inbox post that links a primary source (x_inbox.primary_hosts; 2026-12-03)
   merge_threshold: 0.76           # two stories this similar (and sharing a name or link) are merged
   merge_min_median: 0.55          # ...only if their items are this similar to each other (median over
   merge_sample: 60                # the latest 60 of each); 2026-12-02, docs/clustering-drift-proposal.md

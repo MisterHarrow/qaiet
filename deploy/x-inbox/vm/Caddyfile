@@ -1,0 +1,9 @@
+# The X inbox behind Caddy on the VM (/etc/caddy/Caddyfile). Caddy gets and renews the certificate itself;
+# it needs the name's DNS record pointing at the VM and ports 80 and 443 open.
+x-inbox.b3njamin.ai {
+	request_body {
+		max_size 2MB
+	}
+	reverse_proxy 127.0.0.1:8080
+	header -Server
+}

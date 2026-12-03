@@ -175,6 +175,7 @@ def _window_items(store: Store, model: str, since: str, strict_kinds: set[str]) 
             "id": r["id"], "kind": r["kind"], "desk": r["desk"], "strict": r["kind"] in strict_kinds, "story_id": r["story_id"], "event_at": r["event_at"], "vec": from_blob(r["vector"]),
             "ents": entities(text, json.loads(r["label"]).get("entities") if r["label"] else None),
             "keys": link_keys(r["kind"], r["url"], extra),
+            "starts": bool(extra.get("starts")),  # an X inbox post linking a primary source, with some reach, may start a story
         })
     return out
 
@@ -250,7 +251,7 @@ def run(store: Store, model: str, cfg: ClusterSettings, now: datetime) -> Cluste
                 if has_neighbours(stories[ids[best]], it["vec"], float(boost[best]), cfg):
                     target, how = ids[best], "similarity"
                     break
-        if not target and it["kind"] in join_only:
+        if not target and it["kind"] in join_only and not it.get("starts"):
             stats.unplaced += 1
             continue
         if target:

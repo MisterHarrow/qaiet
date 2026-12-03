@@ -1,0 +1,33 @@
+# The X inbox on a plain VM (Debian): /opt/x-inbox/server.py behind Caddy, keys in /etc/x-inbox/env.
+[Unit]
+Description=Qaiet Times X inbox
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=x-inbox
+Group=x-inbox
+EnvironmentFile=/etc/x-inbox/env
+Environment=X_INBOX_HOST=127.0.0.1 PORT=8080 X_INBOX_DB=/var/lib/x-inbox/inbox.db PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /opt/x-inbox/server.py
+Restart=on-failure
+RestartSec=5
+StateDirectory=x-inbox
+StateDirectoryMode=0700
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=multi-user.target

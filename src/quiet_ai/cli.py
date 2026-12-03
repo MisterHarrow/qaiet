@@ -41,7 +41,7 @@ console = Console()
 DryRun = Annotated[bool, typer.Option("--dry-run", help="Replay recorded fixtures: no network, nothing written.")]
 Only = Annotated[list[str] | None, typer.Option("--source", "-s", help="Only these sources or fetchers (repeatable).")]
 
-_STATUS_STYLE = {"ok": "green", "not_modified": "cyan", "error": "red", "robots_blocked": "yellow", "no_fixture": "dim"}
+_STATUS_STYLE = {"ok": "green", "not_modified": "cyan", "error": "red", "robots_blocked": "yellow", "no_fixture": "dim", "disabled": "dim"}
 
 
 def _now() -> datetime:
@@ -623,7 +623,7 @@ def sources_check(
             if any("ai-input=no" in s.replace(" ", "") for s in signals) and src.llm:
                 note = "robots.txt says ai-input=no but llm is true"
                 problems += 1
-        if res.status not in ("ok", "not_modified", "no_fixture"):
+        if res.status not in ("ok", "not_modified", "no_fixture", "disabled"):
             problems += 1
         if res.status == "no_fixture":
             continue
