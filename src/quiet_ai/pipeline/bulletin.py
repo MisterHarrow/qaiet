@@ -1,6 +1,6 @@
 """The spoken bulletin: the day's edition read aloud, once a day.
 
-1. Script: Sonnet writes it for the ear from the day's saved edition (prompt bulletin_v1); the greeting with the
+1. Script: Sonnet writes it for the ear from the day's saved edition (prompt bulletin_v2); the greeting with the
    date and the sign-off are fixed text, so they never vary.
 2. Speech, one paragraph at a time, by the engine in bulletin.tts_engine:
    - "speechify" (the default): Simba 3.5 over HTTP, one fixed voice (Wyatt); priced per character, made in the
