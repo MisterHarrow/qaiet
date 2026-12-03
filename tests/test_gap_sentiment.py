@@ -165,4 +165,6 @@ def test_builder_about_says_what_an_item_is_without_a_model():
     model = {"kind": "model", "label": None, "summary": "text-generation, transformers",
              "extra": {"pipeline_tag": "text-generation", "tags": ["transformers", "safetensors", "biology", "license:mit", "en", "single-cell"]}}
     assert builder_about(model) == "A text generation model tagged biology, single-cell."
+    image = model | {"extra": {"pipeline_tag": "image-text-to-text", "tags": ["game-agent"]}}
+    assert builder_about(image) == "An image text to text model tagged game-agent."
     assert builder_about({"kind": "repo", "label": None, "summary": "word " * 60, "extra": {}}).endswith("…")
