@@ -271,6 +271,7 @@ def _env() -> Environment:
     env.filters["seal"] = seal
     env.filters["price_spark"] = price_spark
     env.filters["gpu_trend"] = gpu_trend
+    env.filters["gpu_place"] = gpu_place
     env.filters["usd"] = usd
     env.filters["usd_short"] = usd_short
     env.filters["month_label"] = month_label
@@ -755,6 +756,24 @@ def price_spark(points: list[dict], label: str, unit: str = "€ per MWh", what:
                      f'<title>{escape(day_label(p["date"]) if step != "month" else month_label(p["date"]))}: {fmt(p["value"])} {tip_unit}</title></circle>')
     parts.append("</svg>")
     return Markup("".join(parts))
+
+
+# Short names for the GPU grids' first column on phones (2026-12-04: the long names took a third of the width).
+# Names of six letters or fewer stay as they are; a name missing here shows in full.
+GPU_PLACE_SHORT = {
+    "North America": "N.\u00a0Am.", "South America": "S.\u00a0Am.", "Middle East": "Mideast",
+    "Location not stated": "Not stated", "United States": "US", "Oceania": "Oceania",
+}
+
+
+def gpu_place(name: str) -> Markup:
+    """A grid row's place: the full name, and on phones (CSS) its short form, the full name kept for screen readers
+    and on hover."""
+    short = GPU_PLACE_SHORT.get(name)
+    if not short or short == name:
+        return Markup(escape(name))
+    return Markup(f'<span class="pl-l">{escape(name)}</span><span class="pl-s" aria-hidden="true" title="{escape(name)}">'
+                  f'{escape(short)}</span>')
 
 
 def gpu_trend(t: dict | None, chip: str) -> Markup:

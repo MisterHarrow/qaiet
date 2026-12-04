@@ -643,7 +643,7 @@ def test_grids_render_as_tabs_location_first(tmp_path, no_keys):
     tabs = [front.index(f'data-tab="{t}"') for t in ("Data centre", "Company base", "All providers", "By region")]
     assert tabs == sorted(tabs) and '<div class="tabset" data-tabs data-even>' in front
     assert '<h3 class="tab-h">Where the data centre is</h3>' in front  # the heading without JS
-    assert '<tr class="gg-unplaced"><th scope="row">Location not stated</th>' in front
+    assert '<tr class="gg-unplaced"><th scope="row" data-v="Location not stated"><span class="pl-l">Location not stated</span><span class="pl-s" aria-hidden="true" title="Location not stated">Not stated</span></th>' in front
     assert '<div class="ai-pair">' in front and front.index('<div class="ai-pair">') < front.index('id="mstrip-h"') < front.index('id="gpu-h"')
 
 

@@ -125,7 +125,7 @@
       <tr><th scope="col">{{ first }}</th>{% for c in g.chips %}{% set rv = g.reserved[loop.index0] %}<th scope="col"{% if g.starts[loop.index0] %} class="gs"{% endif %}{% if g.mains[loop.index0] %} title="{{ c }}: {{ g.mains[loop.index0] }} unless marked"{% endif %}>{{ c }}{% if rv %}<sup class="rsv-mark" title="Also by reservation only: {{ rv|join('; ') }}">R</sup>{% endif %}</th>{% endfor %}</tr></thead>
       <tbody>
         <tr class="gg-world" data-pin="top"><th scope="row">World</th>{% for c in g.world %}{{ gg_cell(c, "World", g.chips[loop.index0], "", g.starts[loop.index0], g.reserved[loop.index0]) }}{% endfor %}</tr>
-        {% for r in grid.rows %}<tr{% if r.name == "Location not stated" %} class="gg-unplaced"{% endif %}><th scope="row">{{ r.name }}</th>{% for c in r.cells %}{{ gg_cell(c, r.name, g.chips[loop.index0], label, g.starts[loop.index0]) }}{% endfor %}</tr>
+        {% for r in grid.rows %}<tr{% if r.name == "Location not stated" %} class="gg-unplaced"{% endif %}><th scope="row" data-v="{{ r.name }}">{{ r.name|gpu_place }}</th>{% for c in r.cells %}{{ gg_cell(c, r.name, g.chips[loop.index0], label, g.starts[loop.index0]) }}{% endfor %}</tr>
         {% endfor %}
         <tr class="gg-median" data-pin><th scope="row">Median</th>{% for c in g.world %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{% if c %}{{ "%.2f"|format(c.median) }}{% else %}–{% endif %}</td>{% endfor %}</tr>
         <tr class="gg-trend" data-pin><th scope="row" title="Each provider's price against its own first price in the last 30 days; the median of those">30-day trend</th>{% for t in g.trends %}<td{% if g.starts[loop.index0] %} class="gs"{% endif %}>{{ t|gpu_trend(g.chips[loop.index0]) }}</td>{% endfor %}</tr>

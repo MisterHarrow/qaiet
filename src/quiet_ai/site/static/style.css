@@ -352,6 +352,17 @@ button { font: inherit; }
 /* Six providers grouped by where they are based: the area over its columns, a hairline under it. The table may
    scroll inside its own box on a narrow phone; the page itself never does. */
 .gpu-wrap { overflow-x: auto; max-width: 100%; }
+/* Its scrollbar is drawn in the page's own colors (2026-12-04: the browser's white track and gray thumb "looked taped
+   on"): a thin thumb in a faint ink on no track, darker on hover. */
+.gpu-wrap { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--faint) 40%, transparent) transparent; }
+.gpu-wrap:hover { scrollbar-color: color-mix(in srgb, var(--faint) 70%, transparent) transparent; }
+.gpu-wrap::-webkit-scrollbar { height: 6px; background: transparent; }
+.gpu-wrap::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--faint) 40%, transparent); border-radius: 3px; }
+.gpu-wrap:hover::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--faint) 70%, transparent); }
+/* When a table is wider than its box (phones), a soft shadow at the right edge says it scrolls; scrolled to the end, the
+   paper covers it again (the first layer moves with the content, the second stays with the box). */
+.gpu-wrap { background: linear-gradient(to left, var(--paper) 40%, transparent) right / 1.5rem 100% no-repeat local,
+  linear-gradient(to left, color-mix(in srgb, var(--ink) 14%, transparent), transparent) right / 0.6rem 100% no-repeat scroll; }
 .gpu-areas th { text-align: center; padding-left: 1.6rem; padding-bottom: 0.1rem; border-bottom: 1px solid var(--rule); font-size: 0.62rem; }
 .gpu-areas th:first-of-type { padding-left: 1.6rem; text-align: center; }
 .gpu-areas td { border-top: 0; }
@@ -379,7 +390,14 @@ button { font: inherit; }
 .gpu-fold > summary { font: 0.68rem/1.2 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 0.25rem 0; cursor: pointer; width: fit-content; }
 .gpu-fold > summary:hover { color: var(--ink); }
 .gpu-fold > .gpu-wrap { margin-top: 0.3rem; }
+/* A grid's place names: the full name, and on phones a short one (build.gpu_place; 2026-12-04), so the first column
+   stops taking a third of the width. The full name stays for screen readers and on hover. */
+.pl-s { display: none; }
 @media (max-width: 38rem) {
+  .gg .pl-l { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .gg .pl-s { display: inline; }
+  .gg th:first-child, .gg th:first-child .sort-b { white-space: normal; }
+  .gg th:first-child { padding-right: 0.4rem; }
   .gg th, .gg td { padding-left: 0.5rem; }
   .gg .v { font-size: 0.74rem; }
   .gg .who { font-size: 0.58rem; }
@@ -834,10 +852,16 @@ summary:hover { color: var(--ink); }
 .sort-b { all: unset; cursor: pointer; font: inherit; color: inherit; letter-spacing: inherit; text-transform: inherit; white-space: nowrap; }
 .sort-b:hover { color: var(--ink); }
 .sort-b:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
-.sort-i { display: inline-block; width: 0.7em; margin-left: 0.15em; text-align: left; }
+/* The sort mark (2026-12-04: "make it obvious that the tables are sortable"): two small stacked triangles beside every
+   sortable heading, faint at rest, darker on hover; sorted, only the one pointing the way of the sort stays, in ink. */
+.sort-i { display: inline-block; position: relative; width: 7px; height: 10px; margin-left: 0.3em; vertical-align: -1px; }
+.sort-i::before, .sort-i::after { content: ""; position: absolute; left: 0; border-left: 3.5px solid transparent; border-right: 3.5px solid transparent; opacity: 0.7; }
+.sort-i::before { top: 0; border-bottom: 4px solid currentColor; }
+.sort-i::after { bottom: 0; border-top: 4px solid currentColor; }
+.sort-b:hover .sort-i::before, .sort-b:hover .sort-i::after, .sort-b:focus-visible .sort-i::before, .sort-b:focus-visible .sort-i::after { opacity: 1; }
 th[aria-sort] .sort-b { color: var(--ink); }
-th[aria-sort="ascending"] .sort-i::before { content: "↑"; }
-th[aria-sort="descending"] .sort-i::before { content: "↓"; }
+th[aria-sort="ascending"] .sort-i::before, th[aria-sort="descending"] .sort-i::after { opacity: 1; }
+th[aria-sort="ascending"] .sort-i::after, th[aria-sort="descending"] .sort-i::before { opacity: 0; }
 
 /* Hit areas: small controls get an invisible pad, so a finger finds them (about 44px tall) without anything moving. */
 .sitenav a, .theme-toggle, .periods a, .filters button, .card-foot summary, .open-source, .toc a, .tray-close, .geo-box > summary, .speed button, .data-strip .eyebrow-note a, .mp-co summary, .gpu-regions > summary, .gpu-r > summary, .gpu-fold > summary, .tabs button, .tab-more, .sort-b { position: relative; }
