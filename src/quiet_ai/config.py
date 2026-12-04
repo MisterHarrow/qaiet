@@ -338,7 +338,7 @@ class LLMSettings(_Model):
 class BulletinSettings(_Model):
     """The spoken bulletin (pipeline/bulletin.py): made by every daily publish (qa run) unless `daily` is off."""
     daily: bool = True
-    prompt: str = "bulletin_v1"
+    prompt: str = "bulletin_v2"
     tts_engine: str = "speechify"           # "speechify", "elevenlabs" or "ming" (on the Mac, free)
     speechify_model: str = "simba-3.5"
     speechify_voice_id: str = "wyatt_32"

@@ -237,7 +237,7 @@ bulletin:
   # counted in the LLM cap) during the publish; the voice reads it one paragraph at a time. A failed bulletin is
   # noted and the publish goes on without it.
   daily: true
-  prompt: bulletin_v1
+  prompt: bulletin_v2
   # The voice: Speechify Simba 3.5, voice Wyatt (Benjamin's choice, 2026-11-27, over Gemini 3.8 Flash TTS, after
   # Ming-3.0-tts turned out to change voice from sentence to sentence). Voiced in the GitHub publish.
   tts_engine: speechify
