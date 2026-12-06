@@ -14,6 +14,10 @@ name: run
 # cron: any scheduled run publishes once it's past 06:30 in Stockholm and the live page doesn't
 # have today's edition yet. The morning cron retries every 20 minutes (UTC 04-09 covers 06:30
 # local in both winter and summer time); otherwise those runs skip in a few seconds.
+# Even so, on 2026-12-04 only 2 of about 30 scheduled runs fired in 24 hours: no collect ran, and
+# the publish started at 07:50 and took 40 minutes. So a timer on the X inbox VM (deploy/trigger/)
+# dispatches this workflow with mode "auto" (planned like the collect run) at 06:32 Stockholm and
+# every odd hour at :47; dispatched runs aren't dropped. The crons stay as the backstop.
 # Manual runs (Actions tab) publish by default; pick "collect" to only fetch, "deploy" to only redeploy.
 on:
   schedule:
@@ -24,7 +28,7 @@ on:
       mode:
         description: What to run
         type: choice
-        options: [publish, collect, deploy]
+        options: [publish, collect, deploy, auto]   # auto: collect, or publish when due (deploy/trigger/)
         default: publish
 
 permissions:
@@ -64,7 +68,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.mode != 'skip'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90   # a publish after a day without collect runs took 40 minutes (2026-12-04)
     env:
       MODE: ${{ needs.plan.outputs.mode }}
       GH_TOKEN: ${{ github.token }}

@@ -1,0 +1,15 @@
+# When the VM starts the Qaiet Times workflow (Stockholm time, summer and winter alike).
+# 06:32: just after the morning publish is due (publish_at in config/settings.yaml; move this line with it).
+# Every odd hour at :47: the collect runs, and a retry of the publish if the morning's failed.
+# The workflow's planner decides what each run does, so a run that isn't due only collects.
+[Unit]
+Description=Qaiet Times: dispatch the run workflow on schedule
+
+[Timer]
+OnCalendar=*-*-* 06:32:00 Europe/Stockholm
+OnCalendar=*-*-* 01/2:47:00 Europe/Stockholm
+Persistent=true
+AccuracySec=30s
+
+[Install]
+WantedBy=timers.target

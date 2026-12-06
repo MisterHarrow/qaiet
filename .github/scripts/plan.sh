@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 # Decide what this workflow run does: publish | collect | skip (manual runs: the chosen mode, also deploy).
+# A manual run with mode "auto" is planned like the 2-hourly collect run: collect, or publish when due. The
+# trigger on the X inbox VM (deploy/trigger/) dispatches those, because dispatches aren't dropped.
 #   publish: collect, labels, summaries, the page, the daily edition, deploy
 #   collect: fetch sources only, no model calls
 #
@@ -37,7 +39,11 @@ except Exception:
 ' || true
 }
 
-if [ "$event" = "workflow_dispatch" ]; then
+if [ "$event" = "workflow_dispatch" ] && [ "$input_mode" = auto ]; then
+  schedule="$collect_cron"
+fi
+
+if [ "$event" = "workflow_dispatch" ] && [ "$input_mode" != auto ]; then
   mode="$input_mode"
 else
   mode=skip

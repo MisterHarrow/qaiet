@@ -126,6 +126,7 @@ uv run pytest          # must pass before every push; no network, no model calls
   - **collect** every 2 hours: fetch only, no model calls.
   - **publish** from 06:30 Stockholm: the full pipeline, deploy, and committing the frozen editions.
   - GitHub drops scheduled runs, so `.github/scripts/plan.sh` publishes from any scheduled run once today's edition isn't live yet (see `docs/m5-notes.md`). It reads the live `edition.json` at `SITE_URL` in `run.yml` (news.b3njamin.ai).
+  - Even so, on 2026-12-04 only 2 of about 30 scheduled runs fired in a day (the page went live at 08:31). So a systemd timer on the X inbox VM (`deploy/trigger/`) dispatches `run.yml` with mode `auto` at 06:32 Stockholm and every odd hour at :47; `auto` is planned like the collect run (collect, or publish when due), so it never adds a second publish. Its token (fine-grained, Actions read and write on this repo only) is Benjamin's, in `/etc/qaiet-trigger/env` on the VM.
 - **Hosting:**
   - Vercel serves the site at news.b3njamin.ai: each publish uploads `site/` to the Vercel project `energaized/qaiet` with a pinned `vercel` CLI. Vercel never builds. Secrets: `VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`.
   - The Vercel project is connected to the GitHub repo (`vercel link --yes` does that), so the root `vercel.json` turns off Git deploys (`git.deploymentEnabled: false`). **Never remove it**: without it every push to `main` deploys the repo root as production and the site returns 404 (it happened on 2026-11-25).
