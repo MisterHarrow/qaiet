@@ -32,6 +32,13 @@ def plan(event="schedule", schedule=MORNING, time="06:30", live="2026-11-24T14:3
     ({"time": "07:30", "live": "2026-11-25T01:10"}, "publish"),      # a manual run after midnight isn't the morning edition
     ({"time": "06:50", "live": ""}, "skip"),                         # live page unreadable: don't publish blind
     ({"schedule": COLLECT, "time": "10:17", "live": ""}, "collect"),
+    # mode "auto" (the VM's trigger, deploy/trigger/): planned like the collect run
+    ({"event": "workflow_dispatch", "INPUT_MODE": "auto", "schedule": "", "time": "06:32"}, "publish"),
+    ({"event": "workflow_dispatch", "INPUT_MODE": "auto", "schedule": "", "time": "07:47",
+      "live": "2026-11-25T06:40"}, "collect"),                       # published already: no second publish
+    ({"event": "workflow_dispatch", "INPUT_MODE": "auto", "schedule": "", "time": "03:47"}, "collect"),
+    ({"event": "workflow_dispatch", "INPUT_MODE": "auto", "schedule": "", "time": "08:47",
+      "live": ""}, "collect"),                                       # live page unreadable: don't publish blind
 ])
 def test_plan(kw, expected):
     assert plan(**kw) == expected

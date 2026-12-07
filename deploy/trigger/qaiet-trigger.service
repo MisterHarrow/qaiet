@@ -1,0 +1,30 @@
+# Starts the Qaiet Times workflow with mode "auto" (trigger.py). Run by qaiet-trigger.timer.
+# The token is in /etc/qaiet-trigger/env (root only; systemd reads it before dropping to the dynamic user).
+[Unit]
+Description=Qaiet Times: dispatch the run workflow
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=900
+StartLimitBurst=4
+
+[Service]
+Type=oneshot
+DynamicUser=true
+EnvironmentFile=/etc/qaiet-trigger/env
+ExecStart=/usr/bin/python3 /opt/qaiet-trigger/trigger.py
+Restart=on-failure
+RestartSec=120
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictAddressFamilies=AF_INET AF_INET6
+RestrictNamespaces=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+CapabilityBoundingSet=
+SystemCallArchitectures=native
