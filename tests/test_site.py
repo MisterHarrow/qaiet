@@ -83,6 +83,10 @@ def test_cli_build_dry_run(tmp_path):
     missing = (tmp_path / "404.html").read_text()
     assert "This page doesn't exist" in missing and 'href="/static/style.css"' in missing and 'href="/archive/"' in missing
     assert '<span class="wm">Qaiet Times</span>' in missing and 'name="robots" content="noindex"' in missing
+    # robots.txt: AI training crawlers out, everyone else in (RFC 9309 groups, each ended by a blank line).
+    robots = (tmp_path / "robots.txt").read_text()
+    assert "User-agent: GPTBot\nDisallow: /\n\n" in robots and "User-agent: ClaudeBot\nDisallow: /\n" in robots
+    assert robots.endswith("User-agent: *\nAllow: /\n") and "Googlebot" not in robots
 
 
 def test_top_terms_merge_variants_and_count_outlets(settings):

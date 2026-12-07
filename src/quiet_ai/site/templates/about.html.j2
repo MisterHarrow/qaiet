@@ -52,7 +52,7 @@
     <li><strong>Builders:</strong> GitHub, Hugging Face, ModelScope, Hacker News, OpenRouter, Product Hunt, V2EX, GeekNews, Zenn and {{ a.counts.bluesky }} Bluesky accounts.</li>
     <li><strong>X and Reddit</strong> only second-hand, through the AINews recap{% if a.x_inbox_since %} and, since {{ a.x_inbox_since }}, a search of X run for us outside this site. Those X posts join existing stories; one linking a primary source (a paper, repository, model or filing), or an organisation's widely shared announcement, can start one{% endif %}. They are never labeled and count toward the social signal.</li>
   </ul>
-  <p>We keep each item's headline, a summary of at most 500 characters, its link and date. No copied articles, no paywall workarounds, no images. Sites whose robots.txt says no are left out.{% if a.opt_out %} {{ a.opt_out|join(", ") }} {{ "asks" if a.opt_out|length == 1 else "ask" }} that its text not go to AI systems, so its headlines are shown but never labeled.{% endif %}</p>
+  <p>We keep each item's headline, a summary of at most 500 characters, its link and date. No copied articles, no paywall workarounds, no images. Sites whose robots.txt says no are left out.{% if a.opt_out %} {{ a.opt_out|join(", ") }} {{ "asks" if a.opt_out|length == 1 else "ask" }} that its text not go to AI systems, so its headlines are shown but never labeled.{% endif %} Our own <a href="{{ root }}robots.txt">robots.txt</a> asks the same of AI training crawlers: search engines may index this site, crawlers that collect text to train models are asked to stay out.</p>
 
   <details class="source-list">
     <summary>All {{ a.counts.outlets }} news outlets</summary>

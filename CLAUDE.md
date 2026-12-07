@@ -132,6 +132,7 @@ uv run pytest          # must pass before every push; no network, no model calls
   - The Vercel project is connected to the GitHub repo (`vercel link --yes` does that), so the root `vercel.json` turns off Git deploys (`git.deploymentEnabled: false`). **Never remove it**: without it every push to `main` deploys the repo root as production and the site returns 404 (it happened on 2026-11-25).
   - A failed Vercel deploy fails the run. Fix it quickly: until today's edition is live, every scheduled run publishes again (and spends model money).
   - `qa build` writes `site/vercel.json` with `trailingSlash: true`; the relative links break without it.
+- `qa build` also writes `site/robots.txt` (`build.AI_TRAINING_CRAWLERS`; Benjamin, 2026-12-07): AI training crawlers (GPTBot, ClaudeBot, CCBot, Google-Extended ...) are asked to stay out, search engines and everyone else may read everything. The About page links it.
   - DNS is at Namecheap: a CNAME for `news` points to Vercel. The apex b3njamin.ai is a separate Vercel project.
   - GitHub Pages only serves `deploy/pages-redirect/` (a forward to news.b3njamin.ai, keeping the path), so old links keep working.
   - `.vercel/` and `.env.local` (from `vercel link`) are git-ignored; never commit them.
