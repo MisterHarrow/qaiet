@@ -1,0 +1,2848 @@
+{
+ "generated_at": "2026-12-04T06:58:20+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "GSK started a global Phase 3 trial of whether its Shingrix vaccine lowers heart attack and stroke risk, while Medicare's narrower diabetes device coverage plan pushed Dexcom and Abbott shares down.",
+ "terms": [
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 5,
+   "size": 4
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 5,
+   "size": 4
+  },
+  {
+   "key": "biogen",
+   "label": "Biogen",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "glp-1",
+   "label": "GLP-1",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "anvisa",
+   "label": "Anvisa",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "cdc",
+   "label": "CDC",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "gsk",
+   "label": "GSK",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "italia",
+   "label": "Italia",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "shingrix",
+   "label": "Shingrix",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "wegovy",
+   "label": "Wegovy",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "aifa",
+   "label": "Aifa",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "argenx",
+   "label": "Argenx",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "assemblée nationale",
+   "label": "Assemblée nationale",
+   "outlets": 2,
+   "size": 3
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-c22485a172",
+   "rank": 1,
+   "momentum": 0.2489,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "GSK starts a global Phase 3 trial testing whether its Shingrix shingles vaccine lowers heart attack and stroke risk",
+   "track": "technical",
+   "summary": {
+    "headline": "GSK starts a global Phase 3 trial testing whether its Shingrix shingles vaccine lowers heart attack and stroke risk",
+    "track": "technical",
+    "coverage": "Coverage is uniform. An Indian, a British and a US outlet each report the trial start plainly, with no outlet adding a different angle.",
+    "frames": [
+     {
+      "frame": "Report the start of the GSK Shingrix trial plainly",
+      "outlets": [
+       "The Economic Times",
+       "pharmaphorum",
+       "STAT"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "GSK begins trial to test if shingles vaccine cuts risk of heart attack and stroke",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/gsk-begins-trial-to-test-if-shingles-vaccine-cuts-risk-of-heart-attack-and-stroke/articleshow/136409855.cms",
+       "published_at": "2026-12-03T08:36:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "initiated a significant global trial"
+       ],
+       "rationale": "Plain reporting of a new trial start without judging outcomes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pharmaphorum",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "GSK tests Shingrix shot for heart attack, stroke prevention",
+       "title_en": null,
+       "url": "https://pharmaphorum.com/news/gsk-tests-shingrix-shot-heart-attack-stroke-prevention",
+       "published_at": "2026-12-03T10:13:07+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "GSK tests Shingrix shot for heart attack, stroke prevention"
+       ],
+       "rationale": "Reports a trial being run with no judgment on results.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial",
+       "published_at": "2026-12-03T13:15:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "GSK said that it had started a Phase 3 study"
+       ],
+       "rationale": "Plainly reports the start of a Phase 3 trial.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/12/03/biotech-news-gsk-tests-shingrix-in-heart-attack-stroke-trial",
+    "title": "STAT+: GSK tests Shingrix in heart attack, stroke trial",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "GSK",
+    "Shingrix",
+    "ZOSTER-133"
+   ],
+   "terms": [
+    "gsk",
+    "shingrix"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-04c52313c7",
+   "rank": 2,
+   "momentum": 0.2476,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Daewoong launched its Nabota botulinum toxin product in Kuwait, its seventh Middle Eastern market.",
+   "track": "economic",
+   "summary": {
+    "headline": "Daewoong launched its Nabota botulinum toxin product in Kuwait, its seventh Middle Eastern market.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the Kuwait launch as business expansion in the Middle East. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the Kuwait launch as Middle East market expansion",
+      "outlets": [
+       "The Korea Herald",
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoong launches Nabota botulinum toxin in Kuwait, expands Gulf presence",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10959095",
+       "published_at": "2026-12-04T01:45:16+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "expanding its presence in the Middle East"
+       ],
+       "rationale": "Positive framing of market expansion for a drug maker.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoong launches Nabota in Kuwait, its 7th Middle Eastern market",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34096",
+       "published_at": "2026-12-04T15:29:54+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Daewoong launches Nabota in Kuwait, its 7th Middle Eastern market"
+       ],
+       "rationale": "Market expansion announcement with mild positive growth framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10959095",
+    "title": "Daewoong launches Nabota botulinum toxin in Kuwait, expands Gulf presence",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Daewoong Pharmaceutical",
+    "Kuwait",
+    "Nabota",
+    "Radisson Blu Hotel"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6ef529b3f1",
+   "rank": 3,
+   "momentum": 0.2235,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brazil's Federal Police investigate whether an Anvisa director favored compounding pharmacies that make weight-loss pens.",
+   "track": "political",
+   "summary": {
+    "headline": "Brazil's Federal Police investigate whether an Anvisa director favored compounding pharmacies that make weight-loss pens.",
+    "track": "political",
+    "coverage": "Both outlets are Brazilian news outlets. Folha de S.Paulo reports the police inquiry, and g1 adds the authorizations given before the site was ready and the link to the director's brother.",
+    "frames": [
+     {
+      "frame": "Report the police inquiry into possible favoritism by the director",
+      "outlets": [
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Stress early authorizations and the company's tie to the director's brother",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "PF investiga se diretor da Anvisa favoreceu empresas que manipulam canetas emagrecedoras",
+       "title_en": "Federal Police investigate whether Anvisa director favored companies that manipulate weight-loss pens",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pf-investiga-se-diretor-da-anvisa-favoreceu-empresas-que-manipulam-canetas-emagrecedoras.shtml",
+       "published_at": "2026-12-02T18:03:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "investiga se diretor da Anvisa favoreceu empresas"
+       ],
+       "rationale": "Reports a police probe into regulator favoritism, a concerning story.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa deu autorizações à farmácia de canetas emagrecedoras antes de local ficar pronto; empresa é de sócio do irmão de diretor da agência",
+       "title_en": "Anvisa granted authorizations to slimming-pen pharmacy before the site was ready; company belongs to partner of agency director's brother | Headquarters building of the National Health Surveillance Agency (Anvisa)",
+       "url": "https://g1.globo.com/politica/noticia/2026/12/03/anvisa-deu-autorizacoes-a-farmacia-de-canetas-emagrecedoras-antes-de-local-ficar-pronto-empresa-e-de-socio-do-irmao-do-diretor-da-agencia.ghtml",
+       "published_at": "2026-12-03T21:34:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Anvisa deu autorizações à farmácia de canetas emagrecedoras antes de local ficar…"
+       ],
+       "rationale": "Headline questions regulator conduct and a conflict of interest, signalling concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Folha de S.Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/pf-investiga-se-diretor-da-anvisa-favoreceu-empresas-que-manipulam-canetas-emagrecedoras.shtml",
+    "title": "Federal Police investigate whether Anvisa director favored companies that manipulate weight-loss pens",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Anvisa",
+    "Brasília",
+    "Daniel Meirelles Pereira",
+    "Daniel Pereira",
+    "Eilson Studart",
+    "Oura Pharma",
+    "Polícia Federal",
+    "Thiago Meirelles",
+    "canetas emagrecedoras"
+   ],
+   "terms": [
+    "anvisa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-7bc97928bf",
+   "rank": 4,
+   "momentum": 0.222,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korean buyers travelled to a Japanese island to buy cheaper GLP-1 weight-loss drugs, prompting a Japanese crackdown",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korean buyers travelled to a Japanese island to buy cheaper GLP-1 weight-loss drugs, prompting a Japanese crackdown",
+    "track": "economic",
+    "coverage": "Bloomberg (US) reports the rush and the crackdown in a neutral tone. Asharq Al-Awsat (Saudi Arabia) and Folha de S.Paulo (Brazil) stress the strain on the island and official concern.",
+    "frames": [
+     {
+      "frame": "Stress the island being overwhelmed by drug-seeking tourists",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Stress official worry over crowds buying cheaper Mounjaro",
+      "outlets": [
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Report the price-driven rush and resulting crackdown plainly",
+      "outlets": [
+       "Bloomberg"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan Island Overwhelmed by South Korean Rush for Cheap 'Weight-Loss' Drug",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5348504",
+       "published_at": "2026-12-03T07:46:52+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Japan Island Overwhelmed by South Korean Rush for Cheap 'Weight-Loss' Drug"
+       ],
+       "rationale": "Headline frames the cheap drug rush as an overwhelming problem for the island.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ilha japonesa fica lotada com turistas sul-coreanos que vão comprar Mounjaro mais barato",
+       "title_en": "Japanese island fills up with South Korean tourists buying cheaper Mounjaro",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/ilha-japonesa-fica-lotada-com-turistas-sul-coreanos-que-vao-comprar-mounjaro-mais-barato.shtml",
+       "published_at": "2026-12-03T19:24:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "despertou preocupação entre autoridades"
+       ],
+       "rationale": "Reports cheap drug demand causing concern and strained delivery services, a supply strain.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cheap GLP-1s in Japan Lead to Crackdown After Koreans Rush In",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/features/2026-12-02/cheap-glp-1s-in-japan-lead-to-crackdown-after-koreans-rush-in",
+       "published_at": "2026-12-02T20:00:43+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Thousands of canny South Korean buyers caught the ferry to Japan to…"
+       ],
+       "rationale": "Reports a cross-border purchasing loophole and resulting crackdown in neutral terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Asharq Al-Awsat (English)",
+    "url": "https://english.aawsat.com/node/5348504",
+    "title": "Japan Island Overwhelmed by South Korean Rush for Cheap 'Weight-Loss' Drug",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Coreia do Sul",
+    "GLP-1",
+    "Japan",
+    "Japão",
+    "Mounjaro",
+    "South Korea"
+   ],
+   "terms": [
+    "glp-1",
+    "japan"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-885f94c98a",
+   "rank": 5,
+   "momentum": 0.2048,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Medicare proposed a narrower expansion of coverage for diabetes devices than investors expected, and Dexcom and Abbott shares fell.",
+   "track": "economic",
+   "summary": {
+    "headline": "Medicare proposed a narrower expansion of coverage for diabetes devices than investors expected, and Dexcom and Abbott shares fell.",
+    "track": "economic",
+    "coverage": "Both US outlets, Bloomberg and MedTech Dive, report the proposal as narrower than investors expected. Bloomberg stresses the share price drop, while MedTech Dive stresses the limits on coverage.",
+    "frames": [
+     {
+      "frame": "Focus on shares falling after a limited Medicare proposal",
+      "outlets": [
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Stress the coverage expansion as narrower than the companies had hoped",
+      "outlets": [
+       "MedTech Dive"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dexcom, Abbott Fall on Medicare Proposal for Diabetes Devices",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-03/dexcom-abbott-fall-on-medicare-proposal-for-diabetes-devices",
+       "published_at": "2026-12-03T17:47:12+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "is more limited than investors were expecting, sending down shares"
+       ],
+       "rationale": "Reports a narrower Medicare proposal that disappointed investors and pushed shares down.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MedTech Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Abbott, Dexcom face narrower than expected Medicare coverage expansion",
+       "title_en": null,
+       "url": "https://www.medtechdive.com/news/abbott-dexcom-face-narrower-than-expected-medicare-coverage-expansion/876360",
+       "published_at": "2026-12-03T21:00:33+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "more restrictive than investors had hoped",
+        "leading to a selloff of Dexcom and Abbott stocks"
+       ],
+       "rationale": "Reports narrower Medicare coverage causing a stock selloff, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-03/dexcom-abbott-fall-on-medicare-proposal-for-diabetes-devices",
+    "title": "Dexcom, Abbott Fall on Medicare Proposal for Diabetes Devices",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Abbott",
+    "Abbott Laboratories",
+    "Dexcom",
+    "Dexcom Inc.",
+    "Medicare"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-2910d5451c",
+   "rank": 6,
+   "momentum": 0.1909,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "ANSA reported an Aiom oncologist saying daraxonrasib could help 3,000 patients a year, after earlier melanoma coverage.",
+   "track": "technical",
+   "summary": {
+    "headline": "ANSA reported an Aiom oncologist saying daraxonrasib could help 3,000 patients a year, after earlier melanoma coverage.",
+    "track": "technical",
+    "coverage": "The three headlines cover different melanoma and cancer topics, so the story does not split cleanly. A French outlet criticizes pharmacy skin screening, while two Italian outlets report on new cancer drug treatments, one with a hopeful tone and one measured.",
+    "frames": [
+     {
+      "frame": "Criticize pharmacy skin screening for missing melanomas",
+      "outlets": [
+       "franceinfo"
+      ]
+     },
+     {
+      "frame": "Present a new molecule as hope when immunotherapy fails",
+      "outlets": [
+       "la Repubblica"
+      ]
+     },
+     {
+      "frame": "Report the drug's benefit and limits in measured terms",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "ENQUÊTE. Des mélanomes pris pour des grains de beauté bénins : les failles du dépistage cutané en pharmacie",
+       "title_en": "INVESTIGATION. Melanomas mistaken for harmless moles: the failures of skin screening in pharmacies",
+       "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html",
+       "published_at": "2026-11-30T11:40:10+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Des mélanomes pris pour des grains de beauté bénins"
+       ],
+       "rationale": "Investigative exposé of screening failures and regulatory enforcement, strongly critical.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Di Maio (Aiom), 'daraxonrasib passo avanti per 3mila pazienti l'anno'",
+       "title_en": "Di Maio (Aiom), 'Daraxonrasib a step forward for 3,000 patients a year'",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/03/ansa-focuspresidente-oncologi-passo-avanti-per-3mila-pazienti-lanno_e8285a18-de51-40fd-b05e-69fcaf07651a.html",
+       "published_at": "2026-12-03T17:21:45+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Allunga la sopravvivenza ma non guarisce dal tumore"
+       ],
+       "rationale": "Stated limits of the drug are reported plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Melanoma, una nuova molecola per frenare il tumore quando l’immunoterapia fallisce",
+       "title_en": "Melanoma, a new molecule to curb tumor when immunotherapy fails",
+       "url": "https://www.repubblica.it/salute/2026/12/01/news/melanoma_molecola_immunoterapia_studio-425763147",
+       "published_at": "2026-12-01T11:03:09+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "ha consentito di ottenere risposte fino al 38%"
+       ],
+       "rationale": "Presents preliminary trial response rates optimistically for a molecule in early clinical study.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "la Repubblica",
+    "url": "https://www.repubblica.it/salute/2026/12/01/news/tumore_pancreas_daraxonrasib_gratuito_germania_in_italia_attesa_ok_aifa-425763638",
+    "title": "Pancreatic cancer, race for daraxonrasib: reality in Berlin, Italy awaits AIFA approval",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "ANSM",
+    "Aifa",
+    "Aiom",
+    "Berlino",
+    "Di Maio",
+    "Europa",
+    "Italia",
+    "Lista 648",
+    "Nisticò",
+    "Regioni",
+    "daraxonrasib",
+    "interleuchina-2",
+    "melanoma",
+    "pharmacies"
+   ],
+   "terms": [
+    "aifa",
+    "italia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-7e417c9817",
+   "rank": 7,
+   "momentum": 0.1873,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Health officials and disease experts propose national criteria for what counts as a measles death",
+   "track": "political",
+   "summary": {
+    "headline": "Health officials and disease experts propose national criteria for what counts as a measles death",
+    "track": "political",
+    "coverage": "Both outlets are US papers and report the same proposal. The Washington Post stresses that the change makes tracking deaths harder, while The New York Times reports the proposal and its background more neutrally.",
+    "frames": [
+     {
+      "frame": "Stress that the redefinition complicates tracking measles deaths as cases rise",
+      "outlets": [
+       "The Washington Post"
+      ]
+     },
+     {
+      "frame": "Report the proposed uniform standard and the dispute behind it",
+      "outlets": [
+       "The New York Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Health officials redefine what counts as a measles death as cases mount",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/03/health-officials-redefine-what-counts-measles-death-cases-mount",
+       "published_at": "2026-12-03T10:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "has made tracking fatalities more difficult"
+       ],
+       "rationale": "Notes the worst measles resurgence in decades complicates tracking deaths, a concerning tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Disease Experts Propose National Criteria for What Counts as a Measles Death",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/03/health/definition-measles-death.html",
+       "published_at": "2026-12-03T16:22:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The push for a uniform standard follows a nasty fight between Health…"
+       ],
+       "rationale": "Plainly reports a proposal for national criteria amid a dispute between officials.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/03/health/definition-measles-death.html",
+    "title": "Disease Experts Propose National Criteria for What Counts as a Measles Death",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Pennsylvania",
+    "Robert F. Kennedy Jr.",
+    "measles"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f5dc4ab5ff",
+   "rank": 8,
+   "momentum": 0.1746,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea Biomedical Review interviewed Roche Diagnostics about its sequencing technology that works in under four hours.",
+   "track": "technical",
+   "summary": {
+    "headline": "Korea Biomedical Review interviewed Roche Diagnostics about its sequencing technology that works in under four hours.",
+    "track": "technical",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It ran an interview that asks whether Roche Diagnostics can change genomic research.",
+    "frames": [
+     {
+      "frame": "Pose the sequencing speed as a possible change for genomic research",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "[Interview] Breaking the four-hour sequencing barrier: Can Roche Diagnostics reshape genomic research?",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34093",
+       "published_at": "2026-12-04T14:36:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Breaking the four-hour sequencing barrier: Can Roche Diagnostics reshape genomic research?"
+       ],
+       "rationale": "Interview reporting a sequencing milestone with a question rather than hype.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34093",
+    "title": "[Interview] Breaking the four-hour sequencing barrier: Can Roche Diagnostics reshape genomic research?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Broad Clinical Labs",
+    "Roche Diagnostics",
+    "Stanford University"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-838b96243e",
+   "rank": 9,
+   "momentum": 0.1746,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "L&K Biomed secured approval from Brazil's health surveillance agency for its expandable spinal cage.",
+   "track": "political",
+   "summary": {
+    "headline": "L&K Biomed secured approval from Brazil's health surveillance agency for its expandable spinal cage.",
+    "track": "political",
+    "coverage": "Only one outlet, South Korea's Korea Biomedical Review, covered the story. It reported the approval plainly.",
+    "frames": [
+     {
+      "frame": "Report the Brazilian approval plainly",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "L&K Biomed wins Brazilian approval for expandable spinal cage",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34094",
+       "published_at": "2026-12-04T15:04:22+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "L&K Biomed has secured approval from Brazil's National Health Surveillance Agency"
+       ],
+       "rationale": "Plain report of a regulatory approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34094",
+    "title": "L&K Biomed wins Brazilian approval for expandable spinal cage",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "ANVISA",
+    "Brazil",
+    "L&K Biomed"
+   ],
+   "terms": [
+    "anvisa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-7fc40e7141",
+   "rank": 10,
+   "momentum": 0.1746,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea's food and drug ministry gets a 6.4% larger budget for 2027, with drug abuse prevention a priority.",
+   "track": "political",
+   "summary": {
+    "headline": "South Korea's food and drug ministry gets a 6.4% larger budget for 2027, with drug abuse prevention a priority.",
+    "track": "political",
+    "coverage": "Only Korea Biomedical Review in South Korea covered the story, and it reported the budget increase plainly.",
+    "frames": [
+     {
+      "frame": "Report the budget increase and its drug abuse priority plainly",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea raises drug and food safety budget by 6.4% for 2027, prioritizing drug abuse prevention",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34091",
+       "published_at": "2026-12-04T11:17:20+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The Ministry of Food and Drug Safety (MFDS) will have a record…"
+       ],
+       "rationale": "Plain reporting of a government budget allocation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34091",
+    "title": "Korea raises drug and food safety budget by 6.4% for 2027, prioritizing drug abuse prevention",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea",
+    "Ministry of Food and Drug Safety"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-1bae186a1b",
+   "rank": 11,
+   "momentum": 0.1746,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Japan's Terumo moves to compete with larger medical device makers using blood vessel imaging technology",
+   "track": "economic",
+   "summary": {
+    "headline": "Japan's Terumo moves to compete with larger medical device makers using blood vessel imaging technology",
+    "track": "economic",
+    "coverage": "Only Nikkei Asia in Japan covered the story, so the coverage is uniform. It presents Terumo as a challenger to larger medtech firms.",
+    "frames": [
+     {
+      "frame": "Present Terumo as a challenger to larger medtech firms",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan's Terumo takes on medtech giants with blood vessel imaging",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-takes-on-medtech-giants-with-blood-vessel-imaging",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Japan's Terumo takes on medtech giants"
+       ],
+       "rationale": "Plain headline about a company entering a competitive market.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-takes-on-medtech-giants-with-blood-vessel-imaging",
+    "title": "Japan's Terumo takes on medtech giants with blood vessel imaging",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Japan",
+    "Terumo"
+   ],
+   "terms": [
+    "japan"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-151381b1e4",
+   "rank": 12,
+   "momentum": 0.1746,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea Biomedical Review published a Global Pharma Leadership Voices piece on building patient impact from the start of drug development.",
+   "track": "economic",
+   "summary": {
+    "headline": "Korea Biomedical Review published a Global Pharma Leadership Voices piece on building patient impact from the start of drug development.",
+    "track": "economic",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It ran the piece as part of a thought-leadership series.",
+    "frames": [
+     {
+      "frame": "Present a leadership viewpoint on building patient impact early",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "[Global Pharma Leadership Voices] Earlier matters: Building patient impact from the beginning",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34090",
+       "published_at": "2026-12-04T14:14:56+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Global Pharma Leadership Voices is a thought-leadership series"
+       ],
+       "rationale": "Descriptive series introduction with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34090",
+    "title": "[Global Pharma Leadership Voices] Earlier matters: Building patient impact from the beginning",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 5.1484,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 3,
+  "items": [
+   {
+    "id": "s-0ff3ad87e4",
+    "headline": "Outlets worldwide mark World AIDS Day, reporting on HIV infection trends, treatment access, new drugs and funding cuts.",
+    "first": "2026-11-28",
+    "last": "2026-12-03",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 29,
+    "countries": 18,
+    "mean": -0.41,
+    "first_mean": 0.33,
+    "last_mean": -0.35,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 5,
+     "-1": 17,
+     "0": 13,
+     "1": 9,
+     "2": 0,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -0.7
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 22,
+      "mean": -0.35
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-b8751c999f",
+    "headline": "Congo's government data show more than 6,000 deaths in the Ebola outbreak, as attacks and fighting hamper health workers.",
+    "first": "2026-11-25",
+    "last": "2026-12-03",
+    "days": 9,
+    "covered": 8,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 15,
+    "countries": 14,
+    "mean": -0.71,
+    "first_mean": -1.33,
+    "last_mean": 0.0,
+    "trend": "turned more positive",
+    "desk": "biotech",
+    "stance": {
+     "-2": 7,
+     "-1": 2,
+     "0": 11,
+     "1": 1,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -1.29
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-5cd5909623",
+    "headline": "Health authorities in several countries released HIV figures around World AIDS Day, including Brazil, Portugal, Chile, Argentina and Russia.",
+    "first": "2026-11-25",
+    "last": "2026-12-03",
+    "days": 9,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 7,
+    "countries": 6,
+    "mean": -0.25,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "biotech",
+    "stance": {
+     "-2": 2,
+     "-1": 4,
+     "0": 1,
+     "1": 5,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.26,
+   "technical": 0.0,
+   "political": -0.61,
+   "economic": -0.14
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-04",
+  "outlets": 21,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.5,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.49,
+     "technical": 0.0,
+     "political": null,
+     "economic": -1.0
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.5,
+     "technical": null,
+     "political": null,
+     "economic": 0.67
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-04",
+  "at": "2026-12-07T08:55:20+00:00"
+ }
+}
