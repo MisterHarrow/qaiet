@@ -173,7 +173,23 @@ jobs:
 
       - name: Save database
         if: always() && env.MODE != 'deploy' && hashFiles('data/quiet-ai.db') != ''
+        # A run killed mid-write (the 45-minute timeout on 2026-12-05) leaves a hot journal beside the database;
+        # saving the file without it broke an index and failed every publish for two days. Opening it first lets
+        # SQLite roll the interrupted write back, and a database that still fails its check is never saved.
         run: |
+          python3 - <<'PY'
+          import sqlite3, sys
+          try:
+              conn = sqlite3.connect("data/quiet-ai.db")
+              result = [row[0] for row in conn.execute("PRAGMA integrity_check")]
+              conn.close()
+          except sqlite3.DatabaseError as error:
+              result = [str(error)]
+          if result != ["ok"]:
+              print("::error::The database failed its integrity check, so it isn't saved:", "; ".join(result[:5]))
+              sys.exit(1)
+          print("Database integrity: ok")
+          PY
           gzip -kf data/quiet-ai.db
           gh release view db >/dev/null 2>&1 || gh release create db --prerelease --title "Database" \
             --notes "SQLite state of quiet-ai, replaced on every run. It holds only what the site shows: headlines, short summaries, links and the labels. Daily snapshots are kept for 14 days."
