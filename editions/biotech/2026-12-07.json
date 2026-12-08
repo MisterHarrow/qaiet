@@ -1,0 +1,3168 @@
+{
+ "generated_at": "2026-12-07T08:55:20+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "WHO said two workers carrying Ebola supplies in Congo died, and a traveller back from Congo was tested for Ebola in New South Wales and moved to a Sydney biocontainment unit.",
+ "terms": [
+  {
+   "key": "ebola",
+   "label": "Ebola",
+   "outlets": 5,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "who",
+   "label": "WHO",
+   "outlets": 5,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "oms",
+   "label": "OMS",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "democratic republic of congo",
+   "label": "Democratic Republic of Congo",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "glp-1",
+   "label": "GLP-1",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "american epilepsy society",
+   "label": "American Epilepsy Society",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "cdc",
+   "label": "CDC",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "cenobamate",
+   "label": "cenobamate",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "dengue",
+   "label": "dengue",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "denver",
+   "label": "Denver",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "dr congo",
+   "label": "DR Congo",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 2,
+   "size": 3
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-b8751c999f",
+   "rank": 1,
+   "momentum": 0.3069,
+   "features": {
+    "outlets": 7,
+    "countries": 7,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "WHO reports two workers transporting Ebola supplies died in Congo, as the outbreak response continues.",
+   "track": "technical",
+   "summary": {
+    "headline": "WHO reports two workers transporting Ebola supplies died in Congo, as the outbreak response continues.",
+    "track": "technical",
+    "coverage": "Most outlets report the Congo Ebola death toll passing 6,000, with some stressing attacks on health workers. Others report vaccine trials, response costs, modelling and research, and a few warn of insecurity.",
+    "frames": [
+     {
+      "frame": "Report the death toll above 6,000 as a worsening outbreak",
+      "outlets": [
+       "RTÉ",
+       "Free Malaysia Today",
+       "Daily Maverick",
+       "Frankfurter Allgemeine",
+       "MyJoyOnline",
+       "Asharq Al-Awsat (English)",
+       "The Hindu",
+       "Breitbart"
+      ]
+     },
+     {
+      "frame": "Report the start of the Bundibugyo vaccine trials plainly or with hope",
+      "outlets": [
+       "Al Jazeera",
+       "Premium Times",
+       "Deutsche Welle"
+      ]
+     },
+     {
+      "frame": "Focus on violence and insecurity hampering the response",
+      "outlets": [
+       "France 24",
+       "Observador",
+       "Anadolu Agency",
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Report research, modelling and funding needs for the response",
+      "outlets": [
+       "TASS",
+       "Folha de S.Paulo",
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 9,
+      "-1": 4,
+      "0": 11,
+      "1": 2,
+      "2": 0,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 7,
+   "stance": {
+    "-2": 9,
+    "-1": 5,
+    "0": 11,
+    "1": 2,
+    "2": 0,
+    "unclear": 6,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 4,
+    "-1": 7,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347257",
+       "published_at": "2026-11-30T10:12:38+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks"
+       ],
+       "rationale": "Reports deaths and attacks on health workers, an alarming situation stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "published_at": "2026-11-29T21:35:02+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "has killed more than 6,000 people",
+        "continues to outpace containment efforts"
+       ],
+       "rationale": "Reports the rising Ebola death toll and that containment is struggling, in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Kongo: Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+       "title_en": "Congo: more than 6,000 dead so far in Ebola epidemic",
+       "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/ebola-epidemie-im-kongo-mehr-als-6000-tote-accg-201728890.html",
+       "published_at": "2026-11-30T01:30:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+        "Die Todesrate bei dem Ausbruch"
+       ],
+       "rationale": "Reports the death toll and case fatality rate plainly, though the subject is grave.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, govt data show",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/ebola-deaths-in-congo-exceed-6-000-government-data-show",
+       "published_at": "2026-11-29T15:31:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the outbreak has been spreading and killing twice as quickly",
+        "more than 60% of deaths continue to happen outside treatment centres"
+       ],
+       "rationale": "Reports official data on accelerating Ebola deaths and gaps in treatment without editorializing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "published_at": "2026-11-30T04:50:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The Ebola outbreak in the Democratic Republic of Congo has killed more…"
+       ],
+       "rationale": "Reports a grave death toll plainly; the severity itself makes the tone alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO reports deaths of 2 workers transporting Ebola supplies in DR Congo",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/health/who-reports-deaths-of-2-workers-transporting-ebola-supplies-in-dr-congo/4149541",
+       "published_at": "2026-12-06T12:49:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Insecurity remains the 'biggest obstacle' to bringing the Ebola outbreak under control"
+       ],
+       "rationale": "Reports WHO's assessment of obstacles to outbreak control plainly, with worry from deaths.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "DR Congo violence worsening Ebola outbreak – WHO",
+       "title_en": null,
+       "url": "https://businessday.ng/health/article/dr-congo-violence-worsening-ebola-outbreak-who",
+       "published_at": "2026-12-06T20:07:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "escalating violence and armed conflict in the eastern Democratic Republic of the…"
+       ],
+       "rationale": "WHO warns violence is worsening an Ebola outbreak, a concerned tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fighting in eastern Congo forces Ebola workers to evacuate, disrupts outbreak response",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261126-fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-disrupts-outbreak-response",
+       "published_at": "2026-11-26T14:20:13+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Fighting in eastern Congo forces Ebola workers to evacuate",
+        "disrupted efforts to contain the deadliest outbreak"
+       ],
+       "rationale": "Reports disruption of Ebola response with worried tone but largely factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ataques a equipas de saúde agravam surto de Ébola no Congo",
+       "title_en": "Attacks on health teams worsen Ebola outbreak in Congo",
+       "url": "https://observador.pt/2026/11/30/ataques-a-equipas-de-saude-agravam-surto-de-ebola-no-congo",
+       "published_at": "2026-11-30T12:32:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ataques a equipas de saúde agravam surto de Ébola no Congo"
+       ],
+       "rationale": "Plainly reports attacks worsening an Ebola outbreak, a grave but descriptive event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "PT",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+       "published_at": "2026-11-28T07:22:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The trial targets the less common Bundibugyo strain"
+       ],
+       "rationale": "Factually reports a vaccine trial launch without overstating results.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Estudo explica por que vírus Ebola é muito mais letal em pessoas",
+       "title_en": "Study explains why Ebola virus is much more lethal in people",
+       "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/estudo-explica-por-que-virus-ebola-e-muito-mais-letal-em-pessoas.shtml",
+       "published_at": "2026-11-26T09:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "parte da explicação para isso pode estar nos agregados"
+       ],
+       "rationale": "Reports a research finding with hedged explanation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "L'Inserm a mené une modélisation du virus Ebola pour freiner l'épidémie en République démocratique du Congo",
+       "title_en": "Inserm modelled the Ebola virus to curb the epidemic in the Democratic Republic of the Congo | By cross-referencing air and land mobility data with the state of health systems, researchers identified eleven African countries at high risk of importing the virus. This work",
+       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-inserm-a-mene-une-modelisation-du-virus-ebola-pour-freiner-l-epidemie-en-republique-democratique-du-congo_8309883.html",
+       "published_at": "2026-12-01T17:30:35+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ces travaux permettent d'orienter les priorités de surveillance sanitaire"
+       ],
+       "rationale": "Plainly describes modelling research informing surveillance priorities.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola: DRC begins trial of experimental vaccine against deadly Bundibugyo strain",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/929446-ebola-drc-begins-trial-of-experimental-vaccine-against-deadly-bundibugyo-strain.html",
+       "published_at": "2026-12-02T07:34:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "DRC begins trial of experimental vaccine"
+       ],
+       "rationale": "Reports the start of a vaccine trial plainly without judging it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in DR Congo exceed 6,000, govt data shows",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola",
+       "published_at": "2026-11-29T12:34:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Democratic Republic of ‌Congo ⁠has recorded more than 6,000 deaths"
+       ],
+       "rationale": "Reports the Ebola death toll from government data without editorial judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "African Union, WHO estimate cost of Ebola response in Africa at nearly $1.6 billion",
+       "title_en": null,
+       "url": "https://tass.com/society/2224841",
+       "published_at": "2026-11-25T16:20:54+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The current outbreak is the largest on record caused by the Bundibugyo…"
+       ],
+       "rationale": "Plainly reports cost estimates and outbreak size without editorial judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "New hope in DRC after introduction of trial Ebola vaccine",
+       "title_en": null,
+       "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-04T08:21:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "New hope in DRC after introduction of trial Ebola vaccine",
+        "Survivors say the research is giving them hope."
+       ],
+       "rationale": "Reports a trial vaccine rollout with hopeful community reaction, stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola Deaths in Congo’s Runaway Outbreak Soar to 6,000+ as Health Workers Attacked",
+       "title_en": null,
+       "url": "https://www.breitbart.com/europe/2026/11/30/ebola-deaths-in-congos-runaway-outbreak-soar-to-6000-as-health-workers-attacked",
+       "published_at": "2026-11-30T12:07:54+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Ebola Deaths in Congo’s Runaway Outbreak Soar",
+        "health workers endure attacks"
+       ],
+       "rationale": "Alarming language on a deadly outbreak and attacks on health workers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Varnar: Ebolan kan bli omöjlig att stoppa",
+       "title_en": "Warning: Ebola could become impossible to stop",
+       "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80889",
+       "published_at": "2026-12-06T13:08:31+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Varnar: Ebolan kan bli omöjlig att stoppa"
+       ],
+       "rationale": "Warns Ebola could become impossible to stop, an alarmed headline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/ebola-deaths-in-congo-exceed-6000-government-data-show/article71760748.ece",
+       "published_at": "2026-11-30T11:27:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "several health workers were trapped inside a hospital for three days amid…"
+       ],
+       "rationale": "Reports health workers trapped amid fighting, an alarming humanitarian event stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/ebola-deaths-in-congo-exceed-6-000-government-data-show",
+    "title": "Ebola deaths in Congo exceed 6,000, govt data show",
+    "official": false
+   },
+   "items": 33,
+   "entities": [
+    "Africa",
+    "African Union",
+    "Augustin Muhindo",
+    "Bundibugyo virus",
+    "Butembo",
+    "ChAdOx1 BDBV",
+    "Congo",
+    "DR Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo",
+    "Demokratische Republik Kongo",
+    "Ebola",
+    "Ebola Bundibugyo",
+    "HIV",
+    "Inserm",
+    "Ituri",
+    "Kivu do Norte",
+    "Lancet",
+    "Lassa fever",
+    "Ministry of Health",
+    "Niger",
+    "Nigeria",
+    "OMS",
+    "Premium Times Nigeria",
+    "RDC",
+    "República Democrática do Congo",
+    "Reuters",
+    "République démocratique du Congo",
+    "Serum Institute of India",
+    "U.N.",
+    "Uganda",
+    "University of Oxford",
+    "WHO",
+    "World Health Organization",
+    "Zika",
+    "mRNA",
+    "vírus Ebola",
+    "ébola"
+   ],
+   "terms": [
+    "democratic republic of congo",
+    "dr congo",
+    "ebola",
+    "oms",
+    "who"
+   ],
+   "narrative": {
+    "id": "s-b8751c999f",
+    "days": 13,
+    "first": "2026-11-25",
+    "last": "2026-12-07",
+    "outlets": 19,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -1.29
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 9,
+     "-1": 5,
+     "0": 11,
+     "1": 2,
+     "2": 0,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "mean": -0.78
+   }
+  },
+  {
+   "id": "s-af7e622428",
+   "rank": 2,
+   "momentum": 0.1978,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A traveller returning from Congo was tested for possible Ebola in New South Wales and taken to a Sydney biocontainment unit.",
+   "track": "technical",
+   "summary": {
+    "headline": "A traveller returning from Congo was tested for possible Ebola in New South Wales and taken to a Sydney biocontainment unit.",
+    "track": "technical",
+    "coverage": "All three outlets report the same suspected case. ABC News (Australia) stresses the negligible public risk, while Bloomberg (US) and 1News (NZ) lead with the deadly outbreak and the travel history.",
+    "frames": [
+     {
+      "frame": "Stress the outbreak's severity and the traveller's trip to Congo",
+      "outlets": [
+       "Bloomberg",
+       "1News (TVNZ)"
+      ]
+     },
+     {
+      "frame": "Report the test calmly, citing negligible public risk",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Australia Tests for Possible Ebola Case in Traveler From Congo",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-tests-for-possible-ebola-case-in-traveler-from-congo",
+       "published_at": "2026-12-06T21:45:09+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "where an outbreak of the deadly virus has killed thousands"
+       ],
+       "rationale": "Reports a possible Ebola case with alarming outbreak context.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "NSW traveller taken to Sydney biocontainment unit over possible Ebola",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/07/nsw-traveller-taken-to-sydney-biocontainment-unit-over-possible-ebola",
+       "published_at": "2026-12-07T00:19:49+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "recently returned from a work trip to the Democratic Republic of Congo"
+       ],
+       "rationale": "Reports a precautionary Ebola isolation case plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Live: Returned traveller from Congo tested for Ebola in NSW",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-07/traveller-tested-for-ebola/107468576",
+       "published_at": "2026-12-06T19:48:35+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the risk to the public as negligible"
+       ],
+       "rationale": "Plain reporting of an Ebola test with official risk assessment stated.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-tests-for-possible-ebola-case-in-traveler-from-congo",
+    "title": "Australia Tests for Possible Ebola Case in Traveler From Congo",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Australia",
+    "Democratic Republic of Congo",
+    "Ebola",
+    "NSW",
+    "NSW Biocontainment Centre",
+    "NSW Health",
+    "New South Wales",
+    "Sydney",
+    "Westmead"
+   ],
+   "terms": [
+    "australia",
+    "democratic republic of congo",
+    "ebola"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-67cb63f714",
+   "rank": 3,
+   "momentum": 0.1491,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "SK Biopharmaceuticals met commercial partners and experts at the AES meeting in the US to plan cenobamate's global expansion.",
+   "track": "economic",
+   "summary": {
+    "headline": "SK Biopharmaceuticals met commercial partners and experts at the AES meeting in the US to plan cenobamate's global expansion.",
+    "track": "economic",
+    "coverage": "Both outlets are Korean and report the meeting in a similar way. The Korea Times adds a slightly more upbeat tone about growth, while Korea Biomedical Review stresses global expansion.",
+    "frames": [
+     {
+      "frame": "Present the meeting as planning the drug's next growth stage",
+      "outlets": [
+       "The Korea Times"
+      ]
+     },
+     {
+      "frame": "Report the partner meeting as a plan for wider global expansion",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "SK Biopharmaceuticals plots cenobamate’s next wave of global expansion at AES in US",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34105",
+       "published_at": "2026-12-07T11:09:42+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "SK Biopharmaceuticals brought together its commercial partners"
+       ],
+       "rationale": "Plain reporting on a company meeting to shape global commercial strategy for cenobamate.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "SK Biopharm meets partners, experts to plan epilepsy drug's growth",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261207/sk-biopharm-meets-partners-experts-to-plan-epilepsy-drugs-growth",
+       "published_at": "2026-12-07T03:27:02+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "to plan the next stage of growth for cenobamate"
+       ],
+       "rationale": "Reports company planning for growth of its epilepsy drug.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34105",
+    "title": "SK Biopharmaceuticals plots cenobamate’s next wave of global expansion at AES in US",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "American Epilepsy Society",
+    "Colorado",
+    "Denver",
+    "SK Biopharmaceuticals",
+    "cenobamate"
+   ],
+   "terms": [
+    "american epilepsy society",
+    "cenobamate",
+    "denver"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-0feb11caed",
+   "rank": 4,
+   "momentum": 0.1226,
+   "features": {
+    "outlets": 0,
+    "countries": 0,
+    "hn_points": 23.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A 2016 essay arguing anxiety and depression are symptoms rather than diseases drew discussion on Hacker News.",
+   "track": "technical",
+   "summary": {
+    "headline": "A 2016 essay arguing anxiety and depression are symptoms rather than diseases drew discussion on Hacker News.",
+    "track": "technical",
+    "coverage": null,
+    "frames": [],
+    "builders": "A Hacker News post of the 2016 essay \"Anxiety and Depression Are Symptoms, Not Diseases\" received 23 points and 9 comments.",
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 0,
+   "countries": 0,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [],
+   "builders": {
+    "hn": [
+     {
+      "title": "Anxiety and Depression Are Symptoms, Not Diseases (2016)",
+      "url": "https://news.ycombinator.com/item?id=50788516",
+      "points": 23,
+      "comments": 9,
+      "about": "A discussion of a post on psychologytoday.com."
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 23 points, 9 comments",
+   "source": {
+    "outlet": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50788516",
+    "title": "Anxiety and Depression Are Symptoms, Not Diseases (2016)",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-fc47e0f159",
+   "rank": 5,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea Biomedical Review publishes a column setting out five proposals to strengthen Korea's medical device industry in 2027",
+   "track": "economic",
+   "summary": {
+    "headline": "Korea Biomedical Review publishes a column setting out five proposals to strengthen Korea's medical device industry in 2027",
+    "track": "economic",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It ran a column that points to an economic downturn, a weak won and growing protectionism as pressures on the industry.",
+    "frames": [
+     {
+      "frame": "Argue for policy proposals amid downturn, weak won and protectionism",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "[Column] 5 proposals to strengthen Korea’s medical device industry in 2027",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34109",
+       "published_at": "2026-12-07T13:43:35+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "economic downturn, a weak won and growing protectionism"
+       ],
+       "rationale": "Column flags uncertainty and headwinds facing the device industry.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34109",
+    "title": "[Column] 5 proposals to strengthen Korea’s medical device industry in 2027",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-dac8385bb1",
+   "rank": 6,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "CHA Biotech plans to recruit 13 startups for a government-backed biotech accelerator program in South Korea",
+   "track": "economic",
+   "summary": {
+    "headline": "CHA Biotech plans to recruit 13 startups for a government-backed biotech accelerator program in South Korea",
+    "track": "economic",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It reported the recruitment plainly, noting the government funding offered to each company.",
+    "frames": [
+     {
+      "frame": "Report the accelerator recruitment and its funding plainly",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "CHA Biotech to recruit 13 startups for government-backed biotech accelerator",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34108",
+       "published_at": "2026-12-07T13:31:37+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "offering each selected company about 270 million won in government funding"
+       ],
+       "rationale": "Factual announcement of an accelerator recruitment program.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34108",
+    "title": "CHA Biotech to recruit 13 startups for government-backed biotech accelerator",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "CHA Biotech",
+    "K-Bio Open Innovation Center"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d2eae048e5",
+   "rank": 7,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Huons cut the price of its DIA:CONN P8 smart insulin pen by 20% as Korea expanded insurance coverage.",
+   "track": "economic",
+   "summary": {
+    "headline": "Huons cut the price of its DIA:CONN P8 smart insulin pen by 20% as Korea expanded insurance coverage.",
+    "track": "economic",
+    "coverage": "Only Korea Biomedical Review, a South Korean outlet, covered the story. It reported the price cut together with the wider insurance coverage.",
+    "frames": [
+     {
+      "frame": "Report the price cut as tied to wider insurance coverage",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Huons cuts smart insulin pen price by 20% as Korea expands insurance coverage",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34110",
+       "published_at": "2026-12-07T14:33:08+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "cutting the price of its digital insulin pen, DIA:CONN P8, by 20…"
+       ],
+       "rationale": "Reports a price cut tied to insurance coverage expansion in a mildly positive way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34110",
+    "title": "Huons cuts smart insulin pen price by 20% as Korea expands insurance coverage",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "DIA:CONN P8",
+    "Huons",
+    "Korea"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8a8fef42c8",
+   "rank": 8,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korean echocardiography specialists warn that low fees threaten care for critically ill heart patients",
+   "track": "economic",
+   "summary": {
+    "headline": "Korean echocardiography specialists warn that low fees threaten care for critically ill heart patients",
+    "track": "economic",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It reports the specialists' warning about fees and patient care.",
+    "frames": [
+     {
+      "frame": "Report specialists' warning that low fees endanger complex heart disease care",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Echocardiography specialists warn low fees threaten care for critically ill heart patients",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34106",
+       "published_at": "2026-12-07T13:10:43+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "threatening care for patients with complex heart disease"
+       ],
+       "rationale": "Specialists warn that low fees and burnout threaten patient care.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34106",
+    "title": "Echocardiography specialists warn low fees threaten care for critically ill heart patients",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Ministry of Health and Welfare"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-67d8b2857d",
+   "rank": 9,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea extends insurance coverage of Crysvita to adults with X-linked hypophosphatemia, widening beyond patients who are still growing",
+   "track": "political",
+   "summary": {
+    "headline": "Korea extends insurance coverage of Crysvita to adults with X-linked hypophosphatemia, widening beyond patients who are still growing",
+    "track": "political",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It presents the coverage extension as closing a treatment gap for adults.",
+    "frames": [
+     {
+      "frame": "Present the extension as closing an adult XLH treatment gap",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea extends Crysvita coverage to adults, addressing XLH treatment gap",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34113",
+       "published_at": "2026-12-07T16:06:14+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Treatment for XLH does not end when patients stop growing"
+       ],
+       "rationale": "Reports expanded insurance coverage with a supportive tone toward patients.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34113",
+    "title": "Korea extends Crysvita coverage to adults, addressing XLH treatment gap",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Crysvita",
+    "Korea",
+    "X-linked hypophosphatemia",
+    "burosumab"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-64ea6c256d",
+   "rank": 10,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "OliX's Lilly-licensed obesity and MASH drug candidate met its phase 1 primary safety and tolerability endpoints",
+   "track": "technical",
+   "summary": {
+    "headline": "OliX's Lilly-licensed obesity and MASH drug candidate met its phase 1 primary safety and tolerability endpoints",
+    "track": "technical",
+    "coverage": "One outlet, Korea Biomedical Review in South Korea, covered the story. It reported the phase 1 result plainly.",
+    "frames": [
+     {
+      "frame": "Report the phase 1 safety result plainly",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "OliX’s Lilly-licensed obesity and MASH drug candidate meets phase 1 safety goals",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34118",
+       "published_at": "2026-12-07T17:01:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "met its primary safety and tolerability endpoints in a phase 1 clinical…"
+       ],
+       "rationale": "Plain reporting of a phase 1 safety result with a licensing deal mentioned.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34118",
+    "title": "OliX’s Lilly-licensed obesity and MASH drug candidate meets phase 1 safety goals",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Lilly",
+    "MASH",
+    "OLX702A",
+    "OliX"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-2e9785d6fa",
+   "rank": 11,
+   "momentum": 0.1151,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Samsung Medical Center study finds nearly 97% of cancer patients living alone report at least one unmet need",
+   "track": "technical",
+   "summary": {
+    "headline": "Samsung Medical Center study finds nearly 97% of cancer patients living alone report at least one unmet need",
+    "track": "technical",
+    "coverage": "Only Korea Biomedical Review, a South Korean outlet, covered the story. It reported the study findings plainly.",
+    "frames": [
+     {
+      "frame": "Report the study finding on unmet needs plainly",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nearly 97% of cancer patients living alone report unmet needs: SMC study",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34112",
+       "published_at": "2026-12-07T16:03:32+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Nearly 97 percent of cancer patients living alone reported at least one…"
+       ],
+       "rationale": "Plain reporting of study findings on patient needs.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34112",
+    "title": "Nearly 97% of cancer patients living alone report unmet needs: SMC study",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Cancer Survivorship Research Institute",
+    "Samsung Medical Center"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f71f921665",
+   "rank": 12,
+   "momentum": 0.115,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Danske Bank drops its buy recommendation for Lund-based Hansa Biopharma, and the company's shares fall sharply.",
+   "track": "economic",
+   "summary": {
+    "headline": "Danske Bank drops its buy recommendation for Lund-based Hansa Biopharma, and the company's shares fall sharply.",
+    "track": "economic",
+    "coverage": "Only one outlet, Swedish business daily Dagens industri, covered the story. It reports the analyst downgrade and the share price drop plainly.",
+    "frames": [
+     {
+      "frame": "Report the downgrade and the share price fall as market news",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Analytikerns varning får Lundabolaget att krascha",
+       "title_en": "Analyst warning makes Lund company crash",
+       "url": "https://www.di.se/live/analytikerns-varning-far-lundabolaget-att-krascha",
+       "published_at": "2026-12-07T08:11:46+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Danske Bank slopar köprekommendationen för Lundabolaget Hansa Biopharma"
+       ],
+       "rationale": "Plain reporting of an analyst downgrade ahead of an FDA decision, with no clear positive or negative tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/live/analytikerns-varning-far-lundabolaget-att-krascha",
+    "title": "Analyst warning makes Lund company crash",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Danske Bank",
+    "FDA",
+    "Hansa Biopharma",
+    "USA",
+    "imlifidas"
+   ],
+   "terms": [
+    "us"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 7.9817,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 3,
+  "items": [
+   {
+    "id": "s-b8751c999f",
+    "headline": "Congo's government data show more than 6,000 deaths in the Ebola outbreak, as attacks and fighting hamper health workers.",
+    "first": "2026-11-25",
+    "last": "2026-12-07",
+    "days": 13,
+    "covered": 11,
+    "streak": 7,
+    "ongoing": true,
+    "outlets": 19,
+    "countries": 16,
+    "mean": -0.78,
+    "first_mean": -1.33,
+    "last_mean": -1.5,
+    "trend": "held steady",
+    "desk": "biotech",
+    "stance": {
+     "-2": 9,
+     "-1": 5,
+     "0": 11,
+     "1": 2,
+     "2": 0,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -1.29
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-5cd5909623",
+    "headline": "Health authorities in several countries released HIV figures around World AIDS Day, including Brazil, Portugal, Chile, Argentina and Russia.",
+    "first": "2026-11-25",
+    "last": "2026-12-06",
+    "days": 12,
+    "covered": 10,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 32,
+    "countries": 21,
+    "mean": -0.37,
+    "first_mean": -0.33,
+    "last_mean": -1.0,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 7,
+     "-1": 21,
+     "0": 15,
+     "1": 14,
+     "2": 0,
+     "unclear": 12,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 23,
+      "mean": -0.27
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": 0.1,
+   "technical": 0.08,
+   "political": -0.2,
+   "economic": 0.36
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-07",
+  "outlets": 25,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.33,
+     "technical": -0.33,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.08,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": -0.67,
+     "technical": -0.67,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.71,
+     "technical": 1.0,
+     "political": 0.33,
+     "economic": 0.61
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": 0.33,
+     "economic": 0.61
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-07",
+  "at": "2026-12-08T05:39:11+00:00"
+ }
+}

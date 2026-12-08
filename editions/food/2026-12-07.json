@@ -1,0 +1,2914 @@
+{
+ "generated_at": "2026-12-07T08:55:20+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The UN appealed for $37 billion in humanitarian aid for 2027, while China's shrimp imports kept rising in October and Paula Fish bought Espersen's Polish plant.",
+ "terms": [
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 3,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "south africa",
+   "label": "South Africa",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "un",
+   "label": "UN",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 2,
+   "size": 3,
+   "stories": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "ghana",
+   "label": "Ghana",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "john deere",
+   "label": "John Deere",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "pakistan",
+   "label": "Pakistan",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "100년 넘은 브랜드",
+   "label": "100년 넘은 브랜드",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "abdul khan",
+   "label": "Abdul Khan",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "abs",
+   "label": "ABS",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-c71ada6b2e",
+   "rank": 1,
+   "momentum": 0.3438,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The UN appealed for $37 billion in humanitarian aid for 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "The UN appealed for $37 billion in humanitarian aid for 2027.",
+    "track": "economic",
+    "coverage": "All three outlets report the same appeal. Free Malaysia Today and France 24 link it to conflicts, Ebola and extreme weather, while Asharq Al-Awsat reports it plainly.",
+    "frames": [
+     {
+      "frame": "Link the appeal to conflicts, Ebola and climate disasters driving needs",
+      "outlets": [
+       "France 24",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Report the appeal plainly",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
+       "title_en": null,
+       "url": "https://www.france24.com/en/africa/20261207-un-appeals-for-37-billion-aid-for-2027-as-ebola-wars-climate-change-fuel-needs",
+       "published_at": "2026-12-07T06:56:25+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "conflicts, Ebola and extreme weather disasters"
+       ],
+       "rationale": "Humanitarian funding appeal amid crises, with strongly alarmed framing of hunger and need.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN appeals for US$37bil for humanitarian aid in 2027",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/un-appeals-for-us-37bil-for-humanitarian-aid-in-2027",
+       "published_at": "2026-12-07T05:12:48+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "amid spiralling conflicts in Gaza, Sudan and Ukraine",
+        "worsening climate disasters"
+       ],
+       "rationale": "Reports an aid appeal framed around worsening crises, critical in tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN Appeals for $37 Bn for Humanitarian Aid in 2027",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5349950",
+       "published_at": "2026-12-07T07:59:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "UN Appeals for $37 Bn for Humanitarian Aid in 2027"
+       ],
+       "rationale": "Factual headline reporting a UN aid appeal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/un-appeals-for-us-37bil-for-humanitarian-aid-in-2027",
+    "title": "UN appeals for US$37bil for humanitarian aid in 2027",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Africa",
+    "Gaza",
+    "OCHA",
+    "Palestinian territories",
+    "Sudan",
+    "UN",
+    "Ukraine"
+   ],
+   "terms": [
+    "africa",
+    "un"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e6dc527fcd",
+   "rank": 2,
+   "momentum": 0.1745,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Paula Fish buys Espersen's Polish plant, Undercurrent News reports in its editor's choice roundup.",
+   "track": "economic",
+   "summary": {
+    "headline": "Paula Fish buys Espersen's Polish plant, Undercurrent News reports in its editor's choice roundup.",
+    "track": "economic",
+    "coverage": "One UK trade outlet, Undercurrent News, covered the story in a roundup. It also mentioned a China shrimp crackdown affecting Ecuador's exporters.",
+    "frames": [
+     {
+      "frame": "Report the plant purchase and the shrimp crackdown plainly in a roundup",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Editor’s choice: Paula Fish buys Espersen’s Polish plant; China shrimp crackdown hits Ecuador’s rising exporters",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/07/editors-choice-paula-fish-buys-espersens-polish-plant-china-shrimp-crackdown-hits-ecuadors-rising-exporters",
+       "published_at": "2026-12-07T08:46:15+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "China shrimp crackdown hits Ecuador's rising exporters"
+       ],
+       "rationale": "Business roundup reporting a Chinese crackdown and a corporate acquisition without strong tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/07/editors-choice-paula-fish-buys-espersens-polish-plant-china-shrimp-crackdown-hits-ecuadors-rising-exporters",
+    "title": "Editor’s choice: Paula Fish buys Espersen’s Polish plant; China shrimp crackdown hits Ecuador’s rising exporters",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "China",
+    "Ecuador",
+    "Espersen",
+    "Paula Fish"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4e918590dc",
+   "rank": 3,
+   "momentum": 0.1743,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China's shrimp imports kept rising in October, with Ecuador driving growth while prices fell, Undercurrent News reports.",
+   "track": "economic",
+   "summary": {
+    "headline": "China's shrimp imports kept rising in October, with Ecuador driving growth while prices fell, Undercurrent News reports.",
+    "track": "economic",
+    "coverage": "Only one outlet, Undercurrent News in the UK, covered the story. It reports the trade data plainly.",
+    "frames": [
+     {
+      "frame": "Report the import growth and price fall plainly as trade data",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trade insights: China’s shrimp import surge continues in October as Ecuador drives growth while prices tumble",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/04/trade-insights-chinas-shrimp-import-surge-continues-in-october-as-ecuador-drives-growth-yet-prices-tumble",
+       "published_at": "2026-12-04T11:46:57+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "China's shrimp import surge continues in October"
+       ],
+       "rationale": "Trade data reported plainly, noting growth and falling prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/07/china-wholesale-shrimp-prices-ecuadorian-vannamei-stable-signs-of-rebound-emerge",
+    "title": "China wholesale shrimp prices: Ecuadorian vannamei stable, signs of rebound emerge",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "China",
+    "Ecuador",
+    "vannamei"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-451891a906",
+   "rank": 4,
+   "momentum": 0.1738,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Undercurrent News reports week 50 China Atlantic salmon prices were stable or slightly higher, and Beijing plans a first plant.",
+   "track": "economic",
+   "summary": {
+    "headline": "Undercurrent News reports week 50 China Atlantic salmon prices were stable or slightly higher, and Beijing plans a first plant.",
+    "track": "economic",
+    "coverage": "Only one outlet, Undercurrent News in the UK, covered the story. It reports the price moves and the plant plan plainly.",
+    "frames": [
+     {
+      "frame": "Report salmon price moves and a planned plant plainly",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Week 50 China Atlantic salmon prices stable or edge higher; Beijing plans first plant",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/07/week-50-china-atlantic-salmon-prices-stable-or-edge-higher-beijing-plans-first-plant",
+       "published_at": "2026-12-07T08:31:16+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "China Atlantic salmon prices stable or edge higher"
+       ],
+       "rationale": "Weekly price report describing stable or slightly higher salmon prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/07/week-50-china-atlantic-salmon-prices-stable-or-edge-higher-beijing-plans-first-plant",
+    "title": "Week 50 China Atlantic salmon prices stable or edge higher; Beijing plans first plant",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Beijing",
+    "China"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-8156da37ff",
+   "rank": 5,
+   "momentum": 0.1735,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Premium Times publishes an opinion piece by Toyin Falola on El Niño and the risk of food insecurity in Africa",
+   "track": "economic",
+   "summary": {
+    "headline": "Premium Times publishes an opinion piece by Toyin Falola on El Niño and the risk of food insecurity in Africa",
+    "track": "economic",
+    "coverage": "Only one outlet, Premium Times in Nigeria, covered the story. It frames El Niño as a threat to African food supplies, with risks of shortages, unrest and economic instability.",
+    "frames": [
+     {
+      "frame": "Warn that El Niño risks food shortages, unrest and instability in Africa",
+      "outlets": [
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño and impending food insecurity in Africa, By Toyin Falola",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/opinion/930636-el-nino-and-impending-food-insecurity-in-africa-by-toyin-falola.html",
+       "published_at": "2026-12-07T08:28:05+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "many African countries facing food shortages, civil unrest, and economic instability"
+       ],
+       "rationale": "Warns of food insecurity and compounding crises in Africa, presenting El Niño as worsening an already alarming food situation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Premium Times",
+    "url": "https://www.premiumtimesng.com/opinion/930636-el-nino-and-impending-food-insecurity-in-africa-by-toyin-falola.html",
+    "title": "El Niño and impending food insecurity in Africa, By Toyin Falola",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Africa",
+    "El Niño",
+    "T.M. School"
+   ],
+   "terms": [
+    "africa",
+    "el niño"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ba813dfed3",
+   "rank": 6,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress reports that farmers should adapt and modify used and existing equipment rather than replace it.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress reports that farmers should adapt and modify used and existing equipment rather than replace it.",
+    "track": "economic",
+    "coverage": "Only one outlet, the US-based Farm Progress, covered the story. It gives practical advice on reusing older farm equipment.",
+    "frames": [
+     {
+      "frame": "Advise farmers to modify and extend the life of older equipment",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Give that old equipment new life",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/farming-equipment/give-that-old-equipment-new-life",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Tweaking used and existing equipment is a must moving forward"
+       ],
+       "rationale": "Practical advice on reusing equipment, plain tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/farming-equipment/give-that-old-equipment-new-life",
+    "title": "Give that old equipment new life",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-b10e5a6c48",
+   "rank": 7,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress reports that uncertainty over farm policy and ad hoc payments is unsettling US farmers' finances.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress reports that uncertainty over farm policy and ad hoc payments is unsettling US farmers' finances.",
+    "track": "economic",
+    "coverage": "Only one outlet, the US trade publication Farm Progress, covered the story. It frames farm uncertainty as a problem caused by ad hoc payments.",
+    "frames": [
+     {
+      "frame": "Criticize ad hoc payments for undermining farm financial stability",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Farm uncertainty reaches hold-my-beer level",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/farm-policy/farm-uncertainty-reaches-hold-my-beer-level",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "ad hoc payments undermining financial stability"
+       ],
+       "rationale": "Criticizes ad hoc payments and calls for policy to protect farm finances.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/farm-policy/farm-uncertainty-reaches-hold-my-beer-level",
+    "title": "Farm uncertainty reaches hold-my-beer level",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-a1879317a1",
+   "rank": 8,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress announced the 2027 New York Farm Show will run Feb. 25-27 at the New York State Fairgrounds in Syracuse.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress announced the 2027 New York Farm Show will run Feb. 25-27 at the New York State Fairgrounds in Syracuse.",
+    "track": "economic",
+    "coverage": "Only one outlet, the US trade publication Farm Progress, covered the story. It reported the event dates plainly.",
+    "frames": [
+     {
+      "frame": "Report the farm show dates and venue plainly",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mark your calendars for 2027 New York Farm Show",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/new-york-farm-show/mark-your-calendars-for-2027-new-york-farm-show",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "returns Feb. 25-27 at the New York State Fairgrounds in Syracuse"
+       ],
+       "rationale": "Event calendar notice, purely factual.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/new-york-farm-show/mark-your-calendars-for-2027-new-york-farm-show",
+    "title": "Mark your calendars for 2027 New York Farm Show",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "New York Farm Show",
+    "New York State Fairgrounds",
+    "Syracuse"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9be3a8bdf1",
+   "rank": 9,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farmers on Farm Assist and the Rural Social Scheme will receive a 100% Christmas bonus",
+   "track": "economic",
+   "summary": {
+    "headline": "Farmers on Farm Assist and the Rural Social Scheme will receive a 100% Christmas bonus",
+    "track": "economic",
+    "coverage": "Only one outlet, Agriland in Ireland, covered the story. It reported the bonus in a positive, plain way.",
+    "frames": [
+     {
+      "frame": "Report the Christmas bonus for farmers plainly and positively",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Farm Assist and RSS farmers to receive 100% Christmas bonus",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/farm-assist-and-rss-farmers-to-receive-100-christmas-bonus",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Farmers who are currently in Farm Assist and the Rural Social Scheme…"
+       ],
+       "rationale": "Reports a welfare Christmas bonus for farmers, a mildly positive announcement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/farm-assist-and-rss-farmers-to-receive-100-christmas-bonus",
+    "title": "Farm Assist and RSS farmers to receive 100% Christmas bonus",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Dara Calleary",
+    "Farm Assist",
+    "Rural Social Scheme"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8d404d5924",
+   "rank": 10,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress reports that DNA testing and modern genetics are changing how cattle are bred",
+   "track": "technical",
+   "summary": {
+    "headline": "Farm Progress reports that DNA testing and modern genetics are changing how cattle are bred",
+    "track": "technical",
+    "coverage": "Only one outlet, the US trade publication Farm Progress, covered the story. It presents the change in cattle breeding in a positive, practical way.",
+    "frames": [
+     {
+      "frame": "Present DNA testing as a positive change in cattle breeding",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "DNA tools are reshaping modern cattle breeding",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/cattle-news/dna-tools-are-reshaping-modern-cattle-breeding",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Modern genetics and DNA testing are transforming cattle breeding"
+       ],
+       "rationale": "Explains breeding benefits with expert support, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/cattle-news/dna-tools-are-reshaping-modern-cattle-breeding",
+    "title": "DNA tools are reshaping modern cattle breeding",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-67b459fc77",
+   "rank": 11,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress published an analysis on 7 December 2026 saying the cattle market may have more room to run.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress published an analysis on 7 December 2026 saying the cattle market may have more room to run.",
+    "track": "economic",
+    "coverage": "Only one outlet, the US trade publication Farm Progress, covered the story. It frames continued strength in cattle markets as a sign of more gains.",
+    "frames": [
+     {
+      "frame": "Focus on cattle market strength and room for further gains",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why cattle market may have more room to run",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/livestock/why-cattle-market-may-have-more-room-to-run",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "continued strength in cattle markets"
+       ],
+       "rationale": "Outlook points to strong cattle prices from a small calf crop.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/livestock/why-cattle-market-may-have-more-room-to-run",
+    "title": "Why cattle market may have more room to run",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-2ecca55522",
+   "rank": 12,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Illinois offers a crop insurance discount to farmers who use cover crops",
+   "track": "economic",
+   "summary": {
+    "headline": "Illinois offers a crop insurance discount to farmers who use cover crops",
+    "track": "economic",
+    "coverage": "Only one outlet, the US trade publication Farm Progress, covered the story. It reported the discount in a positive, plain way.",
+    "frames": [
+     {
+      "frame": "Report the discount as a benefit for farmers using cover crops",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Illinois offers crop insurance discount for using cover crops",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/cover-crops/illinois-offers-crop-insurance-discount-for-using-cover-crops",
+       "published_at": "2026-12-07T08:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "offers crop insurance discount for using cover crops"
+       ],
+       "rationale": "Announces a state incentive that lowers farmer costs, a positive policy step.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/cover-crops/illinois-offers-crop-insurance-discount-for-using-cover-crops",
+    "title": "Illinois offers crop insurance discount for using cover crops",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "IDOA",
+    "Illinois"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 7.9817,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 10,
+  "items": [
+   {
+    "id": "s-2a6b943079",
+    "headline": "Three outlets report on grocer animal welfare labels, Grupo Mateus results, and Europe's soybean meal prices before its deforestation law.",
+    "first": "2026-11-26",
+    "last": "2026-12-06",
+    "days": 11,
+    "covered": 11,
+    "streak": 11,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.23,
+    "first_mean": 0.89,
+    "last_mean": 0.0,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 17,
+     "0": 17,
+     "1": 28,
+     "2": 3,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.4
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-2e889fd8ec",
+    "headline": "Week begins with forecast of heavy rain in São Paulo and Minas Gerais",
+    "first": "2026-11-25",
+    "last": "2026-12-06",
+    "days": 12,
+    "covered": 10,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 9,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-23",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-23",
+    "monthly": false,
+    "value": 211.79,
+    "change_pct": -3.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-07",
+      "value": 211.53
+     },
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-23",
+    "monthly": false,
+    "value": 205.23,
+    "change_pct": -4.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-07",
+      "value": 230.97
+     },
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-23",
+    "monthly": false,
+    "value": 187.09,
+    "change_pct": 6.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-07",
+      "value": 179.46
+     },
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-23",
+    "monthly": false,
+    "value": 400.05,
+    "change_pct": 1.1,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-07",
+      "value": 420.06
+     },
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.05
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-23",
+    "monthly": false,
+    "value": 365.15,
+    "change_pct": 6.6,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-07",
+      "value": 308.19
+     },
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-09-01",
+    "monthly": true,
+    "value": 469.0,
+    "change_pct": 3.3,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-10-01",
+      "value": 366.0
+     },
+     {
+      "date": "2025-11-01",
+      "value": 396.0
+     },
+     {
+      "date": "2025-12-01",
+      "value": 397.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 416.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 519.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 554.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 541.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 486.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 451.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 454.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 469.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.15,
+   "technical": -0.25,
+   "political": -0.22,
+   "economic": 0.17
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-07",
+  "outlets": 26,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.27,
+     "technical": -0.25,
+     "political": -0.25,
+     "economic": 0.17
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": -0.34,
+     "technical": null,
+     "political": null,
+     "economic": 0.5
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.23,
+     "technical": null,
+     "political": 0.33,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.5,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-07",
+  "at": "2026-12-08T05:39:11+00:00"
+ }
+}

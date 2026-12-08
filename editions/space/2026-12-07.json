@@ -1,0 +1,5095 @@
+{
+ "generated_at": "2026-12-07T08:55:20+00:00",
+ "desk": "space",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The Pentagon said China recently tested a weapon in orbit, China's Tianwen-2 probe collected samples from asteroid Kamo'oalewa, and the search for flight MH370 resumed under Ocean Infinity.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "spacex",
+   "label": "SpaceX",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "elon musk",
+   "label": "Elon Musk",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "mh370",
+   "label": "MH370",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "malaysia airlines",
+   "label": "Malaysia Airlines",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "kamo'oalewa",
+   "label": "Kamo'oalewa",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "national reconnaissance office",
+   "label": "National Reconnaissance Office",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "tianwen-2",
+   "label": "Tianwen-2",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "agency for defense development",
+   "label": "Agency for Defense Development",
+   "outlets": 1,
+   "size": 1
+  },
+  {
+   "key": "alba mons",
+   "label": "Alba Mons",
+   "outlets": 1,
+   "size": 1
+  },
+  {
+   "key": "andreas kluth",
+   "label": "Andreas Kluth",
+   "outlets": 1,
+   "size": 1,
+   "stories": 1
+  },
+  {
+   "key": "andromeda",
+   "label": "Andromeda",
+   "outlets": 1,
+   "size": 1
+  },
+  {
+   "key": "apod",
+   "label": "APOD",
+   "outlets": 1,
+   "size": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-c9138b49d9",
+   "rank": 1,
+   "momentum": 0.3153,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Pentagon said China recently tested a weapon fired from an orbital satellite, according to US officials and sources.",
+   "track": "political",
+   "summary": {
+    "headline": "The Pentagon said China recently tested a weapon fired from an orbital satellite, according to US officials and sources.",
+    "track": "political",
+    "coverage": "Most outlets in Asia, Europe, the Middle East and the Americas report the US claim of a Chinese space weapon test as a threat and part of a space arms race. Bloomberg and Deutsche Welle report it more neutrally, and a few outlets cover other Chinese space and air show news.",
+    "frames": [
+     {
+      "frame": "Present the test as a growing threat and a space arms race",
+      "outlets": [
+       "NDTV India",
+       "Helsingin Sanomat",
+       "Asharq Al-Awsat (English)",
+       "ORF",
+       "The Express Tribune",
+       "Al Jazeera",
+       "franceinfo",
+       "Taipei Times",
+       "ZDNet Korea",
+       "heise online",
+       "Xataka",
+       "Libération",
+       "Handelsblatt",
+       "Dagens Nyheter",
+       "La Tercera",
+       "The Korea Times",
+       "The Korea Herald",
+       "La Presse",
+       "Telex"
+      ]
+     },
+     {
+      "frame": "Report the US claim plainly, with context on the military rivalry",
+      "outlets": [
+       "Deutsche Welle",
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Cover other Chinese military and space showcases or rules, not the test",
+      "outlets": [
+       "Daily Maverick",
+       "Free Malaysia Today",
+       "ITHome (IT之家)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 5,
+      "-1": 15,
+      "0": 6,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 5,
+    "-1": 15,
+    "0": 6,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 4,
+    "-1": 15,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "China's test lifts veil on space warfare: US",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10960375",
+       "published_at": "2026-12-06T04:11:13+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "China's first-ever test of a weapon fired from an orbital satellite",
+        "warning of a new military challenge"
+       ],
+       "rationale": "Frames a Chinese space weapon test as an alarming military rivalry with the US.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "China fired satellite weapon at missile in unprecedented space test, sources say",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261205/china-fired-satellite-weapon-at-missile-in-unprecedented-space-test-sources-say",
+       "published_at": "2026-12-05T00:57:03+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China attempted to shoot down a missile launched from Earth"
+       ],
+       "rationale": "Reports a Chinese anti-satellite-style weapon test as a transformative military capability, alarmed in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Arme chinoise contre les satellites, pistolets lasers, engin russe avec charge nucléaire… La crainte d’une guerre des étoiles s’intensifie",
+       "title_en": "Chinese anti-satellite weapon, laser pistols, Russian device with nuclear payload: fear of a star war intensifies",
+       "url": "https://www.liberation.fr/sciences/espace/arme-chinoise-contre-les-satellites-pistolets-lasers-engin-russe-avec-charge-nucleaire-la-crainte-dune-guerre-des-etoiles-sintensifie-20261204_OAKVZR4J2VFFFNNU6NQVB6BTEE",
+       "published_at": "2026-12-04T13:51:20+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "La crainte d’une guerre des étoiles s’intensifie",
+        "Des menaces qui pourraient altérer les communications"
+       ],
+       "rationale": "Alarmist framing of anti-satellite weapons and a looming space arms race between China and Russia.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "चीन ने अंतरिक्ष में चलाए हथियार, एक बटन से तबाह होंगे सैटेलाइट, अमेरिका- रूस भी स्पेस को बना रहे जंग का मैदान",
+       "title_en": "China fired weapons in space, satellites to be destroyed with one button, US-Russia also turning space into battlefield | China fired weapons in space, satellites to be destroyed with one button (symbolic AI image)",
+       "url": "https://ndtv.in/world-news/china-tested-space-weapon-in-earth-orbit-us-russia-space-war-nuclear-danger-12405106",
+       "published_at": "2026-12-02T04:08:13+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "एक बटन से तबाह होंगे सैटेलाइट"
+       ],
+       "rationale": "Alarmist framing of space as a battlefield with satellites destroyed by a button.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Express Tribune",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China tested new space weapon in orbit in October, sources say",
+       "title_en": null,
+       "url": "https://tribune.com.pk/story/2643550/china-tested-new-space-weapon-in-orbit-in-october-sources-say",
+       "published_at": "2026-12-02T10:56:35+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Adds to concerns about militarisation of space as US, China, Russia"
+       ],
+       "rationale": "Highlights concerns about militarization and a rivalry among major powers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Pentagon Says China Recently Tested a Space Weapon",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5348094",
+       "published_at": "2026-12-02T09:50:52+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Pentagon Says China Recently Tested a Space Weapon"
+       ],
+       "rationale": "Frames a Chinese space weapon test as a military threat between rival powers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "As US, China deploy weapons into orbit, is a space war on the horizon?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/2/as-us-china-deploy-weapons-into-orbit-is-a-space-war-on-the-horizon",
+       "published_at": "2026-12-02T16:01:06+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "move to weaponise space, prompting concerns about future global security"
+       ],
+       "rationale": "Frames weaponisation as a rivalry and voices security concerns.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Kinas rymdvapen försökte skjuta ner robot från satellit",
+       "title_en": "China's space weapon tried to shoot down rocket from satellite",
+       "url": "https://www.dn.se/varlden/kinas-rymdvapen-forsokte-skjuta-ner-robot-fran-satellit",
+       "published_at": "2026-12-04T20:10:40+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Kina har nyligen testat ett rymdvapen"
+       ],
+       "rationale": "Reports a Chinese space weapon test as a military development, with a worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "La Chine teste-t-elle une nouvelle arme capable d'attaquer des satellites dans l'espace ?",
+       "title_en": "Is China testing a new weapon capable of attacking satellites in space?",
+       "url": "https://www.franceinfo.fr/monde/chine/la-chine-teste-t-elle-une-nouvelle-arme-capable-d-attaquer-des-satellites-dans-l-espace_8311758.html",
+       "published_at": "2026-12-02T21:44:45+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Pourquoi cela inquiète-t-il autant les États-Unis ?"
+       ],
+       "rationale": "Frames a Chinese test as alarming rivalry with the US.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Handelsblatt",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Weltraumrüstung: China testet Weltraumwaffe gegen Rakete",
+       "title_en": "Space armament: China tests space weapon against rocket",
+       "url": "https://www.handelsblatt.com/technik/forschung-innovation/weltraumruestung-china-testet-weltraumwaffe-gegen-rakete/100275215.html",
+       "published_at": "2026-12-04T18:15:13+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "könnte den militärischen Wettbewerb im All verschärfen"
+       ],
+       "rationale": "Frames the test as escalating a military race in space, with alarm in the US.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "China hat kinetische Weltraumwaffe im Orbit getestet",
+       "title_en": "China has tested a kinetic space weapon in orbit | According to sources in US government circles, China fired a space weapon into orbit and",
+       "url": "https://www.heise.de/news/China-hat-kinetische-Weltraumwaffe-im-Orbit-getestet-11547503.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-03T10:05:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "China hat kinetische Weltraumwaffe im Orbit getestet"
+       ],
+       "rationale": "Alarming weapons test framed against a rival power, based on unnamed sources.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Helsingin Sanomat",
+       "country": "FI",
+       "kind": "news",
+       "lang": "fi",
+       "title": "Kilpavarustelu | Yhdysvallat: Kiina on testannut uutta avaruusasetta",
+       "title_en": "Arms race | US: China has tested a new space weapon",
+       "url": "https://www.hs.fi/maailma/art-2000012451504.html",
+       "published_at": "2026-12-02T08:13:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Kiina on testannut uutta avaruusasetta"
+       ],
+       "rationale": "Frames China's space weapon test as a military rivalry with a worried tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Presse",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Tests militaires | L’espace, nouveau champ de bataille ?",
+       "title_en": "Military tests: space, a new battlefield?",
+       "url": "https://www.lapresse.ca/actualites/sciences/2026-12-06/tests-militaires/l-espace-nouveau-champ-de-bataille.php",
+       "published_at": "2026-12-06T10:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "L’espace, nouveau champ de bataille ?",
+        "de plus en plus poussés réalisés par la Chine, la Russie et…"
+       ],
+       "rationale": "Frames space as a battlefield amid rival powers' military tests, with worry.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Reportan que China disparó un arma satelital contra un misil en una prueba espacial sin precedentes",
+       "title_en": "China reportedly fired a satellite weapon at a missile in an unprecedented space test",
+       "url": "https://www.latercera.com/mundo/noticia/reportan-que-china-disparo-un-arma-satelital-contra-un-misil-en-una-prueba-espacial-sin-precedentes",
+       "published_at": "2026-12-05T00:01:38+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Washington trabaja apresuradamente para desarrollar tecnología similar"
+       ],
+       "rationale": "Frames the satellite weapon test as a rush in a rivalry between Beijing and Washington.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Pentagon: China hat neue Waffe im Weltraum getestet",
+       "title_en": "Pentagon: China tested new weapon in space",
+       "url": "https://orf.at/stories/3449884",
+       "published_at": "2026-12-02T10:32:18+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Pentagon: China hat neue Waffe im Weltraum getestet"
+       ],
+       "rationale": "Frames a Chinese space weapon test as a security concern between rival powers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "China tested new space weapon in orbit, sources say",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/03/2003868791",
+       "published_at": "2026-12-03T00:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China tested new space weapon in orbit, sources say"
+       ],
+       "rationale": "Reports a space weapon test as a rival power's move, with a worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Kína először fogott el rakétát egy űrből bevetett fegyverrel egy amerikai admirális szerint",
+       "title_en": "China first caught a missile with a space-based weapon, says a US admiral",
+       "url": "https://telex.hu/kulfold/2026/12/06/kina-eloszor-fogott-el-raketat-egy-urbol-bevetett-fegyverrel-egy-amerikai-admiralis-szerint",
+       "published_at": "2026-12-06T21:30:38+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Kína először fogott el rakétát egy űrből bevetett fegyverrel"
+       ],
+       "rationale": "Frames China's space-based weapon test as a military development that alarms the US.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Dos satélites chinos llevan semanas volando en formación en mitad de los Starlink, justo después de que China probara un arma en órbita",
+       "title_en": "Two Chinese Satellites Have Been Flying in Formation Among the Starlink Satellites for Weeks, Just After China Tested a Weapon in Orbit",
+       "url": "https://www.xataka.com/espacio/dos-satelites-chinos-llevan-semanas-volando-formacion-mitad-starlink-justo-despues-que-china-probara-arma-orbita",
+       "published_at": "2026-12-03T18:10:44+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "La Guerra de las Galaxias real aún no ha comenzado del todo",
+        "justo después de que China probara un arma en órbita"
+       ],
+       "rationale": "Frames Chinese satellite maneuvers as a space arms race with alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "中 우주무기 시험…미·중·러 우주 군비 경쟁 가열 [우주로 간다]",
+       "title_en": "China tests space weapon, US-China-Russia space arms race intensifies [Going to Space]",
+       "url": "https://zdnet.co.kr/view?no=20261203145506",
+       "published_at": "2026-12-03T06:41:07+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "미·중·러 우주 군비 경쟁 가열"
+       ],
+       "rationale": "Frames China's space weapon test as an escalating arms race.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "CA",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "FI",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "HU",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "TW",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Pentagon Says China Conducted Recent Test of Space-Based Weapon",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-02/pentagon-says-china-conducted-recent-test-of-space-based-weapon",
+       "published_at": "2026-12-02T17:32:58+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "a race among the US, China and Russia to expand their military…"
+       ],
+       "rationale": "Framed as a military race between major powers, reported without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "China to showcase stealth jets, robot soldiers at its biggest air show",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-04-china-to-showcase-stealth-jets-robot-soldiers-at-its-biggest-air-show",
+       "published_at": "2026-12-04T10:35:44+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China is expected to showcase sweeping technological advances"
+       ],
+       "rationale": "Air show coverage framed around China's military technology displays.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Pentagon says China tested a space weapon",
+       "title_en": null,
+       "url": "https://www.dw.com/en/pentagon-says-china-tested-a-space-weapon/a-80116497?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-02T12:13:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "US President Trump has reacted by saying the US \"also tests weapons…"
+       ],
+       "rationale": "Reports the Pentagon claim and reactions in a balanced way.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "China showcases stealth fighters, drones at biggest air show",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/china-showcases-stealth-fighters-drones-at-biggest-air-show",
+       "published_at": "2026-12-07T03:29:58+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China's closely guarded military programmes and space ambitions"
+       ],
+       "rationale": "Air show coverage framed around China's military and space rivalry, reported neutrally.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "我国为重复使用火箭设立标准体系，国家航天局发布 1.0 版本",
+       "title_en": "China sets up standards system for reusable rockets, National Space Administration releases version 1.0",
+       "url": "https://www.ithome.com/1/037/715.htm",
+       "published_at": "2026-12-06T09:08:31+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "推动重复使用运载火箭高质量发展和高水平安全"
+       ],
+       "rationale": "Announces standards for reusable rockets, emphasizing safety and oversight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "US",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Express Tribune",
+    "url": "https://tribune.com.pk/story/2643550/china-tested-new-space-weapon-in-orbit-in-october-sources-say",
+    "title": "China tested new space weapon in orbit in October, sources say",
+    "official": false
+   },
+   "items": 28,
+   "entities": [
+    "Beijing",
+    "China",
+    "Chine",
+    "Donald Trump",
+    "Etats-Unis",
+    "India",
+    "J-35",
+    "Kiina",
+    "Kina",
+    "Kína",
+    "Middle East",
+    "Moscou",
+    "National Space Administration",
+    "Pentagon",
+    "Pentagone",
+    "Pékin",
+    "Reuters",
+    "Russia",
+    "Russie",
+    "Shiyan-33",
+    "SpiceJet",
+    "Starlink",
+    "US",
+    "US Air Force",
+    "US-Regierungskreisen",
+    "USA",
+    "Washington",
+    "Yhdysvallat",
+    "États-Unis",
+    "中国",
+    "러시아",
+    "로이터통신",
+    "미국",
+    "스페이스닷컴"
+   ],
+   "terms": [
+    "china",
+    "russia",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-c9138b49d9",
+    "days": 6,
+    "first": "2026-12-02",
+    "last": "2026-12-07",
+    "outlets": 24,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 10,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.8
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 5,
+     "-1": 15,
+     "0": 6,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.96
+   }
+  },
+  {
+   "id": "s-805ebb64c9",
+   "rank": 2,
+   "momentum": 0.2981,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ocean Infinity resumed the search for the wreckage of missing Malaysia Airlines flight MH370, families said.",
+   "track": "technical",
+   "summary": {
+    "headline": "Ocean Infinity resumed the search for the wreckage of missing Malaysia Airlines flight MH370, families said.",
+    "track": "technical",
+    "coverage": "Coverage is largely uniform. Outlets in Malaysia, Saudi Arabia, the Philippines, Qatar and France report that the search has resumed. Free Malaysia Today stresses hope among families, and Libération notes the twelve years since the disappearance.",
+    "frames": [
+     {
+      "frame": "Report the search resumption plainly",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "BusinessWorld",
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Highlight families' hopes for the new search bid",
+      "outlets": [
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Mark twelve years since the plane's mysterious disappearance",
+      "outlets": [
+       "Libération"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes",
+       "published_at": "2026-12-07T03:15:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "the search will ⁠be conducted intermittently over a cumulative period of 60…"
+       ],
+       "rationale": "Plain statement of search plans for a missing aircraft, not space-focused, reported neutrally.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Search for missing MH370 plane resumes, families say",
+       "title_en": null,
+       "url": "https://bworldonline.com/world/2026/12/07/799116/search-for-missing-mh370-plane-resumes-families-say",
+       "published_at": "2026-12-07T01:29:22+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The search for the wreckage of Malaysia Airlines flight MH370"
+       ],
+       "rationale": "Plain reporting that the search for the missing plane resumes, with no judgment expressed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fresh hopes as search for MH370 resumes tomorrow",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/05/fresh-hopes-as-search-for-mh370-resumes-tomorrow",
+       "published_at": "2026-12-05T11:02:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Families welcome new bid by Ocean Infinity"
+       ],
+       "rationale": "Plainly reports the resumed search for the wreckage without judging its prospects.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Les recherches de l’épave du MH370 relancées, douze ans après la mystérieuse disparition de l’avion",
+       "title_en": "Searches for the MH370 wreckage relaunched, twelve years after the mysterious disappearance of the plane",
+       "url": "https://www.liberation.fr/international/asie-pacifique/les-recherches-de-lepave-du-mh370-relancees-douze-ans-apres-la-mysterieuse-disparition-de-lavion-20261207_BCG7GIYYCFGXTFLSTF5JZEZVSA",
+       "published_at": "2026-12-07T08:20:20+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Les recherches de l’épave du MH370 relancées"
+       ],
+       "rationale": "Reports the relaunched search and contract renewal plainly without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PH",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Search for Missing MH370 Plane Resumes, Families Say",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5349593",
+       "published_at": "2026-12-06T07:34:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Search for Missing MH370 Plane Resumes"
+       ],
+       "rationale": "Plain report of a search resuming, not a space story in substance.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessWorld",
+    "url": "https://bworldonline.com/world/2026/12/07/799116/search-for-missing-mh370-plane-resumes-families-say",
+    "title": "Search for missing MH370 plane resumes, families say",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Boeing 777",
+    "Kuala Lumpur",
+    "MH370",
+    "Malaisie",
+    "Malaysia Airlines",
+    "Malaysia Transport Ministry",
+    "Ocean Infinity",
+    "Southern Indian Ocean"
+   ],
+   "terms": [
+    "malaysia airlines",
+    "mh370"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4d3470280f",
+   "rank": 3,
+   "momentum": 0.2952,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China's Tianwen-2 probe collects samples from near-Earth asteroid Kamo'oalewa in the country's first asteroid sampling operation",
+   "track": "technical",
+   "summary": {
+    "headline": "China's Tianwen-2 probe collects samples from near-Earth asteroid Kamo'oalewa in the country's first asteroid sampling operation",
+    "track": "technical",
+    "coverage": "Most outlets in Germany, Pakistan, Turkey and Spain report the sampling plainly, with details on the method, distance and 2027 return. Sky News Arabia calls it a historic achievement, and heise online reports it as a success.",
+    "frames": [
+     {
+      "frame": "Report the asteroid sampling plainly, with technical and mission details",
+      "outlets": [
+       "Handelsblatt",
+       "Anadolu Agency",
+       "The Express Tribune",
+       "Frankfurter Allgemeine",
+       "Dawn",
+       "El País"
+      ]
+     },
+     {
+      "frame": "Present the sampling as a success or historic achievement",
+      "outlets": [
+       "heise online",
+       "Sky News Arabia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 8,
+      "1": 3,
+      "2": 1,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 10,
+    "1": 3,
+    "2": 1,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 9,
+    "1": 2,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "China's Tianwen-2 probe collects samples in 1st asteroid sampling operation",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/science-technology/chinas-tianwen-2-probe-collects-samples-in-1st-asteroid-sampling-operation/4148838",
+       "published_at": "2026-12-05T11:24:22+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "collects samples from near-Earth asteroid 2016 HO3"
+       ],
+       "rationale": "Plainly reports a spacecraft's sampling operation as part of a long mission.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China's Tianwen-2 collects samples on asteroid 1 billion km away",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2049223/chinas-tianwen-2-collects-samples-on-asteroid-1-billion-km-away",
+       "published_at": "2026-12-05T12:49:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "collected samples of asteroid 2016 HO3 in its first sampling operation"
+       ],
+       "rationale": "Plain reporting of a sampling result from a state broadcaster.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "China consigue tomar muestras de un asteroide, la cuasiluna Kamo’oalewa, a 20 millones de kilómetros de la Tierra",
+       "title_en": "China manages to take samples from an asteroid, the quasi-moon Kamo'oalewa, 20 million kilometers from Earth",
+       "url": "https://elpais.com/ciencia/2026-12-05/china-consigue-muestras-de-un-asteroide-a-20-millones-de-kilometros-de-la-tierra.html",
+       "published_at": "2026-12-05T17:13:53+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Si la sonda ‘Tianwen-2’ logra regresar con éxito en 2027"
+       ],
+       "rationale": "Reports the mission plainly, noting the conditional on successful return without judging it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Asteroid Kamo’oalewa: China nimmt Probe von einem Quasi-Mond",
+       "title_en": "Asteroid Kamo'oalewa: China takes sample from quasi-moon | The Tianwen 2 spacecraft used brushes and high-speed gas to collect material from a near-Earth asteroid. It is to be brought to Earth at the end of 2027",
+       "url": "https://www.faz.net/aktuell/wissen/weltraum/besuch-beim-quasi-mond-chinesische-sonde-kamo-oalewa-nimmt-proben-von-erdnahem-asteroiden-accg-201747509.html",
+       "published_at": "2026-12-05T11:47:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Die Raumsonde Tianwen 2 hat mithilfe von Bürsten und Hochgeschwindigkeitsgas"
+       ],
+       "rationale": "Describes the sample collection and return plan in plain factual terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Handelsblatt",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Raumfahrt: China gelingt erstmals Probenentnahme von Asteroiden",
+       "title_en": "Space: China Achieves First Asteroid Sample Collection",
+       "url": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-china-gelingt-erstmals-probenentnahme-von-asteroiden/100275309.html",
+       "published_at": "2026-12-05T10:40:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Nach Japan und den USA ist es nun auch einer chinesischen Raummission…"
+       ],
+       "rationale": "Reports the asteroid sample collection as a plain event with a stated return timeline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Un asteroide campionato, una mini-stazione privata e, forse, una nuova arma: la Cina avanza nello spazio",
+       "title_en": "A sampled asteroid, a private mini-station and perhaps a new weapon: China advances in space",
+       "url": "https://www.ilsole24ore.com/art/un-asteroide-campionato-mini-stazione-privata-e-forse-nuova-arma-cina-avanza-spazio-AJ2fifdC",
+       "published_at": "2026-12-06T15:18:15+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "la Cina avanza nello spazio",
+        "una nuova arma"
+       ],
+       "rationale": "Frames China's space moves as a strategic advance with possible weapons implications.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "sorae",
+       "country": "JP",
+       "kind": "news",
+       "lang": "ja",
+       "title": "中国ExPaceが「快舟11号」を打ち上げ 宇宙実験機「迪邇6号・11号」を軌道投入",
+       "title_en": "China's ExPace launches \"Kuaizhou-11\" and puts space experiment satellites \"Dijian-6 and 11\" into orbit | Chinese space company ExPace launched the solid-fuel rocket Kuaizhou-11 from the Jiuquan Satellite Launch Center on December 2, 2026 Japan time",
+       "url": "https://sorae.info/ssn/20261203-kuaizhou-11-dier-6-11.html",
+       "published_at": "2026-12-03T06:14:44+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "solid-fuel rocket Kuaizhou-11 from the Jiuquan Satellite Launch Center"
+       ],
+       "rationale": "Launch event reported plainly without judgment or hype.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Express Tribune",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China's Tianwen-2 probe collects samples in 1st asteroid sampling operation",
+       "title_en": null,
+       "url": "https://tribune.com.pk/story/2644071/chinas-tianwen-2-probe-collects-samples-in-1st-asteroid-sampling-operation",
+       "published_at": "2026-12-05T11:35:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "The probe autonomously matched asteroid's rotation before hovering 30 metres above sampling…"
+       ],
+       "rationale": "Factual description of the operation's technical steps.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ],
+      [
+       "PK",
+       2
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "JP",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "China gelingt erstmals Probenentnahme von Asteroiden",
+       "title_en": "China succeeds in sampling an asteroid for the first time | China has successfully collected material from an asteroid for the first time with its space probe \"Tianwen-2\"",
+       "url": "https://www.heise.de/news/China-gelingt-erstmals-Probenentnahme-von-Asteroiden-11550892.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-06T10:33:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China hat mit seiner Raumsonde „Tianwen-2“ erstmals erfolgreich Material",
+        "erfolgreich Material von einem Asteroiden eingesammelt"
+       ],
+       "rationale": "Reports a mission success plainly with mild positive wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "China acaba de transmitir datos a 125 GB por segundo mediante un láser: el objetivo está mucho más allá de la Tierra",
+       "title_en": "China has just transmitted data at 125 GB per second by laser: the goal is far beyond Earth",
+       "url": "https://www.xataka.com/espacio/china-acaba-transmitir-datos-a-125-gb-segundo-mediante-laser-objetivo-esta-mucho-alla-tierra",
+       "published_at": "2026-12-02T20:30:21+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China has just transmitted data at 125 GB per second by laser"
+       ],
+       "rationale": "Emphasizes a striking capability with promotional framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "ES",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Sky News Arabia",
+       "country": "AE",
+       "kind": "news",
+       "lang": "ar",
+       "title": "بالفيديو.. إنجاز تاريخي.. مركبة فضاء صينية تأخذ عينة من كويك",
+       "title_en": "Video: historic achievement, Chinese spacecraft samples asteroid Kamo'oalewa | China's National Space Administration released video footage showing the Tianwen-2 spacecraft successfully landing on the rocky asteroid Kamo'oalewa and collecting surface soil samples before departing and returning to…",
+       "url": "https://www.skynewsarabia.com/technology/1909306-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A5%D9%86%D8%AC%D8%A7%D8%B2-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%85%D8%B1%D9%83%D8%A8%D8%A9-%D9%81%D8%B6%D8%A7%D8%A1-%D8%B5%D9%8A%D9%86%D9%8A%D8%A9-%D8%AA%D8%A3%D8%AE%D8%B0-%D8%B9%D9%8A%D9%86%D8%A9-%D9%83%D9%88%D9%8A%D9%83",
+       "published_at": "2026-12-06T11:00:42+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "إنجاز تاريخي",
+        "نجاح المركبة الفضائية"
+       ],
+       "rationale": "Calls the sampling a historic achievement, with enthusiastic wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "面向 6G 卫星网络，我国完成 Tbps 级星地激光通信地面无线实验验证",
+       "title_en": "For 6G satellite networks, China completes Tbps-class satellite-ground laser communication ground wireless experimental verification",
+       "url": "https://www.ithome.com/1/035/627.htm",
+       "published_at": "2026-12-02T04:31:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports a completed laser communication experiment with stated capabilities.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/science-technology/chinas-tianwen-2-probe-collects-samples-in-1st-asteroid-sampling-operation/4148838",
+    "title": "China's Tianwen-2 probe collects samples in 1st asteroid sampling operation",
+    "official": false
+   },
+   "items": 16,
+   "entities": [
+    "2016 HO3",
+    "CCTV",
+    "CNSA",
+    "China",
+    "China National Space Administration",
+    "Cina",
+    "Dijian-11",
+    "Dijian-6",
+    "EE UU",
+    "ExPace",
+    "Japan",
+    "Japón",
+    "Jiuquan Satellite Launch Center",
+    "Kamo'oalewa",
+    "Kamo’oalewa",
+    "Kuaizhou-11",
+    "Tianwen 2",
+    "Tianwen-2",
+    "USA",
+    "المريخ",
+    "اليوم السابع",
+    "دببة الماء",
+    "カモオアレワ",
+    "中国国家航天局",
+    "中国科学院空天信息创新研究院",
+    "中国航天科工集团",
+    "中国航展",
+    "天問2号",
+    "天问二号",
+    "嫦娥五号",
+    "嫦娥六号",
+    "密云站",
+    "快舟十一号",
+    "新华社",
+    "酒泉卫星发射中心"
+   ],
+   "terms": [
+    "china",
+    "kamo'oalewa",
+    "tianwen-2",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-980761a515",
+   "rank": 4,
+   "momentum": 0.2947,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Astronomers, including the International Astronomical Union, warned of harm to research from Elon Musk's new satellite constellation.",
+   "track": "political",
+   "summary": {
+    "headline": "Astronomers, including the International Astronomical Union, warned of harm to research from Elon Musk's new satellite constellation.",
+    "track": "political",
+    "coverage": "The header says three outlets and three countries, but seven headlines are listed from seven outlets, so the split is described across those seven. Most outlets cover Musk's space plans, with critical coverage of the satellites from Scroll.in, La Tercera and ANSA, and plainer or unrelated coverage elsewhere.",
+    "frames": [
+     {
+      "frame": "Criticise Musk's satellites as a threat to astronomy and governance",
+      "outlets": [
+       "Scroll.in",
+       "La Tercera",
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Report Musk's proposal to store human knowledge on the Moon",
+      "outlets": [
+       "Punto Informatico",
+       "Infobae"
+      ]
+     },
+     {
+      "frame": "Focus on crewed Mars travel and future missions",
+      "outlets": [
+       "Semana",
+       "franceinfo"
+      ]
+     },
+     {
+      "frame": "Celebrate Musk's plan to give SpaceX shares to children",
+      "outlets": [
+       "ITHome (IT之家)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "unclear": 3,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 3,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Gli astronomi: 'Conseguenze catastrofiche' dalla nuova costellazione di Musk",
+       "title_en": "Astronomers: 'Catastrophic consequences' from Musk's new constellation | International Astronomical Union, 'threat to research'",
+       "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/07/gli-astronomi-conseguenze-catastrofiche-dalla-nuova-costellazione-di-musk-_243f81c2-fe94-4460-a0e0-a288cb871d66.html",
+       "published_at": "2026-12-07T07:44:32+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "'Conseguenze catastrofiche' dalla nuova costellazione di Musk",
+        "minaccia per la ricerca e l'ambiente"
+       ],
+       "rationale": "Astronomers warn of catastrophic consequences and threats from a satellite constellation, calling for limits.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "“Nos están robando el cielo”: astrónomo chileno advierte sobre los peligros para Chile de los satélites de Elon Musk",
+       "title_en": "\"They are stealing our sky\": Chilean astronomer warns about the dangers to Chile of Elon Musk's satellites",
+       "url": "https://www.latercera.com/tendencias/noticia/nos-estan-robando-el-cielo-astronomo-chileno-advierte-sobre-los-peligros-para-chile-de-los-satelites-de-elon-musk",
+       "published_at": "2026-12-04T14:23:11+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "“Nos están robando el cielo”",
+        "encendió las alarmas de la comunidad científica"
+       ],
+       "rationale": "Astronomer and scientists alarmed by satellite constellation risks to the night sky.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "With his Starmind satellites, Elon Musk is testing the limits of global space governance",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097484/with-his-starmind-satellites-elon-musk-is-testing-the-limits-of-global-space-governance",
+       "published_at": "2026-12-03T16:30:01+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "testing the limits of global space governance",
+        "accelerate the pollution of the upper atmosphere"
+       ],
+       "rationale": "Alarmed framing of satellite deployment as pollution that tests governance limits.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CL",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Punto Informatico",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Il backup dell’umanità? Elon Musk lo vuole sulla Luna",
+       "title_en": "Humanity's backup? Elon Musk wants it on the Moon",
+       "url": "https://www.punto-informatico.it/backup-umanita-elon-musk-lo-vuole-sulla-luna",
+       "published_at": "2026-12-02T14:17:10+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Elon Musk propone di conservare il sapere dell'umanità sulla Luna"
+       ],
+       "rationale": "Reports Musk's proposal descriptively without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Prochaine mission spatiale, objectif Lune, Mars : Thomas Pesquet répond à des questions d'enfants",
+       "title_en": "Next space mission, Moon, Mars: Thomas Pesquet answers children's questions",
+       "url": "https://www.franceinfo.fr/replay-radio/france-info-junior/prochaine-mission-spatiale-objectif-lune-mars-thomas-pesquet-repond-a-des-questions-d-enfants_8272826.html",
+       "published_at": "2026-12-06T13:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Prochaine mission spatiale, objectif Lune, Mars",
+        "Thomas Pesquet répond aux questions"
+       ],
+       "rationale": "Friendly interview about future missions, mild positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "马斯克：目标大约一周内向全美儿童发放第一批 SpaceX 股票，限售期结束后我个人再送一股",
+       "title_en": "Musk: aiming to distribute the first batch of SpaceX shares to American children in about a week; after my lock-up ends I will personally give one more share | IT Home",
+       "url": "https://www.ithome.com/1/037/823.htm",
+       "published_at": "2026-12-07T00:50:56+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "希望能在大约一周内发放第一批 SpaceX 股票",
+        "马斯克还将亲自拿出与所捐赠股票数量相等的股份进行匹配捐赠"
+       ],
+       "rationale": "Promotes a generous share giveaway to children, framed as a positive opportunity.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Elon Musk propone guardar el conocimiento humano en la Luna y Marte ante una catástrofe global",
+       "title_en": "Elon Musk proposes storing human knowledge on the Moon and Mars in case of a global catastrophe | The entrepreneur proposes recording scientific principles, manufacturing methods and essential systems on resistant materials to keep them available after a possible crisis",
+       "url": "https://www.infobae.com/tecno/2026/12/02/elon-musk-propone-guardar-el-conocimiento-humano-en-la-luna-y-marte-ante-una-catastrofe-global",
+       "published_at": "2026-12-02T15:41:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Elon Musk propone guardar el conocimiento humano en la Luna y Marte"
+       ],
+       "rationale": "Reports a proposal by Musk with mildly favorable framing but no clear evaluative language.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "El hallazgo que podría complicar los viajes tripulados a Marte: una amenaza diminuta que preocupa a los científicos",
+       "title_en": "The finding that could complicate crewed trips to Mars: a tiny threat worrying scientists",
+       "url": "https://www.semana.com/tecnologia/articulo/el-hallazgo-que-podria-complicar-los-viajes-tripulados-a-marte-una-amenaza-diminuta-que-preocupa-a-los-cientificos/202648",
+       "published_at": "2026-12-05T04:02:48+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Frames a Chinese space weapons test as a military escalation between powers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "CO",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Scroll.in",
+    "url": "https://scroll.in/article/1097484/with-his-starmind-satellites-elon-musk-is-testing-the-limits-of-global-space-governance",
+    "title": "With his Starmind satellites, Elon Musk is testing the limits of global space governance",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Chile",
+    "China",
+    "Elon Musk",
+    "Estados Unidos",
+    "IT之家",
+    "International Astronomical Union",
+    "Luna",
+    "Marte",
+    "Musk",
+    "NASA",
+    "SR-1 Freedom",
+    "SkyFall",
+    "SpaceX",
+    "Starmind",
+    "Station spatiale internationale",
+    "Thomas Pesquet",
+    "franceinfo junior",
+    "埃隆·马斯克"
+   ],
+   "terms": [
+    "china",
+    "elon musk",
+    "spacex"
+   ],
+   "narrative": {
+    "id": "s-980761a515",
+    "days": 6,
+    "first": "2026-12-02",
+    "last": "2026-12-07",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 3,
+     "-1": 0,
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "mean": -0.5
+   }
+  },
+  {
+   "id": "s-34159aa104",
+   "rank": 5,
+   "momentum": 0.2876,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "NASA plans to unveil the first images from its new wide-field space telescope",
+   "track": "technical",
+   "summary": {
+    "headline": "NASA plans to unveil the first images from its new wide-field space telescope",
+    "track": "technical",
+    "coverage": "Coverage is uniform. Outlets in the UAE, Malaysia and Pakistan report the planned image release plainly, with only light background on the telescope's mapping aim and August launch.",
+    "frames": [
+     {
+      "frame": "Report the planned first image release plainly",
+      "outlets": [
+       "Gulf News",
+       "Free Malaysia Today",
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nasa to unveil first images from new wide-eyed space telescope",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2049626/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope",
+       "published_at": "2026-12-07T06:28:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the agency’s latest flagship space observatory launched in August"
+       ],
+       "rationale": "Plain announcement of first telescope images with descriptive wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nasa to unveil first images from new wide-eyed space telescope",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/07/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope",
+       "published_at": "2026-12-07T03:44:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "aims to create an unprecedented map of the cosmos"
+       ],
+       "rationale": "Neutral description of the telescope's mission goals.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "NASA to unveil first images from new wide-eyed space telescope",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope-1.500773611",
+       "published_at": "2026-12-07T03:15:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "NASA to unveil first images from new wide-eyed space telescope"
+       ],
+       "rationale": "Headline-only plain announcement of telescope images.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2049626/nasa-to-unveil-first-images-from-new-wide-eyed-space-telescope",
+    "title": "Nasa to unveil first images from new wide-eyed space telescope",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "NASA",
+    "Nancy Grace Roman Space Telescope",
+    "Nancy Grace Roman Telescope"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-56dd743e4b",
+   "rank": 6,
+   "momentum": 0.2363,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in several countries published December 2026 skywatching guides, highlighting the Geminid meteor shower peaking around 14 December.",
+   "track": "technical",
+   "summary": {
+    "headline": "Outlets in several countries published December 2026 skywatching guides, highlighting the Geminid meteor shower peaking around 14 December.",
+    "track": "technical",
+    "coverage": "Coverage is broadly uniform: skywatching previews of December events, led by the Geminids. Some outlets, such as Spider's Web, ERR News and Telex, add an enthusiastic tone about the show.",
+    "frames": [
+     {
+      "frame": "Offer plain skywatching guides to December sky events",
+      "outlets": [
+       "CNN Indonesia",
+       "NASA",
+       "Semana",
+       "sorae",
+       "BBC News",
+       "The Guardian"
+      ]
+     },
+     {
+      "frame": "Promote the Geminids and other sights as a spectacle not to miss",
+      "outlets": [
+       "Spider's Web",
+       "ERR News",
+       "Telex"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 5,
+      "1": 2,
+      "2": 1,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 2,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 2,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BBC News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Five celestial events to look out for this winter",
+       "title_en": null,
+       "url": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o",
+       "published_at": "2026-12-06T00:49:54+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Meteor showers, supermoons and a comet are amongst the celestial events"
+       ],
+       "rationale": "Neutral listing of upcoming sky events.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "Daftar Fenomena Astronomi Desember 2026, Hujan Meteor hingga Supermoon",
+       "title_en": "List of astronomical phenomena in December 2026, from meteor showers to supermoon",
+       "url": "https://www.cnnindonesia.com/teknologi/20261201115500-199-1433586/daftar-fenomena-astronomi-desember-2026-hujan-meteor-hingga-supermoon",
+       "published_at": "2026-12-01T08:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Desember 2026 akan dipenuhi fenomena astronomi menarik"
+       ],
+       "rationale": "Plain listing of upcoming astronomical events.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+       "title_en": null,
+       "url": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+       "published_at": "2026-12-07T06:00:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "It is meteor season and one of the most reliable showers of…"
+       ],
+       "rationale": "Descriptive sky-watching guide with no judgment of the event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NASA",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+       "title_en": null,
+       "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa",
+       "published_at": "2026-12-01T17:00:05+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "A spacecraft bound for Jupiter swings by Earth"
+       ],
+       "rationale": "Plain skywatching guide describing events.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Lluvia de estrellas Gemínidas iluminará el cielo en diciembre: estas son las fechas para no perderse el espectáculo",
+       "title_en": "Geminid meteor shower will light up the sky in December: these are the dates not to miss the show",
+       "url": "https://www.semana.com/tecnologia/articulo/lluvia-de-estrellas-geminidas-iluminara-el-cielo-en-diciembre-estas-son-las-fechas-para-no-perderse-el-espectaculo/202633",
+       "published_at": "2026-12-02T22:43:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Lluvia de estrellas Gemínidas iluminará el cielo en diciembre"
+       ],
+       "rationale": "Descriptive sky-event listing with no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       2
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ERR News",
+       "country": "EE",
+       "kind": "news",
+       "lang": "en",
+       "title": "December night sky to offer Geminid meteor shower and Christmas Eve supermoon",
+       "title_en": null,
+       "url": "https://news.err.ee/1610213326/december-night-sky-to-offer-geminid-meteor-shower-and-christmas-eve-supermoon",
+       "published_at": "2026-12-03T10:54:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Stargazers in Estonia can look forward to a rare December sky"
+       ],
+       "rationale": "Upbeat but factual notice about a meteor shower and supermoon.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Spider's Web",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Przed nami najlepszy rój meteorów w roku. Grudzień pełen niespodzianek na niebie",
+       "title_en": "The best meteor shower of the year is ahead. December full of surprises in the sky",
+       "url": "https://spidersweb.pl/2026/12/astronomia-grudzien-2026.html",
+       "published_at": "2026-12-01T14:51:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Przed nami najlepszy rój meteorów w roku"
+       ],
+       "rationale": "Mildly enthusiastic framing of an upcoming meteor shower.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "EE",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Egy hét múlva érkezik az év leglátványosabb hullócsillagzápora",
+       "title_en": "The year's most spectacular meteor shower arrives in one week | The Geminids are coming, up to 120 meteors per hour may be visible at once",
+       "url": "https://telex.hu/techtud/2026/12/07/egy-het-mulva-erkezik-az-ev-leglatvanyosabb-hullocsillag-zapora-a-gemidiak-meteorraj",
+       "published_at": "2026-12-07T08:20:50+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "óránként akár egyszerre 120 hullócsillagot"
+       ],
+       "rationale": "Promotes the meteor shower as the year's most spectacular, with a headline rate of 120 per hour.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "HU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "sorae",
+       "country": "JP",
+       "kind": "news",
+       "lang": "ja",
+       "title": "2026年12月の星空情報：オリオン座やおうし座を見つけよう 14日は「ふたご座流星群」が極大",
+       "title_en": "December 2026 starry sky guide: find Orion and Taurus; Geminids peak on the 14th",
+       "url": "https://sorae.info/astronomy/202612-starry-sky.html",
+       "published_at": "2026-12-05T08:17:30+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plainly reports a satellite launch.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/07/starwatch-geminids-meteor-shower-sunday-monday-celestial-twins",
+    "title": "Starwatch: Prolific Geminids meteor shower to appear around celestial twins",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "CHORUS",
+    "Earth",
+    "Estonia",
+    "Europa Clipper",
+    "Falcon 9",
+    "Gemidiák",
+    "Gemini",
+    "Geminids",
+    "Gemínidas",
+    "Jupiter",
+    "MDA Space",
+    "Maaleht",
+    "NASA",
+    "SpaceX",
+    "ケープカナベラル宇宙軍基地"
+   ],
+   "terms": [
+    "spacex"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-1612c23e84",
+   "rank": 7,
+   "momentum": 0.2153,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "NASA's Europa Clipper flew past Earth on 3 December, using its gravity to gain speed toward Jupiter.",
+   "track": "technical",
+   "summary": {
+    "headline": "NASA's Europa Clipper flew past Earth on 3 December, using its gravity to gain speed toward Jupiter.",
+    "track": "technical",
+    "coverage": "Most outlets, in Germany, Argentina, Brazil, the US and Egypt, report the Europa Clipper Earth flyby plainly as a gravity-assist step on the way to Jupiter. Semana, ANSA and Frankfurter Allgemeine instead cover ESA's plans for European crewed spaceflight and Moon access.",
+    "frames": [
+     {
+      "frame": "Report the Earth flyby as a gravity-assist step toward Jupiter",
+      "outlets": [
+       "t3n",
+       "Infobae",
+       "Exame",
+       "NASASpaceflight",
+       "Youm7"
+      ]
+     },
+     {
+      "frame": "Cover European plans for astronaut transport and Moon missions",
+      "outlets": [
+       "Semana",
+       "ANSA",
+       "Frankfurter Allgemeine"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 7,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 7,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 6,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Sonda da Nasa passará perto da Terra nesta quinta-feira rumo a uma lua de Júpiter",
+       "title_en": "NASA probe to pass near Earth this Thursday on its way to a moon of Jupiter",
+       "url": "https://exame.com/ciencia/sonda-da-nasa-passara-perto-da-terra-nesta-quinta-feira-rumo-a-uma-lua-de-jupiter",
+       "published_at": "2026-12-02T14:54:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Europa Clipper usará a gravidade terrestre para ganhar velocidade"
+       ],
+       "rationale": "Mission flyby is reported plainly as a maneuver with no judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Pläne der ESA: Europa will bis 2036 eigene Astronauten in den Weltraum befördern",
+       "title_en": "ESA plans: Europe wants to send its own astronauts into space by 2036",
+       "url": "https://www.faz.net/aktuell/wissen/weltraum/esa-will-bis-2036-eigene-astronauten-ins-all-schicken-201750289.html",
+       "published_at": "2026-12-06T18:20:32+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Europa ist bei bemannten Flügen ins All von den USA abhängig"
+       ],
+       "rationale": "Descriptive framing of European independence from the US, with economic interests noted.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Una nave de la NASA sobrevolará la Tierra antes de continuar su viaje a Júpiter: claves de una misión histórica",
+       "title_en": "A NASA spacecraft will fly past Earth before continuing its journey to Jupiter: key points of a historic mission",
+       "url": "https://www.infobae.com/america/ciencia-america/2026/11/29/una-nave-de-la-nasa-sobrevolara-la-tierra-antes-de-continuar-su-viaje-a-jupiter-claves-de-una-mision-historica",
+       "published_at": "2026-11-29T20:26:20+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "usará la gravedad terrestre para avanzar hacia la luna Europa"
+       ],
+       "rationale": "Plain description of a flyby maneuver and mission goal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NASASpaceflight",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+       "title_en": null,
+       "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby",
+       "published_at": "2026-12-03T21:01:59+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "flew past Earth on"
+       ],
+       "rationale": "Plain report of a spacecraft flyby.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "t3n",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Auf Kurs zum Jupitermond: Europa Clipper nutzt die Erde als Schleuder und Testlabor",
+       "title_en": "On course for Jupiter's moon: Europa Clipper uses Earth as a slingshot and test lab",
+       "url": "https://t3n.de/news/europa-clipper-erde-vorbeiflug-jupiter-1775875",
+       "published_at": "2026-11-28T19:33:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Für den Weg in eine Jupiter-Umlaufbahn benötigt eine große Raumsonde mehr Tempo"
+       ],
+       "rationale": "Explains the trajectory of the Europa Clipper mission in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Youm7",
+       "country": "EG",
+       "kind": "news",
+       "lang": "ar",
+       "title": "مركبة ناسا \"أوروبا كليبر\" تستخدم جاذبية الأرض لتسريع رحلتها إلى المشترى",
+       "title_en": "NASA's Europa Clipper uses Earth's gravity to speed its journey to Jupiter | NASA's US spacecraft Europa Clipper performed an Earth flyby manoeuvre, using Earth's gravity to increase its speed and adjust its trajectory... Source: Youm7 NASA's Europa Clipper",
+       "url": "https://www.youm7.com/story/2026/12/7/مركبة-ناسا-أوروبا-كليبر-تستخدم-جاذبية-الأرض-لتسريع-رحلتها-إلى/7644978",
+       "published_at": null,
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "NASA's US spacecraft Europa Clipper performed an Earth flyby manoeuvre",
+        "using Earth's gravity to increase its speed and adjust its trajectory"
+       ],
+       "rationale": "Factual report of a spacecraft maneuver with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ],
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "EG",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "L'Europa verso un sistema di trasporto per i suoi astronauti",
+       "title_en": "Europe towards a transport system for its astronauts | It also aims at the Moon. ESA will ask its member states to reallocate 260",
+       "url": "https://www.ansa.it/canale_scienza/notizie/biotech/2026/12/05/leuropa-verso-un-sistema-di-trasporto-per-i-suoi-astronauti-_2cc03b5b-15ec-4f8e-9390-e02a8600d53d.html",
+       "published_at": "2026-12-05T06:36:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plainly reports a completed hotfire test of a rocket stage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "El ambicioso proyecto que prepara Europa para llegar a la Luna: NASA tendría un papel clave para hacerlo realidad",
+       "title_en": "The ambitious project Europe is preparing to reach the Moon: NASA would have a key role in making it a reality",
+       "url": "https://www.semana.com/tecnologia/articulo/el-ambicioso-proyecto-que-prepara-europa-para-llegar-a-la-luna-nasa-tendria-un-papel-clave-para-hacerlo-realidad/202634",
+       "published_at": "2026-12-04T13:31:34+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "El ambicioso proyecto que prepara Europa para llegar a la Luna"
+       ],
+       "rationale": "Describes a European lunar project with NASA involvement in a mildly positive way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NASASpaceflight",
+    "url": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby",
+    "title": "Europa Clipper completes flyby of Earth on way to Jupiter system",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "Blue Origin",
+    "ESA",
+    "Earth",
+    "Erde",
+    "Europa",
+    "Europa Clipper",
+    "Florida",
+    "Jupiter",
+    "Júpiter",
+    "Luna",
+    "NASA",
+    "NASASpaceFlight.com",
+    "Nasa",
+    "New Glenn",
+    "Terra",
+    "Tierra",
+    "USA",
+    "Youm7",
+    "t3n"
+   ],
+   "terms": [
+    "europa",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-1612c23e84",
+    "days": 10,
+    "first": "2026-11-28",
+    "last": "2026-12-07",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": 0.12
+   }
+  },
+  {
+   "id": "s-c5f0e2a9a8",
+   "rank": 8,
+   "momentum": 0.1881,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "German media report Russia may launch a nuclear-armed satellite this year; Russia denies plans to put nuclear weapons in space.",
+   "track": "political",
+   "summary": {
+    "headline": "German media report Russia may launch a nuclear-armed satellite this year; Russia denies plans to put nuclear weapons in space.",
+    "track": "political",
+    "coverage": "Most outlets cover the reported Russian plan with concern, especially in Europe, and stress satellite vulnerability. Russian outlets and some others report the denial, and a few cover related Russian space moves.",
+    "frames": [
+     {
+      "frame": "Treat the reported plan as a worrying threat to the West",
+      "outlets": [
+       "Semana",
+       "Dagens Nyheter",
+       "franceinfo",
+       "The Guardian"
+      ]
+     },
+     {
+      "frame": "Explain the satellite risk and report the claim plainly",
+      "outlets": [
+       "NRC",
+       "Punto Informatico",
+       "EUobserver"
+      ]
+     },
+     {
+      "frame": "Report the Russian denial and call the claims baseless",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Focus on other Russian space and missile activity and its rule changes",
+      "outlets": [
+       "Frankfurter Allgemeine",
+       "The Express Tribune",
+       "heise online"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 4,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 3,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 6,
+    "-1": 4,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 4,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Achse Moskau-Teheran: Bauen Russland und Iran gemeinsam eine Trägerrakete?",
+       "title_en": "Moscow-Tehran axis: are Russia and Iran building a launch vehicle together? | A Western intelligence service warns that Iran could acquire an intercontinental missile with Russian help. That would be a direct threat to the",
+       "url": "https://www.faz.net/aktuell/politik/ausland/bauen-russland-und-iran-gemeinsam-eine-traegerrakete-accg-201733083.html",
+       "published_at": "2026-12-02T05:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Iran mit Russlands Hilfe",
+        "eine direkte Bedrohung für die USA"
+       ],
+       "rationale": "Alarmist framing of Russia-Iran cooperation as a threat to the US.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "What would happen if Russia detonated a nuclear weapon in space?",
+       "title_en": null,
+       "url": "https://www.theguardian.com/world/2026/nov/26/what-would-be-the-fallout-from-a-nuclear-armed-satellite-detonated-into-space",
+       "published_at": "2026-11-26T18:13:33+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "could pose a significant threat to global communications"
+       ],
+       "rationale": "Warns of a serious threat from a nuclear-armed satellite, calling for oversight.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "[Andreas Kluth] Stop Russian space nuke",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10960522",
+       "published_at": "2026-12-06T20:30:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Russia has taken Sputnik-S, a satellite armed with a nuclear weapon, out…",
+        "Stop Russian space nuke"
+       ],
+       "rationale": "Alarmist framing of a Russian nuclear anti-satellite threat as an imminent danger.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Rusia desplegaría un arma nuclear en el espacio capaz de provocar un apagón mundial",
+       "title_en": "Russia could deploy a nuclear weapon in space capable of causing a global blackout",
+       "url": "https://www.lanacion.com.ar/el-mundo/rusia-desplegaria-un-arma-nuclear-en-el-espacio-capaz-de-provocar-un-apagon-mundial-nid06122026",
+       "published_at": "2026-12-06T19:25:44+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Rusia desplegaría un arma nuclear en el espacio",
+        "capaz de provocar un apagón mundial"
+       ],
+       "rationale": "Alarming framing of a Russian space nuclear weapon threatening global blackout.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "¿Rusia está por lanzar un satélite con una bomba atómica?: Se prenden las alarmas en Europa",
+       "title_en": "Is Russia about to launch a satellite with an atomic bomb?: alarms go off in Europe",
+       "url": "https://www.semana.com/mundo/articulo/rusia-esta-por-lanzar-un-satelite-con-una-bomba-atomica-se-prenden-las-alarmas-en-europa/202600",
+       "published_at": "2026-11-28T12:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Is Russia about to launch a satellite with an atomic bomb?",
+        "alarms go off in Europe"
+       ],
+       "rationale": "Alarmist framing of a Russian nuclear satellite threat to Europe.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Uppgifter om planer på ryska kärnvapen i rymden: ”Oroväckande”",
+       "title_en": "Reports of plans for Russian nuclear weapons in space: \"Worrying\"",
+       "url": "https://www.dn.se/varlden/uppgifter-om-planer-pa-ryska-karnvapen-i-rymden-orovackande",
+       "published_at": "2026-11-28T20:47:32+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Det är ju oroväckande om de skulle placera kärnvapen i rymden",
+        "Ryssland sig på att skjuta upp satelliter med kärnvapen"
+       ],
+       "rationale": "Reports Russian plans for nuclear weapons in orbit and calls it worrying, framed around military rivalry.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "\"Spoutnik-S\" : ce projet russe d'arme nucléaire spatiale qui inquiète l'Occident",
+       "title_en": "\"Sputnik-S\": the Russian space nuclear weapon project that worries the West | A Russian satellite could be sent into space armed with a nuclear warhead. According to Western intelligence services, an explosion in orbit could cause a \"blackout\"",
+       "url": "https://www.franceinfo.fr/monde/spoutnik-s-ce-projet-russe-d-arme-nucleaire-spatiale-qui-inquiete-l-occident_8306130.html",
+       "published_at": "2026-11-29T19:55:03+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "qui inquiète l'Occident",
+        "une explosion en orbite pourrait provoquer un \"black-out\""
+       ],
+       "rationale": "Frames a Russian nuclear space weapon as a Western security threat, alarmed in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Nach 60-jähriger Praxis: Russland meldet Militärsatelliten nicht mehr an UN",
+       "title_en": "After 60 years of practice: Russia no longer reports military satellites to the UN | Russia has stopped reporting military satellites it launches to the United Nations. This did not even happen during the Cold War, warns a",
+       "url": "https://www.heise.de/news/Nach-60-jaehriger-Praxis-Russland-meldet-Militaersatelliten-nicht-mehr-an-UN-11549122.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-04T09:24:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Dazu ist es nicht einmal im Kalten Krieg gekommen, warnt ein Experte."
+       ],
+       "rationale": "Expert warns that Russia stopping military satellite reporting to the UN is alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia says insinuations about its plans to launch nuclear weapons into space baseless",
+       "title_en": null,
+       "url": "https://tass.com/politics/2229983",
+       "published_at": "2026-12-04T21:09:15+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "the US allegations are being made to justify the huge costs"
+       ],
+       "rationale": "Russia's rebuttal frames US claims about nuclear space weapons as cost-justification, a critical stance toward US military space spending.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia Denies Reports of Plans to Put Nuclear Weapons in Space",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5346205",
+       "published_at": "2026-11-27T06:31:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Russia Denies Reports of Plans to Put Nuclear Weapons in Space"
+       ],
+       "rationale": "Plain reporting of a denial with no evaluative language.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Express Tribune",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia expands its answer to Elon Musk's Starlink with new satellite launch",
+       "title_en": null,
+       "url": "https://tribune.com.pk/story/2643736/russia-expands-its-answer-to-elon-musks-starlink-with-new-satellite-launch",
+       "published_at": "2026-12-03T10:56:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Russia expands its answer to Elon Musk's Starlink"
+       ],
+       "rationale": "Frames Russia's satellite launch as a rivalry with Starlink, stated without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "EUobserver",
+       "country": "BE",
+       "kind": "news",
+       "lang": "en",
+       "title": "[Interview] Putin’s latest wonder-weapon – a nuclear-armed ‘Death Star’ satellite – may be ‘sheer hysteria’, expert warns",
+       "title_en": null,
+       "url": "https://euobserver.com/252074/interview-putins-latest-secret-weapon-nuclear-armed-death-star-satellite-may-be-sheer-hysteria-expert-warns",
+       "published_at": "2026-11-28T10:32:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "may be ‘sheer hysteria’",
+        "no open-source evidence"
+       ],
+       "rationale": "Expert dismisses the nuclear satellite claim as paranoia lacking evidence.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NRC",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Vrees voor een Russisch kernwapen in de ruimte legt kwetsbaarheid van satellieten bloot",
+       "title_en": "Fear of a Russian nuclear weapon in space exposes the vulnerability of satellites | German media report the possibility that Russia could send a nuclear weapon into space this year. A nuclear explosion there could disable very many satellites. What can the",
+       "url": "https://www.nrc.nl/nieuws/2026/11/25/vrees-voor-een-russisch-kernwapen-in-de-ruimte-legt-kwetsbaarheid-van-satellieten-bloot-a4942200",
+       "published_at": "2026-11-25T16:02:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Een nucleaire explosie kan daar zeer veel satellieten uitschakelen.",
+        "Vrees voor een Russisch kernwapen in de ruimte"
+       ],
+       "rationale": "Alarmed framing of a possible Russian nuclear weapon threatening satellites.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Punto Informatico",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Sputnik-S: satellite russo con armi nucleari nello spazio?",
+       "title_en": "Sputnik-S: Russian satellite with nuclear weapons in space? | According to the German press, Russia could launch a satellite with nuclear weapons (Sputnik-S) by year's end, but the Kremlin has denied it. The post Sputnik-S: Russian satellite with nuclear weapons",
+       "url": "https://www.punto-informatico.it/sputnik-s-satellite-russo-armi-nucleari-spazio",
+       "published_at": "2026-11-29T14:32:48+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Secondo la stampa tedesca, la Russia potrebbe lanciare un satellite con armi…"
+       ],
+       "rationale": "Reports an alleged Russian nuclear satellite with an alarmed angle, though it notes the Kremlin's denial.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BE",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "NL",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10960522",
+    "title": "[Andreas Kluth] Stop Russian space nuke",
+    "official": false
+   },
+   "items": 15,
+   "entities": [
+    "Andreas Johlander",
+    "Andreas Kluth",
+    "Cremlino",
+    "Duitse media",
+    "EU",
+    "Elon Musk",
+    "Europa",
+    "European intelligence",
+    "German press",
+    "Ian Sample",
+    "Iran",
+    "Madeleine Finlay",
+    "Maria Zakharova",
+    "Moscú",
+    "Occident",
+    "Plesetsk cosmodrome",
+    "Putin",
+    "Rusia",
+    "Rusland",
+    "Russia",
+    "Russie",
+    "Russland",
+    "Ryssland",
+    "Soyuz",
+    "Sputnik-S",
+    "Starlink",
+    "Totalförsvarets forskningsinstitut",
+    "US",
+    "USA",
+    "Vereinten Nationen",
+    "rymdfördraget från 1967"
+   ],
+   "terms": [
+    "andreas kluth",
+    "elon musk",
+    "europa",
+    "russia",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-c5f0e2a9a8",
+    "days": 12,
+    "first": "2026-11-25",
+    "last": "2026-12-06",
+    "outlets": 14,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     }
+    ],
+    "stance": {
+     "-2": 6,
+     "-1": 4,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "mean": -1.33
+   }
+  },
+  {
+   "id": "s-a3a74cbc65",
+   "rank": 9,
+   "momentum": 0.1487,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Youm7 reports on mysterious fast radio bursts that release huge energy within fractions of a second and asks about their source.",
+   "track": "technical",
+   "summary": {
+    "headline": "Youm7 reports on mysterious fast radio bursts that release huge energy within fractions of a second and asks about their source.",
+    "track": "technical",
+    "coverage": "Only one outlet, Egypt's Youm7, covered the story. It gave a neutral, science-explainer treatment of fast radio bursts.",
+    "frames": [
+     {
+      "frame": "Explain fast radio bursts and pose their unknown source as an open question",
+      "outlets": [
+       "Youm7"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Youm7",
+       "country": "EG",
+       "kind": "news",
+       "lang": "ar",
+       "title": "ومضات راديوية غامضة تطلق طاقة هائلة فى أجزاء من الثانية.. ما مصدرها؟",
+       "title_en": "Mysterious radio bursts release huge energy in fractions of a second... what is their source?",
+       "url": "https://www.youm7.com/story/2026/12/7/ومضات-راديوية-غامضة-تطلق-طاقة-هائلة-فى-أجزاء-من-الثانية/7644745",
+       "published_at": null,
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Fast Radio Bursts – FRBs"
+       ],
+       "rationale": "Explains an astronomical phenomenon in neutral, educational terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "EG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Youm7",
+    "url": "https://www.youm7.com/story/2026/12/7/ومضات-راديوية-غامضة-تطلق-طاقة-هائلة-فى-أجزاء-من-الثانية/7644745",
+    "title": "Mysterious radio bursts release huge energy in fractions of a second... what is their source?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Fast Radio Bursts",
+    "اليوم السابع"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-efa382ce21",
+   "rank": 10,
+   "momentum": 0.1483,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Satellite company Ovzon's shares rose on the Stockholm exchange after an analyst buy rating, as the market fell slightly.",
+   "track": "economic",
+   "summary": {
+    "headline": "Satellite company Ovzon's shares rose on the Stockholm exchange after an analyst buy rating, as the market fell slightly.",
+    "track": "economic",
+    "coverage": "Only one outlet, Swedish business paper Dagens industri, covered the story. It treats Ovzon's share jump as a market move within a slightly lower market.",
+    "frames": [
+     {
+      "frame": "Focus on Ovzon's share price jump against a weaker market",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Mindre nedgång på börsen – Ovzon rusar",
+       "title_en": "Smaller stock market decline – Ovzon soars",
+       "url": "https://www.di.se/live/mindre-nedgang-pa-borsen-ovzon-rusar",
+       "published_at": "2026-12-07T08:04:31+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "På bolagsnivå lyfter satellitbolaget Ovzon efter en köpstämpel"
+       ],
+       "rationale": "Stock market report on a satellite company rising after a buy rating, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/live/mindre-nedgang-pa-borsen-ovzon-rusar",
+    "title": "Smaller stock market decline – Ovzon soars",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Dagens industri",
+    "Ovzon",
+    "Stockholmsbörsen",
+    "Wall Street"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-3caa244025",
+   "rank": 11,
+   "momentum": 0.1468,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Russia carried out first helicopter drop tests of a new spacecraft at the Vostochny spaceport",
+   "track": "technical",
+   "summary": {
+    "headline": "Russia carried out first helicopter drop tests of a new spacecraft at the Vostochny spaceport",
+    "track": "technical",
+    "coverage": "Only TASS, a Russian outlet, covered the story. It reports the tests plainly as a stage in landing system testing.",
+    "frames": [
+     {
+      "frame": "Report the drop tests plainly as a stage in landing system testing",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "First helicopter tests of new spacecraft carried out at Vostochny spaceport",
+       "title_en": null,
+       "url": "https://tass.com/science/2230557",
+       "published_at": "2026-12-07T07:32:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "The drop marked another stage in the testing of the landing systems"
+       ],
+       "rationale": "Plain reporting of a test stage with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/science/2230557",
+    "title": "First helicopter tests of new spacecraft carried out at Vostochny spaceport",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Vostochny spaceport"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5aa95b09b9",
+   "rank": 12,
+   "momentum": 0.1458,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "UK startup Satelyx, which develops satellites for in-orbit technology demonstration, raised funds from venture capital investors.",
+   "track": "economic",
+   "summary": {
+    "headline": "UK startup Satelyx, which develops satellites for in-orbit technology demonstration, raised funds from venture capital investors.",
+    "track": "economic",
+    "coverage": "Only one outlet, Japan's sorae, covered the story. It reported the funding round plainly and noted the shared-satellite demonstration service.",
+    "frames": [
+     {
+      "frame": "Report the funding round and the shared-satellite demonstration service plainly",
+      "outlets": [
+       "sorae"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_space_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "sorae",
+       "country": "JP",
+       "kind": "news",
+       "lang": "ja",
+       "title": "1機の衛星を共有して宇宙での技術実証を支援 英サテリクスが資金調達",
+       "title_en": "Sharing one satellite to support technology demonstration in space: UK's Satelyx raises funds | UK startup SATELYX (Satelyx Holdings Limited), which develops and services satellites for in-orbit demonstration (IOD), has raised funds from venture capital",
+       "url": "https://sorae.info/space/20261207-satelyx-headline-asia.html",
+       "published_at": "2026-12-07T07:12:16+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Funding news for a satellite startup presented as positive investment growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "sorae",
+    "url": "https://sorae.info/space/20261207-satelyx-headline-asia.html",
+    "title": "Sharing one satellite to support technology demonstration in space: UK's Satelyx raises funds | UK startup SATELYX (Satelyx Holdings Limited), which develops and services satellites for in-orbit demonstration (IOD), has raised funds from venture capital",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Headline Asia",
+    "SATELYX",
+    "Satelyx Holdings Limited"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 7.9817,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 10,
+  "items": [
+   {
+    "id": "s-c9138b49d9",
+    "headline": "The Pentagon said China recently tested a new weapon in space, according to reports published December 2 and 3.",
+    "first": "2026-12-02",
+    "last": "2026-12-07",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 24,
+    "countries": 19,
+    "mean": -0.96,
+    "first_mean": -1.0,
+    "last_mean": -1.0,
+    "trend": "held steady",
+    "desk": "space",
+    "stance": {
+     "-2": 5,
+     "-1": 15,
+     "0": 6,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 10,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.8
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-980761a515",
+    "headline": "Elon Musk proposes storing human knowledge on the Moon as a backup against a global catastrophe.",
+    "first": "2026-12-02",
+    "last": "2026-12-07",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 7,
+    "mean": -0.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "space",
+    "stance": {
+     "-2": 3,
+     "-1": 0,
+     "0": 1,
+     "1": 1,
+     "2": 1,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-1612c23e84",
+    "headline": "Europa Clipper flew past Earth to gain speed on its way to Jupiter's moon Europa.",
+    "first": "2026-11-28",
+    "last": "2026-12-07",
+    "days": 10,
+    "covered": 8,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 7,
+    "mean": 0.12,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "space",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-888d9fb2cb",
+    "headline": "NASA published its Astronomy Picture of the Day for November 26, showing the Milky Way over Lençóis.",
+    "first": "2026-11-26",
+    "last": "2026-12-07",
+    "days": 12,
+    "covered": 11,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "space",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 9,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-5534a8764a",
+    "headline": "US Federal Communications Commission authorizes SpaceX to deploy up to one million Starmind data center satellites",
+    "first": "2026-11-25",
+    "last": "2026-12-06",
+    "days": 12,
+    "covered": 12,
+    "streak": 12,
+    "ongoing": true,
+    "outlets": 40,
+    "countries": 26,
+    "mean": -0.31,
+    "first_mean": -0.31,
+    "last_mean": 0.0,
+    "trend": "turned more positive",
+    "desk": "space",
+    "stance": {
+     "-2": 6,
+     "-1": 8,
+     "0": 29,
+     "1": 5,
+     "2": 0,
+     "unclear": 14,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 15,
+      "mean": -0.31
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.4
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-6b6897d767",
+    "headline": "Former NASA contractor Christopher Garcia pleaded guilty to stealing a lunar rover wheel and listing it on Facebook Marketplace.",
+    "first": "2026-12-03",
+    "last": "2026-12-06",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 17,
+    "countries": 13,
+    "mean": -0.24,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "space",
+    "stance": {
+     "-2": 1,
+     "-1": 2,
+     "0": 14,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 12,
+      "mean": -0.08
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": 0.4,
+   "technical": 0.38,
+   "political": -0.33,
+   "economic": 1.2
+  },
+  "words": "leaning positive",
+  "days": 1,
+  "latest": "2026-12-07",
+  "outlets": 21,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": 0.17,
+     "technical": 0.5,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 1.0,
+     "technical": 1.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-07",
+  "at": "2026-12-08T05:39:11+00:00"
+ }
+}
