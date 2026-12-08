@@ -608,6 +608,27 @@ def write_host_config(out_dir: Path) -> Path:
     return path
 
 
+# Crawlers that collect text to train models (Benjamin, 2026-12-07). Search engines stay allowed: their
+# training-only agents (Google-Extended, Applebot-Extended) are listed here, their indexers are not.
+AI_TRAINING_CRAWLERS = [
+    "GPTBot", "ClaudeBot", "anthropic-ai", "Claude-Web", "CCBot", "Google-Extended", "Applebot-Extended",
+    "Bytespider", "Meta-ExternalAgent", "meta-externalagent", "cohere-ai", "AI2Bot", "Diffbot", "omgili",
+]
+
+
+def write_robots(out_dir: Path) -> Path:
+    """robots.txt at the site root: AI training crawlers are asked to stay out, everyone else may read everything.
+    The site itself keeps to publishers' robots.txt, so it should say what it wants of others."""
+    lines = ["# Qaiet Times. Search engines and readers are welcome; crawlers that collect text to train",
+             "# AI models are asked to stay out. We keep to the same rule on the sites we read.", ""]
+    for agent in AI_TRAINING_CRAWLERS:
+        lines += [f"User-agent: {agent}", "Disallow: /", ""]
+    lines += ["User-agent: *", "Allow: /", ""]
+    path = out_dir / "robots.txt"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    return path
+
+
 def render_all(editions: list[dict], out_dir: Path, tz: str = "Europe/Stockholm", desk: dict | None = None,
                desks: list[dict] | None = None, audio_dir: Path | None = None) -> list[Path]:
     """Render every view of one desk with a shared switcher. `editions` are in display order. A desk other than

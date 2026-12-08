@@ -287,6 +287,7 @@ def _render_site(store: Store, settings, sources, now: datetime, editions: dict[
     site_build.render_about(about_context(store, settings, sources, load_accounts(), now, gold=GOLD, crosscheck=crosscheck_path()), out, tz)
     site_build.render_404(out)
     site_build.write_host_config(out)
+    site_build.write_robots(out)
     return pages[0]
 
 
