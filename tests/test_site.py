@@ -126,6 +126,41 @@ def test_rising_grouped_by_category(tmp_path):
     assert '<nav class="filters rising-filters" aria-label="Filter rising projects by category" hidden>' in html
 
 
+def test_long_running_card_shows_its_day_and_what_came_before(tmp_path):
+    e = edition()
+    s = e["stories"][0]
+    s["summary"] = {**s["summary"], "background": "Nvidia's board reinstated Jensen Huang as CEO on 30 Nov"}
+    s["narrative"] = {"id": "s-1", "days": 9, "first": "2026-11-30", "last": "2026-12-08", "timeline": []}
+    html = build.render(e, tmp_path).read_text()
+    assert '<span class="nday" title="Covered' in html and ">Day 9</span>" in html
+    assert ('<p class="since"><span class="since-l">Earlier</span> Nvidia&#39;s board reinstated Jensen Huang as CEO on 30 Nov'
+            ' · <a href="narratives/s-1/">day by day</a></p>') in html
+    del s["summary"]["background"]  # a summary before v6: the date the narrative began
+    assert '<span class="since-l">Since</span> ' in build.render(e, tmp_path).read_text()
+    s["narrative"] = None
+    assert 'class="since"' not in build.render(e, tmp_path).read_text()
+
+
+def test_rising_time_frame_switches_in_place_and_works_without_js(tmp_path):
+    from quiet_ai.pipeline.edition import rising_groups
+    day = edition()["rising"]
+    week = day + [{**day[0], "id": "w", "category": "model", "title": "o/w"}]
+    views = [{"key": "day", "label": "24 hours", "count": 1, "groups": rising_groups(day)},
+             {"key": "week", "label": "7 days", "count": 2, "groups": rising_groups(week)},
+             {"key": "month", "label": "30 days", "count": 0, "groups": []}]
+    periods = [{"key": "day", "label": "24 hours", "path": ""}, {"key": "week", "label": "7 days", "path": "week/"}]
+    html = build.render(edition(rising_views=views), tmp_path, periods=periods).read_text()
+    # The page's own period opens (the front page: 24 hours); the others are hidden until chosen, by app.js or #id.
+    assert '<a href="#rising-day" data-view="day" aria-current="true">24 hours</a><a href="#rising-week" data-view="week">7 days</a>' in html
+    assert '<div class="rising-view is-default" id="rising-day" data-view="day">' in html
+    assert '<div class="rising-view" id="rising-week" data-view="week" hidden>' in html
+    assert "Nothing rising over the last 30 days yet." in html and html.count("rising-filters") == 2
+    week_page = build.render(edition(rising_views=views, period={"key": "week", "label": "7 days"}), tmp_path, periods=periods).read_text()
+    assert '<div class="rising-view is-default" id="rising-week" data-view="week">' in week_page
+    css = (tmp_path / "static" / "style.css").read_text()
+    assert ".rising-view:target { display: block; }" in css
+
+
 def test_about_page_reads_config_and_health(tmp_path, settings):
     from datetime import datetime, timezone
     from quiet_ai.config import load_accounts, load_sources

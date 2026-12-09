@@ -1163,6 +1163,104 @@ def variant_of(settings: Settings, provider: str, g) -> dict:
     return {"variant": g.variant if g.one_form else "", "odd": False, "why": ""}
 
 
+def _moves(now: dict[tuple, float], then: dict[tuple, float], names: dict[str, str]) -> dict | None:
+    """Cuts and rises between two snapshots, each (provider, chip) price compared with its own earlier one."""
+    out = {"cuts": 0, "rises": 0, "compared": 0, "biggest_cut": None, "biggest_rise": None}
+    for key, v1 in now.items():
+        v0 = then.get(key)
+        if not v0 or v0 <= 0:
+            continue
+        out["compared"] += 1
+        if abs(v1 - v0) < 0.005:  # rounding and exchange-rate noise under half a cent
+            continue
+        pct = round(100 * (v1 - v0) / v0, 1)
+        item = {"provider": names.get(key[0], key[0]), "gpu": key[1], "pct": pct, "was": v0, "now": v1}
+        if v1 < v0:
+            out["cuts"] += 1
+            if out["biggest_cut"] is None or pct < out["biggest_cut"]["pct"]:
+                out["biggest_cut"] = item
+        else:
+            out["rises"] += 1
+            if out["biggest_rise"] is None or pct > out["biggest_rise"]["pct"]:
+                out["biggest_rise"] = item
+    return out if out["compared"] else None
+
+
+def period_moves(store: Store, providers, latest: dict[str, str | None], chips: list[str], day: str, periods: list[int]) -> list[dict]:
+    """Price moves over each period (days; 0 = all time) against the oldest snapshot inside it, like the model prices':
+    a period shows only once the snapshots cover it (within two days); all time from the second snapshot on. Exchange
+    rates move the euro, rupee and rouble prices a little every day, so moves under half a cent don't count."""
+    first = store.conn.execute("SELECT MIN(day) d FROM gpu_prices").fetchone()["d"]
+    if not first or first >= day:
+        return []
+    names = {p.key: p.name for p in providers}
+    now = {}
+    for p in providers:
+        if latest.get(p.key):
+            for r in store.conn.execute("SELECT gpu, per_gpu FROM gpu_prices WHERE provider = ? AND day = ?", (p.key, latest[p.key])):
+                if r["gpu"] in chips:
+                    now[(p.key, r["gpu"])] = r["per_gpu"]
+    out = []
+    for n in periods:
+        if n:
+            start = (datetime.fromisoformat(day) - timedelta(days=n)).date()
+            if datetime.fromisoformat(first).date() > start + timedelta(days=2):
+                continue
+            then_day = store.conn.execute("SELECT MIN(day) d FROM gpu_prices WHERE day >= ? AND day < ?", (start.isoformat(), day)).fetchone()["d"]
+        else:
+            then_day = first
+        if not then_day:
+            continue
+        then = {(r["provider"], r["gpu"]): r["per_gpu"] for r in store.conn.execute("SELECT provider, gpu, per_gpu FROM gpu_prices WHERE day = ?", (then_day,))}
+        if m := _moves(now, then, names):
+            out.append({"days": n, "since": then_day, **m})
+    return out
+
+
+def stats(store: Store, settings: Settings, rows: list[dict], providers, latest: dict[str, str | None], g: dict | None, day: str) -> dict:
+    """Figures over today's prices, each provider at its cheapest region: per chip how many clouds rent it, the cheapest,
+    median and dearest and how far apart they are; how many clouds and regions; which cloud is cheapest most often; each
+    chip's median by where the company is based; and price moves over `move_periods` from the daily snapshots."""
+    if not g:
+        return {}
+    byg = {r["gpu"]: r for r in rows}
+    trend = dict(zip(g["chips"], g["trends"]))
+    chips, wins = [], {}
+    for c in g["chips"]:
+        r = byg.get(c)
+        vals = sorted(((x["per_gpu"], p.name) for x, p in zip(r["cells"] if r else [], providers) if x and x["per_gpu"] > 0), key=lambda v: (v[0], v[1]))
+        if not vals:
+            continue
+        low, high = vals[0], vals[-1]
+        for v, name in vals:
+            if v == low[0]:
+                wins[name] = wins.get(name, 0) + 1
+        t = trend.get(c)
+        chips.append({"gpu": c, "clouds": len(vals), "min": low[0], "min_by": low[1], "median": round(median(v for v, _ in vals), 4),
+                      "max": high[0], "max_by": high[1], "spread": round(high[0] / low[0], 1) if len(vals) > 1 and low[0] > 0 else None,
+                      "change": t["change"] if t else None, "change_days": t["days"] if t else None})
+    if not chips:
+        return {}
+    keys = [p.key for p in providers if latest.get(p.key)]
+    regions = sum(store.conn.execute("SELECT COUNT(DISTINCT region) n FROM gpu_region_prices WHERE provider = ? AND day = ?", (k, latest[k])).fetchone()["n"]
+                  for k in keys)
+    places = len({place(r["region"], p.location) for p in providers if latest.get(p.key)
+                     for r in store.conn.execute("SELECT DISTINCT region FROM gpu_region_prices WHERE provider = ? AND day = ?", (p.key, latest[p.key]))})
+    most = sorted(wins.items(), key=lambda kv: (-kv[1], kv[0]))
+    # Each chip's median by where the company is based, areas in the providers' order.
+    areas: dict[str, dict[str, list[float]]] = {}
+    for c in [x["gpu"] for x in chips]:
+        for x, p in zip(byg[c]["cells"], providers):
+            if x and x["per_gpu"] > 0:
+                areas.setdefault(p.area, {}).setdefault(c, []).append(x["per_gpu"])
+    by_area = [{"area": a, "cells": [({"median": round(median(v), 4), "clouds": len(v)} if (v := areas[a].get(x["gpu"])) else None) for x in chips]}
+               for a in dict.fromkeys(p.area for p in providers) if a in areas]
+    spread = max((x for x in chips if x["spread"]), key=lambda x: x["spread"], default=None)
+    return {"clouds": len(keys), "of": len(providers), "regions": regions, "places": places, "chips": chips,
+            "most_often": [{"provider": n, "chips": k} for n, k in most[:3]], "widest": spread, "by_area": by_area,
+            "moves": period_moves(store, providers, latest, [x["gpu"] for x in chips], day, settings.gpu_prices.move_periods)}
+
+
 def block(store: Store, settings: Settings) -> dict | None:
     """The AI edition's `gpu_prices`: a table with one row per configured GPU and one column per configured provider.
     A cell is that provider's latest price per GPU-hour (cheapest region), with the region and machine for its hover
@@ -1248,4 +1346,4 @@ def block(store: Store, settings: Settings) -> dict | None:
                 table.append({"area": col["area"], "providers": []})
             table[-1]["providers"].append({**col, "cells": cells})
     return {"day": day, "unit": "USD per GPU-hour", "providers": cols, "areas": areas, "rows": rows, "cheapest": cheapest,
-            "grids": g, "headline": head, "flex": flex, "table": table}
+            "grids": g, "headline": head, "flex": flex, "table": table, "stats": stats(store, settings, rows, providers, latest, g, day)}

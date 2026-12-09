@@ -146,7 +146,31 @@ def test_models_take_their_best_arena_rank(settings):
     assert by["Claude Fable 5.2"]["rank"] == 27 and by["Claude Fable 5.2"]["arena_name"] == "Claude Fable 5.2 (Max)"
     assert by["GPT-X"]["rank"] == 12 and by["Llama 5"]["rank"] == 50
     assert by["Claude Haiku 5.5"]["rank"] is None  # not on the arena
+    top = b["arena"].pop("top")
     assert b["arena"] == {"date": "2026-11-22", "models": 5, "url": model_prices.ARENA_URL}  # Fable's two variants: one model
+    # Arena top 10 (2026-12-08): one row per model at its best rank, the setting dropped from the name, the price
+    # when OpenRouter lists it; no previous board yet, so no moves.
+    assert [(m["rank"], m["name"]) for m in top] == [(4, "Claude Opus 5.5"), (12, "GPT-X"), (27, "Claude Fable 5.2"),
+                                                     (50, "Llama 5"), (236, "Command A")]
+    fable = top[2]
+    assert fable["arena_name"] == "Claude Fable 5.2 (Max)" and fable["company"] == "Anthropic"
+    assert (fable["input"], fable["output"]) == (by["Claude Fable 5.2"]["input"], by["Claude Fable 5.2"]["output"])
+    assert top[0]["input"] is None and top[0]["company"] == "X"  # not on OpenRouter: the arena's organization
+    assert all(m["was"] is None and not m["new"] for m in top)
+
+
+def test_arena_top_shows_moves_against_the_board_before(settings):
+    store = Store(":memory:")
+    model_prices.update(store, full_http(settings), settings, NOW)
+    with store.conn:  # an older board: GPT-X was 3rd, Llama 5 wasn't on it
+        store.conn.executemany("INSERT INTO model_rankings(board, date, name, name_key, organization, rank, rating, votes, updated_at) "
+                               "VALUES ('text', '2026-11-15', ?, ?, 'x', ?, 1400, 10, '2026-11-15')",
+                               [(n, model_prices.name_key(n), r) for n, r in [("Claude Opus 5.5", 4), ("GPT-X", 3), ("Claude Fable 5.2 (High)", 30)]])
+    top = model_prices.block(store, settings)["arena"]["top"]
+    by = {m["name"]: m for m in top}
+    assert by["GPT-X"]["was"] == 3 and by["Claude Fable 5.2"]["was"] == 30 and by["Llama 5"]["new"]
+    settings.model_prices.arena_top = 2
+    assert len(model_prices.block(store, settings)["arena"]["top"]) == 2
 
 
 def test_rankings_page_through_and_a_failed_later_page_keeps_the_first(settings):

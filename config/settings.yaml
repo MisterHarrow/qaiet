@@ -183,7 +183,11 @@ analysis:
   label_batch_size: 20            # items per Haiku labeling call
   news_prompt: news_label_v3      # prompt files in src/quiet_ai/llm/prompts/; the version is stored on each label
   builder_prompt: builder_label_v1
-  summary_prompt: story_summary_v5    # v4 added frames; v5 (2026-12-02) dated headlines, one event, no false "as"
+  summary_prompt: story_summary_v6    # v4 added frames; v5 (2026-12-02) dated headlines, one event, no false "as"; v6 (2026-12-09) what's new
+  # story_summary_v6: a story older than recent_hours is summarized from each outlet's latest headline in its last
+  # recent_hours, with one earlier headline a day (background_days at most) for a dated "background" clause.
+  recent_hours: 36
+  background_days: 8
   weather_prompt: weather_v5      # v5 (2026-12-02): names the rising builder projects, not a category
   summarize_top: 12               # Sonnet summaries for the top stories only
   # Cost control: a big story gains items every run, so refresh its summary only when it grew by
@@ -321,6 +325,7 @@ model_prices:
   value_tiers: [10, 25, 50]       # statistics: the cheapest model (3:1 blended price) among the arena's top N
   strip_size: 9                   # the masthead strip under the map: each company's best-ranked model, best first
   move_periods: [30, 91, 365, 0]  # price moves over 1, 3 and 12 months and all time (0); from the daily snapshots
+  arena_top: 10                   # "Arena top 10": the leaderboard's best models (a model's settings counted once)
   companies:
     - {name: Anthropic, prefixes: [anthropic]}
     - {name: OpenAI, prefixes: [openai]}
@@ -460,6 +465,7 @@ gpu_prices:
     - {name: Inference, gpus: [L40S, RTX PRO 6000]}
     - {name: AMD, gpus: [MI300X]}
   days: 30
+  move_periods: [30, 91, 365, 0]  # statistics: cuts and rises over 1, 3 and 12 months and all time (0), from the daily snapshots
   max_pages: 5
 
 site:

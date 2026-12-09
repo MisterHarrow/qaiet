@@ -115,7 +115,10 @@ def story_entry(store: Store, sources: SourcesConfig, score: StoryScore, rank: i
     per_outlet = outlet_stances(press)
     groups: dict[str, list[dict]] = {}
     seen_outlets: set[str] = set()
-    for m in sorted(press, key=lambda m: (m["source"], m["published_at"] or "")):
+    # One headline per outlet: its first on the story, or, once a summary was written from the latest headlines of a
+    # long-running story (story_summary_v6, `recent_since`), its latest, so the card's framings and sources match.
+    latest = bool((summary_data or {}).get("recent_since"))
+    for m in sorted(sorted(press, key=lambda m: m["published_at"] or "", reverse=latest), key=lambda m: m["source"]):
         if m["source"] in seen_outlets:  # one headline per outlet in the coverage list
             continue
         seen_outlets.add(m["source"])
@@ -334,6 +337,18 @@ def rising_groups(entries: list[dict]) -> list[dict]:
             slug = re.sub(r"[^a-z]+", "-", key).strip("-")
             groups.append({"key": key, "slug": slug, "label": label, "items": items})
     return groups
+
+
+def rising_views(store: Store, sources: SourcesConfig, views: list[tuple[PeriodSettings, list[RisingItem]]], now: datetime) -> list[dict]:
+    """Rising for every period (24 hours, 7 days, ...), so each page can switch its Rising list between them in place:
+    [{key, label, count, groups}], in the periods' order. The items are the ones each view already ranked and labeled."""
+    feeds = [f.id for f in sources.feeds if f.mentions and f.enabled]
+    names = source_names(sources)
+    out = []
+    for period, rising in views:
+        entries = rising_entries(store, rising, mentions_mod.load(store, feeds, now, period.hours), names)
+        out.append({"key": period.key, "label": period.label, "count": len(entries), "groups": rising_groups(entries)})
+    return out
 
 
 def weather_kind(period_key: str, desk: str = "ai") -> str:

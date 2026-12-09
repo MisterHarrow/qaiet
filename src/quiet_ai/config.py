@@ -235,8 +235,10 @@ class AnalysisSettings(_Model):
     label_batch_size: int = 20
     news_prompt: str = "news_label_v3"
     builder_prompt: str = "builder_label_v1"
-    summary_prompt: str = "story_summary_v5"
+    summary_prompt: str = "story_summary_v6"
     weather_prompt: str = "weather_v5"
+    recent_hours: float = 36         # story_summary_v6: a story older than this is summarized from its latest headlines...
+    background_days: int = 8         # ...with one earlier headline a day, at most this many days, as background
     summarize_top: int = 12
     resummarize_new_items: int = 3   # re-summarize after at least this many new items...
     resummarize_growth: float = 0.3  # ...and the story grew by this share (outlets: two thirds of it)
@@ -412,6 +414,7 @@ class ModelPricesSettings(_Model):
     value_tiers: list[int] = Field(default_factory=lambda: [10, 25, 50])  # "cheapest in the arena's top N"
     strip_size: int = 9        # the masthead strip: this many companies' best-ranked models
     move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # price moves over these days; 0 = all time
+    arena_top: int = 10        # the "Arena top 10" section: the leaderboard's best models, one row per model
 
 
 class GpuMachine(_Model):
@@ -561,6 +564,7 @@ class GpuPricesSettings(_Model):
                                                            "Africa", "Asia", "Oceania"])
     bases: list[str] = Field(default_factory=lambda: ["United States", "Europe", "Russia", "Asia", "South America", "Africa"])
     days: int = 30            # daily snapshots kept in the block
+    move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # statistics: price moves over these days; 0 = all time
     max_pages: int = 5        # Azure and AWS pages (100 rows each) read at most
     gcp_max_pages: int = 10   # Google catalog pages (5,000 SKUs each) read at most
 
