@@ -168,21 +168,38 @@
   if (reset) reset.addEventListener("click", function () { state = { track: "", term: "", region: "", codes: "" }; apply(); });
 })();
 
-// Rising: filter the category groups.
+// Rising: the time frame (2026-12-08; 24 hours, 7 days, ...) switches lists in place, and each list filters its own
+// category groups. Without JS the time-frame links open a list by its #id (CSS :target) and the filters stay hidden.
 (function () {
-  var nav = document.querySelector(".rising-filters");
-  if (!nav) return;
-  nav.hidden = false;
-  var buttons = nav.querySelectorAll("button[data-category]");
-  var groups = document.querySelectorAll(".rgroup");
-  buttons.forEach(function (b) {
-    b.addEventListener("click", function () {
-      var cat = b.dataset.category;
-      buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-      groups.forEach(function (g) { g.hidden = !!cat && g.dataset.category !== cat; });
-      document.querySelector(".rising-groups").classList.toggle("single", !!cat);
+  var views = document.querySelectorAll(".rising-view");
+  views.forEach(function (view) {
+    var nav = view.querySelector(".rising-filters");
+    if (!nav) return;
+    nav.hidden = false;
+    var buttons = nav.querySelectorAll("button[data-category]");
+    var groups = view.querySelectorAll(".rgroup");
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        var cat = b.dataset.category;
+        buttons.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+        groups.forEach(function (g) { g.hidden = !!cat && g.dataset.category !== cat; });
+        view.querySelector(".rising-groups").classList.toggle("single", !!cat);
+      });
     });
   });
+  var frames = document.querySelector(".rising-periods");
+  if (!frames) return;
+  var links = frames.querySelectorAll("a[data-view]");
+  function show(key) {
+    links.forEach(function (a) { if (a.dataset.view === key) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
+    views.forEach(function (v) { v.hidden = v.dataset.view !== key; });
+  }
+  links.forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); show(a.dataset.view); });
+  });
+  // A link from elsewhere to one of the lists (#rising-week) opens it.
+  var m = /^#rising-(\w+)$/.exec(location.hash);
+  if (m && document.getElementById("rising-" + m[1])) show(m[1]);
 })();
 
 // Expanded sources, tabbed: with JS, every open card shares one window below the row of the card

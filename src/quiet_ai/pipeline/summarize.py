@@ -7,15 +7,16 @@ import json
 import logging
 import math
 from dataclasses import dataclass, field
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import Literal
 
 from pydantic import BaseModel
 
 from quiet_ai.config import PeriodSettings, Settings, SourcesConfig
 from quiet_ai.llm.client import LLM, LLMUnavailable, load_prompt
-from quiet_ai.pipeline.edition import covered_hours, story_entry, weather_kind
+from quiet_ai.pipeline.edition import _stance_key, covered_hours, story_entry, story_members, weather_kind
 from quiet_ai.pipeline.momentum import RisingItem, StoryScore
+from quiet_ai.pipeline.stories import representative_title
 from quiet_ai.store.db import Store, iso
 
 log = logging.getLogger(__name__)
@@ -36,6 +37,10 @@ class StorySummary(BaseModel):
     builders: str | None
 
 
+class StorySummaryV6(StorySummary):
+    background: str | None  # story_summary_v6: what came before, one dated clause, for a story that has run for days
+
+
 class Weather(BaseModel):
     sentence: str
 
@@ -54,6 +59,73 @@ def dated(summary_prompt: str) -> bool:
 
 
 UNDATED_PROMPTS = {"story_summary_v1", "story_summary_v2", "story_summary_v3", "story_summary_v4", "story_summary_desk_v1"}
+# Prompts that read a long-running story as its latest headlines plus background (story_summary_v6, 2026-12-09), so
+# the headline is what's new instead of how the story began (Nvidia's reinstated CEO led its card for a week).
+RECENT_PROMPTS = {"story_summary_v6"}
+
+
+def recent_split(store: Store, sources: SourcesConfig, story_ids: list[str], hours: float, background_days: int) -> dict | None:
+    """A story that has run longer than `hours`, cut at `hours` before its newest press headline: each outlet's
+    latest headline since then (`recent`, oldest first) and one earlier headline a day (`background`: the first day
+    and the last `background_days` days before the cut). None for a story younger than that, or without press."""
+    feeds = {f.id: f for f in sources.feeds}
+    press = [m for m in story_members(store, story_ids) if m["kind"] in ("news", "newsletter") and m["published_at"]
+             and not (m["kind"] == "newsletter" and feeds.get(m["source"]) and feeds[m["source"]].role == "digest")]
+    if not press:
+        return None
+    newest = max(datetime.fromisoformat(m["published_at"]) for m in press)
+    cut = newest - timedelta(hours=hours)
+    if min(datetime.fromisoformat(m["published_at"]) for m in press) >= cut:
+        return None
+    recent: dict[str, dict] = {}
+    for m in press:  # oldest first, so the last one an outlet filed wins
+        if datetime.fromisoformat(m["published_at"]) >= cut:
+            recent[m["source"]] = m
+    earlier: dict[str, dict] = {}
+    for m in press:
+        if datetime.fromisoformat(m["published_at"]) < cut and (feeds.get(m["source"]) is None or feeds[m["source"]].llm):
+            earlier.setdefault(m["published_at"][:10], m)  # each day's first headline whose text may go to a model
+    days = sorted(earlier)
+    keep = days[:1] + [d for d in days[-background_days:] if d != days[0]]
+    return {"since": cut.isoformat(), "first": min(m["published_at"] for m in press)[:10], "newest": newest.isoformat(),
+            "recent": sorted(recent.values(), key=lambda m: m["published_at"]), "background": [earlier[d] for d in keep],
+            "typical": representative_title(store, story_ids[0], {f.id for f in sources.feeds if not f.llm})}  # the headline nearest the story's centre: its core event
+
+
+def recent_material(entry: dict, split: dict, sources: SourcesConfig, max_headlines: int = 40, x: list[str] | None = None) -> str:
+    """What Sonnet sees for a long-running story under story_summary_v6: the latest headlines (each outlet's latest
+    since the cut, labeled, each stance its share when there are more than `max_headlines`), then the background, one
+    headline a day. Outlets that opted out of AI input appear by name only, and never in the background."""
+    feeds = {f.id: f for f in sources.feeds}
+    names = {f.id: f.name for f in sources.feeds}
+    countries = {f.id: f.country for f in sources.feeds} | {g.id: g.country for g in sources.gdelt_outlets}
+    allowed = [m for m in split["recent"] if feeds.get(m["source"]) is None or feeds[m["source"]].llm]
+    withheld = [names.get(m["source"], m["source"]) for m in split["recent"] if m not in allowed]
+    groups: dict[str, list[dict]] = {}
+    for m in allowed:
+        groups.setdefault(_stance_key(m), []).append(m)
+    group_list = list(groups.items())
+    picked = sorted((m for st, items in group_list for m in items[-share(items, group_list, max_headlines):] if items),
+                    key=lambda m: m["published_at"])
+    lines = [f"Story covered by {entry['outlets']} outlets in {entry['countries']} countries; its first headline is from {split['first']}."]
+    sample = f"; {len(picked)} of {len(allowed)} outlets shown, each stance in proportion" if len(picked) < len(allowed) else ""
+    lines.append(f"Latest headlines, from {split['since'][:10]} to {split['newest'][:10]}, oldest first (one per outlet, its latest{sample}):")
+    for m in picked:
+        title = m["title"] + (f" (English: {m['title_en']})" if m["title_en"] and m["title_en"] != m["title"] else "")
+        label = STANCE_WORD.get(_stance_key(m), _stance_key(m)) + (f", {m['frame']}" if m["frame"] else "")
+        ev = (m["label"] or {}).get("evidence") or []
+        ev_s = f'; evidence: "{ev[0]}"' if ev else ""
+        lines.append(f"- {m['published_at'][:10]} {names.get(m['source'], m['source'])} ({countries.get(m['source']) or '?'}), {m['kind']}: {title} [{label}{ev_s}]")
+    if withheld:
+        lines.append(f"Also covered by (text withheld at the publisher's request): {', '.join(withheld)}")
+    if split["background"]:
+        lines.append("Background: earlier headlines on this story, one a day, oldest first. Use them only for the background field.")
+        for m in split["background"]:
+            title = m["title_en"] or m["title"]
+            lines.append(f"- {m['published_at'][:10]} {names.get(m['source'], m['source'])}: {title}")
+        if split.get("typical"):
+            lines.append(f"The headline most typical of the whole story: {split['typical']}")
+    return "\n".join(lines + builder_lines(entry, x))
 
 
 def x_posts(store: Store, story_id: str, limit: int = 8) -> list[str]:
@@ -101,6 +173,12 @@ def material(entry: dict, max_headlines: int = 40, with_dates: bool = False, x: 
         lines.append(f"- {when}{c['outlet']} ({c['country'] or '?'}), {c['kind']}: {title} [{label}{ev}]")
     if withheld:
         lines.append(f"Also covered by (text withheld at the publisher's request): {', '.join(withheld)}")
+    return "\n".join(lines + builder_lines(entry, x))
+
+
+def builder_lines(entry: dict, x: list[str] | None = None) -> list[str]:
+    """The builder signals at the end of a story's material."""
+    lines = []
     b = entry["builders"]
     lines.append("Builder signals:")
     for h in b["hn"][:3]:
@@ -119,7 +197,7 @@ def material(entry: dict, max_headlines: int = 40, with_dates: bool = False, x: 
         lines.append(f"- X post {post}")
     if not any((b["hn"], b["repos"], b["models"], b["papers"], b["social"], x)):
         lines.append("- none")
-    return "\n".join(lines)
+    return lines
 
 
 def share(items: list, groups: list, cap: int) -> int:
@@ -169,8 +247,13 @@ def summarize_top(store: Store, settings: Settings, sources: SourcesConfig, llm:
         if prev and not needs_refresh(prev, entry, a, summary_prompt, news_prompt):
             stats.unchanged += 1
             continue
+        x = x_posts(store, score.story_id)
+        split = (recent_split(store, sources, score.members, a.recent_hours, a.background_days)
+                 if summary_prompt in RECENT_PROMPTS else None)
+        text = recent_material(entry, split, sources, x=x) if split else material(entry, with_dates=dated(summary_prompt), x=x)
+        schema = StorySummaryV6 if summary_prompt in RECENT_PROMPTS else StorySummary
         try:
-            out = llm.parse("story_summary", settings.llm.story_model, system, head + material(entry, with_dates=dated(summary_prompt), x=x_posts(store, score.story_id)), StorySummary, max_tokens=2000, fallbacks=True)
+            out = llm.parse("story_summary", settings.llm.story_model, system, head + text, schema, max_tokens=2000, fallbacks=True)
         except LLMUnavailable as e:
             stats.notes.append(str(e))
             break
@@ -180,6 +263,8 @@ def summarize_top(store: Store, settings: Settings, sources: SourcesConfig, llm:
             continue
         data = out.model_dump()
         data["basis"] = {"news_prompt": news_prompt, "stance": entry["stance"]}  # what the summary was written from
+        if split:  # the card's coverage then lists each outlet's latest headline, the ones the summary was written from
+            data["recent_since"] = split["since"]
         with store.conn:
             store.conn.execute(
                 "INSERT OR REPLACE INTO story_summaries(story_id, prompt_version, model, data, item_count, outlet_count, created_at) "

@@ -39,13 +39,14 @@ def _rep_key(r, centroid):
     return (_KIND_RANK.get(r["kind"], 9), not english, -sim)
 
 
-def representative_title(store: Store, story_id: str) -> str | None:
-    """Headline of the press item closest to the story's centroid, English preferred."""
-    rows = store.conn.execute(
-        "SELECT i.kind, i.lang, i.title, i.title_en, e.vector, s.centroid FROM items i JOIN stories s ON s.id = i.story_id "
+def representative_title(store: Store, story_id: str, skip: set[str] | frozenset = frozenset()) -> str | None:
+    """Headline of the press item closest to the story's centroid, English preferred. `skip`: sources left out (those
+    whose text never goes to a model, when the title is for one)."""
+    rows = [r for r in store.conn.execute(
+        "SELECT i.source, i.kind, i.lang, i.title, i.title_en, e.vector, s.centroid FROM items i JOIN stories s ON s.id = i.story_id "
         "LEFT JOIN embeddings e ON e.item_id = i.id WHERE i.story_id = ?",
         (story_id,),
-    ).fetchall()
+    ).fetchall() if r["source"] not in skip]
     if not rows:
         return None
     centroid = normalize(from_blob(rows[0]["centroid"])[None, :])[0] if rows[0]["centroid"] else None

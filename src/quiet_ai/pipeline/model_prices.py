@@ -224,6 +224,40 @@ def period_moves(store: Store, rows, day: str, periods: list[int]) -> list[dict]
     return out
 
 
+def arena_top(store: Store, settings: Settings, board: str | None, rows, n: int) -> list[dict]:
+    """The leaderboard's best `n` models, one row per model (its settings, "(High)" and "(Max)", count once, at the
+    best rank): arena name, company, rank, rating, votes, the API price when OpenRouter lists the model, and the rank
+    on the board before (`was`), once there is one."""
+    if not board or n <= 0:
+        return []
+    company = {p.lower(): c.name for c in settings.model_prices.companies for p in c.prefixes}
+    priced: dict[str, object] = {}
+    for r in rows:
+        for k in (name_key(r["name"]), name_key(r["model_id"].split("/", 1)[-1])):
+            priced.setdefault(k, r)
+    prev = store.conn.execute("SELECT MAX(date) d FROM model_rankings WHERE board = 'text' AND date < ?", (board,)).fetchone()["d"]
+    before: dict[str, int] = {}
+    if prev:
+        for r in store.conn.execute("SELECT name_key, MIN(rank) rank FROM model_rankings WHERE board = 'text' AND date = ? GROUP BY name_key", (prev,)):
+            before[r["name_key"]] = r["rank"]
+    out, seen = [], set()
+    for r in store.conn.execute("SELECT name, name_key, organization, rank, rating, votes FROM model_rankings WHERE board = 'text' AND date = ? "
+                                "ORDER BY rank, votes DESC, name", (board,)):
+        if r["name_key"] in seen:
+            continue
+        seen.add(r["name_key"])
+        org = (r["organization"] or "").strip()
+        p = priced.get(r["name_key"])
+        out.append({"rank": r["rank"], "name": _SUFFIX.sub("", r["name"]), "arena_name": r["name"],
+                    "company": company.get(org.lower()) or (p["company"] if p else None) or (org[:1].upper() + org[1:] if org else ""),
+                    "rating": round(r["rating"]) if r["rating"] else None, "votes": int(r["votes"]) if r["votes"] else None,
+                    "input": p["input"] if p else None, "output": p["output"] if p else None,
+                    "was": before.get(r["name_key"]) if prev else None, "new": bool(prev) and r["name_key"] not in before})
+        if len(out) >= n:
+            break
+    return out
+
+
 def block(store: Store, settings: Settings) -> dict | None:
     """The AI edition's `model_prices`: per company (in settings order), its newest models with their input and
     output price per million tokens, and the change since the oldest snapshot in the last `change_days` days."""
@@ -281,4 +315,5 @@ def block(store: Store, settings: Settings) -> dict | None:
             "per_company": cfg.per_company, "companies": companies, "leaders": leaders[: cfg.strip_size],
             "stats": {**stats(all_rows, ranks, cfg.value_tiers if board else []),
                       "moves": period_moves(store, all_rows, day, cfg.move_periods)},
-            "arena": {"date": board, "models": of, "url": ARENA_URL} if board else None}
+            "arena": {"date": board, "models": of, "url": ARENA_URL,
+                      "top": arena_top(store, settings, board, all_rows, cfg.arena_top)} if board else None}

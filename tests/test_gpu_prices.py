@@ -76,6 +76,37 @@ def test_block_keeps_a_daily_series(settings):
     h100 = b["rows"][0]
     assert h100["cells"][0]["per_gpu"] == 10.0 and h100["cells"][0]["region"] == "Eastus" and h100["cells"][1:] == [None] * 23
     assert b["cheapest"]["H100"] == 10.0 and b["unit"] == "USD per GPU-hour"
+    # Statistics (2026-12-08): one cloud so far; the cut from $12.29 to $10.00 shows as all time (two snapshots).
+    st = b["stats"]
+    assert (st["clouds"], st["of"]) == (1, 24) and [c["gpu"] for c in st["chips"]] == ["GB200", "H100", "MI300X"]
+    h = next(c for c in st["chips"] if c["gpu"] == "H100")
+    assert (h["clouds"], h["min"], h["min_by"], h["median"], h["spread"]) == (1, 10.0, "Azure", 10.0, None)
+    assert st["most_often"] == [{"provider": "Azure", "chips": 3}] and st["widest"] is None
+    [m] = st["moves"]
+    assert (m["days"], m["since"], m["cuts"], m["rises"]) == (0, "2026-11-28", 1, 0)
+    assert m["biggest_cut"] == {"provider": "Azure", "gpu": "H100", "pct": -18.6, "was": 12.29, "now": 10.0}
+
+
+def test_gpu_stats_compare_clouds_and_skip_exchange_rate_noise(settings):
+    store = Store(":memory:")
+    day = "2026-11-29"
+    with store.conn:
+        store.conn.executemany("INSERT INTO gpu_prices(day, provider, gpu, sku, region, machine_hour, gpus, per_gpu, updated_at) "
+                               "VALUES (?, ?, ?, 'x', ?, ?, 1, ?, ?)",
+                               [(d, p, g, r, v, v, d) for d, p, g, r, v in [
+                                   ("2026-11-28", "azure", "H100", "eastus", 10.0), (day, "azure", "H100", "eastus", 10.0),
+                                   ("2026-11-28", "ovh", "H100", "GRA", 3.001), (day, "ovh", "H100", "GRA", 3.003),  # rate noise
+                                   (day, "lambda", "H100", "US", 2.5), ("2026-11-28", "lambda", "H100", "US", 2.0)]])
+        store.conn.executemany("INSERT INTO gpu_region_prices(day, provider, gpu, region, machine_hour, per_gpu) VALUES (?, ?, ?, ?, ?, ?)",
+                               [(day, "azure", "H100", "eastus", 10.0, 10.0), (day, "ovh", "H100", "GRA", 3.003, 3.003),
+                                (day, "lambda", "H100", "US", 2.5, 2.5)])
+    st = gpu_prices.block(store, settings)["stats"]
+    [h] = st["chips"]
+    assert (h["clouds"], h["min"], h["min_by"], h["max_by"], h["median"], h["spread"]) == (3, 2.5, "Lambda", "Azure", 3.003, 4.0)
+    assert st["widest"]["gpu"] == "H100" and st["regions"] == 3
+    [m] = st["moves"]
+    assert (m["cuts"], m["rises"], m["compared"]) == (0, 1, 3) and m["biggest_rise"]["provider"] == "Lambda"
+    assert {a["area"] for a in st["by_area"]} == {"United States", "Europe"}
 
 
 def test_a_failed_fetch_keeps_the_last_day(settings):
@@ -90,10 +121,11 @@ def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
     assert res.exit_code == 0, res.output
     front = (tmp_path / "index.html").read_text()
     at_map, at_models, at_gpu = front.index('<details class="geo-box" open>'), front.index('id="mstrip-h"'), front.index('id="gpu-h"')
-    assert at_map < at_models < at_gpu
+    assert at_map < at_models < front.index('id="mp-h"') < at_gpu  # GPU rent at the bottom (2026-12-08)
     if 'class="weather"' in front:
-        assert at_gpu < front.index('class="weather"')
-    assert '<a href="#mp-h">all models</a>' in front
+        assert at_models < front.index('class="weather"') < at_gpu
+    assert '<a href="#mp-h">all models</a> · <a href="#gpu-h">GPU rent</a>' in front
+    assert 'class="mp-stats gpu-st"' in front and '<caption class="eyebrow">By chip</caption>' in front
     assert '<table class="gg gpu-main" data-sortable>' in front and 'id="gpu-tab-all" data-default' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
     assert "Google, Alibaba and Tencent: no prices yet." in front  # AWS comes from its public price files
     for desk in ("energy", "food"):
@@ -644,7 +676,9 @@ def test_grids_render_as_tabs_location_first(tmp_path, no_keys):
     assert tabs == sorted(tabs) and '<div class="tabset" data-tabs data-even>' in front
     assert '<h3 class="tab-h">Where the data centre is</h3>' in front  # the heading without JS
     assert '<tr class="gg-unplaced"><th scope="row" data-v="Location not stated"><span class="pl-l">Location not stated</span><span class="pl-s" aria-hidden="true" title="Location not stated">Not stated</span></th>' in front
-    assert '<div class="ai-pair">' in front and front.index('<div class="ai-pair">') < front.index('id="mstrip-h"') < front.index('id="gpu-h"')
+    # GPU rent sits at the bottom, under Model prices (Benjamin, 2026-12-08), not in the masthead beside the model strip.
+    assert 'ai-pair' not in front
+    assert front.index('id="mstrip-h"') < front.index('id="rising-h"') < front.index('id="mp-h"') < front.index('id="gpu-h"')
 
 
 

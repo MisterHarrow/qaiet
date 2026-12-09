@@ -157,6 +157,7 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
     food_block = food_data.block(store, settings) if desk == settings.food_data.desk else None
     prices_block = model_prices.block(store, settings) if desk == "ai" else None
     gpu_block = gpu_prices.block(store, settings) if desk == "ai" else None
+    rising_all = edition.rising_views(store, sources, [(v.period, v.rising) for v in views.values()], now) if builders else []
     out = []
     for v in views.values():
         ed = edition.build(store, settings, sources, v.scores, v.rising, now, settings.analysis.top_stories, v.period, desk)
@@ -164,6 +165,8 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
         for st, sc in zip(ed["stories"], v.scores):  # which narrative a story (or a merged group) is part of
             st["narrative"] = next((member_of[m] for m in sc.members if m in member_of), None)
         ed["gap"] = gap.compute(store, settings, sources, v.scores) if builders else {}
+        if rising_all:
+            ed["rising_views"] = rising_all
         if desk == settings.energy_data.desk:
             ed["energy_data"] = energy_block
         if desk == settings.food_data.desk:

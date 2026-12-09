@@ -52,9 +52,11 @@ class FakeAnthropic:
             data = {"items": items}
         elif name == "BuilderBatch":
             data = {"items": [{"i": n, "what": f"thing {n}", "why": "because", "kind": "tool/library"} for n in nums]}
-        elif name == "StorySummary":
+        elif name.startswith("StorySummary"):
             data = {"headline": "Nvidia reinstates its chief executive", "track": "economic", "coverage": "Mostly neutral.",
                     "frames": [{"frame": "Report the return plainly", "outlets": ["New York Times"]}], "builders": None}
+            if "background" in fmt.model_fields:  # story_summary_v6
+                data["background"] = "Nvidia's board reinstated Jensen Huang on 1 Dec" if "Background:" in user else None
         else:
             data = {"sentence": "Market-heavy day; builders shipped agent tools."}
         usage = SimpleNamespace(input_tokens=500, output_tokens=100, cache_read_input_tokens=0, cache_creation_input_tokens=0)
@@ -186,6 +188,51 @@ def test_summary_material_dates_headlines_for_v5(settings):
     assert (big.count("- 2026-11-24 crit"), big.count("- 2026-11-24 pos"), big.count("- 2026-11-24 neu")) == (26, 13, 1)
     assert "40 of 92 outlets shown, each stance in proportion" in big
     assert summarize.dated("story_summary_desk_v2") and not summarize.dated("story_summary_desk_v1")
+
+
+def long_running_store(settings):
+    """The seeded story, run for days: NYT's first headline five days ago and a newer one an hour ago; an early
+    Atlantic headline (its text never goes to a model)."""
+    st = seeded_store(settings)
+    sid = st.conn.execute("SELECT story_id FROM items WHERE id = 'n1'").fetchone()[0]
+    st.upsert_items([news(4, "nyt", "Investor sues Nvidia board over rehiring Huang"),
+                     news(6, "atlantic", "Atlantic early take on Huang"), news(7, "ft", "FT background piece on Nvidia")], NOW)
+    with st.conn:
+        st.conn.execute("UPDATE items SET relevant = 1, story_id = ? WHERE id IN ('n4', 'n6', 'n7')", (sid,))
+        for iid, hours in (("n1", 120), ("n6", 96), ("n7", 72), ("n4", 1)):
+            st.conn.execute("UPDATE items SET published_at = ? WHERE id = ?", (iso(NOW - timedelta(hours=hours)), iid))
+    return st, sid
+
+
+def test_v6_material_leads_with_the_latest_and_keeps_the_rest_as_background(settings):
+    st, sid = long_running_store(settings)
+    split = summarize.recent_split(st, SOURCES, [sid], 36, 8)
+    assert [m["id"] for m in split["recent"]] == ["n4", "n2", "n3"]  # each outlet's latest in the last 36 hours, oldest first
+    assert [m["id"] for m in split["background"]] == ["n1", "n7"]  # one a day before the cut; never the Atlantic's
+    scores = momentum.score_stories(st, settings, SOURCES, NOW)
+    entry = edition.story_entry(st, SOURCES, next(s for s in scores if sid in s.members), 1)
+    text = summarize.recent_material(entry, split, SOURCES)
+    assert text.index("Latest headlines") < text.index("Investor sues Nvidia board") < text.index("Background:")
+    assert text.index("Background:") < text.index("Nvidia board reinstates Jensen Huang as chief executive\n")
+    assert "again" not in text and "Atlantic early" not in text and "(text withheld at the publisher's request): The Atlantic" in text
+    assert "The headline most typical of the whole story:" in text and "Hacker News: Nvidia reinstates Huang" in text
+    # A story younger than the window has no split: it keeps the one dated list.
+    assert summarize.recent_split(st, SOURCES, [sid], 24 * 6, 8) is None
+
+
+def test_v6_summary_stores_the_background_and_the_card_lists_latest_headlines(settings):
+    st, sid = long_running_store(settings)
+    assert settings.analysis.summary_prompt in summarize.RECENT_PROMPTS
+    fake = FakeAnthropic()
+    scores = momentum.score_stories(st, settings, SOURCES, NOW)
+    summarize.summarize_top(st, settings, SOURCES, make_llm(st, fake), scores, NOW)
+    sent = next(c for c in fake.calls if c["output_format"].__name__ == "StorySummaryV6")["messages"][0]["content"]
+    assert "Latest headlines" in sent and "Background:" in sent
+    data = json.loads(st.conn.execute("SELECT data FROM story_summaries WHERE story_id = ?", (sid,)).fetchone()[0])
+    assert data["background"] == "Nvidia's board reinstated Jensen Huang on 1 Dec" and data["recent_since"]
+    entry = edition.story_entry(st, SOURCES, next(s for s in scores if sid in s.members), 1)
+    titles = {c["outlet"]: c["title"] for g in entry["coverage"] for c in g["items"]}
+    assert titles["NYT"] == "Investor sues Nvidia board over rehiring Huang"  # its latest, not its first
 
 
 def test_budget_reached_skips_llm_but_still_ranks(settings):
