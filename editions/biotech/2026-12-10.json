@@ -1,0 +1,4300 @@
+{
+ "generated_at": "2026-12-10T05:39:43+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "A suspected Nipah outbreak in Telangana killed five people and put nearly 700 in quarantine, while US pediatricians urged an earlier measles dose for some traveling infants.",
+ "terms": [
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 6,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "nipah",
+   "label": "Nipah",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "american academy of pediatrics",
+   "label": "American Academy of Pediatrics",
+   "outlets": 5,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "telangana",
+   "label": "Telangana",
+   "outlets": 5,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "measles",
+   "label": "measles",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "covid-19",
+   "label": "Covid-19",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "democrats",
+   "label": "Democrats",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "dr congo",
+   "label": "DR Congo",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "inventiva",
+   "label": "Inventiva",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "jay bhattacharya",
+   "label": "Jay Bhattacharya",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nih",
+   "label": "NIH",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nipah virus",
+   "label": "Nipah virus",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "sanofi",
+   "label": "Sanofi",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "who",
+   "label": "WHO",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-2c0d472b06",
+   "rank": 1,
+   "momentum": 0.3458,
+   "features": {
+    "outlets": 8,
+    "countries": 7,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nipah virus deaths in Telangana, southern India, rise to five as authorities quarantine hundreds of contacts",
+   "track": "technical",
+   "summary": {
+    "headline": "Nipah virus deaths in Telangana, southern India, rise to five as authorities quarantine hundreds of contacts",
+    "track": "technical",
+    "coverage": "Most outlets report the outbreak as a public health emergency, with death and quarantine counts that rise from two to five over three days. Indian outlets stress local surveillance and symptoms, while Gulf News adds the toddy link and CNBC explains the virus's lethality.",
+    "frames": [
+     {
+      "frame": "Report deaths and quarantine numbers as authorities respond to the outbreak",
+      "outlets": [
+       "Daily Maverick",
+       "BusinessWorld",
+       "Dawn",
+       "Al Jazeera",
+       "Free Malaysia Today",
+       "Scroll.in",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Explain symptoms, risk groups and what to know about the virus",
+      "outlets": [
+       "The Hindu",
+       "CNBC"
+      ]
+     },
+     {
+      "frame": "Highlight the scare and investigation into a toddy link",
+      "outlets": [
+       "Gulf News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 8,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 7,
+   "stance": {
+    "-2": 0,
+    "-1": 8,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 5,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 4,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "India quarantines over 400 people after Nipah outbreak deaths",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths",
+       "published_at": "2026-12-09T08:35:14+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "the virus killed four people",
+        "stepped up testing and sanitation drives"
+       ],
+       "rationale": "Reports outbreak deaths and public health response; tone is somewhat alarmed but mostly factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "At least 4 dead in southern India in suspected Nipah outbreak",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-08-at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak",
+       "published_at": "2026-12-08T09:32:49+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "At least four people died"
+       ],
+       "rationale": "Reports deaths from a suspected deadly outbreak, alarming but factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Telangana: 350 under surveillance after two suspected Nipah deaths in Jagtial",
+       "title_en": null,
+       "url": "https://scroll.in/latest/1097607/telangana-350-under-surveillance-after-two-suspected-nipah-deaths-in-jagtial",
+       "published_at": "2026-12-08T06:02:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "350 under surveillance after two suspected Nipah deaths"
+       ],
+       "rationale": "Reports suspected deaths and surveillance measures plainly with mild concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Telangana Nipah virus alert: What are the symptoms, who is at high risk and all you need to know",
+       "title_en": null,
+       "url": "https://www.thehindu.com/news/national/telangana/telangana-nipah-virus-symptoms-prevention-high-risk-all-you-need-to-know/article71789940.ece",
+       "published_at": "2026-12-08T05:37:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "three suspected related deaths",
+        "intensified surveillance"
+       ],
+       "rationale": "Reports outbreak deaths and alert measures with a worried undertone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       2
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nipah kills 5 in southern India, prompting heightened surveillance",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/nipah-virus-death-toll-in-southern-india-rises-to-5-states-step-up-surveillance",
+       "published_at": "2026-12-10T04:28:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "prompting heightened surveillance"
+       ],
+       "rationale": "Plain reporting of an outbreak and surveillance response.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/10/nipah-virus-india-death-quarantine.html",
+       "published_at": "2026-12-10T05:01:40+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "among the most dangerous pathogens circulating in the wild"
+       ],
+       "rationale": "Emphasizes the deadliness of the pathogen with a dramatic framing, though the core report is plain.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Authorities race to contain spread of Nipah virus in southern India",
+       "title_en": null,
+       "url": "https://bworldonline.com/world/2026/12/09/799743/authorities-race-to-contain-spread-of-nipah-virus-in-southern-india",
+       "published_at": "2026-12-09T06:30:17+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Authorities race to contain spread of Nipah virus"
+       ],
+       "rationale": "Reports an outbreak response with an urgent but factual tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Authorities race to contain spread of Nipah virus in southern India",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2050079/authorities-race-to-contain-spread-of-nipah-virus-in-southern-india",
+       "published_at": "2026-12-09T08:33:06+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Authorities race to contain spread of Nipah virus"
+       ],
+       "rationale": "Describes quarantines and deaths in an active outbreak response, mildly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nipah virus scare in Telangana: Four dead, over 400 isolated as India probes toddy link",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/asia/india/nipah-virus-scare-in-telangana-four-dead-over-400-isolated-as-india-probes-toddy-link-1.500775573",
+       "published_at": "2026-12-08T11:42:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Nipah virus scare in Telangana: Four dead, over 400 isolated"
+       ],
+       "rationale": "Reports deaths and isolations from an outbreak with alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "तेलंगाना में निपाह वायरस के दो संदिग्धों की मौत, दो का चल रहा इलाज, संपर्क में आए 50 लोगों की हुई पहचान",
+       "title_en": "Two suspects of Nipah virus die in Telangana, two under treatment, 50 contacts identified",
+       "url": "https://ndtv.in/india/telangana-government-jagtial-district-people-nipah-virus-infected-two-people-died-12432063",
+       "published_at": "2026-12-08T02:42:46+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "निपाह वायरस के दो संदिग्धों की मौत"
+       ],
+       "rationale": "Reports deaths from a spreading virus with alarming framing of contacts.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "PH",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/world/asia/india/nipah-virus-scare-in-telangana-four-dead-over-400-isolated-as-india-probes-toddy-link-1.500775573",
+    "title": "Nipah virus scare in Telangana: Four dead, over 400 isolated as India probes toddy link",
+    "official": false
+   },
+   "items": 18,
+   "entities": [
+    "Andhra Pradesh",
+    "Contagion",
+    "Hyderabad",
+    "India",
+    "Jagtial",
+    "Jagtial district",
+    "MEV-1",
+    "Nipah",
+    "Nipah virus",
+    "Pune",
+    "Telangana",
+    "southern India"
+   ],
+   "terms": [
+    "india",
+    "nipah",
+    "nipah virus",
+    "telangana"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-aee7a7cfdf",
+   "rank": 2,
+   "momentum": 0.2475,
+   "features": {
+    "outlets": 7,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "American Academy of Pediatrics recommends an earlier measles vaccine dose for some infants traveling in the United States",
+   "track": "technical",
+   "summary": {
+    "headline": "American Academy of Pediatrics recommends an earlier measles vaccine dose for some infants traveling in the United States",
+    "track": "technical",
+    "coverage": "Coverage is largely uniform and plainly reports the pediatricians' recommendation, across US outlets and those in South Korea and Argentina. The Washington Post adds context on outbreaks and vaccine hesitancy.",
+    "frames": [
+     {
+      "frame": "Report the pediatricians' early-dose recommendation plainly",
+      "outlets": [
+       "STAT",
+       "The Korea Times",
+       "The Hill",
+       "Infobae",
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Link the advice to spreading outbreaks and the pediatrics group's guidance",
+      "outlets": [
+       "The New York Times"
+      ]
+     },
+     {
+      "frame": "Tie the advice to outbreaks and growing vaccine hesitancy",
+      "outlets": [
+       "The Washington Post"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Babies traveling in U.S. may need early measles shots, doctors say",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/09/babies-traveling-us-may-need-early-measles-shots-doctors-say",
+       "published_at": "2026-12-09T16:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Measles outbreaks and growing vaccine hesitancy are prompting"
+       ],
+       "rationale": "Notes concern about outbreaks and hesitancy while reporting a policy reconsideration.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Extra Measles Shot Urged for Infants Traveling by Air in US",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/pediatricians-advise-early-infant-measles-shots-as-virus-spreads",
+       "published_at": "2026-12-09T19:06:10+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Extra Measles Shot Urged for Infants Traveling by Air in US"
+       ],
+       "rationale": "Neutral reporting of a pediatric group's vaccine recommendation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap",
+       "published_at": "2026-12-09T16:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "advises earlier MMR vaccination for infants"
+       ],
+       "rationale": "Plain reporting of a medical society recommendation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Los médicos recomiendan adelantar la vacunación contra el sarampión en más bebés: ¿quiénes son aptos?",
+       "title_en": "Doctors recommend moving up measles vaccination for more babies: Who is eligible?",
+       "url": "https://www.infobae.com/salud/2026/12/09/los-medicos-recomiendan-adelantar-la-vacunacion-contra-el-sarampion-en-mas-bebes-quienes-son-aptos",
+       "published_at": "2026-12-09T17:15:21+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Los médicos recomiendan adelantar la vacunación contra el sarampión"
+       ],
+       "rationale": "Reports medical recommendations on early measles vaccination.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "US pediatricians urge early measles shots for infants amid outbreaks",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261210/us-pediatricians-urge-early-measles-shots-for-infants-amid-outbreaks",
+       "published_at": "2026-12-09T16:42:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "recommended that parents give their infants an earlier dose of the measles…"
+       ],
+       "rationale": "Reports a medical society's guidance amid measles outbreaks; tone is factual with some concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "As Measles Spreads, Top Pediatrics Group Recommends Early Vaccines for More Babies",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/09/well/measles-vaccines-infants.html",
+       "published_at": "2026-12-09T18:33:55+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "The recommendation, from the American Academy of Pediatrics"
+       ],
+       "rationale": "Reports a professional body's vaccine recommendation factually.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Early measles shot recommended for infants traveling in US",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6268950-infants-traveling-us-early-measles-shot-recommendation",
+       "published_at": "2026-12-09T16:48:41+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "released new recommendations for some infants"
+       ],
+       "rationale": "Plain reporting of new vaccine recommendations.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "AR",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Washington Post",
+    "url": "https://www.washingtonpost.com/health/2026/12/09/babies-traveling-us-may-need-early-measles-shots-doctors-say",
+    "title": "Babies traveling in U.S. may need early measles shots, doctors say",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "American Academy of Pediatrics",
+    "American pediatric group",
+    "MMR",
+    "MMR vaccine",
+    "U.S.",
+    "US",
+    "measles",
+    "sarampión"
+   ],
+   "terms": [
+    "american academy of pediatrics",
+    "measles",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-b8751c999f",
+   "rank": 3,
+   "momentum": 0.1726,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "WHO reports two workers transporting Ebola supplies died in Congo, as the outbreak response continues.",
+   "track": "technical",
+   "summary": {
+    "headline": "WHO reports two workers transporting Ebola supplies died in Congo, as the outbreak response continues.",
+    "track": "technical",
+    "coverage": "Most outlets report the Congo Ebola death toll passing 6,000, with some stressing attacks on health workers. Others report vaccine trials, response costs, modelling and research, and a few warn of insecurity.",
+    "frames": [
+     {
+      "frame": "Report the death toll above 6,000 as a worsening outbreak",
+      "outlets": [
+       "RTÉ",
+       "Free Malaysia Today",
+       "Daily Maverick",
+       "Frankfurter Allgemeine",
+       "MyJoyOnline",
+       "Asharq Al-Awsat (English)",
+       "The Hindu",
+       "Breitbart"
+      ]
+     },
+     {
+      "frame": "Report the start of the Bundibugyo vaccine trials plainly or with hope",
+      "outlets": [
+       "Al Jazeera",
+       "Premium Times",
+       "Deutsche Welle"
+      ]
+     },
+     {
+      "frame": "Focus on violence and insecurity hampering the response",
+      "outlets": [
+       "France 24",
+       "Observador",
+       "Anadolu Agency",
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Report research, modelling and funding needs for the response",
+      "outlets": [
+       "TASS",
+       "Folha de S.Paulo",
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 9,
+      "-1": 4,
+      "0": 11,
+      "1": 2,
+      "2": 0,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 12,
+    "-1": 6,
+    "0": 12,
+    "1": 2,
+    "2": 0,
+    "unclear": 7,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 6,
+    "0": 6,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347257",
+       "published_at": "2026-11-30T10:12:38+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Deaths in Congo’s Ebola Outbreak Reach 6,000 as Health Workers Endure Attacks"
+       ],
+       "rationale": "Reports deaths and attacks on health workers, an alarming situation stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-11-29-ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "published_at": "2026-11-29T21:35:02+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "has killed more than 6,000 people",
+        "continues to outpace containment efforts"
+       ],
+       "rationale": "Reports the rising Ebola death toll and that containment is struggling, in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Kongo: Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+       "title_en": "Congo: more than 6,000 dead so far in Ebola epidemic",
+       "url": "https://www.faz.net/aktuell/gesellschaft/gesundheit/ebola-epidemie-im-kongo-mehr-als-6000-tote-accg-201728890.html",
+       "published_at": "2026-11-30T01:30:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Bereits mehr als 6000 Tote durch Ebola-Epidemie",
+        "Die Todesrate bei dem Ausbruch"
+       ],
+       "rationale": "Reports the death toll and case fatality rate plainly, though the subject is grave.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, govt data show",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/11/29/ebola-deaths-in-congo-exceed-6-000-government-data-show",
+       "published_at": "2026-11-29T15:31:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "the outbreak has been spreading and killing twice as quickly",
+        "more than 60% of deaths continue to happen outside treatment centres"
+       ],
+       "rationale": "Reports official data on accelerating Ebola deaths and gaps in treatment without editorializing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/ebola-deaths-in-congo-exceed-6000-government-data-show",
+       "published_at": "2026-11-30T04:50:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The Ebola outbreak in the Democratic Republic of Congo has killed more…"
+       ],
+       "rationale": "Reports a grave death toll plainly; the severity itself makes the tone alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO reports deaths of 2 workers transporting Ebola supplies in DR Congo",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/health/who-reports-deaths-of-2-workers-transporting-ebola-supplies-in-dr-congo/4149541",
+       "published_at": "2026-12-06T12:49:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Insecurity remains the 'biggest obstacle' to bringing the Ebola outbreak under control"
+       ],
+       "rationale": "Reports WHO's assessment of obstacles to outbreak control plainly, with worry from deaths.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "DR Congo violence worsening Ebola outbreak – WHO",
+       "title_en": null,
+       "url": "https://businessday.ng/health/article/dr-congo-violence-worsening-ebola-outbreak-who",
+       "published_at": "2026-12-06T20:07:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "escalating violence and armed conflict in the eastern Democratic Republic of the…"
+       ],
+       "rationale": "WHO warns violence is worsening an Ebola outbreak, a concerned tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fighting in eastern Congo forces Ebola workers to evacuate, disrupts outbreak response",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261126-fighting-in-eastern-congo-forces-ebola-workers-to-evacuate-disrupts-outbreak-response",
+       "published_at": "2026-11-26T14:20:13+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Fighting in eastern Congo forces Ebola workers to evacuate",
+        "disrupted efforts to contain the deadliest outbreak"
+       ],
+       "rationale": "Reports disruption of Ebola response with worried tone but largely factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ataques a equipas de saúde agravam surto de Ébola no Congo",
+       "title_en": "Attacks on health teams worsen Ebola outbreak in Congo",
+       "url": "https://observador.pt/2026/11/30/ataques-a-equipas-de-saude-agravam-surto-de-ebola-no-congo",
+       "published_at": "2026-11-30T12:32:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ataques a equipas de saúde agravam surto de Ébola no Congo"
+       ],
+       "rationale": "Plainly reports attacks worsening an Ebola outbreak, a grave but descriptive event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "PT",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Uganda starts mRNA Ebola vaccine trial in first for Africa",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/28/uganda-starts-mrna-ebola-vaccine-trial-in-first-for-africa",
+       "published_at": "2026-11-28T07:22:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The trial targets the less common Bundibugyo strain"
+       ],
+       "rationale": "Factually reports a vaccine trial launch without overstating results.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Estudo explica por que vírus Ebola é muito mais letal em pessoas",
+       "title_en": "Study explains why Ebola virus is much more lethal in people",
+       "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/11/estudo-explica-por-que-virus-ebola-e-muito-mais-letal-em-pessoas.shtml",
+       "published_at": "2026-11-26T09:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "parte da explicação para isso pode estar nos agregados"
+       ],
+       "rationale": "Reports a research finding with hedged explanation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "L'Inserm a mené une modélisation du virus Ebola pour freiner l'épidémie en République démocratique du Congo",
+       "title_en": "Inserm modelled the Ebola virus to curb the epidemic in the Democratic Republic of the Congo | By cross-referencing air and land mobility data with the state of health systems, researchers identified eleven African countries at high risk of importing the virus. This work",
+       "url": "https://www.franceinfo.fr/sante/maladie/ebola/l-inserm-a-mene-une-modelisation-du-virus-ebola-pour-freiner-l-epidemie-en-republique-democratique-du-congo_8309883.html",
+       "published_at": "2026-12-01T17:30:35+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ces travaux permettent d'orienter les priorités de surveillance sanitaire"
+       ],
+       "rationale": "Plainly describes modelling research informing surveillance priorities.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola: DRC begins trial of experimental vaccine against deadly Bundibugyo strain",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/929446-ebola-drc-begins-trial-of-experimental-vaccine-against-deadly-bundibugyo-strain.html",
+       "published_at": "2026-12-02T07:34:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "DRC begins trial of experimental vaccine"
+       ],
+       "rationale": "Reports the start of a vaccine trial plainly without judging it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in DR Congo exceed 6,000, govt data shows",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/world/2026/1129/1601054-dr-congo-ebola",
+       "published_at": "2026-11-29T12:34:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Democratic Republic of ‌Congo ⁠has recorded more than 6,000 deaths"
+       ],
+       "rationale": "Reports the Ebola death toll from government data without editorial judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Moderna begins testing Ebola vaccine in DR Congo",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/09/2026/us-healthcare-giant-moderna-tests-ebola-vaccine-in-dr-congo",
+       "published_at": "2026-12-09T12:00:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Moderna begins testing Ebola vaccine in DR Congo"
+       ],
+       "rationale": "Plain report of a vaccine trial start, with outbreak context stated factually.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "African Union, WHO estimate cost of Ebola response in Africa at nearly $1.6 billion",
+       "title_en": null,
+       "url": "https://tass.com/society/2224841",
+       "published_at": "2026-11-25T16:20:54+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The current outbreak is the largest on record caused by the Bundibugyo…"
+       ],
+       "rationale": "Plainly reports cost estimates and outbreak size without editorial judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "New hope in DRC after introduction of trial Ebola vaccine",
+       "title_en": null,
+       "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-04T08:21:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "New hope in DRC after introduction of trial Ebola vaccine",
+        "Survivors say the research is giving them hope."
+       ],
+       "rationale": "Reports a trial vaccine rollout with hopeful community reaction, stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola Deaths in Congo’s Runaway Outbreak Soar to 6,000+ as Health Workers Attacked",
+       "title_en": null,
+       "url": "https://www.breitbart.com/europe/2026/11/30/ebola-deaths-in-congos-runaway-outbreak-soar-to-6000-as-health-workers-attacked",
+       "published_at": "2026-11-30T12:07:54+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Ebola Deaths in Congo’s Runaway Outbreak Soar",
+        "health workers endure attacks"
+       ],
+       "rationale": "Alarming language on a deadly outbreak and attacks on health workers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Varnar: Ebolan kan bli omöjlig att stoppa",
+       "title_en": "Warning: Ebola could become impossible to stop",
+       "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80889",
+       "published_at": "2026-12-06T13:08:31+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Varnar: Ebolan kan bli omöjlig att stoppa"
+       ],
+       "rationale": "Warns Ebola could become impossible to stop, an alarmed headline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola deaths in Congo exceed 6,000, government data show",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/ebola-deaths-in-congo-exceed-6000-government-data-show/article71760748.ece",
+       "published_at": "2026-11-30T11:27:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "several health workers were trapped inside a hospital for three days amid…"
+       ],
+       "rationale": "Reports health workers trapped amid fighting, an alarming humanitarian event stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/africa/escalating-fighting-hampers-ebola-response-in-dr-congo-as-cases-near-13-000-who/4152508",
+    "title": "Escalating fighting hampers Ebola response in DR Congo as cases near 13,000: WHO",
+    "official": false
+   },
+   "items": 39,
+   "entities": [
+    "Africa",
+    "African Union",
+    "Augustin Muhindo",
+    "Bundibugyo",
+    "Bundibugyo virus",
+    "Butembo",
+    "ChAdOx1 BDBV",
+    "Congo",
+    "DR Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo",
+    "Demokratische Republik Kongo",
+    "Ebola",
+    "Ebola Bundibugyo",
+    "HIV",
+    "Inserm",
+    "Ituri",
+    "Kivu do Norte",
+    "Lancet",
+    "Lassa fever",
+    "Ministry of Health",
+    "Moderna",
+    "Niger",
+    "Nigeria",
+    "OMS",
+    "ONU",
+    "Organisation mondiale de la santé",
+    "Premium Times Nigeria",
+    "RDC",
+    "República Democrática do Congo",
+    "Reuters",
+    "République démocratique du Congo",
+    "Serum Institute of India",
+    "U.N.",
+    "Uganda",
+    "University of Oxford",
+    "WHO",
+    "World Health Organization",
+    "Zika",
+    "mRNA",
+    "vírus Ebola",
+    "ébola"
+   ],
+   "terms": [
+    "dr congo",
+    "nigeria",
+    "who"
+   ],
+   "narrative": {
+    "id": "s-b8751c999f",
+    "days": 16,
+    "first": "2026-11-25",
+    "last": "2026-12-10",
+    "outlets": 20,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -1.29
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 12,
+     "-1": 6,
+     "0": 12,
+     "1": 2,
+     "2": 0,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "mean": -0.88
+   }
+  },
+  {
+   "id": "s-b15c8b4db4",
+   "rank": 4,
+   "momentum": 0.1606,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Council of the EU adopted a recommendation on preventing cardiovascular disease across Europe.",
+   "track": "political",
+   "summary": {
+    "headline": "The Council of the EU adopted a recommendation on preventing cardiovascular disease across Europe.",
+    "track": "political",
+    "coverage": "Italian and Polish outlets all report the EU recommendation on cardiovascular prevention. Il Sole 24 Ore stresses the scale of the disease, while ANSA and Rzeczpospolita present the recommendation as a step to cut early deaths.",
+    "frames": [
+     {
+      "frame": "Present the recommendation as an EU push to prevent heart disease and early deaths",
+      "outlets": [
+       "ANSA",
+       "Rzeczpospolita"
+      ]
+     },
+     {
+      "frame": "Report cardiovascular disease as the leading cause of death, with prevention and innovation as priorities",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Malattie cardiovascolari: prevenzione e innovazione le priorità dell’Europa",
+       "title_en": "Cardiovascular diseases: prevention and innovation are Europe's priorities",
+       "url": "https://www.ilsole24ore.com/art/malattie-cardiovascolari-prevenzione-e-innovazione-priorita-dell-europa-AJplGwfC",
+       "published_at": "2026-12-08T18:24:59+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "La principale causa di morte nell’Ue",
+        "prevenzione e innovazione le priorità"
+       ],
+       "rationale": "Statistical overview of cardiovascular disease and European priorities, reported plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Prevenire le malattie cardiovascolari priorità in Europa",
+       "title_en": "Preventing cardiovascular disease a priority in Europe",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/08/prevenire-le-malattie-cardiovascolari-priorita-in-europa_d4e43d98-ea72-4af4-b3be-a8c3132440d1.html",
+       "published_at": "2026-12-09T09:11:58+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Adottata la Raccomandazione del Consiglio Ue.",
+        "'passo importante'"
+       ],
+       "rationale": "Welcomes an EU recommendation on cardiovascular prevention as an important step.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Europa chce wyprzedzić zawał. Nowe zalecenia dotyczą badań milionów Europejczyków",
+       "title_en": "Europe wants to get ahead of heart attacks. New guidelines cover screening of millions of Europeans",
+       "url": "https://www.rp.pl/profilaktyka/art45613101-europa-chce-wyprzedzic-zawal-nowe-zalecenia-dotycza-badan-milionow-europejczykow",
+       "published_at": "2026-12-09T15:35:23+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Unia Europejska zamierza ograniczyć przedwczesną umieralność"
+       ],
+       "rationale": "Describes EU screening recommendations aimed at reducing heart disease deaths, positively framed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://www.ilsole24ore.com/art/malattie-cardiovascolari-prevenzione-e-innovazione-priorita-dell-europa-AJplGwfC",
+    "title": "Cardiovascular diseases: prevention and innovation are Europe's priorities",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Europa",
+    "Eurostat",
+    "Italia",
+    "Schillaci",
+    "Ue",
+    "Unia Europejska"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9b9dc1fd5e",
+   "rank": 5,
+   "momentum": 0.1567,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Doctors and outlets examine whether evidence supports magnesium supplements for sleep and anxiety, as the supplements gain popularity.",
+   "track": "technical",
+   "summary": {
+    "headline": "Doctors and outlets examine whether evidence supports magnesium supplements for sleep and anxiety, as the supplements gain popularity.",
+    "track": "technical",
+    "coverage": "Both outlets, one in New Zealand and one in the US, take a skeptical view of magnesium supplement claims. Coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Question whether evidence backs magnesium supplement claims for sleep and anxiety",
+      "outlets": [
+       "1News (TVNZ)",
+       "Fox News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Magnesium sleep craze faces new scrutiny as doctors weigh the evidence",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/magnesium-sleep-craze-faces-new-scrutiny-doctors-weigh-evidence",
+       "published_at": "2026-12-09T23:05:17+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "show limited evidence for sleep and anxiety"
+       ],
+       "rationale": "Questions the evidence behind magnesium supplements.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Does the evidence for magnesium supplements match the hype?",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/10/does-the-evidence-for-magnesium-supplements-match-the-hype",
+       "published_at": "2026-12-09T17:00:06+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Does the evidence for magnesium supplements match the hype?"
+       ],
+       "rationale": "Questions wellness claims about magnesium against the evidence.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Fox News",
+    "url": "https://www.foxnews.com/health/magnesium-sleep-craze-faces-new-scrutiny-doctors-weigh-evidence",
+    "title": "Magnesium sleep craze faces new scrutiny as doctors weigh the evidence",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "magnesium oxide",
+    "magnesium supplements"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-505366c70d",
+   "rank": 6,
+   "momentum": 0.1533,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Roche agrees to acquire multiple sclerosis drug developer Progentos Therapeutics in a deal worth up to $1.45 billion.",
+   "track": "economic",
+   "summary": {
+    "headline": "Roche agrees to acquire multiple sclerosis drug developer Progentos Therapeutics in a deal worth up to $1.45 billion.",
+    "track": "economic",
+    "coverage": "Coverage is mostly uniform: Bloomberg and pharmaphorum report the deal plainly. BioPharma Dive, also US-based, stresses the size of the possible payout.",
+    "frames": [
+     {
+      "frame": "Report the acquisition and its price plainly",
+      "outlets": [
+       "Bloomberg",
+       "pharmaphorum"
+      ]
+     },
+     {
+      "frame": "Stress the deal's potential billion-dollar-plus value",
+      "outlets": [
+       "BioPharma Dive"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Roche Buys US Biotech Progentos for as Much as $1.45 Billion",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-09/roche-buys-us-biotech-progentos-for-as-much-as-1-45-billion",
+       "published_at": "2026-12-09T12:36:55+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Roche Holding AG bought Progentos Therapeutics"
+       ],
+       "rationale": "Factual report of an acquisition deal without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pharmaphorum",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Roche buys MS drug developer Progentos for $1.45bn",
+       "title_en": null,
+       "url": "https://pharmaphorum.com/news/roche-buys-ms-drug-developer-progentos-145bn",
+       "published_at": "2026-12-09T13:10:23+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Roche buys MS drug developer Progentos for $1.45bn"
+       ],
+       "rationale": "Plain report of an acquisition.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Roche to acquire multiple sclerosis drugmaker Progentos in potentially billion-dollar-plus deal",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/roche-progentos-acquisition-deal-ms-biotech-drug/876781",
+       "published_at": "2026-12-09T12:18:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "could be worth up to $1.45 billion"
+       ],
+       "rationale": "Reports an acquisition deal framed as a large opportunity for Roche.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/roche-buys-us-biotech-progentos-for-as-much-as-1-45-billion",
+    "title": "Roche Buys US Biotech Progentos for as Much as $1.45 Billion",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Phil.Taylor",
+    "Progentos",
+    "Progentos Therapeutics",
+    "Roche",
+    "Roche Holding AG",
+    "multiple sclerosis"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e7db377d6b",
+   "rank": 7,
+   "momentum": 0.1505,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Bharat Biotech and Biofabri plan a Phase III trial of the MTBVAC tuberculosis vaccine in India.",
+   "track": "technical",
+   "summary": {
+    "headline": "Bharat Biotech and Biofabri plan a Phase III trial of the MTBVAC tuberculosis vaccine in India.",
+    "track": "technical",
+    "coverage": "Four outlets in India and Peru report the planned late-stage trial. Indian outlets such as The Hindu report it plainly, while others stress the 26,000-person trial size, the Spanish origin of the vaccine or the 2031 launch goal.",
+    "frames": [
+     {
+      "frame": "Present the trial as promising news for India's TB fight",
+      "outlets": [
+       "The Economic Times",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Report the planned Phase III trial plainly",
+      "outlets": [
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Highlight the Spanish vaccine and its testing on 26,000 volunteers",
+      "outlets": [
+       "El Comercio"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Bharat Biotech plans Phase III trial of tuberculosis vaccine in India",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/bharat-biotech-plans-phase-iii-trial-of-tuberculosis-vaccine-in-india/article71791787.ece",
+       "published_at": "2026-12-08T16:34:38+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Bharat Biotech plans Phase III trial of tuberculosis vaccine"
+       ],
+       "rationale": "Neutral announcement of a planned trial.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "El Comercio",
+       "country": "PE",
+       "kind": "news",
+       "lang": "es",
+       "title": "La vacuna española contra la tuberculosis se probará en más de 26.000 voluntarios en India",
+       "title_en": "Spain's tuberculosis vaccine to be tested on over 26,000 volunteers in India",
+       "url": "https://elcomercio.pe/tecnologia/ciencias/la-vacuna-espanola-contra-la-tuberculosis-se-probara-en-mas-de-26000-voluntarios-en-india-espana-ciencias-biofabri-bharat-biotech-noticia",
+       "published_at": "2026-12-09T20:59:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "La vacuna española contra la tuberculosis se probará",
+        "El mundo no puede permitirse esperar"
+       ],
+       "rationale": "Reports a planned large trial with an urgent quote, mildly optimistic.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Bharat Biotech, Biofabri to start late-stage TB vaccine trial in India, eye 2031 launch",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/bharat-biotech-biofabri-to-start-late-stage-tb-vaccine-trial-in-india-eye-2031-launch/articleshow/136555118.cms",
+       "published_at": "2026-12-08T09:19:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "late-stage efficacy trial",
+        "aims to launch the vaccine by 2031"
+       ],
+       "rationale": "Describes planned trial and launch targets factually with mild optimism.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "टीबी के खिलाफ भारत को मिल सकती है नई वैक्सीन, 26 हजार से ज्यादा लोगों पर होगा ट्रायल, जानें कितनी खास है MTBVAC",
+       "title_en": "India may get a new TB vaccine; trial on over 26,000 people, how special is MTBVAC",
+       "url": "https://ndtv.in/health/new-tb-vaccine-mtbvac-bharat-biotech-phase-3-trial-2027-india-12438852",
+       "published_at": "2026-12-09T09:01:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "तीसरे चरण का ट्रायल"
+       ],
+       "rationale": "Reports an upcoming phase three trial of a TB vaccine with measured wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       2
+      ],
+      [
+       "PE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/health/bharat-biotech-plans-phase-iii-trial-of-tuberculosis-vaccine-in-india/article71791787.ece",
+    "title": "Bharat Biotech plans Phase III trial of tuberculosis vaccine in India",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Bharat Biotech",
+    "Biofabri",
+    "España",
+    "ICMR",
+    "India",
+    "MTBVAC",
+    "tuberculosis"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5407559d0e",
+   "rank": 8,
+   "momentum": 0.1372,
+   "features": {
+    "outlets": 0,
+    "countries": 0,
+    "hn_points": 110.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Hacker News users discussed a report linking the cold sore virus to Alzheimer's disease",
+   "track": "technical",
+   "summary": {
+    "headline": "Hacker News users discussed a report linking the cold sore virus to Alzheimer's disease",
+    "track": "technical",
+    "coverage": null,
+    "frames": [],
+    "builders": "A Hacker News post titled \"Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease\" drew 110 points and 50 comments.",
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 0,
+   "countries": 0,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [],
+   "builders": {
+    "hn": [
+     {
+      "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+      "url": "https://news.ycombinator.com/item?id=50831834",
+      "points": 110,
+      "comments": 50,
+      "about": "A discussion of a post on sciencealert.com."
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 110 points, 50 comments",
+   "source": {
+    "outlet": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50831834",
+    "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-41685f433b",
+   "rank": 9,
+   "momentum": 0.1367,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Analysis suggests physical activity may lower the risk of relapses in people with multiple sclerosis",
+   "track": "technical",
+   "summary": {
+    "headline": "Analysis suggests physical activity may lower the risk of relapses in people with multiple sclerosis",
+    "track": "technical",
+    "coverage": "Both outlets, one Italian and one Argentine, report the finding as a health benefit of exercise. La Repubblica words it as a possibility, while Infobae states it more directly.",
+    "frames": [
+     {
+      "frame": "Present exercise as a possible way to reduce relapse risk",
+      "outlets": [
+       "la Repubblica"
+      ]
+     },
+     {
+      "frame": "State plainly that exercise prevents relapses in multiple sclerosis",
+      "outlets": [
+       "Infobae"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El ejercicio físico previene las recaídas en personas con esclerosis múltiple",
+       "title_en": "Exercise prevents relapses in people with multiple sclerosis",
+       "url": "https://www.infobae.com/salud/2026/12/09/el-ejercicio-fisico-previene-las-recaidas-en-personas-con-esclerosis-multiple",
+       "published_at": "2026-12-09T16:00:44+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "El ejercicio físico previene las recaídas en personas con esclerosis múltiple"
+       ],
+       "rationale": "Reports an exercise finding plainly, though the word previene is somewhat firm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Sclerosi multipla, l'attività fisica riduce il rischio di ricadute",
+       "title_en": "Multiple sclerosis, physical activity reduces the risk of relapses | A new analysis suggests that exercise is not only a tool to improve symptoms, but could reduce the risk that the disease",
+       "url": "https://www.repubblica.it/salute/dossier/labrevolution/2026/12/09/news/sclerosi_multipla_l_attivita_fisica_riduce_il_rischio_di_ricadute-425782397",
+       "published_at": "2026-12-09T11:40:20+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "l'esercizio fisico non sia solo uno strumento"
+       ],
+       "rationale": "Reports an analysis linking exercise to lower relapse risk, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "la Repubblica",
+    "url": "https://www.repubblica.it/salute/dossier/labrevolution/2026/12/09/news/sclerosi_multipla_l_attivita_fisica_riduce_il_rischio_di_ricadute-425782397",
+    "title": "Multiple sclerosis, physical activity reduces the risk of relapses | A new analysis suggests that exercise is not only a tool to improve symptoms, but could reduce the risk that the disease",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Healthday",
+    "esclerosis múltiple",
+    "sclerosi multipla"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-7657d3122d",
+   "rank": 10,
+   "momentum": 0.1359,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A large study published online by the British Journal of Sports Medicine links short bursts of intense activity to lower dementia risk",
+   "track": "technical",
+   "summary": {
+    "headline": "A large study published online by the British Journal of Sports Medicine links short bursts of intense activity to lower dementia risk",
+    "track": "technical",
+    "coverage": "Both outlets report the same study. ANSA in Italy states the two-minute figure as a firm result, while La Presse in Canada says short bursts 'could' reduce risk.",
+    "frames": [
+     {
+      "frame": "State the two-minute daily benefit as a firm result",
+      "outlets": [
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Report the study with cautious, hedged wording",
+      "outlets": [
+       "La Presse"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "La Presse",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Étude | De courtes périodes d’activité physique pourraient réduire le risque de démence",
+       "title_en": "Study | Short bursts of physical activity could reduce the risk of dementia",
+       "url": "https://www.lapresse.ca/actualites/sciences/2026-12-09/etude/de-courtes-periodes-d-activite-physique-pourraient-reduire-le-risque-de-demence.php",
+       "published_at": "2026-12-09T15:42:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "une vaste étude publiée en ligne par le British"
+       ],
+       "rationale": "Plain reporting of a large study's findings without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Demenza, due minuti di attività fisica intensa al giorno riducono il rischio",
+       "title_en": "Dementia: two minutes of intense physical activity a day reduces the risk",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/stili_di_vita/2026/12/09/demenza-due-minuti-di-attivita-fisica-intensa-al-giorno-riducono-il-rischio_9a83e2bd-3f30-4a77-a688-3d4511b15a91.html",
+       "published_at": "2026-12-09T09:11:29+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "due minuti di attività fisica intensa al giorno riducono il rischio",
+        "potrebbero dimezzarlo"
+       ],
+       "rationale": "Presents a finding as a promising risk reduction, with an upbeat framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "La Presse",
+    "url": "https://www.lapresse.ca/actualites/sciences/2026-12-09/etude/de-courtes-periodes-d-activite-physique-pourraient-reduire-le-risque-de-demence.php",
+    "title": "Study | Short bursts of physical activity could reduce the risk of dementia",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "British Journal of Sports Medicine"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-71b750ce4b",
+   "rank": 11,
+   "momentum": 0.1349,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The PJ.2.1 COVID-19 variant, nicknamed Perijove, has been detected in a growing number of countries and is under WHO monitoring.",
+   "track": "technical",
+   "summary": {
+    "headline": "The PJ.2.1 COVID-19 variant, nicknamed Perijove, has been detected in a growing number of countries and is under WHO monitoring.",
+    "track": "technical",
+    "coverage": "Most outlets explain the variant, its spread and symptoms, with the WHO's monitoring noted. Outlets in Pakistan, Indonesia and Taiwan report national case status. Colombian, Brazilian, Italian, South African and Qatari outlets stress risk, transmissibility or travel.",
+    "frames": [
+     {
+      "frame": "Explain what the variant is, its symptoms and low global risk",
+      "outlets": [
+       "The Hindu",
+       "The Hill",
+       "El Financiero"
+      ]
+     },
+     {
+      "frame": "Stress possible risk, faster spread and travel concerns",
+      "outlets": [
+       "Semana",
+       "IOL",
+       "Al Jazeera",
+       "Exame",
+       "la Repubblica"
+      ]
+     },
+     {
+      "frame": "Report whether the variant has reached their own country",
+      "outlets": [
+       "Taipei Times",
+       "Dawn",
+       "Antara"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 5,
+      "0": 7,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 5,
+    "0": 7,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 4,
+    "0": 7,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread",
+       "published_at": "2026-12-07T20:17:46+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The latest fast-growing COVID-19 variant has been detected"
+       ],
+       "rationale": "Factual reporting on a new variant spread, mildly alerting in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Nova variante da Covid-19 pode ser mais transmissível; entenda o que muda",
+       "title_en": "New Covid-19 variant may be more transmissible; here's what changes | Doctors in the United States report an increase in cases amid low vaccination uptake and the approach of winter in the Northern Hemisphere",
+       "url": "https://exame.com/ciencia/nova-variante-da-covid-19-pode-ser-mais-transmissivel-entenda-o-que-muda",
+       "published_at": "2026-12-09T12:05:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Nova variante da Covid-19 pode ser mais transmissível",
+        "em meio à baixa adesão à vacinação"
+       ],
+       "rationale": "Reports a more transmissible variant and low vaccination uptake with some concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "New Covid-19 variant PJ.2.1 detected in 18 countries: what travellers need to know",
+       "title_en": null,
+       "url": "https://iol.co.za/sundayindependent/lifestyle/2026-12-05-new-covid-19-variant-pj21-detected-in-18-countries-what-travellers-need-to-know",
+       "published_at": "2026-12-05T10:28:48+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "New Covid-19 variant PJ.2.1 detected in 18 countries"
+       ],
+       "rationale": "Alerts travellers to a new variant with precautions, worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi",
+       "title_en": "Covid: profile of the new Perijove variant, how fast it spreads and its symptoms",
+       "url": "https://www.repubblica.it/salute/2026/12/09/news/covid_nuova_variante_perijove_sintomi-425783014",
+       "published_at": "2026-12-09T15:19:12+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Avanza negli Stati Uniti e in Europa, è sotto osservazione",
+        "Ha un’alta capacità di contagio"
+       ],
+       "rationale": "Warns about a spreading variant with alarm-leaning quotes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante del covid-19 llega a 21 países: ¿qué se sabe, cuáles son los riesgos y qué advierte la OMS?",
+       "title_en": "New COVID-19 Variant Reaches 21 Countries: What Is Known, What the Risks Are, and What Does the WHO Warn?",
+       "url": "https://www.semana.com/salud/articulo/nueva-variante-del-covid-19-llega-a-21-paises-que-se-sabe-cuales-son-los-riesgos-y-que-advierte-la-oms/202647",
+       "published_at": "2026-12-02T15:29:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "qué advierte la OMS"
+       ],
+       "rationale": "Reports spread of a COVID variant and WHO warnings, raising some concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indonesia detects no cases of PJ.2.1 COVID-19 variant: Ministry",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/448175/indonesia-detects-no-cases-of-pj21-covid-19-variant-ministry",
+       "published_at": "2026-12-07T12:10:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "no cases of the COVID-19 PJ.2.1 variant have been detected"
+       ],
+       "rationale": "Plain ministry statement reporting absence of cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+       "published_at": "2026-12-07T10:30:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "No case of a new coronavirus variant"
+       ],
+       "rationale": "Plain statement that no cases were detected.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante de COVID-19, ‘hija’ de ómicron: ¿Hay casos en México y cuáles son los síntomas?",
+       "title_en": "New COVID-19 variant, 'daughter' of omicron: Are there cases in Mexico and what are the symptoms? | The WHO is monitoring PJ.2.1, known as 'Perijove', a new COVID-19 variant related to",
+       "url": "https://www.elfinanciero.com.mx/salud/2026/12/05/nueva-variante-de-covid-19-hija-de-omicron-hay-casos-en-mexico-y-cuales-son-los-sintomas",
+       "published_at": "2026-12-05T23:04:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "La OMS mantiene bajo vigilancia a PJ.2.1"
+       ],
+       "rationale": "Plain reporting that WHO is monitoring a new COVID variant.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "Taiwan reports its first case of PJ.2.1 COVID-19",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868925",
+       "published_at": "2026-12-05T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Taiwan reports its first case of PJ.2.1 COVID-19"
+       ],
+       "rationale": "Plain report of a first detected case.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New COVID-19 variant Perijove is spreading in US: What to know",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know",
+       "published_at": "2026-12-04T17:46:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "but so far, it does not appear to cause more severe illness"
+       ],
+       "rationale": "Plain reporting with reassuring factual limits stated.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is PJ.2.1, or ‘Perijove’, the new Covid-19 variant? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/what-is-pj21-or-perijove-the-new-covid-19-variant-explained/article71776645.ece",
+       "published_at": "2026-12-04T13:02:39+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "under WHO monitoring with low global risk"
+       ],
+       "rationale": "Plain reporting of a variant under monitoring with low stated risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MX",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "TW",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know",
+    "title": "New COVID-19 variant Perijove is spreading in US: What to know",
+    "official": false
+   },
+   "items": 12,
+   "entities": [
+    "Burioni",
+    "Canada",
+    "Covid-19",
+    "Estados Unidos",
+    "Europa",
+    "Health Ministry",
+    "Hemisfério Norte",
+    "India",
+    "Indonesia",
+    "México",
+    "National Institute for Communicable Diseases",
+    "National Institutes of Health",
+    "OMS",
+    "PJ.2.1",
+    "Pakistan",
+    "Perijove",
+    "Pregliasco",
+    "South Africa",
+    "Stati Uniti",
+    "Taiwan",
+    "U.S.",
+    "US",
+    "WHO",
+    "World Health Organisation",
+    "covid-19",
+    "ómicron"
+   ],
+   "terms": [
+    "covid-19",
+    "india",
+    "us",
+    "who"
+   ],
+   "narrative": {
+    "id": "s-71b750ce4b",
+    "days": 8,
+    "first": "2026-12-02",
+    "last": "2026-12-09",
+    "outlets": 11,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 7,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -0.42
+   }
+  },
+  {
+   "id": "s-d2107c6a98",
+   "rank": 12,
+   "momentum": 0.1295,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "NIH director says he would step down if political pressure kept the agency from carrying out its research mission",
+   "track": "political",
+   "summary": {
+    "headline": "NIH director says he would step down if political pressure kept the agency from carrying out its research mission",
+    "track": "political",
+    "coverage": "Both outlets, STAT and The Hill, are US news outlets and report the remark in a similar, plain way. Coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the NIH director's resignation pledge plainly",
+      "outlets": [
+       "STAT",
+       "The Hill"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference",
+       "published_at": "2026-12-09T18:29:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "NIH director says he would step down if political pressure derailed agency’s…"
+       ],
+       "rationale": "Plain reporting of a statement by the NIH director about political pressure.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "NIH director says he'll 'step down' if he can't keep political pressures out of research",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6269437-bhattacharya-nih-resignation-threat",
+       "published_at": "2026-12-09T19:14:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "would resign if he fails to facilitate scientific research free from political…"
+       ],
+       "rationale": "Reports a director's statement on political pressure in research, factually.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/12/09/nih-director-jay-bhattacharya-would-resign-over-political-interference",
+    "title": "STAT+: NIH director says he would step down if political pressure derailed agency’s mission",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Jay Bhattacharya",
+    "NIH",
+    "Trump administration"
+   ],
+   "terms": [
+    "jay bhattacharya",
+    "nih"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 12.1235,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 5,
+  "items": [
+   {
+    "id": "s-b8751c999f",
+    "headline": "WHO reports two workers transporting Ebola supplies died in Congo, as the outbreak response continues.",
+    "first": "2026-11-25",
+    "last": "2026-12-10",
+    "days": 16,
+    "covered": 14,
+    "streak": 7,
+    "ongoing": true,
+    "outlets": 20,
+    "countries": 16,
+    "mean": -0.88,
+    "first_mean": -1.33,
+    "last_mean": -1.75,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 12,
+     "-1": 6,
+     "0": 12,
+     "1": 2,
+     "2": 0,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -1.29
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-5cd5909623",
+    "headline": "Health authorities in several countries released HIV figures around World AIDS Day, including Brazil, Portugal, Chile, Argentina and Russia.",
+    "first": "2026-11-25",
+    "last": "2026-12-09",
+    "days": 15,
+    "covered": 13,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 32,
+    "countries": 21,
+    "mean": -0.36,
+    "first_mean": -0.33,
+    "last_mean": -1.0,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 7,
+     "-1": 22,
+     "0": 15,
+     "1": 15,
+     "2": 0,
+     "unclear": 13,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 23,
+      "mean": -0.27
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-71b750ce4b",
+    "headline": "The WHO is monitoring PJ.2.1, a new COVID-19 variant nicknamed Perijove, which has been detected in about 20 countries.",
+    "first": "2026-12-02",
+    "last": "2026-12-09",
+    "days": 8,
+    "covered": 7,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 11,
+    "countries": 11,
+    "mean": -0.42,
+    "first_mean": 0.0,
+    "last_mean": -0.33,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 7,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.2,
+   "technical": -0.22,
+   "political": -0.07,
+   "economic": -0.33
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-10",
+  "outlets": 20,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.58,
+     "technical": null,
+     "political": -0.17,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": -0.07,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": -0.09,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-10",
+  "at": "2026-12-11T05:40:04+00:00"
+ }
+}
