@@ -1,0 +1,3646 @@
+{
+ "generated_at": "2026-12-11T05:40:04+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The European Commission proposed banning cages for laying hens within 12 years, European farmers planned a Brussels protest for 10 December, and EU talks on the 2028-2034 farm budget slipped to January.",
+ "terms": [
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 6,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "south africa",
+   "label": "South Africa",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "usda",
+   "label": "USDA",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "jbs",
+   "label": "JBS",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "uk",
+   "label": "UK",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "european commission",
+   "label": "European Commission",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-72cb4c9d83",
+   "rank": 1,
+   "momentum": 0.2706,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A hunger monitor and a UN report warn that several areas of South Sudan face famine risk in 2027.",
+   "track": "political",
+   "summary": {
+    "headline": "A hunger monitor and a UN report warn that several areas of South Sudan face famine risk in 2027.",
+    "track": "political",
+    "coverage": "Both outlets, one in Qatar and one in Malaysia, report the warning as a news item about South Sudan's food crisis. Al Jazeera stresses the risk of famine, while Free Malaysia Today stresses the share of people affected.",
+    "frames": [
+     {
+      "frame": "Stress the risk of famine in several areas",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Stress that over half the population will face hunger",
+      "outlets": [
+       "Free Malaysia Today"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+       "published_at": "2026-12-10T13:01:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "face risk of famine in 2027",
+        "conflict has raised the number threatened to eight"
+       ],
+       "rationale": "Famine risk and rising threatened counties signal hunger and alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "South Sudan’s hunger crisis to hit over half of population in 2027, says UN report",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/11/south-sudan-s-hunger-crisis-to-hit-over-half-of-population-in-2027-says-un-report",
+       "published_at": "2026-12-11T04:22:42+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "hunger crisis to hit over half of population in 2027",
+        "risk of famine if conflict escalates"
+       ],
+       "rationale": "Reports a severe famine warning, strongly alarming in tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/several-areas-of-south-sudan-face-risk-of-famine-in-2027-hunger-monitor",
+    "title": "Several areas of South Sudan face risk of famine in 2027: Hunger monitor",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "South Sudan",
+    "UN"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-abbb713702",
+   "rank": 2,
+   "momentum": 0.2498,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farmers from across Europe planned a major protest in Brussels on 10 December, and Apulian farmers took part.",
+   "track": "political",
+   "summary": {
+    "headline": "Farmers from across Europe planned a major protest in Brussels on 10 December, and Apulian farmers took part.",
+    "track": "political",
+    "coverage": "The three outlets report the Brussels protest from different angles. Agriland in Ireland announces it, agrarheute in Germany ties it to the postponed EU budget summit, and ANSA in Italy covers Apulian farmers opposing artificial foods.",
+    "frames": [
+     {
+      "frame": "Announce the planned EU-wide farmer protest plainly",
+      "outlets": [
+       "Agriland"
+      ]
+     },
+     {
+      "frame": "Link the protest to the postponed EU budget summit",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Highlight Apulian farmers demanding a stop to artificial foods",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Gli agricoltori pugliesi in protesta a Bruxelles, 'stop cibi artificiali'",
+       "title_en": "Apulian farmers protest in Brussels, 'stop artificial foods'",
+       "url": "https://www.ansa.it/canale_terraegusto/notizie/in_breve/2026/12/10/gli-agricoltori-pugliesi-in-protesta-a-bruxelles-stop-cibi-artificiali_a6002d41-4d9d-4535-8f26-d9889bf180e7.html",
+       "published_at": "2026-12-10T12:09:40+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "stop cibi artificiali",
+        "Fermare il progetto di chi vuole uccidere gli allevamenti"
+       ],
+       "rationale": "Farmers' group protests against artificial food rules, alarmed about livestock farming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU verschiebt Haushaltsgipfel - Tausende Landwirte wollten in Brüssel demonstrieren",
+       "title_en": "EU postpones budget summit as thousands of farmers planned to protest in Brussels",
+       "url": "https://www.agrarheute.com/politik/bauernprotest-rollt-tausende-landwirte-eu-haushaltsgipfel-bruessel-erwartet-644464",
+       "published_at": "2026-12-10T12:01:44+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ratspräsident Costa verschiebt den Sondergipfel zum mehrjährigen EU-Haushalt"
+       ],
+       "rationale": "Factual report of a summit postponement and related protests.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Major EU farmer protest planned for Brussels",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/major-eu-farmer-protest-planned-for-brussels",
+       "published_at": "2026-12-10T12:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Farmers from across Europe are planning to stage a major protest in…"
+       ],
+       "rationale": "Reports a planned protest factually without alarm or endorsement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/major-eu-farmer-protest-planned-for-brussels",
+    "title": "Major EU farmer protest planned for Brussels",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Boerenbond",
+    "Brussels",
+    "Bruxelles",
+    "Brüssel",
+    "Coldiretti",
+    "Copa-Cogeca",
+    "Costa",
+    "EU",
+    "Fair Work Agency",
+    "Puglia"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-11e2dcfe43",
+   "rank": 3,
+   "momentum": 0.2315,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "European Commission proposes banning cages for laying hens within 12 years and ending the culling of day-old chicks",
+   "track": "political",
+   "summary": {
+    "headline": "European Commission proposes banning cages for laying hens within 12 years and ending the culling of day-old chicks",
+    "track": "political",
+    "coverage": "Most outlets, including El País, Agriland, Asharq Al-Awsat and Réussir, report the proposal plainly. The German outlet agrarheute is critical and says the long transition keeps German egg producers at a competitive disadvantage.",
+    "frames": [
+     {
+      "frame": "Report the cage ban proposal plainly as new EU regulation",
+      "outlets": [
+       "El País",
+       "Agriland",
+       "Asharq Al-Awsat (English)",
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Criticize the transition period for leaving German hen keepers at a disadvantage",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU steigt aus Käfighaltung von Legehennen aus - mit 12 Jahren Übergangsfrist",
+       "title_en": "EU to phase out caged laying hens, with a 12-year transition period",
+       "url": "https://www.agrarheute.com/politik/eu-steigt-kaefighaltung-legehennen-12-jahren-uebergangsfrist-644440",
+       "published_at": "2026-12-10T06:51:40+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "zementiert die Wettbewerbsnachteile deutscher Legehennenhalter"
+       ],
+       "rationale": "Frames the EU phase-out as entrenching competitive disadvantages for German egg producers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU to Ban Cage Farming for Hens, Culling of Chicks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5351102",
+       "published_at": "2026-12-10T05:00:42+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU to Ban Cage Farming for Hens, Culling of Chicks"
+       ],
+       "rationale": "Reports a new EU rule on farming practice, stated plainly without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU proposes ban on poultry cages and killing of day-old chicks",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/eu-proposes-ban-on-poultry-cages-and-killing-of-day-old-chicks",
+       "published_at": "2026-12-09T17:30:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The European Commission is seeking to ban cages for poultry"
+       ],
+       "rationale": "Plain announcement of proposed EU rules on poultry cages and chick killing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Bruselas propone eliminar las jaulas en la cría de gallinas ponedoras en un máximo de 12 años",
+       "title_en": "Brussels proposes phasing out cages for laying hens within a maximum of 12 years",
+       "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/bruselas-propone-eliminar-las-jaulas-en-la-cria-de-gallinas-ponedoras-en-un-maximo-de-12-anos.html",
+       "published_at": "2026-12-09T15:05:51+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Bruselas propone eliminar las jaulas",
+        "es insuficiente para amortizar las inversiones"
+       ],
+       "rationale": "Reports an EU regulatory proposal and industry objections, descriptively.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Œufs : interdiction des cages, généralisation de l’ovosexage et mesures miroirs, que propose la Commission européenne",
+       "title_en": "Eggs: cage ban, generalized ovosexing and mirror measures proposed by the European Commission",
+       "url": "https://www.reussir.fr/articles/oeufs-interdiction-des-cages-generalisation-de-lovosexage-et-mesures-miroirs-que-propose",
+       "published_at": "2026-12-10T07:09:35+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "La Commission européenne propose d’interdire l’élevage de poules pondeuses en cage"
+       ],
+       "rationale": "Descriptive report of a Commission proposal on laying hen cages and ovosexing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/eu-proposes-ban-on-poultry-cages-and-killing-of-day-old-chicks",
+    "title": "EU proposes ban on poultry cages and killing of day-old chicks",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Bruselas",
+    "Comisión Europea",
+    "Commission européenne",
+    "Copa Cogeca",
+    "Deutschland",
+    "EU",
+    "EU-Kommission",
+    "European Commission",
+    "sector avícola español"
+   ],
+   "terms": [
+    "eu",
+    "european commission"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-eee0bef9b7",
+   "rank": 4,
+   "momentum": 0.225,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farmers Review Africa and Daily Maverick published pieces on South African agriculture, covering frost protection investment and rural development potential.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farmers Review Africa and Daily Maverick published pieces on South African agriculture, covering frost protection investment and rural development potential.",
+    "track": "economic",
+    "coverage": "Two outlets, one in Kenya and one in South Africa, ran different angles. The Kenyan outlet focuses on frost risk to high-value crops, while the South African outlet writes broadly about rural potential.",
+    "frames": [
+     {
+      "frame": "Present frost protection as a strategic investment against climate pressure on crops",
+      "outlets": [
+       "Farmers Review Africa"
+      ]
+     },
+     {
+      "frame": "Discuss the broad potential of rural South Africa",
+      "outlets": [
+       "Daily Maverick"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Farmers Review Africa",
+       "country": "KE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Climate-smart farming: Why frost protection is becoming a strategic investment for South African agriculture",
+       "title_en": null,
+       "url": "https://farmersreviewafrica.com/climate-smart-farming-why-frost-protection-is-becoming-a-strategic-investment-for-south-african-agriculture",
+       "published_at": "2026-12-10T12:04:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Unpredictable frost events are placing high-value crops under growing pressure"
+       ],
+       "rationale": "Describes growing frost risk to crops with a mildly worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Unlocking the potential of rural South Africa",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/opinionista/2026-12-10-unlocking-the-potential-of-rural-south-africa",
+       "published_at": "2026-12-10T19:30:56+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Unlocking the potential of rural South Africa"
+       ],
+       "rationale": "Headline only, no substantive framing of food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farmers Review Africa",
+    "url": "https://farmersreviewafrica.com/climate-smart-farming-why-frost-protection-is-becoming-a-strategic-investment-for-south-african-agriculture",
+    "title": "Climate-smart farming: Why frost protection is becoming a strategic investment for South African agriculture",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "South Africa"
+   ],
+   "terms": [
+    "south africa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e91858d280",
+   "rank": 5,
+   "momentum": 0.2222,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "EU budget talks covering the 2028-2034 CAP have been postponed to January",
+   "track": "political",
+   "summary": {
+    "headline": "EU budget talks covering the 2028-2034 CAP have been postponed to January",
+    "track": "political",
+    "coverage": "Both outlets report the postponement of the final negotiation meeting. Ireland's Agriland frames it as a major blow, while France's Réussir reports it plainly.",
+    "frames": [
+     {
+      "frame": "Present the delay as a major blow to crucial talks",
+      "outlets": [
+       "Agriland"
+      ]
+     },
+     {
+      "frame": "Report the postponement of the final meeting plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Crucial EU budget talks delayed until January in major blow",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/crucial-eu-budget-talks-delayed-until-january-in-major-blow",
+       "published_at": "2026-12-10T14:55:51+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "There has been a delay to crucial EU budget talks"
+       ],
+       "rationale": "Reports a delay in budget talks that affect agriculture funding, described as a blow.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Budget de l’UE et de la PAC 2028-2034 : l’ultime réunion de négociation reportée à janvier",
+       "title_en": "EU budget and CAP 2028-2034: final negotiation meeting postponed to January",
+       "url": "https://www.reussir.fr/articles/budget-de-lue-2028-2034-lultime-reunion-de-negociation-reportee-janvier",
+       "published_at": "2026-12-10T15:54:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "l’ultime réunion de"
+       ],
+       "rationale": "Reports postponement of the final CAP budget negotiation meeting, a mild setback described neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/crucial-eu-budget-talks-delayed-until-january-in-major-blow",
+    "title": "Crucial EU budget talks delayed until January in major blow",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Antonio Costa",
+    "António Costa",
+    "Council of the European Union",
+    "EU",
+    "Ireland",
+    "PAC",
+    "Tánaiste",
+    "Union européenne"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-88157716c2",
+   "rank": 6,
+   "momentum": 0.2057,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South African festive-season food prices show cheaper beef, chicken and pork, while vegetables cost more.",
+   "track": "economic",
+   "summary": {
+    "headline": "South African festive-season food prices show cheaper beef, chicken and pork, while vegetables cost more.",
+    "track": "economic",
+    "coverage": "Both outlets, one in Kenya and one in South Africa, report the same split between cheaper meat and costlier vegetables. Farmers Review Africa leads with the meat relief, while IOL frames it as a warning for shoppers.",
+    "frames": [
+     {
+      "frame": "Lead with cheaper meat easing festive braai costs, noting pricier vegetables",
+      "outlets": [
+       "Farmers Review Africa"
+      ]
+     },
+     {
+      "frame": "Warn shoppers that some braai food prices could surprise them",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Planning a festive braai? These food prices could catch South Africans off guard",
+       "title_en": null,
+       "url": "https://iol.co.za/business/2026-12-10-planning-a-festive-braai-these-food-prices-could-catch-south-africans-off-guard",
+       "published_at": "2026-12-10T14:08:23+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "some relief on beef, chicken and pork prices",
+        "rising costs of vegetables"
+       ],
+       "rationale": "Balanced description of mixed price movements for festive food.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farmers Review Africa",
+       "country": "KE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cheaper meat brightens festive braais, but costlier vegetables dampen relie",
+       "title_en": null,
+       "url": "https://farmersreviewafrica.com/cheaper-meat-brightens-festive-braais-but-costlier-vegetables-dampen-relie",
+       "published_at": "2026-12-10T09:05:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Cheaper meat brightens festive braais",
+        "cheaper festive braais for enjoyment"
+       ],
+       "rationale": "Falling meat prices are presented hopefully, though vegetable costs are noted as a drawback.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/business/2026-12-10-planning-a-festive-braai-these-food-prices-could-catch-south-africans-off-guard",
+    "title": "Planning a festive braai? These food prices could catch South Africans off guard",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "FNB",
+    "South Africa",
+    "cabbage",
+    "onions",
+    "potatoes"
+   ],
+   "terms": [
+    "south africa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a1ef34a11d",
+   "rank": 7,
+   "momentum": 0.1989,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Dutch cabinet chose a sugar tax design that taxes prepackaged foods with 13% sugar or more, starting in 2030.",
+   "track": "economic",
+   "summary": {
+    "headline": "The Dutch cabinet chose a sugar tax design that taxes prepackaged foods with 13% sugar or more, starting in 2030.",
+    "track": "economic",
+    "coverage": "Both outlets are Dutch and report the same cabinet decision. Het Financieele Dagblad describes the design plainly, while NRC stresses how much prices could rise.",
+    "frames": [
+     {
+      "frame": "Report the tax design plainly",
+      "outlets": [
+       "Het Financieele Dagblad"
+      ]
+     },
+     {
+      "frame": "Stress steep price rises for sweet products",
+      "outlets": [
+       "NRC"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "NRC",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Hoe zoeter, hoe duurder: het kabinet wil een suikertaks vanaf 2030",
+       "title_en": "The sweeter, the more expensive: the cabinet wants a sugar tax from 2030",
+       "url": "https://www.nrc.nl/nieuws/2026/12/10/hoe-zoeter-hoe-duurder-kabinet-wil-suikertaks-vanaf-2030-a4943556",
+       "published_at": "2026-12-10T18:11:18+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Hagelslag die 70 procent duurder wordt",
+        "huishoudens gemiddeld zo’n 9 euro per maand extra kwijt"
+       ],
+       "rationale": "Sugar tax presented as raising household costs for sweets and similar products.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Het Financieele Dagblad",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Suikertaks voor etenswaren met 13% suiker of meer",
+       "title_en": "Sugar tax for foods with 13% sugar or more | The cabinet has chosen a form for the sugar tax. The higher the sugar percentage in prepackaged cookies and chocolate, the higher the",
+       "url": "https://fd.nl/politiek/1622059/suikertaks-voor-etenswaren-met-13-suiker-of-meer",
+       "published_at": "2026-12-10T15:22:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Het kabinet heeft een vorm gekozen voor de suikerbelasting."
+       ],
+       "rationale": "Factual report on the cabinet choosing the design of a sugar tax.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NL",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Het Financieele Dagblad",
+    "url": "https://fd.nl/politiek/1622059/suikertaks-voor-etenswaren-met-13-suiker-of-meer",
+    "title": "Sugar tax for foods with 13% sugar or more | The cabinet has chosen a form for the sugar tax. The higher the sugar percentage in prepackaged cookies and chocolate, the higher the",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Netherlands",
+    "hagelslag",
+    "kabinet",
+    "suikertaks",
+    "suikervrije frisdrank"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-13ef78ef52",
+   "rank": 8,
+   "momentum": 0.1954,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US Department of Agriculture opened a new antitrust investigation into meatpackers JBS and National Beef, a newspaper reported.",
+   "track": "political",
+   "summary": {
+    "headline": "The US Department of Agriculture opened a new antitrust investigation into meatpackers JBS and National Beef, a newspaper reported.",
+    "track": "political",
+    "coverage": "Both outlets are Brazilian and report the investigation plainly. Globo Rural adds that National Beef is controlled by MBRF.",
+    "frames": [
+     {
+      "frame": "Report the new US investigation plainly, citing a newspaper",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Report the US investigation and note National Beef's MBRF ownership",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "JBS, MBRF e proteína de laboratório: a nova briga de Trump contra o setor de carnes",
+       "title_en": "JBS, MBRF and lab-grown protein: Trump's new fight against the meat sector",
+       "url": "https://exame.com/agro/jbs-mbrf-e-proteina-de-laboratorio-a-nova-briga-de-trump-contra-o-setor-de-carnes",
+       "published_at": "2026-12-10T17:15:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "USDA investiga possíveis práticas anticoncorrenciais de frigoríficos"
+       ],
+       "rationale": "Reports a federal probe and push for tighter restrictions on lab-grown meat, a critical tone toward the sector.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "JBS e National Beef são alvo de nova investigação antitruste nos EUA, diz jornal",
+       "title_en": "JBS and National Beef are targets of a new US antitrust investigation, newspaper says | Fachada da empresa JBS em Goiás Wildes Barbosa/O Popular The US Department of Agriculture (USDA) has launched a new investigation into the meatpackers JBS and National Beef, according to",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
+       "published_at": "2026-12-09T20:47:59+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "iniciou uma nova investigação sobre os frigoríficos JBS e National Beef"
+       ],
+       "rationale": "Factual report of a new antitrust investigation with no evaluative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "EUA abrem investigação contra JBS e National Beef, controlada da MBRF",
+       "title_en": "US opens investigation into JBS and National Beef, a subsidiary of MBRF",
+       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/eua-abrem-investigacao-contra-jbs-e-controlada-da-mbrf.ghtml",
+       "published_at": "2026-12-09T21:25:56+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "abriu uma investigação contra a JBS e a National Beef"
+       ],
+       "rationale": "Plain report of a regulatory investigation into meatpackers, without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "g1 (Globo)",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/09/jbs-eua.ghtml",
+    "title": "JBS and National Beef are targets of a new US antitrust investigation, newspaper says | Fachada da empresa JBS em Goiás Wildes Barbosa/O Popular The US Department of Agriculture (USDA) has launched a new investigation into the meatpackers JBS and National Beef, according to",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "EUA",
+    "JBS",
+    "MBRF",
+    "National Beef",
+    "The Wall Street Journal",
+    "Trump",
+    "USDA"
+   ],
+   "terms": [
+    "jbs",
+    "trump",
+    "usda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d5c4940836",
+   "rank": 9,
+   "momentum": 0.1731,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "CNA analysis says investors are eyeing the ice cream sector as demand for sweet treats stays strong.",
+   "track": "economic",
+   "summary": {
+    "headline": "CNA analysis says investors are eyeing the ice cream sector as demand for sweet treats stays strong.",
+    "track": "economic",
+    "coverage": "Only CNA, a Singapore outlet, covered the story. It presents the ice cream sector as attractive to investors because demand is strong.",
+    "frames": [
+     {
+      "frame": "Present strong demand as drawing investor interest to ice cream",
+      "outlets": [
+       "CNA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Analysis:Ice cream sector in investors' sights as demand for sweet treats remains strong",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/analysisice-cream-sector-in-investors-sights-demand-sweet-treats-remains-strong-6709696",
+       "published_at": "2026-12-11T05:06:08+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "sector in investors' sights as demand for sweet treats remains strong"
+       ],
+       "rationale": "Presents ice cream demand and investor interest positively as a growth opportunity.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "CNA",
+    "url": "https://www.channelnewsasia.com/business/analysisice-cream-sector-in-investors-sights-demand-sweet-treats-remains-strong-6709696",
+    "title": "Analysis:Ice cream sector in investors' sights as demand for sweet treats remains strong",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "ice cream"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e407946036",
+   "rank": 10,
+   "momentum": 0.17,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Egypt Independent asks whether higher fuel prices will affect bread and ration goods in Egypt",
+   "track": "economic",
+   "summary": {
+    "headline": "Egypt Independent asks whether higher fuel prices will affect bread and ration goods in Egypt",
+    "track": "economic",
+    "coverage": "Only one outlet, Egypt Independent in Egypt, covered the story. It frames higher fuel prices as a possible risk to bread and ration goods.",
+    "frames": [
+     {
+      "frame": "Question whether higher fuel prices will hit bread and ration goods",
+      "outlets": [
+       "Egypt Independent"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Egypt Independent",
+       "country": "EG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Will higher fuel prices affect bread and ration goods in Egypt?",
+       "title_en": null,
+       "url": "https://www.egyptindependent.com/will-higher-fuel-prices-affect-bread-and-ration-goods-in-egypt",
+       "published_at": "2026-12-11T04:10:02+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "higher fuel prices affect bread and ration goods in Egypt"
+       ],
+       "rationale": "Frames fuel price rises as a threat to food affordability, with government protective measures.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "EG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Egypt Independent",
+    "url": "https://www.egyptindependent.com/will-higher-fuel-prices-affect-bread-and-ration-goods-in-egypt",
+    "title": "Will higher fuel prices affect bread and ration goods in Egypt?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Egypt",
+    "Sherif Farouk"
+   ],
+   "terms": [
+    "egypt"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-731bf9d6d0",
+   "rank": 11,
+   "momentum": 0.1695,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A tinkerer published a free blueprint for a 400-watt small wind turbine, built as a prototype in a few days.",
+   "track": "technical",
+   "summary": {
+    "headline": "A tinkerer published a free blueprint for a 400-watt small wind turbine, built as a prototype in a few days.",
+    "track": "technical",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It presents the blueprint as a do-it-yourself guide.",
+    "frames": [
+     {
+      "frame": "Present the blueprint as a practical do-it-yourself build guide",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "400-Watt-Kleinwindanlage selbst bauen: Tüftler zeigt, wie es in wenigen Tagen klappt",
+       "title_en": "Build your own 400-watt small wind turbine: tinkerer shows how it can be done in a few days | A freely available blueprint for a small wind turbine is now out. The prototype was built in just a few days by tinkerers",
+       "url": "https://www.agrarheute.com/energie/400-watt-kleinwindanlage-selbst-bauen-tueftler-zeigt-wenigen-tagen-klappt-644458",
+       "published_at": "2026-12-11T04:00:00+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Build your own 400-watt small wind turbine",
+        "in nur wenigen Tagen"
+       ],
+       "rationale": "Promotes a quick, easy DIY wind turbine build as accessible.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/energie/400-watt-kleinwindanlage-selbst-bauen-tueftler-zeigt-wenigen-tagen-klappt-644458",
+    "title": "Build your own 400-watt small wind turbine: tinkerer shows how it can be done in a few days | A freely available blueprint for a small wind turbine is now out. The prototype was built in just a few days by tinkerers",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Kleinwindanlage"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-32b98ffee0",
+   "rank": 12,
+   "momentum": 0.1695,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Carbure Technologies presents a tungsten carbide share that lets a stubble cultivator work as a fissurer",
+   "track": "technical",
+   "summary": {
+    "headline": "Carbure Technologies presents a tungsten carbide share that lets a stubble cultivator work as a fissurer",
+    "track": "technical",
+    "coverage": "Only one outlet, the French farming outlet Réussir, covered the story. It reports the product plainly.",
+    "frames": [
+     {
+      "frame": "Report the new tool product plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Carbure Technologies - Un soc au carbure de tungstène pour transformer le déchaumeur en fissurateur",
+       "title_en": "Carbure Technologies - A tungsten carbide tip to turn the stubble cultivator into a fissurer",
+       "url": "https://www.reussir.fr/articles/carbure-technologies-un-soc-au-carbure-de-tungstene-pour-transformer-le-dechaumeur-en",
+       "published_at": "2026-12-11T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Un soc au carbure de tungstène pour transformer le déchaumeur en fissurateur"
+       ],
+       "rationale": "Plain product description of a farm implement with no judgment of its value.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/carbure-technologies-un-soc-au-carbure-de-tungstene-pour-transformer-le-dechaumeur-en",
+    "title": "Carbure Technologies - A tungsten carbide tip to turn the stubble cultivator into a fissurer",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Angers",
+    "Carbure Technologies"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 13.493,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 15,
+  "items": [
+   {
+    "id": "s-134a1b5c1e",
+    "headline": "The UN's weather agency said a strong El Niño is the most powerful on record and will persist into 2027.",
+    "first": "2026-11-26",
+    "last": "2026-12-10",
+    "days": 15,
+    "covered": 13,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 27,
+    "countries": 16,
+    "mean": -1.48,
+    "first_mean": -1.33,
+    "last_mean": -1.25,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 21,
+     "-1": 17,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 10,
+      "mean": -1.73
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-2a6b943079",
+    "headline": "Four outlets published separate agriculture and food stories; Exame reported on Brazilian specialty cheese gaining ground, the latest of them.",
+    "first": "2026-11-26",
+    "last": "2026-12-10",
+    "days": 15,
+    "covered": 15,
+    "streak": 15,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 3,
+    "mean": 0.26,
+    "first_mean": 0.89,
+    "last_mean": 0.33,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 22,
+     "0": 26,
+     "1": 40,
+     "2": 4,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.4
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.43
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.18
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     }
+    ]
+   },
+   {
+    "id": "s-3ee85a528c",
+    "headline": "FAO reported that world food prices fell 1.3% in November but stayed 5.4% above a year earlier.",
+    "first": "2026-11-30",
+    "last": "2026-12-10",
+    "days": 11,
+    "covered": 9,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -0.04,
+    "first_mean": 0.0,
+    "last_mean": 0.33,
+    "trend": "turned more positive",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 24,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.29
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-726126ac2c",
+    "headline": "Brazil's agribusiness confederation CNA says the federal government's new tax package may affect 537,000 rural producers.",
+    "first": "2026-12-07",
+    "last": "2026-12-10",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 1,
+    "mean": -0.88,
+    "first_mean": -1.0,
+    "last_mean": -1.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 5,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Soybeans rise on Chicago exchange led by meal",
+    "first": "2026-11-25",
+    "last": "2026-12-10",
+    "days": 16,
+    "covered": 14,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.03,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 30,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f37e65e3ff",
+    "headline": "Daily Market Wire 10 December 2026",
+    "first": "2026-12-07",
+    "last": "2026-12-10",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.25,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 1,
+     "0": 3,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.25,
+   "technical": -0.68,
+   "political": 0.0,
+   "economic": 0.11
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-11",
+  "outlets": 11,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-11",
+  "at": "2026-12-12T05:42:00+00:00"
+ }
+}

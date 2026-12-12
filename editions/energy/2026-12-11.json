@@ -1,0 +1,4861 @@
+{
+ "generated_at": "2026-12-11T05:40:04+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The Met Office forecast 2027 as very likely the hottest year on record, Iranian provinces closed schools to save energy, and Russia struck substations around Kyiv and Dnipro.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 13,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 11,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 10,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 8,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 7,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 7,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 6,
+   "size": 3,
+   "stories": 3
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 4,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "met office",
+   "label": "Met Office",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "strait of hormuz",
+   "label": "Strait of Hormuz",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-a7ab8a56ec",
+   "rank": 1,
+   "momentum": 0.3439,
+   "features": {
+    "outlets": 7,
+    "countries": 7,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "UK Met Office forecasts that 2027 is very likely to be the hottest year on record globally.",
+   "track": "technical",
+   "summary": {
+    "headline": "UK Met Office forecasts that 2027 is very likely to be the hottest year on record globally.",
+    "track": "technical",
+    "coverage": "Most outlets report the Met Office forecast as a climate warning, with differing strength. Gulf News and Dawn stay close to the forecast, while La Tercera and Electronic Times use stronger alarm language and Asian outlets add the El Niño and greenhouse gas drivers.",
+    "frames": [
+     {
+      "frame": "Report the forecast plainly as a Met Office warning",
+      "outlets": [
+       "Gulf News",
+       "Dawn",
+       "Telex",
+       "MyJoyOnline"
+      ]
+     },
+     {
+      "frame": "Stress alarm over the forecast and its human toll",
+      "outlets": [
+       "La Tercera",
+       "Electronic Times (etnews)"
+      ]
+     },
+     {
+      "frame": "Explain the forecast through El Niño and greenhouse gas drivers",
+      "outlets": [
+       "CNN Indonesia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 3,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 7,
+   "stance": {
+    "-2": 2,
+    "-1": 3,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 2,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "내년 지구, 역사상 가장 뜨겁다…이미 사람 죽어나가는데 “평균 1.7도 올라, 내년엔 더 최악”",
+       "title_en": "Next year likely the hottest on Earth on record, with a strong El Niño adding to warming of about 1.7 degrees",
+       "url": "https://www.etnews.com/20261211000210",
+       "published_at": "2026-12-11T04:22:55+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "화석연료 사용에 따른 지구온난화에 역대 가장 강력한 엘니뇨 현상까지 겹치면서",
+        "기후과학자들조차 충격을 받을 정도로"
+       ],
+       "rationale": "Presents record warming forecast with strong alarm wording about climate impacts.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "“Verdaderamente alarmante”: Servicio meteorológico británico prevé que 2027 será el año más caluroso jamás registrado",
+       "title_en": "\"Truly alarming\": UK Met Office predicts 2027 will be the hottest year ever recorded",
+       "url": "https://www.latercera.com/mundo/noticia/verdaderamente-alarmante-servicio-meteorologico-britanico-preve-que-2027-sera-el-ano-mas-caluroso-jamas-registrado",
+       "published_at": "2026-12-10T23:23:20+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Verdaderamente alarmante",
+        "2027 será el año más caluroso jamás registrado"
+       ],
+       "rationale": "Alarmed framing of record heat driven by fossil fuel emissions, with no technical or economic angle.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CL",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Inggris Prediksi 2027 Bisa Jadi Tahun Terpanas Sepanjang Sejarah",
+       "title_en": "Met Office predicts 2027 could be the hottest year on record: global average temperature 1.70°C above the 1850-1900 average, driven by greenhouse gases and El Niño",
+       "url": "https://www.cnnindonesia.com/teknologi/20261211103707-641-1437560/bmkg-inggris-prediksi-2027-bisa-jadi-tahun-terpanas-sepanjang-sejarah",
+       "published_at": "2026-12-11T04:45:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Met Office memprediksi 2027 akan menjadi tahun terpanas"
+       ],
+       "rationale": "Reports a temperature forecast plainly, with mild concern implied by hottest-year framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "2027 'very likely' to be hottest on record: UK weather agency",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2050310/2027-very-likely-to-be-hottest-on-record-uk-weather-agency",
+       "published_at": "2026-12-10T08:25:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "very likely\" to be hottest on record"
+       ],
+       "rationale": "Reports a climate forecast of record heat, a worrying outlook without hype.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Brit tudósok: minden korábbinál melegebb év lehet 2027",
+       "title_en": "British scientists: 2027 could be the hottest year on record",
+       "url": "https://telex.hu/techtud/2026/12/10/brit-tudosok-minden-korabbinal-melegebb-ev-lehet-2027",
+       "published_at": "2026-12-10T10:42:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "minden korábbinál melegebb év lehet 2027"
+       ],
+       "rationale": "Reports a forecast of record heat, a concerning climate outlook stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "HU",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "2027 very likely to be Earth's hottest year on record, UK Met Office warns",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/europe/2027-very-likely-to-be-earths-hottest-year-on-record-uk-met-office-warns-1.500778307",
+       "published_at": "2026-12-10T08:46:31+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "2027 very likely to be Earth's hottest year on record"
+       ],
+       "rationale": "Plainly reports an agency's forecast without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "2027 ‘virtually certain’ to be world’s hottest on record, says Met Office",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/2027-virtually-certain-to-be-worlds-hottest-on-record-says-met-office",
+       "published_at": "2026-12-10T09:24:43+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "'virtually certain' to be world's hottest on record"
+       ],
+       "rationale": "Headline emphasizes a record-breaking warming forecast with strong certainty language, though it is a climate projection rather than a technology claim.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2050310/2027-very-likely-to-be-hottest-on-record-uk-weather-agency",
+    "title": "2027 'very likely' to be hottest on record: UK weather agency",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "BBC",
+    "British scientists",
+    "Earth",
+    "El Nino",
+    "El Niño",
+    "Inggris",
+    "Met Office",
+    "Reuters",
+    "Servicio meteorológico británico",
+    "UK Met Office",
+    "United Kingdom",
+    "엘니뇨",
+    "영국 기상청"
+   ],
+   "terms": [
+    "el niño",
+    "met office"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2ce78a2b5b",
+   "rank": 2,
+   "momentum": 0.2636,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iranian provinces close schools and universities to save energy, with reports of closures in at least five provinces.",
+   "track": "economic",
+   "summary": {
+    "headline": "Iranian provinces close schools and universities to save energy, with reports of closures in at least five provinces.",
+    "track": "economic",
+    "coverage": "Three outlets in Malaysia, Qatar and Pakistan frame the closures as a sign of energy shortages. Asharq Al-Awsat in Saudi Arabia reports them plainly. Al Jazeera also ties the story to US pressure on Iran.",
+    "frames": [
+     {
+      "frame": "Frame the closures as a result of energy shortages",
+      "outlets": [
+       "Free Malaysia Today",
+       "Al Jazeera",
+       "Dawn"
+      ]
+     },
+     {
+      "frame": "Report the closures plainly as an energy-saving step",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 4,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+       "published_at": "2026-12-10T16:34:04+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "schools, universities shut in at least five provinces amid energy shortages"
+       ],
+       "rationale": "Reports school closures due to energy shortages, alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iranian provinces close schools, universities to save energy",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2050468/iranian-provinces-close-schools-universities-to-save-energy",
+       "published_at": "2026-12-11T00:50:41+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Schools and universities across half of Iran will be closed",
+        "as the country grapples with shortages worsened by the Middle East war"
+       ],
+       "rationale": "Reports energy shortages forcing school closures, a supply shock framed alarmingly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iranian province closes schools, universities to save energy",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/10/iranian-province-closes-schools-universities-to-save-energy",
+       "published_at": "2026-12-10T14:39:33+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "closures of schools and universities",
+        "repeated warnings about supply shortfalls"
+       ],
+       "rationale": "Describes energy supply shortfalls forcing school closures amid war, a strongly alarming situation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iranian Provinces Close Schools, Universities to Save Energy",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5351468",
+       "published_at": "2026-12-11T04:15:27+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Iranian Provinces Close Schools, Universities to Save Energy"
+       ],
+       "rationale": "Energy-saving school closures signal a supply crisis reported as a serious measure.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+    "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Armenia",
+    "Iran",
+    "Rubio",
+    "Tehran",
+    "Turkey",
+    "US",
+    "West Azerbaijan",
+    "state TV"
+   ],
+   "terms": [
+    "iran",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-adf223bcc8",
+   "rank": 3,
+   "momentum": 0.2262,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Russia struck Ukrainian power substations around Kyiv and Dnipro in overnight attacks, leaving hundreds of thousands without power.",
+   "track": "political",
+   "summary": {
+    "headline": "Russia struck Ukrainian power substations around Kyiv and Dnipro in overnight attacks, leaving hundreds of thousands without power.",
+    "track": "political",
+    "coverage": "Most outlets cover the Russia-Ukraine fight over energy infrastructure, but they split on emphasis. Western and Asian news outlets report Russian strikes on Ukraine's grid, while Russian-oil coverage in Hungary, Poland, Turkey and the US centres on Ukrainian attacks and sanctions.",
+    "frames": [
+     {
+      "frame": "Report Russian strikes on Ukrainian power sites and the human toll",
+      "outlets": [
+       "ECO",
+       "TASS",
+       "Al Jazeera",
+       "The Korea Times",
+       "France 24",
+       "SRF",
+       "The Korea Herald"
+      ]
+     },
+     {
+      "frame": "Focus on pressure on Russia's oil sector from attacks and sanctions",
+      "outlets": [
+       "Observador",
+       "Telex",
+       "Rzeczpospolita",
+       "OilPrice.com",
+       "Daily Sabah"
+      ]
+     },
+     {
+      "frame": "Treat energy as a security risk or strategic asset",
+      "outlets": [
+       "Dagens industri",
+       "heise online"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 12,
+      "-1": 7,
+      "0": 7,
+      "1": 2,
+      "2": 2,
+      "unclear": 8,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 12,
+    "-1": 7,
+    "0": 7,
+    "1": 2,
+    "2": 2,
+    "unclear": 8,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10",
+       "published_at": "2026-11-28T18:06:10+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+        "Russia-Ukraine attacks have become more regular and hybrid"
+       ],
+       "rationale": "Reports deadly strikes on energy infrastructure in plain terms, with alarming but factual wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Norge rustar kraftsektorn för krig – räknar med ryskt sabotage inom ett år",
+       "title_en": "Norway arms the power sector for war – expects Russian sabotage within a year",
+       "url": "https://www.di.se/nyheter/norge-rustar-kraftsektorn-for-krig-raknar-med-ryskt-sabotage-inom-ett-ar",
+       "published_at": "2026-11-27T18:59:05+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Norge rustar kraftsektorn för krig",
+        "Ryssland genomför sabotage på norsk mark inom ett år"
+       ],
+       "rationale": "Frames energy infrastructure as a wartime security threat from Russia, with strongly alarmed wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Zelensky alerta para iminência de grande ataque russo à rede elétrica",
+       "title_en": "Zelensky warns of imminent large Russian attack on power grid",
+       "url": "https://eco.sapo.pt/2026/11/26/zelensky-alerta-para-iminencia-de-grande-ataque-russo-a-rede-eletrica",
+       "published_at": "2026-11-26T17:18:12+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "alertou esta quinta-feira que a Rússia está a preparar um novo ataque",
+        "grande envergadura às infraestruturas energéticas"
+       ],
+       "rationale": "Warning of imminent attack on energy grid conveys strong alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Live: Russia hits power substations around Kyiv and Dnipro in overnight strikes",
+       "title_en": null,
+       "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes",
+       "published_at": "2026-12-04T06:37:57+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Moscow pummelled power substations in Ukraine's Dnipro and the"
+       ],
+       "rationale": "Reports strikes on power infrastructure with harsh wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russian air attacks hit Ukrainian energy sites in 6 regions as winter looms",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261130/russian-air-attacks-hit-ukrainian-energy-sites-in-6-regions-as-winter-looms",
+       "published_at": "2026-11-30T13:12:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Russian air attacks hit Ukrainian energy sites",
+        "knock out power ahead of winter"
+       ],
+       "rationale": "Reports attacks on energy infrastructure with alarming wording about power cuts before winter.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Locomotives, power substations damaged in Ukraine overnight — prime minister",
+       "title_en": null,
+       "url": "https://tass.com/world/2225901",
+       "published_at": "2026-11-27T11:28:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Locomotives, power substations damaged in Ukraine overnight"
+       ],
+       "rationale": "Reports damage to power substations and locomotives from an attack, a harmful event stated plainly but alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Egyre jobban szenved az orosz olajipar az ukrán támadások és a szankciók miatt",
+       "title_en": "Russian oil industry increasingly suffers from Ukrainian attacks and sanctions",
+       "url": "https://telex.hu/kulfold/2026/12/01/egyre-jobban-szenved-az-orosz-uzemanyag-ellatas-az-ukran-tamadasok-miatt",
+       "published_at": "2026-12-01T04:48:10+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Egyre jobban szenved az orosz olajipar"
+       ],
+       "rationale": "Describes a worsening state of Russia's oil industry under attacks and sanctions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "HU",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "PT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
+       "published_at": "2026-12-08T15:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "generated billions of dollars of income for the Kremlin since 2022"
+       ],
+       "rationale": "Critical framing of Europe continuing to pay Russia for fuel despite bans.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Rosja pompuje miliardy w sektor naftowy. Ukraińskie ataki przynoszą efekty",
+       "title_en": "Russia pumps billions into oil sector. Ukrainian attacks are having an effect",
+       "url": "https://energia.rp.pl/energetyka-zawodowa/art45591341-rosja-pompuje-miliardy-w-sektor-naftowy-ukrainskie-ataki-przynosza-efekty",
+       "published_at": "2026-12-04T17:34:19+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ukraińskie ataki przynoszą efekty",
+        "przerób ropy spadł do najniższego poziomu od ponad dwóch dekad"
+       ],
+       "rationale": "Describes falling refinery output and state spending with a critical tone toward Russia's oil sector.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PL",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Netanyahu cede cargo de primeiro-ministro a Eisenkot",
+       "title_en": "Ukrainian drones hit Russian oil refinery | The Ukrainian offensive also targeted an oil pumping station in Samara, which had already been targeted by Kyiv attacks in the month of",
+       "url": "https://observador.pt/liveblogs/drones-ucranianos-atingem-refinaria-petrolifera-russa-em-rostov",
+       "published_at": "2026-11-28T09:36:46+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "A ofensiva ucraniana visou também uma estação de bombagem de petróleo"
+       ],
+       "rationale": "Plain reporting of a strike on Russian oil infrastructure with no judgment in the wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia weighs turning fuel export terminals into import spots: Report",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/energy/russia-weighs-turning-fuel-export-terminals-into-import-spots-report",
+       "published_at": "2026-12-09T12:13:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "as the country faces oil-prod"
+       ],
+       "rationale": "Reports on fuel import considerations amid production problems, a worrying supply tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Putin bietet USA Rechenzentren in Kohlebergwerken der russischen Arktis an",
+       "title_en": "Putin offers the US data centers in coal mines of the Russian Arctic",
+       "url": "https://www.heise.de/news/Putin-bietet-USA-Rechenzentren-in-Kohlebergwerken-der-russischen-Arktis-an-11556976.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-11T04:04:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Putin bietet USA Rechenzentren in Kohlebergwerken"
+       ],
+       "rationale": "Reports an offer between countries on data centers with cheap power, mostly descriptive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Two Ukrainian cities in blackout as Russia steps up energy strikes",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10964003",
+       "published_at": "2026-12-09T04:42:47+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Hundreds of thousands of Ukrainians were without power",
+        "Russia has escalated its strikes on power"
+       ],
+       "rationale": "Reports blackouts from energy strikes, a strongly alarming supply situation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Krieg gegen die Ukraine – Ukraine trotzt Angriffen auf Energieinfrastruktur",
+       "title_en": "War against Ukraine – Ukraine defies attacks on energy infrastructure | Russia is trying to systematically destroy Ukraine's energy infrastructure. Ukraine shows",
+       "url": "https://www.srf.ch/news/international/krieg-gegen-die-ukraine-ukraine-trotzt-angriffen-auf-energieinfrastruktur",
+       "published_at": "2026-12-04T19:30:07+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Russland versucht, systematisch die ukrainische Energieinfrastruktur zu zerstören"
+       ],
+       "rationale": "Describes systematic attacks on energy infrastructure in alarming terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/defense/2230063",
+    "title": "Russia hits Ukrainian energy facilities, drone production sites, cargo vessel — top brass",
+    "official": false
+   },
+   "items": 38,
+   "entities": [
+    "Alaska",
+    "Alexander Novak",
+    "Alexey Fadeyev",
+    "Anton Alikhanov",
+    "Arktis",
+    "Belaya Tserkov",
+    "Black Sea",
+    "CHEGA",
+    "Center for the",
+    "Dnepropetrovsk",
+    "Dnepropetrovsk Region",
+    "Dnipro",
+    "EU",
+    "Euronews",
+    "Europe",
+    "Gydan Peninsula",
+    "Hugo Soares",
+    "India",
+    "Indie",
+    "Iran",
+    "Jared Kushner",
+    "Kamenskoye",
+    "Kiev",
+    "Kiev Region",
+    "Kommersant",
+    "Konotop",
+    "Kremlin",
+    "Krivoi Rog",
+    "Krivoy Rog",
+    "Krzysztof Bosak",
+    "Kyiv",
+    "Manchenki",
+    "Murmansk",
+    "Nezhin",
+    "Norge",
+    "Novak",
+    "Novovolynsk",
+    "OPEC+",
+    "Odessa",
+    "Oroszország",
+    "Putin",
+    "Rosja",
+    "Rosnieft",
+    "Rostov",
+    "Russia",
+    "Russian forces",
+    "Russian government",
+    "Russland",
+    "Ryssland",
+    "Rússia",
+    "Samara",
+    "Sergey Koretsky",
+    "Turcja",
+    "UE",
+    "USA",
+    "Ucrânia",
+    "Ukraina",
+    "Ukraine",
+    "Ukrainian army",
+    "Ukrajna",
+    "Vladimir Putin",
+    "Volodymyr Zelensky",
+    "Zarechye"
+   ],
+   "terms": [
+    "eu",
+    "europe",
+    "india",
+    "iran",
+    "russia",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-adf223bcc8",
+    "days": 16,
+    "first": "2026-11-26",
+    "last": "2026-12-11",
+    "outlets": 14,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.3
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 12,
+     "-1": 7,
+     "0": 7,
+     "1": 2,
+     "2": 2,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "mean": -0.83
+   }
+  },
+  {
+   "id": "s-674eaa61d6",
+   "rank": 4,
+   "momentum": 0.1942,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "France's government announced plans to build eight more nuclear reactors, with Macron presenting the expansion.",
+   "track": "political",
+   "summary": {
+    "headline": "France's government announced plans to build eight more nuclear reactors, with Macron presenting the expansion.",
+    "track": "political",
+    "coverage": "Most outlets, in Europe, Asia and the Gulf, report the plan to build eight more reactors as a national energy expansion. Later pieces from The Guardian and Rzeczpospolita focus on the roughly €100bn cost and the investment decision.",
+    "frames": [
+     {
+      "frame": "Report the plan for eight new reactors as an energy expansion",
+      "outlets": [
+       "World Nuclear News",
+       "Free Malaysia Today",
+       "ORF",
+       "Al Jazeera",
+       "SRF",
+       "Semafor",
+       "France 24",
+       "ITHome (IT之家)"
+      ]
+     },
+     {
+      "frame": "Stress rising electricity demand and the plan for up to 20 plants",
+      "outlets": [
+       "Frankfurter Allgemeine"
+      ]
+     },
+     {
+      "frame": "Focus on the €100bn spending and the investment decision",
+      "outlets": [
+       "The Guardian",
+       "Rzeczpospolita"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 10,
+      "2": 1,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 10,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 9,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "France announces plans for eight nuclear reactors",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/08/2026/france-announces-plans-for-eight-nuclear-reactors",
+       "published_at": "2026-12-08T22:19:40+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "France announces plans for eight nuclear reactors"
+       ],
+       "rationale": "Plain announcement of reactor plans.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Wachsender Strombedarf: Frankreich plant bis zu 20 neue Atomkraftwerke",
+       "title_en": "Growing electricity demand: France plans up to 20 new nuclear power plants",
+       "url": "https://www.faz.net/aktuell/wirtschaft/frankreich-plant-bis-zu-20-neue-atomkraftwerke-201754971.html",
+       "published_at": "2026-12-08T13:38:14+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Frankreich plant bis zu 20 neue Atomkraftwerke",
+        "kommt Frankreich beim Bau neuer Atomreaktoren einen Schritt voran"
+       ],
+       "rationale": "Reports EU approval and expansion of French nuclear buildout, with a cost caveat that keeps it fairly balanced.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Macron presses major nuclear power expansion for France",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/08/macron-presses-major-nuclear-power-expansion-for-france",
+       "published_at": "2026-12-08T14:34:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The nuclear strategy aims to accelerate the country’s shift from oil and…"
+       ],
+       "rationale": "Presents the nuclear expansion as a positive push to accelerate the transition away from fossil fuels.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Macron announces eight more French nuclear reactors",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261209-macron-announces-eight-more-french-nuclear-reactors",
+       "published_at": "2026-12-09T13:29:59+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "announced plans for eight new nuclear reactors to go into operation from…"
+       ],
+       "rationale": "Government commitment to a major nuclear buildout framed as energy independence, with some cost caveat.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "法国计划再建设 8 座 EPR2 核反应堆，预计 2030 年做出最终决定",
+       "title_en": "France plans to build 8 more EPR2 nuclear reactors, final investment decision expected in 2030",
+       "url": "https://www.ithome.com/1/039/307.htm",
+       "published_at": "2026-12-09T08:27:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "计划再建设 8 座（4 对）EPR2 核反应堆"
+       ],
+       "rationale": "Reports a government plan and approvals for new reactors in plain terms with a mildly positive outlook.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Frankreich will acht weitere Atomkraftwerke bauen",
+       "title_en": "France wants to build eight more nuclear power plants",
+       "url": "https://orf.at/stories/3450458",
+       "published_at": "2026-12-08T15:37:05+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Frankreich will acht weitere Atomkraftwerke bauen"
+       ],
+       "rationale": "Announces expanded buildout of nuclear plants, a positive buildout framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Największy atomowy projekt w Europie. Francja wyda 100 miliardów euro",
+       "title_en": "Largest nuclear project in Europe. France will spend 100 billion euros",
+       "url": "https://energia.rp.pl/atom/art45621551-najwiekszy-atomowy-projekt-w-europie-francja-wyda-100-miliardow-euro",
+       "published_at": "2026-12-10T20:08:06+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "podjął w czwartek ostateczną decyzję inwestycyjną"
+       ],
+       "rationale": "Reports a final investment decision on six new reactors, mildly positive buildout news.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Für die Klimaziele – Frankreich will acht weitere Atomkraftwerke bauen",
+       "title_en": "For climate goals – France wants to build eight more nuclear power plants",
+       "url": "https://www.srf.ch/news/international/fuer-die-klimaziele-frankreich-will-acht-weitere-atomkraftwerke-bauen",
+       "published_at": "2026-12-08T20:08:10+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Frankreich will acht weitere Atomkraftwerke bauen"
+       ],
+       "rationale": "Government plan to expand nuclear buildout framed as achieving climate goals.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "World Nuclear News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "France set to expand new nuclear programme",
+       "title_en": null,
+       "url": "https://www.world-nuclear-news.org/articles/france-launches-second-phase-of-epr2-programme",
+       "published_at": "2026-12-08T14:27:23+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "France's Nuclear Policy Council has called for the construction of an additional…"
+       ],
+       "rationale": "Reports a council calling for more reactors, favoring nuclear expansion in a positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "CH",
+       1
+      ],
+      [
+       "CN",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "France’s Macron announces major nuclear energy expansion",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion",
+       "published_at": "2026-12-08T16:08:45+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "are a \"real revolution\" in France's energy system"
+       ],
+       "rationale": "Macron's plan for up to 20 reactors is presented enthusiastically as a revolution.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+       "title_en": null,
+       "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+       "published_at": "2026-12-10T18:59:41+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Europe’s biggest nuclear power renaissance of this century"
+       ],
+       "rationale": "Promotes France's nuclear buildout as a major renaissance and green light for investment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/video/20261209-macron-announces-eight-more-french-nuclear-reactors",
+    "title": "Macron announces eight more French nuclear reactors",
+    "official": false
+   },
+   "items": 14,
+   "entities": [
+    "Brüssel",
+    "Chernobyl",
+    "EDF",
+    "EPR2",
+    "Emmanuel Macron",
+    "Europa",
+    "Europe",
+    "France",
+    "Francja",
+    "Frankreich",
+    "GE Vernova",
+    "Macron",
+    "Nuclear Policy Council",
+    "欧盟委员会",
+    "法国",
+    "法国电力公司"
+   ],
+   "terms": [
+    "europe",
+    "france"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a68c82d5b1",
+   "rank": 5,
+   "momentum": 0.1856,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 78.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A Chinese nuclear fusion startup set a new plasma record, according to heise online.",
+   "track": "technical",
+   "summary": {
+    "headline": "A Chinese nuclear fusion startup set a new plasma record, according to heise online.",
+    "track": "technical",
+    "coverage": "Only one outlet, the German tech site heise online, covered the story. It reports the record plainly and notes the temperature was too low for fusion.",
+    "frames": [
+     {
+      "frame": "Report the plasma record plainly, noting the temperature was too low for fusion",
+      "outlets": [
+       "heise online"
+      ]
+     }
+    ],
+    "builders": "A Hacker News post on a Chinese fusion reactor keeping plasma stable for three hours drew 78 points and 10 comments.",
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Chinesisches Kernfusions-Startup stellt neuen Plasmarekord auf",
+       "title_en": "Chinese nuclear fusion startup sets new plasma record",
+       "url": "https://www.heise.de/news/Chinesisches-Kernfusions-Startup-stellt-neuen-Plasmarekord-auf-11555904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-10T10:51:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Für eine Fusion reichte die Temperatur jedoch nicht aus."
+       ],
+       "rationale": "Reports a plasma record while plainly stating its limits, matching claims to evidence.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [
+     {
+      "title": "Chinese Fusion Reactor Just Kept Plasma Stable for 3 Hours",
+      "url": "https://news.ycombinator.com/item?id=50834014",
+      "points": 78,
+      "comments": 10,
+      "about": "A discussion of a post on app.ekkow.com."
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 78 points, 10 comments",
+   "source": {
+    "outlet": "heise online",
+    "url": "https://www.heise.de/news/Chinesisches-Kernfusions-Startup-stellt-neuen-Plasmarekord-auf-11555904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "title": "Chinese nuclear fusion startup sets new plasma record",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "China",
+    "Energy Singularity"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e93b46674c",
+   "rank": 6,
+   "momentum": 0.1845,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "RECPDCL invited bids to install grid-connected residential rooftop solar systems in West Bengal, India.",
+   "track": "economic",
+   "summary": {
+    "headline": "RECPDCL invited bids to install grid-connected residential rooftop solar systems in West Bengal, India.",
+    "track": "economic",
+    "coverage": "Two outlets covered separate angles. Mercom India reported the bid call plainly, while pv magazine, based in Germany, looked at India's solar manufacturing supply chain.",
+    "frames": [
+     {
+      "frame": "Report the rooftop solar tender plainly",
+      "outlets": [
+       "Mercom India"
+      ]
+     },
+     {
+      "frame": "Focus on India's module capacity and the need for quartz and ingot supply",
+      "outlets": [
+       "pv magazine (global)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 7,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 7,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Mercom India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "RECPDCL Invites Bids for Rooftop Solar Projects in West Bengal",
+       "title_en": null,
+       "url": "https://www.mercomindia.com/recpdcl-invites-bids-for-rooftop-solar-projects-in-west-bengal",
+       "published_at": "2026-12-07T12:32:05+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "has invited bids to install grid-connected residential rooftop solar power systems"
+       ],
+       "rationale": "Neutral procurement notice.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "India’s solar manufacturing ambition needs a quartz and ingot plan first",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/10/indias-solar-manufacturing-ambition-needs-a-quartz-and-ingot-plan-first",
+       "published_at": "2026-12-10T06:31:24+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "India's ALMM listed solar module capacity has reached more than 230 GW"
+       ],
+       "rationale": "Capacity figures and supply-chain analysis reported descriptively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Mercom India",
+    "url": "https://www.mercomindia.com/karnataka-discom-invites-bids-distributed-solar-projects",
+    "title": "Karnataka DISCOM Invites Bids for Distributed Solar Projects",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "ALMM",
+    "ALMM List-III",
+    "Banswara",
+    "CESC",
+    "Chamundeshwari Electricity Supply Corporation",
+    "Coal India",
+    "Gujarat",
+    "India",
+    "Jalaun Solar Park",
+    "Karnataka",
+    "Mukhya Mantri Soura Krishi Yojane",
+    "NTPC",
+    "NTPC Darlipali",
+    "NVVN",
+    "Odisha",
+    "REC Power Development and Consultancy",
+    "REIL",
+    "Rajasthan",
+    "Rajasthan Electronics and Instruments",
+    "Rajkot Municipal Corporation",
+    "Sundargarh",
+    "Uttar Pradesh",
+    "WBSEDCL",
+    "West Bengal"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4bd9f2c236",
+   "rank": 7,
+   "momentum": 0.1831,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A new study finds a weaker Gulf Stream will cool only parts of Europe, not offset climate warming.",
+   "track": "technical",
+   "summary": {
+    "headline": "A new study finds a weaker Gulf Stream will cool only parts of Europe, not offset climate warming.",
+    "track": "technical",
+    "coverage": "Most outlets in Austria, Germany and France report the study's finding plainly. Frankfurter Allgemeine in Germany takes a critical, skeptical line on how such claims are presented.",
+    "frames": [
+     {
+      "frame": "Report the study's finding that warming outweighs any cooling",
+      "outlets": [
+       "ORF",
+       "heise online",
+       "Le Figaro"
+      ]
+     },
+     {
+      "frame": "Criticize alarmist climate narratives about the Gulf Stream as distorting reality",
+      "outlets": [
+       "Frankfurter Allgemeine"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Golfstrom-Abschwächung: Konjunktur für Klimamärchen",
+       "title_en": "Gulf Stream weakening: boom for climate fairy tales",
+       "url": "https://www.faz.net/aktuell/wissen/erde-klima/klimaberichterstattung-was-passiert-wenn-der-golfstrom-schwaechelt-201764078.html",
+       "published_at": "2026-12-10T19:23:49+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "verfälschen so radikal die Realität"
+       ],
+       "rationale": "Criticizes exaggerated climate scenarios on Gulf Stream weakening as distorting reality.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Studie: Abschwächung des Golfstroms wird nur Teile Europas im Klimawandel kühlen",
+       "title_en": "Study: Weakening of the Gulf Stream will cool only parts of Europe in climate change | Because of the Gulf Stream, Europe has a mild climate, but it is weakening. That is not enough to offset the consequences of climate warming on the continent",
+       "url": "https://www.heise.de/news/Studie-Abschwaechung-des-Golfstroms-wird-nur-Teile-Europas-im-Klimawandel-kuehlen-11556222.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-10T17:18:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Das reicht nicht, um die Folgen der Klimaerwärmung auf dem Kontinent auszugleichen."
+       ],
+       "rationale": "Study findings reported with stated limits, plain reporting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Le Figaro",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "«On peut s’attendre à ce que le réchauffement l’emporte» : le ralentissement de l’AMOC ne devrait pas refroidir l’Europe continentale en 2100",
+       "title_en": "\"Warming can be expected to prevail\": the slowdown of the AMOC is not expected to cool continental Europe in 2100",
+       "url": "https://www.lefigaro.fr/sciences/on-peut-s-attendre-a-ce-que-le-rechauffement-l-emporte-le-ralentissement-de-l-amoc-ne-devrait-pas-refroidir-l-europe-continentale-en-2100-20261210",
+       "published_at": "2026-12-10T20:15:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "ne suffira pas à couvrir l’impact du réchauffement climatique"
+       ],
+       "rationale": "Explains AMOC slowdown effects on climate with stated limits, plain reporting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Abschwächung stürzt Europa in keine Eiszeit",
+       "title_en": "Weakening ocean current won't plunge Europe into an ice age",
+       "url": "https://science.orf.at/stories/3238573",
+       "published_at": "2026-12-09T16:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Der Kühleffekt reicht laut einer neuen Studie nicht aus"
+       ],
+       "rationale": "Reports study findings on ocean circulation and climate without strong judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ORF",
+    "url": "https://science.orf.at/stories/3238573",
+    "title": "Weakening ocean current won't plunge Europe into an ice age",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "AMOC",
+    "Europa",
+    "Europe",
+    "Forscher",
+    "Golfstrom",
+    "Gulf Stream",
+    "Irland"
+   ],
+   "terms": [
+    "europe"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-50ba0b6b69",
+   "rank": 8,
+   "momentum": 0.1768,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nigeria's federal government commissioned four new compressed natural gas stations, bringing the national total to 128.",
+   "track": "economic",
+   "summary": {
+    "headline": "Nigeria's federal government commissioned four new compressed natural gas stations, bringing the national total to 128.",
+    "track": "economic",
+    "coverage": "All three outlets are Nigerian news outlets. Two report the commissioning of four stations, and one covers a plan for 500 refuelling units for communities without pipelines.",
+    "frames": [
+     {
+      "frame": "Report the four new CNG stations as growth in distribution",
+      "outlets": [
+       "Nairametrics",
+       "BusinessDay"
+      ]
+     },
+     {
+      "frame": "Report a plan for 500 CNG refuelling units off the pipeline grid",
+      "outlets": [
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria plans 500 CNG refuelling units for communities without gas pipelines",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/news/more-news/931619-nigeria-plans-500-cng-refuelling-units-for-communities-without-gas-pipelines.html",
+       "published_at": "2026-12-10T20:52:52+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "The initiative, known as the CNG Automobility Infrastructure Leasing Programme"
+       ],
+       "rationale": "Descriptive report of a planned refuelling programme.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "FG commissions four AYM Shafa-MDGIF CNG stations to boost distribution networks across Nigeria",
+       "title_en": null,
+       "url": "https://businessday.ng/energy/oilandgas/article/fg-commissions-four-aym-shafa-mdgif-cng-stations-to-boost-distribution-networks-across-nigeria",
+       "published_at": "2026-12-10T23:15:22+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "FG commissions four AYM Shafa-MDGIF CNG stations",
+        "boost distribution networks across Nigeria"
+       ],
+       "rationale": "Reports commissioning of new CNG stations with a modestly positive buildout tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s CNG stations hit 128 as FG commissions four new facilities",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/10/nigerias-cng-stations-hit-128-as-fg-commissions-four-new-facilities",
+       "published_at": "2026-12-10T19:17:43+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "commissioned four new Compressed Natural Gas (CNG) stations"
+       ],
+       "rationale": "Reports government commissioning of new CNG stations, a buildout announcement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/energy/oilandgas/article/fg-commissions-four-aym-shafa-mdgif-cng-stations-to-boost-distribution-networks-across-nigeria",
+    "title": "FG commissions four AYM Shafa-MDGIF CNG stations to boost distribution networks across Nigeria",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "AYM Shafa-MDGIF",
+    "CNG",
+    "CNG Automobility Infrastructure Leasing Programme",
+    "Federal Government",
+    "Nigeria"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-1c561fa685",
+   "rank": 9,
+   "momentum": 0.1738,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Egypt raises petrol and diesel prices by about 10 percent, its second fuel price increase this year",
+   "track": "economic",
+   "summary": {
+    "headline": "Egypt raises petrol and diesel prices by about 10 percent, its second fuel price increase this year",
+    "track": "economic",
+    "coverage": "All five outlets, from Egypt, Malaysia, the UAE, Nigeria and Qatar, report the increase in a critical tone. They differ in the cause they stress: global oil volatility, the Iran war, repeat rises, or falling gas output.",
+    "frames": [
+     {
+      "frame": "Report the rise as the second this year",
+      "outlets": [
+       "The National",
+       "Nairametrics"
+      ]
+     },
+     {
+      "frame": "Tie the rise to global oil market volatility",
+      "outlets": [
+       "Egypt Independent"
+      ]
+     },
+     {
+      "frame": "Link the rise to Iran war disruption of Middle East exports",
+      "outlets": [
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Explain the rise through falling gas output and costly imports",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 2,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why has Egypt raised petrol prices by 10 percent again?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/10/why-has-egypt-raised-petrol-prices-by-10-percent-again",
+       "published_at": "2026-12-10T14:22:42+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "With gas output falling and import bills soaring",
+        "caught in a double squeeze"
+       ],
+       "rationale": "Falling gas output and soaring import bills describe a supply and price squeeze.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt raises fuel prices by around 10%",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/egypt-raises-fuel-prices-by-around-10",
+       "published_at": "2026-12-10T04:26:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "the Iran war disrupts energy exports from the Middle East"
+       ],
+       "rationale": "Reports fuel price increases tied to war-driven supply disruption, signaling price shock.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Egypt Independent",
+       "country": "EG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt raises fuel prices starting Thursday",
+       "title_en": null,
+       "url": "https://www.egyptindependent.com/egypt-raises-fuel-prices-starting-thursday",
+       "published_at": "2026-12-10T00:43:22+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "sharp volatility in global oil markets"
+       ],
+       "rationale": "Reports domestic fuel price rise amid volatile global oil markets.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt increases petrol and diesel prices for second time in 2026",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/10/egypt-increases-petrol-and-diesel-prices-for-second-time-in-2026",
+       "published_at": "2026-12-10T10:02:53+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Egypt has increased petrol and diesel prices between 9% and 10%"
+       ],
+       "rationale": "Reports a second fuel price rise in one year, a cost burden on consumers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Egypt raises fuel prices by about 10% in second increase this year",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/10/egypt-raises-fuel-prices-by-about-10-in-second-increase-this-year",
+       "published_at": "2026-12-10T09:29:55+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "raises fuel prices by about 10%"
+       ],
+       "rationale": "Reports a fuel price increase, a cost burden for consumers, described without much elaboration.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "EG",
+       1
+      ],
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/business/2026/12/10/egypt-raises-fuel-prices-by-around-10",
+    "title": "Egypt raises fuel prices by around 10%",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Brent",
+    "Egypt",
+    "Iran",
+    "Middle East"
+   ],
+   "terms": [
+    "egypt",
+    "iran"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5fe7092399",
+   "rank": 10,
+   "momentum": 0.1728,
+   "features": {
+    "outlets": 4,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea and the Czech Republic pledged in Seoul to keep the Dukovany nuclear project on track for a 2029 construction start.",
+   "track": "political",
+   "summary": {
+    "headline": "South Korea and the Czech Republic pledged in Seoul to keep the Dukovany nuclear project on track for a 2029 construction start.",
+    "track": "political",
+    "coverage": "All six outlets are South Korean. Most report the ministers' pledge plainly. Others stress the partnership and company agreements, or look ahead to a possible Temelin order.",
+    "frames": [
+     {
+      "frame": "Report the pledge to keep Dukovany on schedule plainly",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Herald",
+       "Electronic Times (etnews)"
+      ]
+     },
+     {
+      "frame": "Stress stronger partnership and cooperation among Korean nuclear firms and with Czechia",
+      "outlets": [
+       "The Korea Times",
+       "ZDNet Korea"
+      ]
+     },
+     {
+      "frame": "Look ahead to winning a further Temelin plant order",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 9,
+      "1": 4,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 9,
+    "1": 4,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "서울서 만난 韓-체코 산업장관, “두코바니 2029년 착공 불변”",
+       "title_en": "Korea and Czech industry ministers meet in Seoul: 'Dukovany construction start in 2029 unchanged'",
+       "url": "https://www.etnews.com/20261210000473",
+       "published_at": "2026-12-10T07:55:43+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "두코바니 2029년 착공 불변"
+       ],
+       "rationale": "Plain report of ministers reaffirming a nuclear construction timeline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10965142",
+       "published_at": "2026-12-10T01:15:46+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "pledged to press ahead with their 25 trillion-won"
+       ],
+       "rationale": "Reports a pledge to continue a nuclear project despite a contract breakdown, in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "S. Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261210001200320",
+       "published_at": "2026-12-10T00:00:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "pledge to keep Dukovany nuclear project on track"
+       ],
+       "rationale": "Plain report of a government pledge on a nuclear project.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       3
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "체코 두코바니 이어… 25조원 테믈린 원전 추가 수주 노린다",
+       "title_en": "After Dukovany in Czechia, aiming to win an additional 25 trillion won Temelin nuclear plant order",
+       "url": "https://www.chosun.com/economy/industry-company/2026/12/11/ZXZXRKJ36RA6XB2RZYIKNBXX5Y",
+       "published_at": "2026-12-10T15:33:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "25조원 테믈린 원전 추가 수주 노린다"
+       ],
+       "rationale": "Frames a nuclear contract win as an opportunity, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea's nuclear power companies unite to push Czech plant project forward",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261209/koreas-nuclear-power-companies-unite-to-push-czech-plant-project-forward",
+       "published_at": "2026-12-09T04:42:03+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "pledging to work as a united team to ensure successful delivery"
+       ],
+       "rationale": "Positive framing of coordinated push to deliver a nuclear plant abroad.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "한-체코, 원전·첨단산업 파트너십 강화…1조 규모 원전기업 협약",
+       "title_en": "Korea-Czech Nuclear and Advanced Industry Partnership Strengthened…Agreement with 1 Trillion Won Nuclear Companies",
+       "url": "https://zdnet.co.kr/view?no=20261210111642",
+       "published_at": "2026-12-10T02:16:42+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "정부가 체코와 원전·첨단산업 파트너십을 강화한다"
+       ],
+       "rationale": "Announces strengthened nuclear partnership and agreements in neutral reporting tone with mild positivity.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/20261210/korea-czech-republic-pledge-to-keep-dukovany-nuclear-project-on-track",
+    "title": "Korea, Czech Republic pledge to keep Dukovany nuclear project on track",
+    "official": false
+   },
+   "items": 13,
+   "entities": [
+    "Czech Republic",
+    "Daewoo Engineering & Construction",
+    "Dukovany",
+    "KHNP",
+    "Kim Jung-kwan",
+    "Korea",
+    "Korea Hydro & Nuclear Power",
+    "SEOUL",
+    "South Korea",
+    "Yonhap",
+    "김정관",
+    "대우건설",
+    "두코바니",
+    "롯데호텔",
+    "산업통상부",
+    "삼성물산",
+    "체코",
+    "카렐 하블리첵",
+    "테믈린",
+    "한국",
+    "한국수력원자력",
+    "현대건설"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d6b9f79657",
+   "rank": 11,
+   "momentum": 0.1662,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Bloomberg and El Financiero report that Pemex is still losing money despite high crude oil prices.",
+   "track": "economic",
+   "summary": {
+    "headline": "Bloomberg and El Financiero report that Pemex is still losing money despite high crude oil prices.",
+    "track": "economic",
+    "coverage": "Both outlets, one in the US and one in Mexico, frame Pemex's losses as a failure to profit from high oil prices. The coverage is uniform, and El Financiero's headline closely follows Bloomberg's.",
+    "frames": [
+     {
+      "frame": "Criticize Pemex for losing money while oil prices and profits are high",
+      "outlets": [
+       "Bloomberg",
+       "El Financiero"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-pemex-manages-to-lose-money-in-era-of-booming-oil-profits",
+       "published_at": "2026-12-10T12:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "missed out on the oil price boom"
+       ],
+       "rationale": "Reports Pemex missing profits and cutting exports, a critical but descriptive framing of company and policy choices.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Con el precio del petróleo crudo por las nubes, Pemex se las arregla para perder dinero",
+       "title_en": "With crude oil prices soaring, Pemex manages to keep losing money",
+       "url": "https://www.elfinanciero.com.mx/economia/2026/12/10/con-el-precio-del-petroleo-crudo-por-las-nubes-pemex-se-las-arregla-para-perder-dinero",
+       "published_at": "2026-12-11T00:08:24+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Pemex manages to keep losing money",
+        "redujo sus exportaciones a mínimos históricos"
+       ],
+       "rationale": "Critical framing of Pemex losses and record-low exports amid high crude prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MX",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-10/how-pemex-manages-to-lose-money-in-era-of-booming-oil-profits",
+    "title": "How Pemex Manages to Lose Money in Era of Booming Oil Profits",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Claudia Sheinbaum",
+    "Mexico",
+    "Pemex"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6fd2886882",
+   "rank": 12,
+   "momentum": 0.1624,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "POSCO Holdings acquires a 30 percent stake in an Australian lithium mining subsidiary",
+   "track": "economic",
+   "summary": {
+    "headline": "POSCO Holdings acquires a 30 percent stake in an Australian lithium mining subsidiary",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the deal in the same plain, factual way.",
+    "frames": [
+     {
+      "frame": "Report the stake purchase plainly as a business deal",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "POSCO acquires 30% stake in Australian lithium mining subsidiary",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261211/posco-acquires-30-stake-in-australian-lithium-mining-subsidiary",
+       "published_at": "2026-12-11T04:42:02+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "said Friday it has acquired a 30 percent stake"
+       ],
+       "rationale": "Factual deal reporting with no evaluative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "POSCO acquires 30 pct stake in Australian lithium mining subsidiary",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261211005100320",
+       "published_at": "2026-12-11T04:23:45+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "POSCO Holdings, South Korea's leading steelmaker, sai"
+       ],
+       "rationale": "Plain reporting of a stake acquisition in a lithium subsidiary.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261211/posco-acquires-30-stake-in-australian-lithium-mining-subsidiary",
+    "title": "POSCO acquires 30% stake in Australian lithium mining subsidiary",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Australia",
+    "Korea",
+    "Mineral Resources",
+    "POSCO Holdings",
+    "South Korea",
+    "Western Australia",
+    "Yonhap"
+   ],
+   "terms": [
+    "australia",
+    "korea"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 13.493,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 18,
+  "items": [
+   {
+    "id": "s-c870196a02",
+    "headline": "COP31 climate talks in Antalya ended without consensus on a final deal, after disagreement over fossil fuel language.",
+    "first": "2026-11-25",
+    "last": "2026-12-11",
+    "days": 17,
+    "covered": 14,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 21,
+    "countries": 18,
+    "mean": -0.81,
+    "first_mean": -1.2,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 4,
+     "-1": 15,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-adf223bcc8",
+    "headline": "Russia struck power substations around Kyiv and Dnipro in overnight attacks on Ukraine's energy grid",
+    "first": "2026-11-26",
+    "last": "2026-12-11",
+    "days": 16,
+    "covered": 13,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 12,
+    "mean": -0.83,
+    "first_mean": -1.25,
+    "last_mean": 0.3,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 12,
+     "-1": 7,
+     "0": 7,
+     "1": 2,
+     "2": 2,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.3
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-956ca352f1",
+    "headline": "LG Energy Solution suspended production at its global plants after detecting a cyberattack on its network on December 6.",
+    "first": "2026-12-07",
+    "last": "2026-12-10",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 24,
+    "countries": 13,
+    "mean": -0.89,
+    "first_mean": -0.97,
+    "last_mean": -0.56,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 9,
+     "-1": 24,
+     "0": 12,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 20,
+      "mean": -0.97
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.56
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-30dbc87aaf",
+    "headline": "The World Meteorological Organization said the strongest El Niño on record will last through March 2027.",
+    "first": "2026-11-30",
+    "last": "2026-12-10",
+    "days": 11,
+    "covered": 9,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 16,
+    "countries": 11,
+    "mean": -1.21,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 5,
+     "-1": 7,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-0cecefd68b",
+    "headline": "Iran's Revolutionary Guards say tankers were struck by mines or explosions in the Strait of Hormuz.",
+    "first": "2026-11-29",
+    "last": "2026-12-10",
+    "days": 12,
+    "covered": 12,
+    "streak": 12,
+    "ongoing": true,
+    "outlets": 15,
+    "countries": 12,
+    "mean": -1.74,
+    "first_mean": -1.6,
+    "last_mean": -1.67,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 18,
+     "-1": 4,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.6
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-5b04b59c3b",
+    "headline": "European Commission proposes letting the EU's mandatory 90% gas storage target expire, as presented on 2 December.",
+    "first": "2026-11-25",
+    "last": "2026-12-10",
+    "days": 16,
+    "covered": 16,
+    "streak": 16,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 10,
+    "mean": -1.1,
+    "first_mean": -2.0,
+    "last_mean": -1.14,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 15,
+     "-1": 14,
+     "0": 11,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -0.57
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.14
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-11",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 110.59,
+    "min": 53.57,
+    "max": 150.12,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 11.86
+     },
+     {
+      "date": "2026-12-06",
+      "value": 4.89
+     },
+     {
+      "date": "2026-12-07",
+      "value": 4.21
+     },
+     {
+      "date": "2026-12-08",
+      "value": 14.13
+     },
+     {
+      "date": "2026-12-09",
+      "value": 48.56
+     },
+     {
+      "date": "2026-12-10",
+      "value": 45.71
+     },
+     {
+      "date": "2026-12-11",
+      "value": 110.59
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 112.98,
+    "min": 57.08,
+    "max": 153.03,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 11.43
+     },
+     {
+      "date": "2026-12-06",
+      "value": 3.12
+     },
+     {
+      "date": "2026-12-07",
+      "value": 2.89
+     },
+     {
+      "date": "2026-12-08",
+      "value": 12.27
+     },
+     {
+      "date": "2026-12-09",
+      "value": 55.52
+     },
+     {
+      "date": "2026-12-10",
+      "value": 51.99
+     },
+     {
+      "date": "2026-12-11",
+      "value": 112.98
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 156.87,
+    "min": 114.8,
+    "max": 192.2,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 156.92
+     },
+     {
+      "date": "2026-12-06",
+      "value": 145.73
+     },
+     {
+      "date": "2026-12-07",
+      "value": 148.65
+     },
+     {
+      "date": "2026-12-08",
+      "value": 132.1
+     },
+     {
+      "date": "2026-12-09",
+      "value": 188.29
+     },
+     {
+      "date": "2026-12-10",
+      "value": 132.49
+     },
+     {
+      "date": "2026-12-11",
+      "value": 156.87
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 188.02,
+    "min": 146.53,
+    "max": 219.17,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 261.74
+     },
+     {
+      "date": "2026-12-06",
+      "value": 258.49
+     },
+     {
+      "date": "2026-12-07",
+      "value": 262.81
+     },
+     {
+      "date": "2026-12-08",
+      "value": 226.53
+     },
+     {
+      "date": "2026-12-09",
+      "value": 211.24
+     },
+     {
+      "date": "2026-12-10",
+      "value": 194.94
+     },
+     {
+      "date": "2026-12-11",
+      "value": 188.02
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 111.86,
+    "min": 53.79,
+    "max": 150.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 11.86
+     },
+     {
+      "date": "2026-12-06",
+      "value": 5.18
+     },
+     {
+      "date": "2026-12-07",
+      "value": 4.47
+     },
+     {
+      "date": "2026-12-08",
+      "value": 14.66
+     },
+     {
+      "date": "2026-12-09",
+      "value": 158.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 48.15
+     },
+     {
+      "date": "2026-12-11",
+      "value": 111.86
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 176.65,
+    "min": 120.0,
+    "max": 214.99,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 272.44
+     },
+     {
+      "date": "2026-12-06",
+      "value": 259.25
+     },
+     {
+      "date": "2026-12-07",
+      "value": 352.6
+     },
+     {
+      "date": "2026-12-08",
+      "value": 262.74
+     },
+     {
+      "date": "2026-12-09",
+      "value": 195.83
+     },
+     {
+      "date": "2026-12-10",
+      "value": 181.11
+     },
+     {
+      "date": "2026-12-11",
+      "value": 176.65
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 182.27,
+    "min": 127.22,
+    "max": 221.27,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 262.55
+     },
+     {
+      "date": "2026-12-06",
+      "value": 246.39
+     },
+     {
+      "date": "2026-12-07",
+      "value": 317.44
+     },
+     {
+      "date": "2026-12-08",
+      "value": 280.25
+     },
+     {
+      "date": "2026-12-09",
+      "value": 214.24
+     },
+     {
+      "date": "2026-12-10",
+      "value": 184.36
+     },
+     {
+      "date": "2026-12-11",
+      "value": 182.27
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 171.96,
+    "min": 98.53,
+    "max": 336.72,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 301.01
+     },
+     {
+      "date": "2026-12-06",
+      "value": 244.27
+     },
+     {
+      "date": "2026-12-07",
+      "value": 424.08
+     },
+     {
+      "date": "2026-12-08",
+      "value": 130.71
+     },
+     {
+      "date": "2026-12-09",
+      "value": 318.42
+     },
+     {
+      "date": "2026-12-10",
+      "value": 238.26
+     },
+     {
+      "date": "2026-12-11",
+      "value": 171.96
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 201.65,
+    "min": 145.0,
+    "max": 239.05,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-05",
+      "value": 220.58
+     },
+     {
+      "date": "2026-12-06",
+      "value": 210.25
+     },
+     {
+      "date": "2026-12-07",
+      "value": 225.13
+     },
+     {
+      "date": "2026-12-08",
+      "value": 216.93
+     },
+     {
+      "date": "2026-12-09",
+      "value": 210.12
+     },
+     {
+      "date": "2026-12-10",
+      "value": 207.7
+     },
+     {
+      "date": "2026-12-11",
+      "value": 201.65
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.27,
+   "technical": -0.23,
+   "political": -0.02,
+   "economic": -0.4
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-11",
+  "outlets": 33,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.61,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.31,
+     "technical": null,
+     "political": 0.0,
+     "economic": -1.0
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": -0.69,
+     "technical": null,
+     "political": null,
+     "economic": -0.06
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.04,
+     "technical": 0.0,
+     "political": 0.0,
+     "economic": 0.1
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": -0.03,
+     "technical": null,
+     "political": null,
+     "economic": 0.32
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-11",
+  "at": "2026-12-12T05:42:00+00:00"
+ }
+}
