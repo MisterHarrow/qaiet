@@ -1,0 +1,5314 @@
+{
+ "generated_at": "2026-12-12T05:42:00+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Brent crude fell almost 5% to below $90 a barrel, oil hit its lowest since August after a US House vote on Iran, and the IEA forecast a smaller 2027 supply surplus.",
+ "terms": [
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 12,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 11,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "iea",
+   "label": "IEA",
+   "outlets": 9,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 9,
+   "size": 4,
+   "stories": 5
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 5,
+   "size": 3,
+   "stories": 3
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 5,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "middle east",
+   "label": "Middle East",
+   "outlets": 5,
+   "size": 3,
+   "stories": 4
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "brent",
+   "label": "Brent",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "israel",
+   "label": "Israel",
+   "outlets": 4,
+   "size": 2,
+   "stories": 4
+  },
+  {
+   "key": "venezuela",
+   "label": "Venezuela",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "gulf",
+   "label": "Gulf",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "netanyahu",
+   "label": "Netanyahu",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "reliance industries",
+   "label": "Reliance Industries",
+   "outlets": 3,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-68a51a1679",
+   "rank": 1,
+   "momentum": 0.3158,
+   "features": {
+    "outlets": 8,
+    "countries": 7,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brent crude fell below $90 a barrel on December 11, dropping almost 5% in a single session.",
+   "track": "economic",
+   "summary": {
+    "headline": "Brent crude fell below $90 a barrel on December 11, dropping almost 5% in a single session.",
+    "track": "economic",
+    "coverage": "Most outlets, across the US, Europe, Africa, Asia and the Gulf, report the price moves plainly and cite US supply, Gulf exports or Middle East disruption. A few European outlets, such as Libération and Het Financieele Dagblad, add a critical angle on the Hormuz paradox and a possible 2027 surplus.",
+    "frames": [
+     {
+      "frame": "Report daily oil price moves plainly, citing US supply and Middle East disruption",
+      "outlets": [
+       "OilPrice.com",
+       "CNBC",
+       "Dagens industri",
+       "MyJoyOnline",
+       "CNA",
+       "The National",
+       "Breitbart",
+       "RTÉ",
+       "TASS",
+       "La Tercera",
+       "Observador",
+       "Nairametrics",
+       "ECO",
+       "RNZ"
+      ]
+     },
+     {
+      "frame": "Stress Gulf exports recovering despite tanker attacks",
+      "outlets": [
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Question why prices fall while Hormuz stays disrupted or gasoline stays dear",
+      "outlets": [
+       "Xataka",
+       "Libération"
+      ]
+     },
+     {
+      "frame": "Warn of a 2027 oil surplus pushing Brent toward $60",
+      "outlets": [
+       "Het Financieele Dagblad"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 8,
+      "0": 26,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 7,
+   "stance": {
+    "-2": 2,
+    "-1": 8,
+    "0": 26,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 4,
+    "0": 13,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Het Financieele Dagblad",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Analisten: overschot op oliemarkt in 2027, Brent kan terug naar $60 per vat",
+       "title_en": "Analysts: surplus in oil market in 2027, Brent could return to $60 per barrel | Analysts expect extra supply from America and the Middle East, plus falling demand, to structurally pressure the oil price in the coming period",
+       "url": "https://fd.nl/financiele-markten/1621691/analisten-overschot-op-oliemarkt-in-2027-brent-kan-terug-naar-60-per-vat",
+       "published_at": "2026-12-08T13:13:37+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "overschot op oliemarkt in 2027",
+        "de olieprijs de komende tijd structureel onder druk zet"
+       ],
+       "rationale": "Frames an oil surplus and falling prices as pressure on the market, a bearish outlook for producers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Baisse du prix du baril malgré le maintien du blocus d’Ormuz : le paradoxe du marché du pétrole",
+       "title_en": "Oil price falls despite continued Hormuz blockade: the paradox of the oil market",
+       "url": "https://www.liberation.fr/international/baisse-du-prix-du-baril-malgre-le-maintien-du-blocus-dormuz-le-paradoxe-du-marche-du-petrole-20261209_6SAZARLLNRET5J2A4Q5FC7LGHE",
+       "published_at": "2026-12-09T05:35:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Alors que les attaques contre des navires se sont multipliées",
+        "le paradoxe du marché du pétrole"
+       ],
+       "rationale": "Describes Hormuz attacks and an oil market paradox, leaning toward concern about supply disruption.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "El petróleo puede bajar de precio y la gasolina seguir cara: Ormuz ha cambiado las reglas del mercado energético",
+       "title_en": "Oil prices may fall while gasoline stays expensive: Hormuz has changed the rules of the energy market | It is common that, when we talk about oil prices, we automatically think of the Brent barrel. This benchmark crude price, extracted from the North Sea",
+       "url": "https://www.xataka.com/energia/petroleo-puede-bajar-precio-gasolina-seguir-cara-ormuz-ha-cambiado-reglas-mercado-energetico",
+       "published_at": "2026-12-01T18:30:30+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Ormuz ha cambiado las reglas del mercado energético",
+        "la gasolina seguir cara"
+       ],
+       "rationale": "Frames fuel prices as staying high due to Hormuz disruption, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "NL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
+       "title_en": null,
+       "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages",
+       "published_at": "2026-12-04T23:40:45+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Industry analysts credited surging U.S. supplies for bringing prices down"
+       ],
+       "rationale": "Plain market reporting on oil prices falling due to U.S. output.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions-6603811",
+       "published_at": "2026-12-04T04:43:31+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil extends decline as rising US supply offsets Middle East disruptions"
+       ],
+       "rationale": "Descriptive market report of falling oil prices.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+       "published_at": "2026-11-30T12:36:13+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "on track to fall about 20% in November"
+       ],
+       "rationale": "Factual price movement reported without evaluation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Oljepriset backar något – efter två dagars lyft",
+       "title_en": "Oil price eases slightly – after two days of gains",
+       "url": "https://www.di.se/live/oljepriset-backar-nagot-efter-tva-dagars-lyft",
+       "published_at": "2026-12-03T06:34:06+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Världsmarknadspriset på råolja dämpas något"
+       ],
+       "rationale": "Plain market reporting of a small price move.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ativo do dia: Petróleo tomba mais de 6% para mínimos de agosto",
+       "title_en": "Asset of the day: Oil plunges more than 6% to August lows | The Brent North Sea asset. It is the benchmark oil for transactions in the commodity in Europe and Portugal. The contract value of the commodity is set based on the",
+       "url": "https://eco.sapo.pt/2026/12/11/ativo-do-dia-petroleo-tomba-mais-de-6-para-minimos-de-agosto",
+       "published_at": "2026-12-11T17:29:24+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Petróleo tomba mais de 6% para mínimos de agosto"
+       ],
+       "rationale": "Factual market report on an oil price drop with no evaluative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Precios del petróleo se hunden y el Brent quiebra los US$ 90",
+       "title_en": "Oil prices plunge and Brent breaks US$90 | The barrel falls almost 5% in both New York and London. Political turns in the US and Israel fuel expectations of easing with",
+       "url": "https://www.latercera.com/pulso/noticia/precios-del-petroleo-se-hunden-brent-quiebra-90-dolares",
+       "published_at": "2026-12-11T10:41:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "El barril cae casi 5% tanto en Nueva York como en Londres"
+       ],
+       "rationale": "Factual market report of a price drop tied to political developments.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions",
+       "published_at": "2026-12-04T04:27:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil prices were little changed on Friday"
+       ],
+       "rationale": "Market report on oil prices with balanced description of supply and risk.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices sink below $86 as Middle East exports surge",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/11/oil-prices-sink-below-86-as-middle-east-exports-surge",
+       "published_at": "2026-12-11T12:47:33+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil prices have fallen below $86 per barrel"
+       ],
+       "rationale": "Plain market reporting on oil price movement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Petróleo cai quase 5% com expectativa de alívio no conflito",
+       "title_en": "Oil falls almost 5% on expectations of easing in the conflict | Around 09:10 in mainland Portugal, the price of a barrel of Brent, for February delivery, was down 4.61%, at 86.02",
+       "url": "https://observador.pt/2026/12/11/expectativas-de-alivio-no-conflito-no-medio-oriente-levam-a-queda-de-quase-5-do-petroleo",
+       "published_at": "2026-12-11T11:34:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Por volta das 09h10 em Portugal continental, o preço do barril de…"
+       ],
+       "rationale": "Plain market report of a price move with no judgment on it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+       "published_at": "2026-11-30T06:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil prices were set for a monthly loss"
+       ],
+       "rationale": "Descriptive market report of oil price movements.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RNZ",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Falling oil prices signal relief for Christmas holiday roadie",
+       "title_en": null,
+       "url": "https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie",
+       "published_at": "2026-12-12T00:21:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Falling oil prices signal relief for Christmas holiday roadie"
+       ],
+       "rationale": "Factual reporting of falling oil prices with mild relief framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil extends decline",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1208/1602098-oil-extends-decline",
+       "published_at": "2026-12-08T08:43:36+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fell for a fourth straight session today"
+       ],
+       "rationale": "Plain market report on oil price movement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Brent slides below $89 per barrel on London’s ICE",
+       "title_en": null,
+       "url": "https://tass.com/economy/2232213",
+       "published_at": "2026-12-10T03:02:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Brent lost 0.84%, trading at $88.95 per barrel"
+       ],
+       "rationale": "Routine market price update reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption",
+       "published_at": "2026-12-04T07:45:50+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices edge lower as rising US supply offsets Strait of Hormuz…"
+       ],
+       "rationale": "Plain market reporting of price movement without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       3
+      ],
+      [
+       "PT",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "SG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices plunge as Gulf exports recover despite tanker attacks",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/oil-prices-plunge-as-gulf-exports-recover-despite-tanker-attacks-1.500780399",
+       "published_at": "2026-12-11T14:13:35+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil prices plunge as Gulf exports recover"
+       ],
+       "rationale": "Reports falling prices and recovering exports, a mildly positive plain tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
+    "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
+    "official": false
+   },
+   "items": 37,
+   "entities": [
+    "Amerika",
+    "Amérique",
+    "Brent",
+    "Brent crude",
+    "China",
+    "Dangote",
+    "EE.UU.",
+    "Egypt",
+    "Europa",
+    "Fed",
+    "Golfe",
+    "Gulf",
+    "Hormuz",
+    "Houthi",
+    "ICE",
+    "IEA",
+    "Intercontinental Exchange",
+    "Iran",
+    "Irán",
+    "Israel",
+    "London",
+    "Londres",
+    "Mar del Norte",
+    "Midden-Oosten",
+    "Middle East",
+    "Nairametrics",
+    "Nordsjöoljan",
+    "Nueva York",
+    "OPEC+",
+    "Oil",
+    "Ormuz",
+    "Persian Gulf",
+    "Portugal",
+    "Saudi Arabia",
+    "Strait of Hormuz",
+    "Sverige",
+    "U.S.",
+    "US",
+    "US Federal Reserve",
+    "United States",
+    "WTI",
+    "West Texas Intermediate",
+    "Yemeni Houthis"
+   ],
+   "terms": [
+    "brent",
+    "china",
+    "gulf",
+    "iea",
+    "iran",
+    "israel",
+    "middle east",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-68a51a1679",
+    "days": 13,
+    "first": "2026-11-30",
+    "last": "2026-12-12",
+    "outlets": 18,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.2
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 7,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 8,
+     "0": 26,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -0.3
+   }
+  },
+  {
+   "id": "s-188a4ba10c",
+   "rank": 2,
+   "momentum": 0.2234,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ember data shows battery electric cars outsold fuel cars in China over a 12-month period for the first time.",
+   "track": "economic",
+   "summary": {
+    "headline": "Ember data shows battery electric cars outsold fuel cars in China over a 12-month period for the first time.",
+    "track": "economic",
+    "coverage": "Outlets in China and Turkey report the Ember finding on China's car market plainly. Outlets in the US and Europe treat electric vehicle growth through other angles, such as European demand, trucks and lithium supply.",
+    "frames": [
+     {
+      "frame": "Report China's electric car sales passing fuel cars",
+      "outlets": [
+       "ITHome (IT之家)",
+       "ShiftDelete.Net"
+      ]
+     },
+     {
+      "frame": "Focus on electric vehicle growth in Europe and China's trucks",
+      "outlets": [
+       "Canary Media",
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Link electric vehicle demand to lithium supply and market shifts",
+      "outlets": [
+       "Observador",
+       "La Tercera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 3,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 3,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 3,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Demanda de litio: Europa concentra el polo de crecimiento en vehículos eléctricos en septiembre y ventas crecieron 70%",
+       "title_en": "Lithium demand: Europe leads growth in electric vehicles in September with sales up 70% | A Cochilco report shows a contraction of electric vehicles in China and the United States. In the Asian country, the reduction of electric vehicle purchase subsidies and 2% taxes",
+       "url": "https://www.latercera.com/pulso/noticia/demanda-de-litio-europa-concentra-el-polo-de-crecimiento-en-vehiculos-electricos-en-septiembre-y-ventas-crecieron-70",
+       "published_at": "2026-12-09T10:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Un informe de Cochilco muestra una contracción de los vehículos eléctricos en…"
+       ],
+       "rationale": "Descriptive market reporting on lithium demand and EV sales shifts.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ShiftDelete.Net",
+       "country": "TR",
+       "kind": "news",
+       "lang": "tr",
+       "title": "Çin'de elektrikli otomobiller benzinlileri geçti",
+       "title_en": "Electric cars overtake gasoline cars in China",
+       "url": "https://shiftdelete.net/cin-elektrikli-otomobil-satislari-icten-yanmaliyi-gecti",
+       "published_at": "2026-12-12T05:27:30+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Çin'de tamamen elektrikli otomobiller 12 ayda yüzde 41 pay alarak"
+       ],
+       "rationale": "Plain market-share reporting on EV sales with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CL",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Inside China's Battery-Swapping Truck Boom",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/videos/2026-12-09/inside-china-s-battery-swapping-truck-boom-video",
+       "published_at": "2026-12-09T22:31:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Electric trucks are gaining ground faster in China than anywhere else"
+       ],
+       "rationale": "Reports electric truck adoption and battery swapping progress in a largely descriptive way with mild positive tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Canary Media",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "EVs are winning in Europe, thanks to high gas prices",
+       "title_en": null,
+       "url": "https://www.canarymedia.com/articles/electric-vehicles/evs-winning-europe-gas-prices-rise",
+       "published_at": "2026-12-11T08:30:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "EVs are winning in Europe, thanks to high gas prices"
+       ],
+       "rationale": "Upbeat report of electric car sales overtaking gasoline cars.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "中国车市历史性一刻：纯电汽车过去 12 个月销量首超燃油车",
+       "title_en": "Historic moment for China's car market: battery electric vehicles outsell fuel cars over past 12 months | IT Home, 12 December: Global energy think tank Ember's latest data shows China's car market has reached a historic turning point: over a full 12-month period, battery electric vehicles' share of the Chinese market has for the first time overtaken fuel cars. Ember is a UK-based independent nonprofit energy think tank",
+       "url": "https://www.ithome.com/1/040/795.htm",
+       "published_at": "2026-12-11T23:26:23+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "中国车市历史性一刻：纯电汽车过去 12 个月销量首超燃油车"
+       ],
+       "rationale": "Reports a historic milestone for battery electric vehicle sales in a positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "CN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "O Triângulo do Lítio e o grande jogo chinês",
+       "title_en": "The Lithium Triangle and China's great game",
+       "url": "https://observador.pt/opiniao/o-triangulo-do-litio-e-o-grande-jogo-chines-no-cone-sul",
+       "published_at": "2026-12-08T00:06:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "A China controla cerca de 75% da capacidade de transformação de lítio."
+       ],
+       "rationale": "Frames China's lithium processing dominance as a competitive advantage over others, with a tone of concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-09/inside-china-s-battery-swapping-truck-boom-video",
+    "title": "Inside China's Battery-Swapping Truck Boom",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Canary Media",
+    "China",
+    "Cochilco",
+    "Ember",
+    "Estados Unidos",
+    "Europa",
+    "European Union",
+    "Lithium Triangle",
+    "Portugal",
+    "Çin"
+   ],
+   "terms": [
+    "china",
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-03af677a36",
+   "rank": 3,
+   "momentum": 0.1927,
+   "features": {
+    "outlets": 4,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The IEA revised its 2027 oil outlook, forecasting a smaller supply surplus than previously expected.",
+   "track": "economic",
+   "summary": {
+    "headline": "The IEA revised its 2027 oil outlook, forecasting a smaller supply surplus than previously expected.",
+    "track": "economic",
+    "coverage": "Outlets split between plain reporting of the revised forecast and a focus on supply risks. CNBC (US) and heise online (DE) stress tanker and facility attacks, while Dagens industri (SE) and OilPrice.com (US) report the numbers plainly.",
+    "frames": [
+     {
+      "frame": "Report the revised IEA forecast plainly",
+      "outlets": [
+       "Dagens industri",
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Stress attacks and security risks that threaten oil supply",
+      "outlets": [
+       "CNBC",
+       "heise online"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+       "published_at": "2026-12-11T10:32:28+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "citing rising security risks and a lack of OPEC+ production targets"
+       ],
+       "rationale": "Reports a cut in supply forecast tied to rising risks, signaling supply concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Rohöl im Überfluss, Diesel knapp: Was die IEA für 2027 erwartet",
+       "title_en": "Crude oil in abundance, diesel scarce: What the IEA expects for 2027 | The International Energy Agency expects significantly less surplus oil in 2027. Attacks on production facilities and tankers are slowing",
+       "url": "https://www.heise.de/news/IEA-senkt-Prognose-fuer-Oelueberschuss-2027-um-mehr-als-ein-Drittel-11558128.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-11T16:13:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Angriffe auf Förderanlagen und Tanker bremsen das Angebot"
+       ],
+       "rationale": "Warns that attacks are slowing supply and diesel is scarce.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "IEA skruvar upp oljeprognos för 2027",
+       "title_en": "IEA raises oil forecast for 2027 | The International Energy Agency raises its forecast for oil demand next year, according to the IEA's report",
+       "url": "https://www.di.se/live/iea-skruvar-upp-oljeprognos-for-2027",
+       "published_at": "2026-12-11T09:15:41+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "höjer sin prognos för oljeefterfrågan nästa år"
+       ],
+       "rationale": "Plain report of an IEA demand forecast revision.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA Tempers Forecast of 2027 Oil Glut as Supply Dips",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Tempers-Forecast-of-2027-Oil-Glut-as-Supply-Dips.html",
+       "published_at": "2026-12-11T13:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "could see a smaller surplus next year than previously feared"
+       ],
+       "rationale": "Descriptive report of a revised oil market forecast.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
+    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "IEA",
+    "International Energy Agency",
+    "Internationale Energieagentur",
+    "Internationella energimyndigheten",
+    "OPEC+"
+   ],
+   "terms": [
+    "iea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-1bcb2b6e12",
+   "rank": 4,
+   "momentum": 0.1922,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oil prices fell on Friday, to their lowest since August, after a US House vote to curb the Iran war.",
+   "track": "economic",
+   "summary": {
+    "headline": "Oil prices fell on Friday, to their lowest since August, after a US House vote to curb the Iran war.",
+    "track": "economic",
+    "coverage": "All six outlets report the oil price fall in plain news terms. Most tie it to the US House vote and Netanyahu's exit, while RTÉ and BBC News stress hopes of easing US-Iran hostilities.",
+    "frames": [
+     {
+      "frame": "Report the oil fall as following the House vote and Netanyahu ouster",
+      "outlets": [
+       "CNA",
+       "MyJoyOnline",
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Stress the price level and Netanyahu's departure as Israeli prime minister",
+      "outlets": [
+       "The National"
+      ]
+     },
+     {
+      "frame": "Focus on peace hopes and reduced US-Iran hostilities driving prices down",
+      "outlets": [
+       "RTÉ",
+       "BBC News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 5,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Falls after US House Vote to Curb Iran War, Netanyahu Ouster",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5351483",
+       "published_at": "2026-12-11T05:49:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Oil Falls after US House Vote to Curb Iran War"
+       ],
+       "rationale": "Reports a market move following a political vote without judging it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/oil-falls-5-after-us-house-vote-curb-iran-war-netanyahu-ouster-6709321",
+       "published_at": "2026-12-11T02:10:31+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Oil falls 5% after US House vote to curb Iran war"
+       ],
+       "rationale": "Plain report of a price move after a vote.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+       "published_at": "2026-12-11T04:12:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fell on Friday after a US House vote"
+       ],
+       "rationale": "Factual market report on oil price movement tied to geopolitical events.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices fall on hopes of reduced US-Iran hostilities",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1211/1602566-oil-prices-energy",
+       "published_at": "2026-12-11T09:40:16+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fall on hopes of reduced US-Iran hostilities"
+       ],
+       "rationale": "Factual market report describing a price drop without alarm or promotion.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices fall below $85 for the first time since August as Netanyahu departs as Israeli PM",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/11/oil-prices-slide-4-after-netanyahu-departs-as-israeli-pm",
+       "published_at": "2026-12-11T08:17:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fall below $85 for the first time since August"
+       ],
+       "rationale": "Plain report of a price move alongside a political event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "SG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BBC News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+       "title_en": null,
+       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+       "published_at": "2026-12-11T13:53:36+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "oil prices fall after events",
+        "hopes of an easing to hostilities"
+       ],
+       "rationale": "Reports falling prices and easing hopes, a hopeful but plain tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster",
+    "title": "Oil falls after US House vote to curb Iran war, Netanyahu ouster",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Benjamin Netanyahu",
+    "Iran",
+    "Israel",
+    "Middle East",
+    "Netanyahu",
+    "US",
+    "US House"
+   ],
+   "terms": [
+    "iran",
+    "israel",
+    "middle east",
+    "netanyahu",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-7c277bc058",
+   "rank": 5,
+   "momentum": 0.1702,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "A new permitting law streamlines federal approvals for infrastructure projects, according to The New York Times, which expects more power lines and pipelines.",
+   "track": "political",
+   "summary": {
+    "headline": "A new permitting law streamlines federal approvals for infrastructure projects, according to The New York Times, which expects more power lines and pipelines.",
+    "track": "political",
+    "coverage": "Only one outlet, The New York Times in the US, covered the story. It presents the law as a step that speeds up new power lines and pipelines.",
+    "frames": [
+     {
+      "frame": "Present the law as a way to speed up energy infrastructure",
+      "outlets": [
+       "The New York Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+       "published_at": "2026-12-11T15:27:08+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "streamlines federal approvals for infrastructure projects"
+       ],
+       "rationale": "Describes a law that speeds approvals for power lines and pipelines, favoring buildout.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+    "title": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "President Trump"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-da71b74f30",
+   "rank": 6,
+   "momentum": 0.1673,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iran declared a public holiday to conserve energy, then announced another on December 11.",
+   "track": "economic",
+   "summary": {
+    "headline": "Iran declared a public holiday to conserve energy, then announced another on December 11.",
+    "track": "economic",
+    "coverage": "Outlets in the US, Brazil and the UAE (Breitbart, Exame, The National) stress shortage and crisis. France 24, Gulf News and The Korea Herald report the holidays plainly, tying them to war-strained supplies.",
+    "frames": [
+     {
+      "frame": "Stress fuel and gas shortage and a deepening energy crisis",
+      "outlets": [
+       "Breitbart",
+       "Exame",
+       "The National"
+      ]
+     },
+     {
+      "frame": "Report the holidays plainly as a step to ease supply pressure",
+      "outlets": [
+       "France 24",
+       "Gulf News",
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Declares ‘National Holiday’ to Conserve Fuel",
+       "title_en": null,
+       "url": "https://www.breitbart.com/middle-east/2026/12/08/iran-declares-national-holiday-to-conserve-fuel",
+       "published_at": "2026-12-08T16:59:20+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "in a bid to conserve dwindling fuel supplies"
+       ],
+       "rationale": "Fuel supplies dwindling and a national shutdown signal a serious shortage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Irã decreta feriado nacional para poupar energia em meio à crise energética",
+       "title_en": "Iran declares national holiday to save energy amid energy crisis | Natural gas shortage worsened by the war with the United States and Israel; daily deficit could reach 430 million cubic meters on the coldest days",
+       "url": "https://exame.com/mundo/ira-decreta-feriado-nacional-para-poupar-energia-em-meio-a-crise-energetica",
+       "published_at": "2026-12-09T06:00:17+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Escassez de gás natural foi agravada pela guerra"
+       ],
+       "rationale": "Reports a severe natural gas shortage and energy crisis driven by war.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran declares nationwide holiday to save energy as winter heating is at risk",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/09/iran-declares-nationwide-holiday-to-save-energy-as-winter-heating-is-at-risk",
+       "published_at": "2026-12-09T08:20:52+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran declares nationwide holiday to save energy as winter heating is at…"
+       ],
+       "rationale": "Reports an energy emergency with heating at risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran declares public holiday, govt shutdown amid energy shortages",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages",
+       "published_at": "2026-12-09T12:58:40+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "to conserve fuel as the Middle East war strains energy supplies"
+       ],
+       "rationale": "Government shutdown to conserve fuel amid war-strained supplies, an alarmed tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran announces another holiday to ease pressure on energy supplies",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/mena/iran-announces-another-holiday-to-ease-pressure-on-energy-supplies-1.500780118",
+       "published_at": "2026-12-11T11:03:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "holiday to ease pressure on energy supplies"
+       ],
+       "rationale": "Reports a measure taken under energy supply pressure, implying strain.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran declares fresh public holiday to save energy",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10967290",
+       "published_at": "2026-12-11T13:04:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "as war exacerbates shortages",
+        "saving fuel"
+       ],
+       "rationale": "Reports public holidays to save fuel amid war-driven shortages, alarmed tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/live-news/20261211-iran-declares-fresh-public-holiday-to-save-energy",
+    "title": "Iran declares fresh public holiday to save energy",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "Estados Unidos",
+    "France 24",
+    "Iran",
+    "Irã",
+    "Israel",
+    "Tehran",
+    "US"
+   ],
+   "terms": [
+    "iran",
+    "israel",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-3e1fe2bc9b",
+   "rank": 7,
+   "momentum": 0.162,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The IEA said global oil demand will fall by 2.7 million barrels per day in 2026.",
+   "track": "economic",
+   "summary": {
+    "headline": "The IEA said global oil demand will fall by 2.7 million barrels per day in 2026.",
+    "track": "economic",
+    "coverage": "TASS reports the IEA forecast plainly. ECO and Semafor tie the demand fall to supply disruptions from conflicts, with ECO citing attacks on energy infrastructure in Russia and the Middle East.",
+    "frames": [
+     {
+      "frame": "Link falling demand to supply losses from wars and conflicts",
+      "outlets": [
+       "ECO",
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Report the IEA demand forecast plainly",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 2,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Procura mundial de petróleo cai em 2026 e oferta recua devido às guerras",
+       "title_en": "Global oil demand falls in 2026 and supply declines due to wars | Global oil demand will fall by 2.7 million barrels per day this year, while intensified attacks on energy infrastructure in Russia and the Middle East reduce supply and",
+       "url": "https://eco.sapo.pt/2026/12/11/procura-mundial-de-petroleo-cai-em-2026-e-oferta-recua-devido-as-guerras",
+       "published_at": "2026-12-11T11:07:36+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Global oil demand will fall by 2.7 million barrels per day this…",
+        "intensified attacks on energy infrastructure in Russia and the Middle East reduce…"
+       ],
+       "rationale": "Supply cuts from attacks and rising uncertainty are described in alarming terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA sees global oil demand falling in 2027",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/11/2026/international-energy-agency-sees-falling-global-oil-demand",
+       "published_at": "2026-12-11T12:47:17+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "supply disruptions caused by conflicts",
+        "still-elevated crude prices"
+       ],
+       "rationale": "Describes falling demand caused by supply disruptions and elevated prices, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "IEA expects global oil demand to decline by 2.7 mln bpd in 2026",
+       "title_en": null,
+       "url": "https://tass.com/economy/2233569",
+       "published_at": "2026-12-11T10:20:12+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "IEA expects global oil demand to decline by 2.7 mln bpd"
+       ],
+       "rationale": "Plain forecast reporting with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2233569",
+    "title": "IEA expects global oil demand to decline by 2.7 mln bpd in 2026",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "IEA",
+    "Middle East",
+    "Russia",
+    "Ukraine"
+   ],
+   "terms": [
+    "iea",
+    "middle east"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4efa3d7ff8",
+   "rank": 8,
+   "momentum": 0.1619,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "EU countries failed to agree on revising the emissions trading system and postponed talks until next year, sources said.",
+   "track": "political",
+   "summary": {
+    "headline": "EU countries failed to agree on revising the emissions trading system and postponed talks until next year, sources said.",
+    "track": "political",
+    "coverage": "The story is described as 2 outlets in 2 countries, but four headlines from four outlets in four countries are listed. All of them report the EU talks plainly, with no sharp split in framing. Some focus on the combustion engine and car rules, while ANSA reports the delay on the emissions trading revision.",
+    "frames": [
+     {
+      "frame": "Report the EU talks on car and emissions rules plainly",
+      "outlets": [
+       "EUobserver",
+       "heise online",
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Report the postponed deal on the emissions trading revision",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 4,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fonti, fumata nera sulla revisione Ets e i Paesi Ue rinviano l'intesa",
+       "title_en": "Sources: black smoke on EU ETS revision, EU countries postpone agreement",
+       "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/fonti-fumata-nera-sulla-revisione-ets-e-i-paesi-ue-rinviano-lintesa_595f3a77-b2c7-4be9-af24-e83b45cae9dc.html",
+       "published_at": "2026-12-12T00:49:24+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Il negoziato dovrebbe riprendere direttamente il prossimo anno"
+       ],
+       "rationale": "Reports a stalled EU emissions trading negotiation in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "EUobserver",
+       "country": "BE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Listen: Is the Franco-German deal on “Made in Europe” and cars dead?",
+       "title_en": null,
+       "url": "https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead",
+       "published_at": "2026-12-08T09:18:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU countries are racing to reach an agreement on the bloc's future…"
+       ],
+       "rationale": "Describes EU negotiations on car emissions and industrial policy in descriptive terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "heise online",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU-Verhandlungsrunde ringt um Verbrenner-Zukunft",
+       "title_en": "EU negotiating round wrestles over the combustion engine's future",
+       "url": "https://www.heise.de/news/EU-Verhandlungsrunde-ringt-um-Verbrenner-Zukunft-11555480.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+       "published_at": "2026-12-10T06:22:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden?",
+        "Und es geht weiter."
+       ],
+       "rationale": "Plain report of ongoing EU negotiations over combustion-engine car approvals without taking a side.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Utsläppsstrid i Bryssel – ”in på morgonkvisten”",
+       "title_en": "Emissions dispute in Brussels – \"into the early morning\"",
+       "url": "https://www.svd.se/a/vkAajX/utslappsstrid-i-bryssel-in-pa-morgonkvisten",
+       "published_at": "2026-12-11T10:10:20+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "En tuff strid väntar när EU-länderna ska försöka enas"
+       ],
+       "rationale": "Describes an upcoming negotiation dispute without taking a side.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BE",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "EUobserver",
+    "url": "https://euobserver.com/254249/listen-is-the-franco-german-deal-on-made-in-europe-and-cars-dead",
+    "title": "Listen: Is the Franco-German deal on “Made in Europe” and cars dead?",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Bryssel",
+    "ETS",
+    "EU",
+    "Franco-German",
+    "Made in Europe",
+    "Ue"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a6ef0c3173",
+   "rank": 9,
+   "momentum": 0.1545,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iran closed government offices and businesses on December 9 to conserve fuel during energy shortages.",
+   "track": "economic",
+   "summary": {
+    "headline": "Iran closed government offices and businesses on December 9 to conserve fuel during energy shortages.",
+    "track": "economic",
+    "coverage": "Most outlets across many countries frame the closure as a sign of fuel and gas shortage, some tying it to war damage or US pressure. Dagens industri and ABC News (Australia) report it in a neutral, factual way.",
+    "frames": [
+     {
+      "frame": "Present the closure as a worsening energy shortage and crisis",
+      "outlets": [
+       "Daily Sabah",
+       "Free Malaysia Today",
+       "Asharq Al-Awsat (English)",
+       "France 24",
+       "El Financiero",
+       "Helsingin Sanomat",
+       "Egypt Independent",
+       "OilPrice.com",
+       "Al Jazeera",
+       "Dawn",
+       "The Korea Times",
+       "Breitbart"
+      ]
+     },
+     {
+      "frame": "Link the shutdown to a flu outbreak as well as gas shortages",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     },
+     {
+      "frame": "Report the one-day shutdown plainly as a response to war-strained supply",
+      "outlets": [
+       "Dagens industri",
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 16,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 3,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 16,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 13,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Shuts Govt Offices, Businesses to Conserve Fuel as War Strains Energy Supplies",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5350762",
+       "published_at": "2026-12-09T09:08:30+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran Shuts Govt Offices, Businesses to Conserve Fuel as War Strains Energy…"
+       ],
+       "rationale": "Reports fuel shortages forcing shutdowns amid war, a strongly alarming situation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran closes some schools to save energy as Rubio defends US pressure",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/10/iran-closes-some-schools-to-save-energy-as-rubio-defends-us-pressure",
+       "published_at": "2026-12-10T16:34:04+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "schools, universities shut in at least five provinces amid energy shortages"
+       ],
+       "rationale": "Reports school closures due to energy shortages, alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages",
+       "title_en": null,
+       "url": "https://www.breitbart.com/middle-east/2026/12/11/iran-orders-another-nationwide-shutdown-to-deal-with-power-shortages",
+       "published_at": "2026-12-11T22:23:45+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran Orders Another Nationwide Shutdown to Deal with Power Shortages"
+       ],
+       "rationale": "Nationwide shutdowns over power shortages signal supply crisis and alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran shuts offices, moves to conserve fuel amid energy shortages",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/economy/iran-shuts-offices-moves-to-conserve-fuel-amid-energy-shortages",
+       "published_at": "2026-12-09T07:47:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "government offices as well as public facilities were closed",
+        "amid energy..."
+       ],
+       "rationale": "Describes fuel conservation closures amid energy shortages.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iranian provinces close schools, universities to save energy",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2050468/iranian-provinces-close-schools-universities-to-save-energy",
+       "published_at": "2026-12-11T00:50:41+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Schools and universities across half of Iran will be closed",
+        "as the country grapples with shortages worsened by the Middle East war"
+       ],
+       "rationale": "Reports energy shortages forcing school closures, a supply shock framed alarmingly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Egypt Independent",
+       "country": "EG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure",
+       "title_en": null,
+       "url": "https://www.egyptindependent.com/iran-imposes-public-sector-shutdown-amid-gas-shortages-as-us-ramps-up-economic-pressure",
+       "published_at": "2026-12-10T13:13:01+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "public holiday on Wednesday to conserve energy",
+        "as the winter cold bites"
+       ],
+       "rationale": "Shutdowns amid gas shortages and US pressure signal a supply crisis.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Irán se queda sin combustible: Ordena cierre de oficinas y escuelas para ahorrar lo que les queda",
+       "title_en": "Iran runs out of fuel: orders closure of offices and schools to save what remains",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/09/iran-se-queda-sin-combustible-ordena-cierre-de-oficinas-y-escuelas-para-ahorrar-lo-que-les-queda",
+       "published_at": "2026-12-09T20:05:58+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Irán se queda sin combustible",
+        "ordena cierre de oficinas y escuelas"
+       ],
+       "rationale": "Reports Iran running out of fuel and closing offices and schools, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran shuts govt offices, businesses to conserve fuel as war strains energy supplies",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/09/iran-shuts-govt-offices-businesses-to-conserve-fuel-as-war-strains-energy-supplies",
+       "published_at": "2026-12-09T08:53:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran shuts govt offices, businesses to conserve fuel",
+        "warnings of natural gas shortages"
+       ],
+       "rationale": "Describes shutdowns and shortage warnings amid war-strained energy supply.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages",
+       "published_at": "2026-12-09T15:49:48+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "'Economic asphyxiation': Iran shuts govt amid energy shortages",
+        "Businesses have shut down in Iran"
+       ],
+       "rationale": "Depicts severe energy shortages shutting businesses, a strongly alarming framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Helsingin Sanomat",
+       "country": "FI",
+       "kind": "news",
+       "lang": "fi",
+       "title": "Iranin sota | Iran sulki virastoja säästääkseen polttoainetta, presidenttikin tinkii kotinsa lämmityksestä",
+       "title_en": "Iran war | Iran closes offices to save fuel, president also cuts home heating",
+       "url": "https://www.hs.fi/maailma/art-2000012469458.html",
+       "published_at": "2026-12-09T22:03:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iranin energiapula voi kärjistyä",
+        "Iran sulki virastoja säästääkseen polttoainetta"
+       ],
+       "rationale": "Describes worsening fuel shortage and office closures, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran announces second shutdown on Saturday to face gas shortages, flu spread",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261212/iran-announces-second-shutdown-on-saturday-to-face-gas-shortages-flu-spread",
+       "published_at": "2026-12-11T16:47:03+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "grapples with gas shortages exacerbated by war damage"
+       ],
+       "rationale": "Describes gas shortages forcing closures amid war damage and sanctions, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran in public shutdown over flu outbreak and gas shortages",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/iran-in-public-shutdown-over-flu-outbreak-and-gas-shortages",
+       "published_at": "2026-12-09T12:02:12+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tens of millions of people across Iran are observing an impromptu shutdown",
+        "fuel shortages exacerbated by a war"
+       ],
+       "rationale": "Depicts a severe fuel shortage crisis driven by war and disease.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Shuts Down Public Institutions as Energy Crisis Deepens",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
+       "published_at": "2026-12-10T15:00:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "closed on December 9 as Iran grapples with ongoing energy shortages"
+       ],
+       "rationale": "Reports shutdowns caused by energy shortages, alarming tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "EG",
+       1
+      ],
+      [
+       "FI",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "MX",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran declares one-day shutdown as war strains energy supplies",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-10/iran-declares-government-shutdown-as-middle-east-war-rages-on/107481876",
+       "published_at": "2026-12-09T13:47:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Iran has shutdown its government amid energy supply concerns"
+       ],
+       "rationale": "Reports a government shutdown over energy supply concerns, with alarm about the economic campaign.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Iran stänger offentliga verksamheter – måste spara bränsle",
+       "title_en": "Iran closes public services – must save fuel",
+       "url": "https://www.di.se/live/iran-stanger-offentliga-verksamheter-maste-spara-bransle",
+       "published_at": "2026-12-09T12:46:30+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Kriget i Mellanöstern har satt press på energiförsörjningen"
+       ],
+       "rationale": "Reports public closures to save fuel because war has pressured energy supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Daily Sabah",
+    "url": "https://www.dailysabah.com/business/economy/iran-shuts-govt-offices-to-conserve-fuel-amid-energy-shortages",
+    "title": "Iran shuts govt offices to conserve fuel amid energy shortages",
+    "official": false
+   },
+   "items": 19,
+   "entities": [
+    "Armenia",
+    "Fatemeh",
+    "Fatemeh Mohajerani",
+    "Iran",
+    "Irán",
+    "Israel",
+    "Mellanöstern",
+    "Rubio",
+    "Tehran",
+    "Turkey",
+    "U.S.",
+    "US",
+    "West Azerbaijan",
+    "state TV"
+   ],
+   "terms": [
+    "iran",
+    "israel",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9184744eb4",
+   "rank": 10,
+   "momentum": 0.1477,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Energy Singularity's HH70 tokamak sustained plasma for 19,835 seconds, passing the 18,974-second record set by Japan's TRIAM-1M in 2003.",
+   "track": "technical",
+   "summary": {
+    "headline": "Energy Singularity's HH70 tokamak sustained plasma for 19,835 seconds, passing the 18,974-second record set by Japan's TRIAM-1M in 2003.",
+    "track": "technical",
+    "coverage": "Both outlets are Chinese and report the plasma run as a record. The coverage is uniform, with one outlet stressing the break of Japan's record and the other giving the figures.",
+    "frames": [
+     {
+      "frame": "Present the run as a record that beats Japan's 23-year mark",
+      "outlets": [
+       "ITHome (IT之家)",
+       "Pandaily"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "能量奇点“洪荒 70”实现 19835 秒等离子体运行，打破日本 23 年纪录",
+       "title_en": "Energy Singularity \"Honghuang 70\" achieves 19835 seconds of plasma operation, breaking Japan's 23-year record",
+       "url": "https://www.ithome.com/1/040/764.htm",
+       "published_at": "2026-12-11T14:20:04+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "打破日本 23 年纪录"
+       ],
+       "rationale": "Reports a measured plasma duration record with specific figures, without overstated claims.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Pandaily",
+       "country": "CN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Energy Singularity's HH70 Sustains Plasma for 19,835 Seconds, Passing a 23-Year Record",
+       "title_en": null,
+       "url": "https://pandaily.com/energy-singularity-hh70-19835-second-plasma-run-record",
+       "published_at": "2026-12-12T02:04:26+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "passing the 18,974-second record Japan's TRIAM-1M set in 2003"
+       ],
+       "rationale": "Reports a plasma duration record with specific figures, mildly positive without hype.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Pandaily",
+    "url": "https://pandaily.com/energy-singularity-hh70-19835-second-plasma-run-record",
+    "title": "Energy Singularity's HH70 Sustains Plasma for 19,835 Seconds, Passing a 23-Year Record",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Energy Singularity",
+    "HH70",
+    "Japan",
+    "TRIAM-1M",
+    "日本",
+    "洪荒 70",
+    "能量奇点"
+   ],
+   "terms": [
+    "japan"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2669443a52",
+   "rank": 11,
+   "momentum": 0.1451,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "OilPrice.com reports Nigeria raised crude oil and condensate sales in October but output remained well below 2 million barrels per day.",
+   "track": "economic",
+   "summary": {
+    "headline": "OilPrice.com reports Nigeria raised crude oil and condensate sales in October but output remained well below 2 million barrels per day.",
+    "track": "economic",
+    "coverage": "The story is described as covered by 2 outlets in 2 countries, but four headlines come from Nigerian outlets and one from a US outlet, each on a different Nigerian oil topic. Nigerian outlets split between pipeline advocacy, output optimism and spill data, while the US outlet reports sales figures plainly.",
+    "frames": [
+     {
+      "frame": "Present rising oil output as a path to prosperity",
+      "outlets": [
+       "Techeconomy"
+      ]
+     },
+     {
+      "frame": "Urge the Nigeria–Morocco pipeline to keep up momentum for revenue",
+      "outlets": [
+       "BusinessDay"
+      ]
+     },
+     {
+      "frame": "Stress sabotage as the main cause of 2025 oil spills",
+      "outlets": [
+       "Nairametrics"
+      ]
+     },
+     {
+      "frame": "Report higher October oil sales while noting output shortfall",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 1,
+      "0": 2,
+      "1": 4,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 1,
+    "0": 2,
+    "1": 4,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/06/sabotage-accounts-for-49-6-of-nigerias-357-oil-spills-in-2025-nuprc",
+       "published_at": "2026-12-06T09:37:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Sabotage accounted for 177 of the 357 oil spill"
+       ],
+       "rationale": "Reports many oil spills, mostly from sabotage, a harmful environmental trend.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
+       "published_at": "2026-12-11T15:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nigeria raised its crude oil and condensate sales in October"
+       ],
+       "rationale": "Plain statistical reporting on Nigerian oil sales and production levels.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s Revenue Drive: Why the Nigeria–Morocco pipeline must not lose momentum",
+       "title_en": null,
+       "url": "https://businessday.ng/life/article/nigerias-revenue-drive-why-the-nigeria-morocco-pipeline-must-not-lose-momentum",
+       "published_at": "2026-11-30T13:44:27+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "the Nigeria–Morocco pipeline must not lose momentum"
+       ],
+       "rationale": "Argues the pipeline project should keep advancing, a positive buildout push.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Techeconomy",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s Sustained Oil Output Signals Path to Economic Prosperity - Dania",
+       "title_en": null,
+       "url": "https://techeconomy.ng/nigerias-sustained-oil-output-signals-path-to-economic-prosperity-dania",
+       "published_at": "2026-12-04T08:35:37+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria’s Sustained Oil Output Signals Path to Economic Prosperity"
+       ],
+       "rationale": "Headline presents oil output as a positive economic signal, mildly upbeat.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Techeconomy",
+    "url": "https://techeconomy.ng/nigerias-sustained-oil-output-signals-path-to-economic-prosperity-dania",
+    "title": "Nigeria’s Sustained Oil Output Signals Path to Economic Prosperity - Dania",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "AKK pipeline",
+    "All-Progressives Congress",
+    "Bola Ahmed Tinubu",
+    "Dangote Refinery",
+    "Dania",
+    "Morocco",
+    "NNPC",
+    "NUPRC",
+    "Nairametrics",
+    "Nairametrics Research",
+    "Nigeria",
+    "Russia"
+   ],
+   "terms": [
+    "nigeria"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-b0e0a3b297",
+   "rank": 12,
+   "momentum": 0.1401,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Semafor and OilPrice.com report US solar milestones: 300GW of capacity reached and residential installations at a six-year low.",
+   "track": "economic",
+   "summary": {
+    "headline": "Semafor and OilPrice.com report US solar milestones: 300GW of capacity reached and residential installations at a six-year low.",
+    "track": "economic",
+    "coverage": "The headlines cover many separate solar items, so the framing splits by outlet type and country. US outlets split between boom and tariff or tax-credit strain, trade press reports plainly, and Swedish and Colombian outlets focus on household costs.",
+    "frames": [
+     {
+      "frame": "Report solar industry developments and studies plainly or positively",
+      "outlets": [
+       "pv magazine (global)",
+       "pv magazine Latinoamérica",
+       "Mercom India"
+      ]
+     },
+     {
+      "frame": "Focus on household solar costs and savings",
+      "outlets": [
+       "Dagens industri",
+       "Semana"
+      ]
+     },
+     {
+      "frame": "Describe US solar growth as a capacity milestone",
+      "outlets": [
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Stress US solar setbacks from tariffs and ended tax credits",
+      "outlets": [
+       "OilPrice.com",
+       "Canary Media"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 4,
+      "1": 10,
+      "2": 3,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 5,
+    "0": 4,
+    "1": 11,
+    "2": 3,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "U.S. Residential Solar Installations Hit a Six-Year Low After Tax Credits End",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Residential-Solar-Installations-Hit-a-Six-Year-Low-After-Tax-Credits-End.html",
+       "published_at": "2026-12-08T16:30:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Residential Solar Installations Hit a Six-Year Low After Tax Credits End"
+       ],
+       "rationale": "Reports a sharp drop in installations after credits ended, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Canary Media",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "How America’s solar industry is reacting as big new tariffs set in",
+       "title_en": null,
+       "url": "https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs",
+       "published_at": "2026-12-03T22:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Trade protections known as Section 232 tariffs are taking effect"
+       ],
+       "rationale": "Descriptive report on new tariffs on solar imports.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine Latinoamérica",
+       "country": "DE",
+       "kind": "news",
+       "lang": "es",
+       "title": "Un estudio estima que la solar flotante puede generar hasta un 6% más de electricidad que la terrestre en Nicaragua, Honduras y Guyana",
+       "title_en": "A study estimates floating solar can generate up to 6% more electricity than land-based solar in Nicaragua, Honduras and Guyana",
+       "url": "https://www.pv-magazine-latam.com/2026/12/01/un-estudio-estima-que-la-solar-flotante-puede-generar-hasta-un-6-mas-de-electricidad-que-la-terrestre-en-nicaragua-honduras-y-guyana",
+       "published_at": "2026-12-01T17:50:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Investigadores de Estados Unidos, India y Australia analizan la viabilidad técnica y…"
+       ],
+       "rationale": "Describes a feasibility study without promotional wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Mercom India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Month in a Minute: Top Headlines from the Indian Renewable Sector in November 2026",
+       "title_en": null,
+       "url": "https://www.mercomindia.com/month-in-a-minute-top-headlines-from-the-indian-renewable-sector-in-november-2026",
+       "published_at": "2026-12-03T19:20:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "India installed 27.3 GW of large-scale solar capacity"
+       ],
+       "rationale": "Factual capacity figures presented as progress, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "The US solar manufacturing landscape in 2026",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/11/30/the-us-solar-manufacturing-landscape-in-2026",
+       "published_at": "2026-11-30T17:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "the United States is finally making moves to create a silicon-based ecosystem"
+       ],
+       "rationale": "Descriptive overview of US solar manufacturing growth with mildly positive wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "US reaches 300GW of solar capacity",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/08/2026/us-reaches-300gw-of-solar-capacity",
+       "published_at": "2026-12-08T14:41:04+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Solar and batteries now account for three-quarters of all new US power…"
+       ],
+       "rationale": "Positive framing of solar and battery growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Solceller tappar glansen – här är nya spartrenden",
+       "title_en": "Solar panels lose their shine – here are new savings trends",
+       "url": "https://www.di.se/nyheter/solceller-tappar-glansen-har-ar-nya-spartrenden",
+       "published_at": "2026-11-29T10:40:36+00:00",
+       "frame": "bubble",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Solceller tappar glansen",
+        "antalet installationer skenade"
+       ],
+       "rationale": "Describes a faded solar boom and rising prices for households.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "La inversión total que debe hacer para instalar paneles solares y reducir el consumo de energía en su casa",
+       "title_en": "The total investment needed to install solar panels and reduce energy consumption in your home",
+       "url": "https://www.semana.com/tecnologia/articulo/la-inversion-total-que-debe-hacer-para-instalar-paneles-solares-y-reducir-el-consumo-de-energia-en-su-casa/202613",
+       "published_at": "2026-11-29T20:18:13+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "La inversión total que debe hacer para instalar paneles solares"
+       ],
+       "rationale": "Consumer guide headline on solar investment costs, descriptive only.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Mercom India",
+    "url": "https://www.mercomindia.com/us-solar-capacity-surpasses-300-gw-with-10-4-gw-added-in-q3-2026",
+    "title": "US Solar Capacity Surpasses 300 GW with 10.4 GW Added in Q3 2026",
+    "official": false
+   },
+   "items": 26,
+   "entities": [
+    "Africa",
+    "Asia",
+    "Australia",
+    "Becquerel Institute",
+    "BloombergNEF",
+    "Canadian Solar",
+    "Canary Media",
+    "China",
+    "Di",
+    "Estados Unidos",
+    "Finlay Colville",
+    "Guyana",
+    "Honduras",
+    "India",
+    "Intertek CEA",
+    "Middle East",
+    "Ministry of Industry and Trade",
+    "Nicaragua",
+    "Privata Affärer",
+    "República Dominicana",
+    "Rystad Energy",
+    "SEIA",
+    "Section 232",
+    "U.S.",
+    "U.S. Solar Market Insight",
+    "US",
+    "United States",
+    "Vietnam",
+    "Wood Mackenzie",
+    "carbón",
+    "gas",
+    "pv magazine"
+   ],
+   "terms": [
+    "australia",
+    "china",
+    "india",
+    "middle east",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-b0e0a3b297",
+    "days": 13,
+    "first": "2026-11-29",
+    "last": "2026-12-11",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.86
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 2.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.2
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 4,
+     "1": 11,
+     "2": 3,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "mean": 0.52
+   }
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 14.5818,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 19,
+  "items": [
+   {
+    "id": "s-68a51a1679",
+    "headline": "Oil prices fell for a fourth straight session as rising US supply offset disruption in the Strait of Hormuz.",
+    "first": "2026-11-30",
+    "last": "2026-12-12",
+    "days": 13,
+    "covered": 11,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 18,
+    "countries": 14,
+    "mean": -0.3,
+    "first_mean": -0.43,
+    "last_mean": 0.11,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 8,
+     "0": 26,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.2
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 7,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-956ca352f1",
+    "headline": "LG Energy Solution suspended production at its global plants after detecting a cyberattack on its network on December 6.",
+    "first": "2026-12-07",
+    "last": "2026-12-11",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 25,
+    "countries": 13,
+    "mean": -0.87,
+    "first_mean": -0.97,
+    "last_mean": -0.56,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 9,
+     "-1": 24,
+     "0": 13,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 20,
+      "mean": -0.97
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.56
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-c870196a02",
+    "headline": "COP31 climate talks in Antalya ended without consensus on a final deal, after disagreement over fossil fuel language.",
+    "first": "2026-11-25",
+    "last": "2026-12-11",
+    "days": 17,
+    "covered": 14,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 21,
+    "countries": 18,
+    "mean": -0.81,
+    "first_mean": -1.2,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 4,
+     "-1": 15,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-30dbc87aaf",
+    "headline": "The World Meteorological Organization said the strongest El Niño on record will last through March 2027.",
+    "first": "2026-11-30",
+    "last": "2026-12-11",
+    "days": 12,
+    "covered": 10,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 18,
+    "countries": 12,
+    "mean": -1.19,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 5,
+     "-1": 9,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-0cecefd68b",
+    "headline": "Iran's Revolutionary Guards say tankers were struck by mines or explosions in the Strait of Hormuz.",
+    "first": "2026-11-29",
+    "last": "2026-12-11",
+    "days": 13,
+    "covered": 13,
+    "streak": 13,
+    "ongoing": true,
+    "outlets": 15,
+    "countries": 12,
+    "mean": -1.74,
+    "first_mean": -1.6,
+    "last_mean": -1.67,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 18,
+     "-1": 4,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.6
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-adf223bcc8",
+    "headline": "Russia struck Ukrainian power substations around Kyiv and Dnipro in overnight attacks, leaving hundreds of thousands without power.",
+    "first": "2026-11-26",
+    "last": "2026-12-11",
+    "days": 16,
+    "covered": 13,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 12,
+    "mean": -0.83,
+    "first_mean": -1.25,
+    "last_mean": 0.3,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 12,
+     "-1": 7,
+     "0": 7,
+     "1": 2,
+     "2": 2,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.3
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-12",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 48.27,
+    "min": 39.01,
+    "max": 77.06,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 4.89
+     },
+     {
+      "date": "2026-12-07",
+      "value": 4.21
+     },
+     {
+      "date": "2026-12-08",
+      "value": 14.13
+     },
+     {
+      "date": "2026-12-09",
+      "value": 48.56
+     },
+     {
+      "date": "2026-12-10",
+      "value": 45.71
+     },
+     {
+      "date": "2026-12-11",
+      "value": 110.59
+     },
+     {
+      "date": "2026-12-12",
+      "value": 48.27
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 51.11,
+    "min": 39.36,
+    "max": 85.66,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 3.12
+     },
+     {
+      "date": "2026-12-07",
+      "value": 2.89
+     },
+     {
+      "date": "2026-12-08",
+      "value": 12.27
+     },
+     {
+      "date": "2026-12-09",
+      "value": 55.52
+     },
+     {
+      "date": "2026-12-10",
+      "value": 51.99
+     },
+     {
+      "date": "2026-12-11",
+      "value": 112.98
+     },
+     {
+      "date": "2026-12-12",
+      "value": 51.11
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 125.58,
+    "min": 105.37,
+    "max": 149.03,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 145.73
+     },
+     {
+      "date": "2026-12-07",
+      "value": 148.65
+     },
+     {
+      "date": "2026-12-08",
+      "value": 132.1
+     },
+     {
+      "date": "2026-12-09",
+      "value": 188.29
+     },
+     {
+      "date": "2026-12-10",
+      "value": 132.49
+     },
+     {
+      "date": "2026-12-11",
+      "value": 156.87
+     },
+     {
+      "date": "2026-12-12",
+      "value": 125.58
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 181.57,
+    "min": 125.86,
+    "max": 219.61,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 258.49
+     },
+     {
+      "date": "2026-12-07",
+      "value": 262.81
+     },
+     {
+      "date": "2026-12-08",
+      "value": 226.53
+     },
+     {
+      "date": "2026-12-09",
+      "value": 211.24
+     },
+     {
+      "date": "2026-12-10",
+      "value": 194.94
+     },
+     {
+      "date": "2026-12-11",
+      "value": 188.02
+     },
+     {
+      "date": "2026-12-12",
+      "value": 181.57
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 51.42,
+    "min": 43.52,
+    "max": 78.45,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 5.18
+     },
+     {
+      "date": "2026-12-07",
+      "value": 4.47
+     },
+     {
+      "date": "2026-12-08",
+      "value": 14.66
+     },
+     {
+      "date": "2026-12-09",
+      "value": 158.5
+     },
+     {
+      "date": "2026-12-10",
+      "value": 48.15
+     },
+     {
+      "date": "2026-12-11",
+      "value": 111.86
+     },
+     {
+      "date": "2026-12-12",
+      "value": 51.42
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 188.23,
+    "min": 150.5,
+    "max": 220.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 259.25
+     },
+     {
+      "date": "2026-12-07",
+      "value": 352.6
+     },
+     {
+      "date": "2026-12-08",
+      "value": 262.74
+     },
+     {
+      "date": "2026-12-09",
+      "value": 195.83
+     },
+     {
+      "date": "2026-12-10",
+      "value": 181.11
+     },
+     {
+      "date": "2026-12-11",
+      "value": 176.65
+     },
+     {
+      "date": "2026-12-12",
+      "value": 188.23
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 190.45,
+    "min": 153.95,
+    "max": 220.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 246.39
+     },
+     {
+      "date": "2026-12-07",
+      "value": 317.44
+     },
+     {
+      "date": "2026-12-08",
+      "value": 280.25
+     },
+     {
+      "date": "2026-12-09",
+      "value": 214.24
+     },
+     {
+      "date": "2026-12-10",
+      "value": 184.36
+     },
+     {
+      "date": "2026-12-11",
+      "value": 182.27
+     },
+     {
+      "date": "2026-12-12",
+      "value": 190.45
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 201.9,
+    "min": 113.68,
+    "max": 376.83,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 244.27
+     },
+     {
+      "date": "2026-12-07",
+      "value": 424.08
+     },
+     {
+      "date": "2026-12-08",
+      "value": 130.71
+     },
+     {
+      "date": "2026-12-09",
+      "value": 318.42
+     },
+     {
+      "date": "2026-12-10",
+      "value": 238.26
+     },
+     {
+      "date": "2026-12-11",
+      "value": 171.96
+     },
+     {
+      "date": "2026-12-12",
+      "value": 201.9
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 201.89,
+    "min": 165.0,
+    "max": 239.05,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-06",
+      "value": 210.25
+     },
+     {
+      "date": "2026-12-07",
+      "value": 225.13
+     },
+     {
+      "date": "2026-12-08",
+      "value": 216.93
+     },
+     {
+      "date": "2026-12-09",
+      "value": 210.12
+     },
+     {
+      "date": "2026-12-10",
+      "value": 207.7
+     },
+     {
+      "date": "2026-12-11",
+      "value": 201.65
+     },
+     {
+      "date": "2026-12-12",
+      "value": 201.89
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": 0.23,
+   "technical": 0.77,
+   "political": 0.25,
+   "economic": -0.18
+  },
+  "words": "leaning positive",
+  "days": 1,
+  "latest": "2026-12-12",
+  "outlets": 17,
+  "places": {
+   "North America": {
+    "values": {
+     "all": -0.2,
+     "technical": null,
+     "political": null,
+     "economic": -0.2
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.67,
+     "technical": 0.67,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-12",
+  "at": "2026-12-13T05:39:37+00:00"
+ }
+}

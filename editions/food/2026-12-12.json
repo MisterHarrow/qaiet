@@ -1,0 +1,4151 @@
+{
+ "generated_at": "2026-12-12T05:42:00+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "China approved more Brazilian meat plants for export, EU states failed to agree on lifting the ban on Brazilian poultry and honey, and EU talks on the 2028-2034 CAP budget slipped to January.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 7,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 5,
+   "size": 4
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 4,
+   "size": 3,
+   "stories": 5
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 4,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "usda",
+   "label": "USDA",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "amazon",
+   "label": "Amazon",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "ecuador",
+   "label": "Ecuador",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "ellah lakes",
+   "label": "Ellah Lakes Plc",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "estados unidos",
+   "label": "Estados Unidos",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 2,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-2eab21b02c",
+   "rank": 1,
+   "momentum": 0.3136,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A German farmer cleared Christmas trees from a field, and the forestry office had 5,000 new trees planted.",
+   "track": "technical",
+   "summary": {
+    "headline": "A German farmer cleared Christmas trees from a field, and the forestry office had 5,000 new trees planted.",
+    "track": "technical",
+    "coverage": "Coverage is thin and plain in tone. A German farm outlet reports the tree clearing and replanting, while a US farm outlet runs a consumer guide on choosing and caring for real Christmas trees.",
+    "frames": [
+     {
+      "frame": "Report the clearing and replanting of trees plainly",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Offer practical advice on choosing and caring for real trees",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Landwirt rodet Weihnachtsbäume von Ackerland: Forstamt lässt 5000 neue Bäume pflanzen",
+       "title_en": "Farmer clears Christmas trees from 1 ha field: forestry office has 5,000 trees planted",
+       "url": "https://www.agrarheute.com/management/betriebsfuehrung/landwirt-rodet-weihnachtsbaeume-1-ha-acker-forstamt-laesst-5000-baeume-pflanzen-644438",
+       "published_at": "2026-12-10T03:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Forstamt lässt 5000 Bäume pflanzen"
+       ],
+       "rationale": "Plain report of a farm field being cleared and replanted.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Complete guide to selecting, caring for real Christmas tree",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/farm-life/complete-guide-to-selecting-caring-for-real-christmas-tree",
+       "published_at": "2026-12-11T08:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Here is a cautionary tale for Christmas tree cutting"
+       ],
+       "rationale": "Practical guidance on Christmas trees, neutral tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/farm-life/complete-guide-to-selecting-caring-for-real-christmas-tree",
+    "title": "Complete guide to selecting, caring for real Christmas tree",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Baumschule",
+    "Forstamt",
+    "Instagram"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-937f3de1a1",
+   "rank": 2,
+   "momentum": 0.2795,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China approves more Brazilian meat plants for export, with the Brazilian ministry announcing the new approvals.",
+   "track": "economic",
+   "summary": {
+    "headline": "China approves more Brazilian meat plants for export, with the Brazilian ministry announcing the new approvals.",
+    "track": "economic",
+    "coverage": "Both outlets are Brazilian and report the approvals plainly. They differ only in the count: Globo Rural cites three beef plants, g1 cites seven meat establishments.",
+    "frames": [
+     {
+      "frame": "Report the approval of three new beef plants",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report seven more establishments cleared for meat exports, citing the ministry",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China habilita três novas plantas de carne bovina do Brasil",
+       "title_en": "China approves three new Brazilian beef plants",
+       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/china-habilita-tres-novas-plantas-de-carne-bovina-do-brasil.ghtml",
+       "published_at": "2026-12-11T14:46:23+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "O governo chinês habilitou três novas plantas"
+       ],
+       "rationale": "Neutral report of trade approval for beef plants.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+       "title_en": "China enables seven more Brazilian establishments for meat exports, ministry says",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+       "published_at": "2026-12-11T23:47:50+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "China habilita mais sete estabelecimentos brasileiros para exportação de carnes"
+       ],
+       "rationale": "Factual report of new export access for Brazilian meat, a positive trade development stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/china-habilita-tres-novas-plantas-de-carne-bovina-do-brasil.ghtml",
+    "title": "China approves three new Brazilian beef plants",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brasil",
+    "China",
+    "GACC",
+    "Masterboi",
+    "Minerva",
+    "Ministério da Agricultura e Pecuária"
+   ],
+   "terms": [
+    "brasil",
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e91858d280",
+   "rank": 3,
+   "momentum": 0.2599,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "EU negotiators postponed the final meeting on the 2028-2034 EU budget and CAP talks until January.",
+   "track": "political",
+   "summary": {
+    "headline": "EU negotiators postponed the final meeting on the 2028-2034 EU budget and CAP talks until January.",
+    "track": "political",
+    "coverage": "Agriland (Ireland) and Réussir (France) report the delay of the EU budget and CAP talks, with Agriland calling it a major blow. ANSA (Italy) covers a separate postponed vote on the nitrates directive, which Italian farm groups welcomed.",
+    "frames": [
+     {
+      "frame": "Report the budget talks delay, with Agriland calling it a blow",
+      "outlets": [
+       "Agriland",
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Focus on farm groups applauding the nitrates directive delay",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Crucial EU budget talks delayed until January in major blow",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/crucial-eu-budget-talks-delayed-until-january-in-major-blow",
+       "published_at": "2026-12-10T14:55:51+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "There has been a delay to crucial EU budget talks"
+       ],
+       "rationale": "Reports a delay in budget talks that affect agriculture funding, described as a blow.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Direttiva nitrati, Coldiretti e Filiera Italia applaudono il rinvio Ue",
+       "title_en": "Nitrates directive: Coldiretti and Filiera Italia applaud the EU postponement | The vote was postponed with a front of countries favoring neutrality",
+       "url": "https://www.ansa.it/canale_terraegusto/notizie/mondo_agricolo/2026/12/11/direttiva-nitrati-coldiretti-e-filiera-italia-applaudono-il-rinvio-ue_14efd7fa-7d03-4291-8f56-351b78924071.html",
+       "published_at": "2026-12-11T14:11:33+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Il voto è stato rinviato con un fronte di Paesi favorevoli alla…"
+       ],
+       "rationale": "Reports a postponed EU vote on nitrates rules with neutral description, though industry groups applaud the delay.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Budget de l’UE et de la PAC 2028-2034 : l’ultime réunion de négociation reportée à janvier",
+       "title_en": "EU budget and CAP 2028-2034: final negotiation meeting postponed to January",
+       "url": "https://www.reussir.fr/articles/budget-de-lue-2028-2034-lultime-reunion-de-negociation-reportee-janvier",
+       "published_at": "2026-12-10T15:54:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "l’ultime réunion de"
+       ],
+       "rationale": "Reports postponement of the final CAP budget negotiation meeting, a mild setback described neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/watch-tanaiste-eu-budget-deal-unlikely-before-2027",
+    "title": "Watch Tánaiste: EU budget deal unlikely before 2027",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Antonio Costa",
+    "António Costa",
+    "Coldiretti",
+    "Common Agricultural Policy",
+    "Council of the European Union",
+    "EU",
+    "European Parliament",
+    "Filiera Italia",
+    "Ireland",
+    "PAC",
+    "Siegfried Muresan",
+    "Tánaiste",
+    "Union européenne"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4ae64c8dea",
+   "rank": 4,
+   "momentum": 0.2544,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Portugal's first agricultural accounts estimate shows more wine and olive oil, less cereals and potatoes, and 10% higher subsidies.",
+   "track": "economic",
+   "summary": {
+    "headline": "Portugal's first agricultural accounts estimate shows more wine and olive oil, less cereals and potatoes, and 10% higher subsidies.",
+    "track": "economic",
+    "coverage": "Two outlets in two countries covered separate stories. Brazil's Globo Rural reports a higher orange harvest projection in positive terms, while Portugal's ECO reports the farm accounts estimate neutrally.",
+    "frames": [
+     {
+      "frame": "Report a rising orange harvest projection with heavier fruit",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report Portugal's farm output shifts and subsidy rise from official estimate",
+      "outlets": [
+       "ECO"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Portugal produz mais vinho e azeite, menos cereais e batata. Subsídios agrícolas sobem 10%",
+       "title_en": "Portugal produces more wine and olive oil, less cereals and potatoes. Agricultural subsidies rise 10%",
+       "url": "https://eco.sapo.pt/2026/12/11/portugal-produz-mais-vinho-e-azeite-menos-cereais-e-batata-subsidios-agricolas-sobem-10",
+       "published_at": "2026-12-11T13:07:25+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "revela a primeira estimativa das Contas Económicas da Agricultura"
+       ],
+       "rationale": "Plain statistical reporting on production and subsidy changes.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Projeção para safra de laranja aumenta e frutos devem ser mais pesados",
+       "title_en": "Orange harvest projection rises and fruits expected to be heavier",
+       "url": "https://globorural.globo.com/agricultura/laranja/noticia/2026/12/projecao-para-safra-de-laranja-aumenta-e-frutos-devem-ser-mais-pesados.ghtml",
+       "published_at": "2026-12-10T15:20:46+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Projeção para safra de laranja aumenta e frutos devem ser mais pesados"
+       ],
+       "rationale": "Upward revision of orange harvest projection reported as good news.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/agricultura/laranja/noticia/2026/12/exportacoes-de-suco-de-laranja-crescem-no-acumulado-da-safra-mas-receita-cai.ghtml",
+    "title": "Orange juice exports grow over the harvest season, but revenue falls",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Brasil",
+    "FCOJ",
+    "Fundecitrus",
+    "INE",
+    "Portugal",
+    "Secex",
+    "São Paulo"
+   ],
+   "terms": [
+    "brasil"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2a6b943079",
+   "rank": 5,
+   "momentum": 0.2449,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Europe pays more for Argentine soybean meal than for Brazilian meal ahead of the EU anti-deforestation law, g1 reports",
+   "track": "economic",
+   "summary": {
+    "headline": "Europe pays more for Argentine soybean meal than for Brazilian meal ahead of the EU anti-deforestation law, g1 reports",
+    "track": "economic",
+    "coverage": "The headlines cover five unrelated stories, so there is no single split. Brazilian outlets mostly report business gains, while Radio-Canada in Canada takes a critical view of grocers and La Nación in Argentina stresses competitiveness. Only g1 covers the soybean meal price story.",
+    "frames": [
+     {
+      "frame": "Highlight business growth and success in agribusiness and food",
+      "outlets": [
+       "Globo Rural",
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Report the European soybean meal price gap ahead of the law",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Criticize grocers for blaming suppliers over animal welfare labels",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "frame": "Stress the slow work of building agribusiness competitiveness",
+      "outlets": [
+       "La Nación"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 23,
+      "0": 27,
+      "1": 40,
+      "2": 4,
+      "unclear": 7,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 23,
+    "0": 27,
+    "1": 40,
+    "2": 4,
+    "unclear": 7,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Radio-Canada",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "« Certifié bien-être animal » : les épiciers se cachent derrière leurs fournisseurs",
+       "title_en": "\"Certified animal welfare\": grocers hide behind their suppliers",
+       "url": "https://ici.radio-canada.ca/article/info/2303635/animaux-cruaute-epicerie-eleveurs-cochons-certification",
+       "published_at": "2026-11-30T09:00:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "les épiciers se cachent derrière leurs fournisseurs",
+        "refusent de préciser comment ils vérifient"
+       ],
+       "rationale": "Criticizes grocers for not disclosing animal welfare verification.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "La difícil tarea de construir la competitividad metro a metro en la agroindustria",
+       "title_en": "The difficult task of building competitiveness metre by metre in agribusiness",
+       "url": "https://www.lanacion.com.ar/economia/campo/la-dificil-tarea-de-construir-la-competitividad-metro-a-metro-en-la-agroindustria-nid05122026",
+       "published_at": "2026-12-05T08:32:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "La difícil tarea de construir la competitividad metro a metro en la…",
+        "bajar costos a la producción"
+       ],
+       "rationale": "Discusses biofuel and cabotage bills and cost reduction in neutral, descriptive terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "A virada do queijo especial brasileiro",
+       "title_en": "The turnaround of Brazilian specialty cheese",
+       "url": "https://exame.com/casual/a-virada-do-queijo-especial-brasileiro",
+       "published_at": "2026-12-06T08:12:53+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Transformamos capim africano, gado indiano e soja chinesa em liderança global"
+       ],
+       "rationale": "Promotional framing of Brazilian cheese as a global market leader.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "A melhor do agronegócio em Atacado e Varejo: Grupo Mateus",
+       "title_en": "Best in agribusiness in Wholesale and Retail: Grupo Mateus",
+       "url": "https://globorural.globo.com/especiais/melhores-do-agronegocio/noticia/2026/11/a-melhor-do-agronegocio-em-atacado-e-varejo-grupo-mateus.ghtml",
+       "published_at": "2026-11-26T00:58:35+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "alta anual de 19,8% na receita líquida"
+       ],
+       "rationale": "Promotional award piece touting strong revenue growth for the retailer.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Europa paga mais pelo farelo de soja da Argentina que pelo do Brasil às vésperas da lei antidesmatamento",
+       "title_en": "Europe pays more for Argentine soybean meal than Brazilian ahead of anti-deforestation law",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/11/30/europa-esta-pagando-mais-pelo-farelo-de-soja-argentino-do-que-pelo-brasileiro-com-lei-antidesmatamento-prestes-a-entrar-em-vigor.ghtml",
+       "published_at": "2026-11-30T14:54:58+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Europa paga mais pelo farelo de soja da Argentina que pelo do…"
+       ],
+       "rationale": "Compares Argentine and Brazilian soybean meal prices amid the anti-deforestation law, a rivalry angle with neutral tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/economia/noticia/2026/12/fatores-fora-da-porteira-preocupam-o-setor-agropecuario-para-2027.ghtml",
+    "title": "'Off-farm' factors worry the agricultural sector for 2027",
+    "official": false
+   },
+   "items": 102,
+   "entities": [
+    "3corações",
+    "ABPA",
+    "ANP",
+    "ART SOLUTION EAS",
+    "Abiove",
+    "Abras",
+    "Afubra",
+    "AgResource Brasil",
+    "AgRural",
+    "Agro France",
+    "Agrícola Famosa",
+    "América Latina",
+    "André Pessôa",
+    "Anec",
+    "ApexBrasil",
+    "Argentina",
+    "Associação Brasileira das Indústrias de Óleos Vegetais",
+    "Associação Brasileira de Supermercados",
+    "Associação Nacional dos Exportadores de Cereais",
+    "B3",
+    "BHP",
+    "BTG",
+    "Bahia",
+    "Ballagro",
+    "Belgo Arames",
+    "Belo Horizonte",
+    "Boa Safra",
+    "Brasil",
+    "Brazil",
+    "CNA",
+    "CTC",
+    "Canadá",
+    "Carlos Arturo Mallorquin Junior",
+    "Cassiano Ribeiro",
+    "Centro de Estudos do Agronegócio da Fundação Getulio Vargas",
+    "Centro-Sul",
+    "Cepea",
+    "Certifié bien-être animal",
+    "China",
+    "Colina (SP)",
+    "Conab",
+    "Confederação da Agricultura e Pecuária do Brasil",
+    "Cooperativas do interior da Bahia",
+    "Cremona",
+    "CropLife Brasil",
+    "DBN BC",
+    "El Niño",
+    "Eloizio Gomes Afonso Durães",
+    "Eloizo Gomes Afonso Durães",
+    "Equador",
+    "Esalq/USP",
+    "Estados Unidos",
+    "Europa",
+    "FGV Agro",
+    "Fazenda Senepol 3M",
+    "Filipe Arges Cursage",
+    "Filipinas",
+    "Ford",
+    "GWM",
+    "Gilberto",
+    "Globo Rural",
+    "Goiás",
+    "Grupo Mateus",
+    "Grupo Piracanjuba",
+    "Haroldo Dalazoana Afonso Durães",
+    "Hedgepoint Global Markets",
+    "IBGE",
+    "Idesf",
+    "Ihara",
+    "Inpasa",
+    "Instituto",
+    "Irineu Boff",
+    "Itaú BBA",
+    "JBS",
+    "José Carlos Geraldo",
+    "José de Barros França",
+    "Kynetec Brasil",
+    "LCAs",
+    "Laticínios Bela Vista",
+    "Laudemir Müller",
+    "Luiz Felipe do Valle Silva do Quental de Menezes",
+    "MT",
+    "Mato Grosso do Sul",
+    "Matopiba",
+    "Melhores do Agronegócio",
+    "Novo Atacarejo",
+    "Oleoplan",
+    "PA",
+    "PIB do agronegócio",
+    "Paraguai",
+    "Paraná",
+    "Piracanjuba",
+    "Poer P30",
+    "Projeto Jansen",
+    "R$",
+    "R$ 19 o quilo",
+    "R$ 40 milhões",
+    "Rainforest Alliance",
+    "Redenção",
+    "Ricardo Santin",
+    "Rio Grande do Sul",
+    "SLC Agrícola",
+    "SP",
+    "Scot Consultoria",
+    "Secretaria de Comércio",
+    "Serasa Experian",
+    "Sindirações",
+    "StoneX",
+    "Sul do Brasil",
+    "Sumaré",
+    "União Europeia",
+    "Vietnã",
+    "Yara",
+    "Zootecniche",
+    "agroindústria brasileira",
+    "agronegócio brasileiro",
+    "bioinsumos",
+    "boi gordo",
+    "café",
+    "cana-de-açúcar",
+    "escala 5X2",
+    "etanol",
+    "farelo de soja",
+    "governo",
+    "leite",
+    "reforma tributária",
+    "robusta",
+    "setor agropecuário brasileiro",
+    "soja",
+    "suinocultura brasileira"
+   ],
+   "terms": [
+    "argentina",
+    "brasil",
+    "brazil",
+    "china",
+    "el niño",
+    "estados unidos"
+   ],
+   "narrative": {
+    "id": "s-2a6b943079",
+    "days": 16,
+    "first": "2026-11-26",
+    "last": "2026-12-11",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.4
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.43
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.18
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     }
+    ],
+    "stance": {
+     "-2": 1,
+     "-1": 23,
+     "0": 27,
+     "1": 40,
+     "2": 4,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "mean": 0.24
+   }
+  },
+  {
+   "id": "s-88b2891785",
+   "rank": 6,
+   "momentum": 0.2361,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brazil's official IPCA inflation index rose 0.36% in November, with tomato, onion and meat prices leading food increases.",
+   "track": "economic",
+   "summary": {
+    "headline": "Brazil's official IPCA inflation index rose 0.36% in November, with tomato, onion and meat prices leading food increases.",
+    "track": "economic",
+    "coverage": "Both outlets are Brazilian and report the November inflation data in a similar way. They focus on which foods rose or fell in price, with tomato at the centre.",
+    "frames": [
+     {
+      "frame": "Stress tomato, onion and meat as the biggest food price rises since 2022",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Focus on the sharp tomato price jump and which foods got dearer or cheaper",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Tomate, cebola e carnes puxam maior alta no preço dos alimentos desde 2022; veja o que subiu e caiu",
+       "title_en": "Tomato, onion and meats drive the biggest food price increase since 2022; see what rose and fell | Meat, onion and tomato rose in price in November Art/g1 The Broad National Consumer Price Index (IPCA), considered Brazil's official inflation, rose 0.36% in November, according to data",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/alimentos-preco-carne.ghtml",
+       "published_at": "2026-12-11T12:52:20+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tomate, cebola e carnes puxam maior alta no preço dos alimentos"
+       ],
+       "rationale": "Highlights the biggest food price rise since 2022, framing it as a burden.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Preço do tomate voltou a disparar: quais alimentos ficaram mais caros ou baratos em novembro?",
+       "title_en": "Tomato price shot up again: which foods became more expensive or cheaper in November?",
+       "url": "https://globorural.globo.com/economia/noticia/2026/12/preco-do-tomate-voltou-a-disparar-quais-alimentos-ficaram-mais-caros-ou-baratos-em-novembro.ghtml",
+       "published_at": "2026-12-11T13:15:52+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "o preço do tomate disparou 43,36% no Brasil"
+       ],
+       "rationale": "Reports a sharp tomato price spike, signaling consumer price pressure.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/economia/noticia/2026/12/preco-do-tomate-voltou-a-disparar-quais-alimentos-ficaram-mais-caros-ou-baratos-em-novembro.ghtml",
+    "title": "Tomato price shot up again: which foods became more expensive or cheaper in November?",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Brasil",
+    "IBGE",
+    "IPCA"
+   ],
+   "terms": [
+    "brasil"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-01bc6e7fba",
+   "rank": 7,
+   "momentum": 0.2341,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "India's latest agriculture census shows rising cropped area, irrigation and women's land ownership, while average farm size continues to shrink.",
+   "track": "economic",
+   "summary": {
+    "headline": "India's latest agriculture census shows rising cropped area, irrigation and women's land ownership, while average farm size continues to shrink.",
+    "track": "economic",
+    "coverage": "All three outlets are Indian. Two report the agriculture census on 9 December, one stressing gains and one adding that farms keep shrinking. A earlier business paper looked at chana sowing instead.",
+    "frames": [
+     {
+      "frame": "Highlight gains in cropped area, irrigation and women's land ownership",
+      "outlets": [
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Pair census gains with the continued shrinking of farms",
+      "outlets": [
+       "The Economic Times (IN)"
+      ]
+     },
+     {
+      "frame": "Stress that chana sowing lags overall despite gains in two states",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Chana acreage expands in MP and UP, but India’s total area under the pulse crop lags by 20%",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/chana-acreage-expands-in-mp-and-up-but-indias-total-area-under-the-pulse-crop-lags-by-20/article71777475.ece",
+       "published_at": "2026-12-04T16:35:31+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Poor soil moisture hits chana coverage in other States"
+       ],
+       "rationale": "Reports lagging pulse acreage due to poor soil moisture, a mild negative.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Irrigation expands and women's farmland ownership rises, but India's farms continue to get smaller",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/news/economy/agriculture/irrigation-expands-and-womens-farmland-ownership-rises-but-indias-farms-continue-to-get-smaller/articleshow/136586420.cms",
+       "published_at": "2026-12-09T08:53:27+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "cultivated area and irrigation coverage increased"
+       ],
+       "rationale": "Plain reporting of census figures on irrigation and farm size.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India's cropped area, irrigation, women's land ownership rise in latest agriculture census: Government",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/agriculture/indias-cropped-area-irrigation-womens-land-ownership-rise-in-latest-agriculture-census-government/article71794872.ece",
+       "published_at": "2026-12-09T12:50:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "cropped area, irrigation, women's land ownership rise"
+       ],
+       "rationale": "Census figures reported with a mildly positive government-credited tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/irrigation-expands-and-womens-farmland-ownership-rises-but-indias-farms-continue-to-get-smaller/articleshow/136586420.cms",
+    "title": "Irrigation expands and women's farmland ownership rises, but India's farms continue to get smaller",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "Agricultural Census",
+    "Basmati",
+    "China",
+    "ICRA",
+    "ICRIER",
+    "India",
+    "Madhya Pradesh",
+    "Ministry of Agriculture and Farmers' Welfare",
+    "Narendra Modi",
+    "Shivraj Singh Chouhan",
+    "Uttar Pradesh",
+    "chana",
+    "hybrid rice",
+    "non-Basmati rice"
+   ],
+   "terms": [
+    "china",
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2bc4217c47",
+   "rank": 8,
+   "momentum": 0.2319,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "EU member states failed to agree on lifting the ban on Brazilian poultry and honey imports at a Wednesday committee vote.",
+   "track": "political",
+   "summary": {
+    "headline": "EU member states failed to agree on lifting the ban on Brazilian poultry and honey imports at a Wednesday committee vote.",
+    "track": "political",
+    "coverage": "Most outlets, in Brazil, Italy, Ireland and France, report the stalled EU vote on Brazilian poultry plainly, while Exame adds the Brazilian sector's call for reciprocity. Other outlets cover separate EU poultry stories: an animal welfare proposal (Libération, SRF) and bird flu import suspensions (ECO, Observador).",
+    "frames": [
+     {
+      "frame": "Report the postponed or failed EU decision on Brazilian poultry plainly",
+      "outlets": [
+       "g1 (Globo)",
+       "Globo Rural",
+       "ANSA",
+       "Agriland",
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Present the EU delay as discriminatory and demand reciprocity",
+      "outlets": [
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Cover an EU proposal to ban cages and chick culling",
+      "outlets": [
+       "Libération",
+       "SRF"
+      ]
+     },
+     {
+      "frame": "Report EU import suspensions over bird flu in four countries",
+      "outlets": [
+       "ECO",
+       "Observador"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 11,
+      "0": 7,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 11,
+    "0": 7,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 4,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "União Europeia suspende importações de quatro países por surto de gripe das aves",
+       "title_en": "European Union suspends imports from four countries over bird flu outbreak | The European Union (EU) suspended this Friday the entry of poultry and game bird shipments from regions of Canada, the United States, the United Kingdom and Japan, due to bird flu outbreaks",
+       "url": "https://eco.sapo.pt/2026/12/11/ue-suspende-importacoes-de-quatro-paises-por-surto-de-gripe-das-aves",
+       "published_at": "2026-12-11T12:37:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "suspendeu esta sexta-feira a entrada de remessas de aves",
+        "devido a surtos de gripe aviária"
+       ],
+       "rationale": "Reports trade suspension over bird flu outbreaks, a factual but concerning event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "'Discriminatório': após adiamento da UE, setor brasileiro de frango cobra reciprocidade",
+       "title_en": "'Discriminatory': after EU delay, Brazilian chicken sector demands reciprocity",
+       "url": "https://exame.com/agro/discriminatorio-apos-adiamento-da-ue-setor-brasileiro-de-frango-cobra-reciprocidade",
+       "published_at": "2026-12-09T10:43:34+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "'Discriminatório': após adiamento da UE",
+        "setor brasileiro de frango cobra reciprocidade"
+       ],
+       "rationale": "Trade delay framed as discrimination and a demand for reciprocity between blocs.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "UE suspende importações de 4 países devido à gripe aviária",
+       "title_en": "EU suspends imports from 4 countries due to avian flu",
+       "url": "https://observador.pt/2026/12/11/ue-suspende-importacoes-de-quatro-paises-por-surto-de-gripe-das-aves",
+       "published_at": "2026-12-11T14:06:41+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "UE suspende importações de 4 países devido à gripe aviária"
+       ],
+       "rationale": "Reports an EU import suspension due to avian flu with regulatory wording, mildly negative.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       2
+      ],
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU ban on Brazil poultry imports to remain in place after vote",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/eu-ban-on-brazil-poultry-imports-to-remain-in-place-after-vote",
+       "published_at": "2026-12-09T18:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "A ban on EU imports of poultry and honey from Brazil is…"
+       ],
+       "rationale": "Reports the trade ban remaining in place as a procedural outcome.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Slitta l'intesa in Ue sull'import di pollame brasiliano, Italia tra i Paesi astenuti",
+       "title_en": "EU agreement on Brazilian poultry imports stalls, Italy among abstaining countries",
+       "url": "https://www.ansa.it/canale_terraegusto/notizie/istituzioni/2026/12/09/slitta-lintesa-in-ue-sullimport-di-pollame-brasiliano-italia-tra-i-paesi-astenuti_4f458f4d-6a9a-48e8-9d5c-26da9c9322b1.html",
+       "published_at": "2026-12-09T16:28:35+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Non raggiunto il consenso in comitologia"
+       ],
+       "rationale": "Factual report of a stalled EU trade decision with no evaluative language.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Decisão da UE sobre liberação de frango e mel do Brasil fica para quarta-feira, diz associação",
+       "title_en": "EU decision on releasing Brazilian chicken and honey postponed to Wednesday, says association",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/ue-adia-para-esta-quarta-feira-reuniao-sobre-liberacao-de-frango-e-mel-do-brasil.ghtml",
+       "published_at": "2026-12-08T14:36:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "UE adia para quarta-feira reunião sobre liberação de frango e mel do…"
+       ],
+       "rationale": "Plain reporting of a postponed EU trade committee meeting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Comissão Europeia deve discutir volta de exportações brasileiras de frango e mel nesta quarta (9)",
+       "title_en": "European Commission to discuss return of Brazilian chicken and honey exports this Wednesday (9)",
+       "url": "https://globorural.globo.com/pecuaria/noticia/2026/12/comissao-europeia-discutira-volta-de-exportacoes-brasileiras-de-frango-e-mel.ghtml",
+       "published_at": "2026-12-08T14:46:49+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "deve discutir nesta quarta-feira (9/12) a possibilidade de retomar"
+       ],
+       "rationale": "Factual report on a regulatory committee considering resuming trade imports.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "L’Union européenne veut interdire l’élevage en cage des volailles et le broyage des poussins",
+       "title_en": "The European Union wants to ban caged poultry farming and the grinding of chicks | Brussels tackled poultry farming in henhouses on Wednesday, December 9. Long-awaited measures for animal welfare advocates, still short of their",
+       "url": "https://www.liberation.fr/environnement/alimentation/lunion-europeenne-veut-interdire-lelevage-en-cage-des-volailles-et-le-broyage-des-poussins-20261209_R2IUJYUVHJH4PA56AG2BWSK6AY",
+       "published_at": "2026-12-09T17:09:10+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "L’Union européenne veut interdire l’élevage en cage des volailles"
+       ],
+       "rationale": "Reports EU proposed bans on caged poultry and chick grinding in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Toujours pas de feu vert au volailles brésiliennes en UE avant au moins janvier",
+       "title_en": "Still No Green Light for Brazilian Poultry in the EU Before at Least January",
+       "url": "https://www.reussir.fr/articles/toujours-pas-de-volailles-bresiliennes-en-ue-avant-au-moins-janvier",
+       "published_at": "2026-12-09T19:08:08+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Le Brésil n’a pas été réinscrit sur la liste"
+       ],
+       "rationale": "Factual report that Brazil remains off the EU poultry export list.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ],
+      [
+       "FR",
+       2
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Eierproduktion in der EU – EU-Kommission will Käfighaltung und das Kükentöten verbieten",
+       "title_en": "Egg production in the EU – EU Commission wants to ban cage farming and chick culling",
+       "url": "https://www.srf.ch/news/international/eierproduktion-in-der-eu-eu-kommission-will-kaefighaltung-und-das-kuekentoeten-verbieten",
+       "published_at": "2026-12-09T17:25:34+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "will Käfighaltung und das Kükentöten verbieten"
+       ],
+       "rationale": "Reports the EU moving to ban cages and chick culling, favoring stricter rules with a hopeful tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/eu-ban-on-brazil-poultry-imports-to-remain-in-place-after-vote",
+    "title": "EU ban on Brazil poultry imports to remain in place after vote",
+    "official": false
+   },
+   "items": 19,
+   "entities": [
+    "Associação Brasileira",
+    "Brasil",
+    "Brasile",
+    "Brazil",
+    "Bruxelas",
+    "Brésil",
+    "Canadá",
+    "Cassiano Ribeiro",
+    "Comissão Europeia",
+    "DG Santé",
+    "EU",
+    "EU-Kommission",
+    "Estados Unidos",
+    "European Commission",
+    "Italia",
+    "Japão",
+    "Jornal Oficial da UE",
+    "Reino Unido",
+    "SCoPAFF",
+    "Schweiz",
+    "Scopaff",
+    "UE",
+    "Ue",
+    "Union européenne",
+    "União Europeia"
+   ],
+   "terms": [
+    "brasil",
+    "brazil",
+    "estados unidos",
+    "eu"
+   ],
+   "narrative": {
+    "id": "s-2bc4217c47",
+    "days": 4,
+    "first": "2026-12-08",
+    "last": "2026-12-11",
+    "outlets": 10,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.42
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 11,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -0.53
+   }
+  },
+  {
+   "id": "s-c92bfd8e3a",
+   "rank": 9,
+   "momentum": 0.2193,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "BusinessDay published a Recipe of the Week feature on coconut rice for a Christmas menu.",
+   "track": "economic",
+   "summary": {
+    "headline": "BusinessDay published a Recipe of the Week feature on coconut rice for a Christmas menu.",
+    "track": "economic",
+    "coverage": "Only BusinessDay of Nigeria covered it, with a plain recipe feature aimed at the Christmas season.",
+    "frames": [
+     {
+      "frame": "Present a coconut rice recipe for Christmas meals",
+      "outlets": [
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Recipe of the Week: Coconut rice for your Christmas menu",
+       "title_en": null,
+       "url": "https://businessday.ng/bd-weekender/article/recipe-of-the-week-coconut-rice-for-your-christmas-menu",
+       "published_at": "2026-12-12T05:20:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Recipe of the Week: Coconut rice for your Christmas menu"
+       ],
+       "rationale": "Plain recipe feature with no framing of the food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/bd-weekender/article/recipe-of-the-week-coconut-rice-for-your-christmas-menu",
+    "title": "Recipe of the Week: Coconut rice for your Christmas menu",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c4ed8e47a0",
+   "rank": 10,
+   "momentum": 0.2179,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Franceinfo reports that French trout is increasingly popular with consumers as a holiday meal choice",
+   "track": "economic",
+   "summary": {
+    "headline": "Franceinfo reports that French trout is increasingly popular with consumers as a holiday meal choice",
+    "track": "economic",
+    "coverage": "Only one outlet, franceinfo in France, covered the story. It presents French trout as a growing favorite for holiday meals.",
+    "frames": [
+     {
+      "frame": "Present French trout as a rising favorite for holiday meals",
+      "outlets": [
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "La truite française star des repas de fêtes",
+       "title_en": "French trout the star of holiday meals",
+       "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-truite-francaise-star-des-repas-de-fetes_8325342.html",
+       "published_at": "2026-12-12T05:00:02+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "séduit de plus en plus de consommateurs",
+        "Moins chère d'environ 20%"
+       ],
+       "rationale": "Presents French trout as a rising, cheaper alternative gaining consumers, a positive market story.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "franceinfo",
+    "url": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-truite-francaise-star-des-repas-de-fetes_8325342.html",
+    "title": "French trout the star of holiday meals",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "France",
+    "saumon",
+    "truite"
+   ],
+   "terms": [
+    "france"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-8d76396bd4",
+   "rank": 11,
+   "momentum": 0.2179,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Infobae reports growing interest in olive oil and the Mediterranean diet among Generation Z, and new ways of consuming it.",
+   "track": "economic",
+   "summary": {
+    "headline": "Infobae reports growing interest in olive oil and the Mediterranean diet among Generation Z, and new ways of consuming it.",
+    "track": "economic",
+    "coverage": "Only one outlet, Infobae in Argentina, covered the story. It frames the topic as a consumer boom among young people.",
+    "frames": [
+     {
+      "frame": "Present rising Gen Z interest in olive oil as a consumption boom",
+      "outlets": [
+       "Infobae"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El boom del aceite de oliva y la dieta mediterránea en la generación Z: por qué crece su interés y cuáles son las nuevas formas de consumo",
+       "title_en": "The boom in olive oil and the Mediterranean diet among Generation Z: why their interest is growing and what the new forms of consumption are",
+       "url": "https://www.infobae.com/salud/2026/12/12/el-boom-del-aceite-de-oliva-y-la-dieta-mediterranea-en-la-generacion-z-por-que-crece-su-interes-y-cuales-son-las-nuevas-formas-de-consumo",
+       "published_at": "2026-12-12T05:00:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "El boom del aceite de oliva",
+        "por qué crece su interés"
+       ],
+       "rationale": "Describes growing consumer interest and a boom in olive oil and Mediterranean diet, presented positively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Infobae",
+    "url": "https://www.infobae.com/salud/2026/12/12/el-boom-del-aceite-de-oliva-y-la-dieta-mediterranea-en-la-generacion-z-por-que-crece-su-interes-y-cuales-son-las-nuevas-formas-de-consumo",
+    "title": "The boom in olive oil and the Mediterranean diet among Generation Z: why their interest is growing and what the new forms of consumption are",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Generación Z"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-42c5d65588",
+   "rank": 12,
+   "momentum": 0.2178,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A tinkerer built what is described as the strongest Eicher tractor in history from individual parts",
+   "track": "technical",
+   "summary": {
+    "headline": "A tinkerer built what is described as the strongest Eicher tractor in history from individual parts",
+    "track": "technical",
+    "coverage": "Only one outlet, the German farming outlet agrarheute, covered the story, and it reported the build plainly.",
+    "frames": [
+     {
+      "frame": "Report the custom tractor build plainly as a technical project",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Stärkster Eicher-Traktor der Geschichte: Tüftler baut Schlepper aus Einzelteilen",
+       "title_en": "Strongest Eicher tractor in history: tinkerer builds tractor from individual parts",
+       "url": "https://www.agrarheute.com/technik/traktoren/staerkster-eicher-traktor-geschichte-tueftler-baut-schlepper-einzelteilen-644486",
+       "published_at": "2026-12-12T04:58:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ein Tüftler hat deshalb einen anderen Weg gewählt."
+       ],
+       "rationale": "Reports a tinkerer building a tractor from parts in plain terms without judging the result.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/technik/traktoren/staerkster-eicher-traktor-geschichte-tueftler-baut-schlepper-einzelteilen-644486",
+    "title": "Strongest Eicher tractor in history: tinkerer builds tractor from individual parts",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Eicher"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 14.5818,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 17,
+  "items": [
+   {
+    "id": "s-2bc4217c47",
+    "headline": "EU member states failed to agree on lifting the ban on Brazilian poultry and honey imports on December 9.",
+    "first": "2026-12-08",
+    "last": "2026-12-11",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 10,
+    "countries": 6,
+    "mean": -0.53,
+    "first_mean": -0.42,
+    "last_mean": -1.0,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 11,
+     "0": 7,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.42
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-2a6b943079",
+    "headline": "Four outlets published separate agriculture and food stories; Exame reported on Brazilian specialty cheese gaining ground, the latest of them.",
+    "first": "2026-11-26",
+    "last": "2026-12-11",
+    "days": 16,
+    "covered": 16,
+    "streak": 16,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 3,
+    "mean": 0.24,
+    "first_mean": 0.89,
+    "last_mean": 0.33,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 23,
+     "0": 27,
+     "1": 40,
+     "2": 4,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.89
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.22
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.4
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.43
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.18
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     }
+    ]
+   },
+   {
+    "id": "s-3ee85a528c",
+    "headline": "FAO reported that world food prices fell 1.3% in November but stayed 5.4% above a year earlier.",
+    "first": "2026-11-30",
+    "last": "2026-12-11",
+    "days": 12,
+    "covered": 10,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -0.03,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 28,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.29
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Soybeans rise on Chicago exchange led by meal",
+    "first": "2026-11-25",
+    "last": "2026-12-11",
+    "days": 17,
+    "covered": 15,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.03,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 32,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-da974102a7",
+    "headline": "Coffee price falls in New York, pressured by rising dollar in Brazil",
+    "first": "2026-12-07",
+    "last": "2026-12-11",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.07,
+    "first_mean": 0.25,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 13,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-5cb5c6a122",
+    "headline": "North Sea nations agree bump in herring quotas, yet whitefish cuts deepen for 2027",
+    "first": "2026-12-08",
+    "last": "2026-12-11",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.37,
+   "technical": -0.33,
+   "political": -0.24,
+   "economic": -0.36
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-12",
+  "outlets": 10,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.29,
+     "technical": null,
+     "political": null,
+     "economic": -0.33
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -1.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": -1.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-12",
+  "at": "2026-12-13T05:39:37+00:00"
+ }
+}
