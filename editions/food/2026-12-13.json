@@ -1,0 +1,2981 @@
+{
+ "generated_at": "2026-12-13T05:39:37+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Canada and India concluded trade talks on a free trade agreement to cut tariffs, and the European Commission proposed banning cages for laying hens within 12 years.",
+ "terms": [
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4,
+   "stories": 5
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "south africa",
+   "label": "South Africa",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "ukraine",
+   "label": "Ukraine",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "woolworths",
+   "label": "Woolworths",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "afriforum",
+   "label": "AfriForum",
+   "outlets": 1,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "agoa",
+   "label": "Agoa",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "ahdb",
+   "label": "AHDB",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "ahmad luthfi",
+   "label": "Ahmad Luthfi",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "almarai",
+   "label": "Almarai",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "amériques",
+   "label": "Amériques",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "anchovies",
+   "label": "anchovies",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-97a6ac4d71",
+   "rank": 1,
+   "momentum": 0.3231,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Canada and India conclude trade talks on a free trade agreement to cut tariffs, Prime Minister Carney says",
+   "track": "economic",
+   "summary": {
+    "headline": "Canada and India conclude trade talks on a free trade agreement to cut tariffs, Prime Minister Carney says",
+    "track": "economic",
+    "coverage": "Coverage is uniform. Both outlets, Deutsche Welle in Germany and Svenska Dagbladet in Sweden, report the conclusion of the talks and the tariff cuts as a positive deal.",
+    "frames": [
+     {
+      "frame": "Report the trade deal and tariff cuts as an agreement reached",
+      "outlets": [
+       "Deutsche Welle",
+       "Svenska Dagbladet"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "India, Canada end trade talks to cut tariffs, Carney says",
+       "title_en": null,
+       "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-12T22:24:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "announced the conclusion of talks over a free trade agreement that will…"
+       ],
+       "rationale": "Presents the trade deal as a positive step toward freer trade.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Kanada och Indien överens – tullarna kapas",
+       "title_en": "Canada and India agree – tariffs cut",
+       "url": "https://www.svd.se/a/OyQLxV/kanada-och-indien-i-handelsavtal",
+       "published_at": "2026-12-13T01:30:50+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Kanada och Indien överens",
+        "tullarna kapas"
+       ],
+       "rationale": "Reports a free trade deal cutting tariffs, presented positively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Deutsche Welle",
+    "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf",
+    "title": "India, Canada end trade talks to cut tariffs, Carney says",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Canada",
+    "DW",
+    "India",
+    "Indien",
+    "Kanada",
+    "Mark Carney",
+    "Narendra Modi"
+   ],
+   "terms": [
+    "canada",
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5e1d529512",
+   "rank": 2,
+   "momentum": 0.218,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "IOL reports that Minister Pieter Groenewald is handing vulnerable South African prisoners to an AfriForum-linked group.",
+   "track": "political",
+   "summary": {
+    "headline": "IOL reports that Minister Pieter Groenewald is handing vulnerable South African prisoners to an AfriForum-linked group.",
+    "track": "political",
+    "coverage": "Only one outlet, South Africa's IOL, covered the story. It framed the minister's move critically, as a political matter.",
+    "frames": [
+     {
+      "frame": "Frame the minister's move as a troubling handover of prisoners to a front group",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "The Prison Gang Returns: How Minister Pieter Groenewald is handing South Africa's most vulnerable prisoners to AfriForum 'front'",
+       "title_en": null,
+       "url": "https://iol.co.za/opinion/2026-12-13-the-prison-gang-returns-how-minister-pieter-groenewald-is-handing-south-africas-most-vulnerable-prisoners-to-afriforum-front",
+       "published_at": "2026-12-13T05:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The Prison Gang Returns"
+       ],
+       "rationale": "Headline frames a prison-farm partnership as a political handover to a linked group, with critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/opinion/2026-12-13-the-prison-gang-returns-how-minister-pieter-groenewald-is-handing-south-africas-most-vulnerable-prisoners-to-afriforum-front",
+    "title": "The Prison Gang Returns: How Minister Pieter Groenewald is handing South Africa's most vulnerable prisoners to AfriForum 'front'",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "AfriForum",
+    "Carl Niehaus",
+    "EFF",
+    "Pieter Groenewald",
+    "South Africa",
+    "Southern African Agri Initiative"
+   ],
+   "terms": [
+    "afriforum",
+    "south africa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5528b6f51c",
+   "rank": 3,
+   "momentum": 0.218,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An agricultural group linked to AfriForum secured a Correctional Services deal to work prison farms staffed by inmates.",
+   "track": "political",
+   "summary": {
+    "headline": "An agricultural group linked to AfriForum secured a Correctional Services deal to work prison farms staffed by inmates.",
+    "track": "political",
+    "coverage": "Only one outlet, South Africa's IOL, covered the story. It reported the deal plainly and noted the group's AfriForum link.",
+    "frames": [
+     {
+      "frame": "Report the prison farm deal plainly, noting the group's AfriForum link",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "'AfriForum-linked' agri group secures Correctional Services deal to work prison farms staffed by inmates",
+       "title_en": null,
+       "url": "https://iol.co.za/news/2026-12-13-afriforum-linked-agri-group-secures-correctional-services-deal-to-work-prison-farms-staffed-by-inmates",
+       "published_at": "2026-12-13T05:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "secures Correctional Services deal to work prison farms staffed by inmates"
+       ],
+       "rationale": "Plainly reports a government contract with little judgement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/news/2026-12-13-afriforum-linked-agri-group-secures-correctional-services-deal-to-work-prison-farms-staffed-by-inmates",
+    "title": "'AfriForum-linked' agri group secures Correctional Services deal to work prison farms staffed by inmates",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "AfriForum",
+    "Correctional Services",
+    "Pieter Groenewald"
+   ],
+   "terms": [
+    "afriforum"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-11e2dcfe43",
+   "rank": 4,
+   "momentum": 0.218,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The European Commission proposed banning cages for laying hens within 12 years and ending the culling of day-old chicks.",
+   "track": "political",
+   "summary": {
+    "headline": "The European Commission proposed banning cages for laying hens within 12 years and ending the culling of day-old chicks.",
+    "track": "political",
+    "coverage": "Most outlets, including El País, Agriland and Asharq Al-Awsat, report the proposal plainly. Germany's agrarheute stresses competitive disadvantages for national farmers, and South Africa's IOL calls it a welfare gain with economic effects.",
+    "frames": [
+     {
+      "frame": "Report the Commission's cage ban proposal plainly",
+      "outlets": [
+       "El País",
+       "Agriland",
+       "Asharq Al-Awsat (English)",
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Focus on competitive disadvantages for German hen farmers",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Present the ban as a welfare gain that may change farm economics",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 5,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU steigt aus Käfighaltung von Legehennen aus - mit 12 Jahren Übergangsfrist",
+       "title_en": "EU to phase out caged laying hens, with a 12-year transition period",
+       "url": "https://www.agrarheute.com/politik/eu-steigt-kaefighaltung-legehennen-12-jahren-uebergangsfrist-644440",
+       "published_at": "2026-12-10T06:51:40+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "zementiert die Wettbewerbsnachteile deutscher Legehennenhalter"
+       ],
+       "rationale": "Frames the EU phase-out as entrenching competitive disadvantages for German egg producers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU to Ban Cage Farming for Hens, Culling of Chicks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5351102",
+       "published_at": "2026-12-10T05:00:42+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "EU to Ban Cage Farming for Hens, Culling of Chicks"
+       ],
+       "rationale": "Reports a new EU rule on farming practice, stated plainly without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU proposes ban on poultry cages and killing of day-old chicks",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/eu-proposes-ban-on-poultry-cages-and-killing-of-day-old-chicks",
+       "published_at": "2026-12-09T17:30:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The European Commission is seeking to ban cages for poultry"
+       ],
+       "rationale": "Plain announcement of proposed EU rules on poultry cages and chick killing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Bruselas propone eliminar las jaulas en la cría de gallinas ponedoras en un máximo de 12 años",
+       "title_en": "Brussels proposes phasing out cages for laying hens within a maximum of 12 years",
+       "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-09/bruselas-propone-eliminar-las-jaulas-en-la-cria-de-gallinas-ponedoras-en-un-maximo-de-12-anos.html",
+       "published_at": "2026-12-09T15:05:51+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Bruselas propone eliminar las jaulas",
+        "es insuficiente para amortizar las inversiones"
+       ],
+       "rationale": "Reports an EU regulatory proposal and industry objections, descriptively.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Œufs : interdiction des cages, généralisation de l’ovosexage et mesures miroirs, que propose la Commission européenne",
+       "title_en": "Eggs: cage ban, generalized ovosexing and mirror measures proposed by the European Commission",
+       "url": "https://www.reussir.fr/articles/oeufs-interdiction-des-cages-generalisation-de-lovosexage-et-mesures-miroirs-que-propose",
+       "published_at": "2026-12-10T07:09:35+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "La Commission européenne propose d’interdire l’élevage de poules pondeuses en cage"
+       ],
+       "rationale": "Descriptive report of a Commission proposal on laying hen cages and ovosexing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "EU cage farming ban is an animal welfare win but could reshape poultry farming economics",
+       "title_en": null,
+       "url": "https://iol.co.za/business/2026-12-13-eu-cage-farming-ban-is-an-animal-welfare-win-but-could-reshape-poultry-farming-economics",
+       "published_at": "2026-12-13T05:00:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "animal welfare win",
+        "proposed phasing out cage farming"
+       ],
+       "rationale": "Supports the EU proposal to phase out cage farming as a welfare gain.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/eu-proposes-ban-on-poultry-cages-and-killing-of-day-old-chicks",
+    "title": "EU proposes ban on poultry cages and killing of day-old chicks",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "Bruselas",
+    "Comisión Europea",
+    "Commission européenne",
+    "Copa Cogeca",
+    "Deutschland",
+    "EU",
+    "EU-Kommission",
+    "European Commission",
+    "European Union",
+    "sector avícola español"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d69bdc8d9f",
+   "rank": 5,
+   "momentum": 0.2171,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published an outlook on the 2027 global rice trade and what it may mean for Indian exporters.",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine published an outlook on the 2027 global rice trade and what it may mean for Indian exporters.",
+    "track": "economic",
+    "coverage": "One Indian outlet, The Hindu BusinessLine, covered the story. Its framing is neutral and forward-looking.",
+    "frames": [
+     {
+      "frame": "Look ahead at the 2027 rice trade for Indian exporters",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "The global rice trade in 2027: What lies ahead for Indian rice exporters?",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/the-global-rice-trade-in-2027-what-lies-ahead-for-indian-rice-exporters/article71807104.ece",
+       "published_at": "2026-12-13T04:22:11+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "careful, clear headed decisions"
+       ],
+       "rationale": "Measured outlook on rice exports without strong framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/the-global-rice-trade-in-2027-what-lies-ahead-for-indian-rice-exporters/article71807104.ece",
+    "title": "The global rice trade in 2027: What lies ahead for Indian rice exporters?",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-8ad95ac2b8",
+   "rank": 6,
+   "momentum": 0.2168,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published a piece on pond silt as an overlooked resource for sustainable agriculture.",
+   "track": "technical",
+   "summary": {
+    "headline": "The Hindu BusinessLine published a piece on pond silt as an overlooked resource for sustainable agriculture.",
+    "track": "technical",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It presents pond silt as a useful farming resource.",
+    "frames": [
+     {
+      "frame": "Present pond silt as an overlooked resource for sustainable farming",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Pond silt: An overlooked resource for sustainable agriculture",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/pond-silt-an-overlooked-resource-for-sustainable-agriculture/article71807141.ece",
+       "published_at": "2026-12-13T04:42:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "An overlooked resource for sustainable agriculture"
+       ],
+       "rationale": "Advocates a practical resource for soil health without alarm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/pond-silt-an-overlooked-resource-for-sustainable-agriculture/article71807141.ece",
+    "title": "Pond silt: An overlooked resource for sustainable agriculture",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-90ae8d2959",
+   "rank": 7,
+   "momentum": 0.2161,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published a piece on India's oil palm cultivation as a route away from edible oil imports",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine published a piece on India's oil palm cultivation as a route away from edible oil imports",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It presents oil palm as an opportunity for farmers and for cutting import reliance.",
+    "frames": [
+     {
+      "frame": "Present oil palm as a path from import reliance to farmer prosperity",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "From import dependence to farmer prosperity: India’s oil palm opportunity",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/from-import-dependence-to-farmer-prosperity-indias-oil-palm-opportunity/article71807163.ece",
+       "published_at": "2026-12-13T04:31:46+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "farmer prosperity",
+        "oil palm opportunity"
+       ],
+       "rationale": "Presents oil palm as an opportunity for farmer prosperity and import reduction.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/from-import-dependence-to-farmer-prosperity-indias-oil-palm-opportunity/article71807163.ece",
+    "title": "From import dependence to farmer prosperity: India’s oil palm opportunity",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India",
+    "groundnut",
+    "mustard",
+    "oil palm",
+    "soybean",
+    "sunflower"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-101d3a9c86",
+   "rank": 8,
+   "momentum": 0.2159,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "El País reports that Spanish households have shifted from home cooking to ultra-processed foods as time for cooking has fallen.",
+   "track": "economic",
+   "summary": {
+    "headline": "El País reports that Spanish households have shifted from home cooking to ultra-processed foods as time for cooking has fallen.",
+    "track": "economic",
+    "coverage": "Only one outlet, El País in Spain, covered the story. It treats the move to ultra-processed foods as a social change driven by lack of time, with a critical tone.",
+    "frames": [
+     {
+      "frame": "Frame ultra-processed food as a result of lost cooking time",
+      "outlets": [
+       "El País"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "La abuela no cocinaba con carragenina: cómo abandonamos los fogones para tirar de ultraprocesados",
+       "title_en": "Grandma didn't cook with carrageenan: how we abandoned the stove for ultra-processed foods",
+       "url": "https://elpais.com/salud-y-bienestar/2026-12-13/la-abuela-no-cocinaba-con-carragenina-como-abandonamos-los-fogones-para-tirar-de-ultraprocesados.html",
+       "published_at": "2026-12-13T04:30:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "La falta de tiempo ha vaciado las cocinas españolas",
+        "algo que está impactando en nuestra salud"
+       ],
+       "rationale": "Critical tone about shift to ultra-processed food and health impact.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "El País",
+    "url": "https://elpais.com/salud-y-bienestar/2026-12-13/la-abuela-no-cocinaba-con-carragenina-como-abandonamos-los-fogones-para-tirar-de-ultraprocesados.html",
+    "title": "Grandma didn't cook with carrageenan: how we abandoned the stove for ultra-processed foods",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "España"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d5541c6025",
+   "rank": 9,
+   "momentum": 0.2146,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published a piece on moving farm innovation from research labs into fields to raise farm earnings",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine published a piece on moving farm innovation from research labs into fields to raise farm earnings",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It frames farm research as a way to raise farm income and cut costs and risk.",
+    "frames": [
+     {
+      "frame": "Present farm research as a route to higher income and lower risk",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Turning research into revenue: Moving farm innovation from lab to field",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/turning-research-into-revenue-moving-farm-innovation-from-lab-to-field/article71807131.ece",
+       "published_at": "2026-12-13T04:09:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "farms that earn more, spend less and face less risk"
+       ],
+       "rationale": "Positive but measured call to turn research into farm gains.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/turning-research-into-revenue-moving-farm-innovation-from-lab-to-field/article71807131.ece",
+    "title": "Turning research into revenue: Moving farm innovation from lab to field",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-0299990c1a",
+   "rank": 10,
+   "momentum": 0.2115,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Scroll.in publishes an Eco India piece asking whether avocado farming can be sustainable amid rising imports",
+   "track": "economic",
+   "summary": {
+    "headline": "Scroll.in publishes an Eco India piece asking whether avocado farming can be sustainable amid rising imports",
+    "track": "economic",
+    "coverage": "Only one outlet, Scroll.in in India, covered the story. It frames the topic as a question about sustainability, noting that demand has driven a surge in imports.",
+    "frames": [
+     {
+      "frame": "Ask whether avocado farming can be sustainable as imports grow",
+      "outlets": [
+       "Scroll.in"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Eco India: Can avocado farming be sustainable?",
+       "title_en": null,
+       "url": "https://scroll.in/video/1097713/eco-india-can-avocado-farming-be-sustainable",
+       "published_at": "2026-12-13T03:25:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "growing demand has led to a surge in its imports"
+       ],
+       "rationale": "Descriptive account of avocado import growth in India.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Scroll.in",
+    "url": "https://scroll.in/video/1097713/eco-india-can-avocado-farming-be-sustainable",
+    "title": "Eco India: Can avocado farming be sustainable?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India",
+    "avocado"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e8c109ff07",
+   "rank": 11,
+   "momentum": 0.2098,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Electronic Times published installment 527 of its school series, profiling Seongil Information High School and its graduate employment.",
+   "track": "economic",
+   "summary": {
+    "headline": "Electronic Times published installment 527 of its school series, profiling Seongil Information High School and its graduate employment.",
+    "track": "economic",
+    "coverage": "One South Korean outlet, Electronic Times (etnews), covered the story. It ran a plain profile of the school in a series on schools with strong job outcomes.",
+    "frames": [
+     {
+      "frame": "Profile the school as a series feature on graduate employment",
+      "outlets": [
+       "Electronic Times (etnews)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "[취업 걱정 없는 명품학교] 〈527〉 성일정보고등학교",
+       "title_en": "Schools Where Graduates Never Worry About Jobs, No. 527: Seongil Information High School",
+       "url": "https://www.etnews.com/20261213000048",
+       "published_at": "2026-12-13T03:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "성실한 사람, 실력 있는 사람, 생산적인 사람"
+       ],
+       "rationale": "Descriptive school profile with no food-supply framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Electronic Times (etnews)",
+    "url": "https://www.etnews.com/20261213000048",
+    "title": "Schools Where Graduates Never Worry About Jobs, No. 527: Seongil Information High School",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "변영진",
+    "성일정보고등학교"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-44fb523ac5",
+   "rank": 12,
+   "momentum": 0.2098,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agrarheute reports that Germany's greenhouse gas quota makes it one of the most lucrative markets for biomethane.",
+   "track": "economic",
+   "summary": {
+    "headline": "Agrarheute reports that Germany's greenhouse gas quota makes it one of the most lucrative markets for biomethane.",
+    "track": "economic",
+    "coverage": "A single German outlet, agrarheute, covered the story. It frames the greenhouse gas quota as a source of profit for the biomethane market.",
+    "frames": [
+     {
+      "frame": "Present the quota as making Germany a lucrative biomethane market",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "„Die THG-Quote macht Deutschland zu einem der lukrativsten Märkte für Biomethan.“",
+       "title_en": "\"The GHG quota makes Germany one of the most lucrative markets for biomethane.\"",
+       "url": "https://www.agrarheute.com/energie/thg-quote-macht-deutschland-lukrativsten-maerkte-fuer-biomethan-644483",
+       "published_at": "2026-12-13T03:00:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "lukrativsten Märkte für Biomethan"
+       ],
+       "rationale": "Presents Germany's GHG quota as making biomethane lucrative for farmers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/energie/thg-quote-macht-deutschland-lukrativsten-maerkte-fuer-biomethan-644483",
+    "title": "\"The GHG quota makes Germany one of the most lucrative markets for biomethane.\"",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Deutschland",
+    "Justus Dünkelmann"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 15.4361,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 17,
+  "items": [
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Soybeans Rise on Chicago Exchange Even as Derivatives Fall",
+    "first": "2026-11-25",
+    "last": "2026-12-12",
+    "days": 18,
+    "covered": 16,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.03,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 33,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.34,
+   "technical": -0.5,
+   "political": 0.02,
+   "economic": -0.35
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-13",
+  "outlets": 13,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.25,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.4,
+     "technical": null,
+     "political": null,
+     "economic": 0.0
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": -0.25,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-13",
+  "at": "2026-12-14T05:42:10+00:00"
+ }
+}
