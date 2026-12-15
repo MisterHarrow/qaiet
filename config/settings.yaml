@@ -426,7 +426,9 @@ gpu_prices:
     - {key: cloudru, name: Cloud.ru, area: Russia, url: "https://cloud.ru/documents/tariffs/evolution/evolution-compute-gpu", note: no prices yet, location: Russia}
     - {key: gmi, name: GMI, area: Asia, url: "https://www.gmicloud.ai/en/pricing", note: no prices yet}
     - {key: alibaba, name: Alibaba, area: Asia, url: "https://www.alibabacloud.com/en/product/ecs-pricing-list/en", note: no prices yet}
-    - {key: tencent, name: Tencent, area: Asia, url: "https://www.tencentcloud.com/pricing", note: no prices yet}
+    # Tencent rents only V100 and T4 machines by the hour in the regions read (run log, 2026-12-15; ap-singapore
+    # refuses the query), none of them chips in the table; the column stays, with this note (Benjamin, 2026-12-15).
+    - {key: tencent, name: Tencent, area: Asia, url: "https://www.tencentcloud.com/pricing", note: "no hourly price for these chips (it rents only older V100 and T4 GPUs by the hour)"}
     - {key: naver, name: NAVER, area: Asia, url: "https://www.ncloud.com/product/compute/gpuServer", note: no prices yet, location: Asia}
     - {key: e2e, name: E2E, area: Asia, url: "https://www.e2enetworks.com/pricing", note: no prices yet, location: Asia}
     - {key: latitude, name: Latitude, area: South America, url: "https://www.latitude.sh/pricing", note: no prices yet}

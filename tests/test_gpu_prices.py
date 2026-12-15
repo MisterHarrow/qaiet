@@ -127,7 +127,10 @@ def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
     assert '<a href="#mp-h">all models</a> · <a href="#gpu-h">GPU rent</a>' in front
     assert 'class="mp-stats gpu-st"' in front and '<caption class="eyebrow">By chip</caption>' in front
     assert '<table class="gg gpu-main" data-sortable>' in front and 'id="gpu-tab-all" data-default' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
-    assert "Google, Alibaba and Tencent: no prices yet." in front  # AWS comes from its public price files
+    assert "Google and Alibaba: no prices yet." in front  # AWS comes from its public price files
+    # Tencent has its own sentence (2026-12-15): it rents none of these chips by the hour
+    assert "Tencent: no hourly price for these chips (it rents only older V100 and T4 GPUs by the hour)." in front
+    assert 'title="Tencent: no hourly price for these chips' in front
     for desk in ("energy", "food"):
         page = (tmp_path / desk / "index.html").read_text()
         assert "gpu-h" not in page and "mstrip-h" not in page
