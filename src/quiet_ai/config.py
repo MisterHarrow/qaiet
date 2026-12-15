@@ -411,6 +411,9 @@ class ModelPricesSettings(_Model):
     # LMArena's text leaderboard (CC BY 4.0) through Hugging Face's dataset viewer; empty turns ranks off.
     rankings_url: str = "https://datasets-server.huggingface.co/filter"
     rankings_max: int = 600    # rows read at most (100 per request)
+    # The dataset's config: "text_style_control" is the ranking arena.ai shows by default (answers' length and
+    # formatting discounted); "text" is the raw one (2026-12-15).
+    rankings_board: str = "text_style_control"
     value_tiers: list[int] = Field(default_factory=lambda: [10, 25, 50])  # "cheapest in the arena's top N"
     strip_size: int = 9        # the masthead strip: this many companies' best-ranked models
     move_periods: list[int] = Field(default_factory=lambda: [30, 91, 365, 0])  # price moves over these days; 0 = all time

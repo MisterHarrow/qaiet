@@ -4,7 +4,8 @@ One request per publish to OpenRouter's model list (keyless; the site already re
 lists, for every model it serves, the price per input (prompt) and output (completion) token in US dollars, usually
 the provider's own list price. A daily snapshot is stored (model_prices), so the page can show when a price moved.
 Each model also carries its rank on LMArena's text leaderboard (people compare two answers and vote; CC BY 4.0,
-published weekly as a Hugging Face dataset, read through the dataset viewer's JSON API: a few requests per publish).
+published as a Hugging Face dataset every few days, read through the dataset viewer's JSON API: a few requests per
+publish). The board is `rankings_board`: style-controlled by default, the view arena.ai shows first.
 Arena names add a setting ("Claude Opus 5.5 (High)"); a model takes the best rank of its variants.
 No model calls; the figures are never labeled or part of the sentiment index.
 """
@@ -23,7 +24,7 @@ from quiet_ai.store.db import Store, iso
 FIXTURE_KEY = "openrouter:models"  # the same request and fixture as the new-models fetcher
 SOURCE_URL = "https://openrouter.ai/models"
 PER_MILLION = 1_000_000
-ARENA_URL = "https://lmarena.ai/leaderboard/text"
+ARENA_URL = "https://arena.ai/leaderboard/text"
 _SUFFIX = re.compile(r"\s*\([^)]*\)\s*$")
 
 
@@ -41,8 +42,8 @@ def fetch_rankings(http: Http, settings: Settings) -> list[dict]:
     out, offset = [], 0
     while True:
         try:
-            page = http.get(cfg.rankings_url, key=f"lmarena:text:{offset}", params={
-                "dataset": "lmarena-ai/leaderboard-dataset", "config": "text", "split": "latest",
+            page = http.get(cfg.rankings_url, key=f"lmarena:{cfg.rankings_board}:{offset}", params={
+                "dataset": "lmarena-ai/leaderboard-dataset", "config": cfg.rankings_board, "split": "latest",
                 "where": "\"category\"='overall'", "orderby": "\"rank\"", "offset": offset, "length": 100}).json()
         except FetchError:
             if not out:
@@ -69,11 +70,11 @@ def update_rankings(store: Store, http: Http, settings: Settings, now: datetime)
     with store.conn:
         store.conn.executemany(
             "INSERT INTO model_rankings(board, date, name, name_key, organization, rank, rating, votes, updated_at) "
-            "VALUES ('text', ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(board, date, name) DO UPDATE SET rank = excluded.rank, "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT(board, date, name) DO UPDATE SET rank = excluded.rank, "
             "rating = excluded.rating, votes = excluded.votes, updated_at = excluded.updated_at",
-            [(r["date"], r["name"], name_key(r["name"]), r["organization"], r["rank"], r["rating"], r["votes"], iso(now)) for r in rows],
+            [(settings.model_prices.rankings_board, r["date"], r["name"], name_key(r["name"]), r["organization"], r["rank"], r["rating"], r["votes"], iso(now)) for r in rows],
         )
-    return f"arena ranks of {rows[0]['date']} for {len(rows)} models"
+    return f"arena ranks ({settings.model_prices.rankings_board}) of {rows[0]['date']} for {len(rows)} models"
 
 
 def _price(v) -> float | None:
@@ -235,14 +236,15 @@ def arena_top(store: Store, settings: Settings, board: str | None, rows, n: int)
     for r in rows:
         for k in (name_key(r["name"]), name_key(r["model_id"].split("/", 1)[-1])):
             priced.setdefault(k, r)
-    prev = store.conn.execute("SELECT MAX(date) d FROM model_rankings WHERE board = 'text' AND date < ?", (board,)).fetchone()["d"]
+    kind = settings.model_prices.rankings_board
+    prev = store.conn.execute("SELECT MAX(date) d FROM model_rankings WHERE board = ? AND date < ?", (kind, board)).fetchone()["d"]
     before: dict[str, int] = {}
     if prev:
-        for r in store.conn.execute("SELECT name_key, MIN(rank) rank FROM model_rankings WHERE board = 'text' AND date = ? GROUP BY name_key", (prev,)):
+        for r in store.conn.execute("SELECT name_key, MIN(rank) rank FROM model_rankings WHERE board = ? AND date = ? GROUP BY name_key", (kind, prev)):
             before[r["name_key"]] = r["rank"]
     out, seen = [], set()
-    for r in store.conn.execute("SELECT name, name_key, organization, rank, rating, votes FROM model_rankings WHERE board = 'text' AND date = ? "
-                                "ORDER BY rank, votes DESC, name", (board,)):
+    for r in store.conn.execute("SELECT name, name_key, organization, rank, rating, votes FROM model_rankings WHERE board = ? AND date = ? "
+                                "ORDER BY rank, votes DESC, name", (kind, board)):
         if r["name_key"] in seen:
             continue
         seen.add(r["name_key"])
@@ -271,13 +273,14 @@ def block(store: Store, settings: Settings) -> dict | None:
     since = (datetime.fromisoformat(day) - timedelta(days=cfg.change_days)).date().isoformat()
     then_day = store.conn.execute("SELECT MIN(day) d FROM model_prices WHERE day >= ? AND day < ?", (since, day)).fetchone()["d"]
     then = {r["model_id"]: r for r in store.conn.execute("SELECT * FROM model_prices WHERE day = ?", (then_day,))} if then_day else {}
-    board = store.conn.execute("SELECT MAX(date) d FROM model_rankings WHERE board = 'text'").fetchone()["d"]
+    kind = cfg.rankings_board
+    board = store.conn.execute("SELECT MAX(date) d FROM model_rankings WHERE board = ?", (kind,)).fetchone()["d"]
     ranks: dict[str, dict] = {}
-    for r in store.conn.execute("SELECT name, name_key, rank, rating, votes FROM model_rankings WHERE board = 'text' AND date = ? "
-                                "ORDER BY rank", (board,)):
+    for r in store.conn.execute("SELECT name, name_key, rank, rating, votes FROM model_rankings WHERE board = ? AND date = ? "
+                                "ORDER BY rank", (kind, board)):
         ranks.setdefault(r["name_key"], {"rank": r["rank"], "rating": round(r["rating"]) if r["rating"] else None,
                                          "arena_name": r["name"]})
-    of = len({r["name_key"] for r in store.conn.execute("SELECT name_key FROM model_rankings WHERE board = 'text' AND date = ?", (board,))})
+    of = len({r["name_key"] for r in store.conn.execute("SELECT name_key FROM model_rankings WHERE board = ? AND date = ?", (kind, board))})
     companies = []
     for c in cfg.companies:
         rows = store.conn.execute(
@@ -315,5 +318,5 @@ def block(store: Store, settings: Settings) -> dict | None:
             "per_company": cfg.per_company, "companies": companies, "leaders": leaders[: cfg.strip_size],
             "stats": {**stats(all_rows, ranks, cfg.value_tiers if board else []),
                       "moves": period_moves(store, all_rows, day, cfg.move_periods)},
-            "arena": {"date": board, "models": of, "url": ARENA_URL,
+            "arena": {"date": board, "models": of, "url": ARENA_URL, "style_control": kind.endswith("_style_control"),
                       "top": arena_top(store, settings, board, all_rows, cfg.arena_top)} if board else None}

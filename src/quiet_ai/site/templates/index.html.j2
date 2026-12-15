@@ -435,7 +435,7 @@
    without JS). From the same LMArena board as the model prices' ranks; a model's settings count once. #}
 <section class="arena" aria-labelledby="arena-h">
   <h2 id="arena-h">Arena top {{ ar.top|length }}</h2>
-  <p class="section-note">The best models on <a href="{{ ar.url }}">LMArena's text leaderboard</a> of {{ ar.date|day_label }}, where people compare two answers without knowing which model wrote them and vote. A model's settings ("High", "Max") count once, at its best rank; the price is OpenRouter's, $ per million tokens in / out.</p>
+  <p class="section-note">The best models on <a href="{{ ar.url }}">LMArena's text leaderboard</a>{% if ar.style_control %} (with style control, its default view){% endif %} of {{ ar.date|day_label }}, the latest it has published, where people compare two answers without knowing which model wrote them and vote. A model's settings ("High", "Max") count once, at its best rank; the price is OpenRouter's, $ per million tokens in / out.</p>
   <ol class="arena-podium">
     {% for m in ar.top[:3] %}
     <li><span class="lbl">#{{ m.rank }}</span><span class="fig">{{ m.name }}</span><span class="sub">{{ m.company }}{% if m.rating %} · rating {{ m.rating }}{% endif %}</span></li>
@@ -465,7 +465,7 @@
 {% set mp = e.model_prices %}
 <section class="model-prices" aria-labelledby="mp-h">
   <h2 id="mp-h">Model prices</h2>
-  <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a> of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
+  <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a>{% if mp.arena.style_control %} (with style control){% endif %} of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
   {% set st = mp.stats or {} %}
   {% if st.market %}
   {# Statistics over every priced model of the listed companies, not only the newest shown below. #}
