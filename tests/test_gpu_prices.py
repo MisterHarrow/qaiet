@@ -539,7 +539,7 @@ def test_tc3_canonical_request_matches_tencents_published_example(monkeypatch):
     assert h["X-TC-Timestamp"] == "1551113065" and h["X-TC-Region"] == "ap-guangzhou"
 
 
-def tencent_http(settings, seen, error_region=None):
+def tencent_http(settings, seen, error_region=None, zoned=False):
     items = [{"Zone": "ap-singapore-3", "InstanceType": "GT4.41XLARGE948", "InstanceFamily": "GT4", "GpuCount": 8, "Gpu": 8,
               "Remark": "NVIDIA A100", "Status": "SELL", "Price": {"UnitPrice": 28.0, "ChargeUnit": "HOUR"}},
              {"Zone": "ap-singapore-3", "InstanceType": "GT4.4XLARGE96", "InstanceFamily": "GT4", "GpuCount": 1, "Gpu": 1,
@@ -551,9 +551,15 @@ def tencent_http(settings, seen, error_region=None):
         if request.url.path == "/robots.txt":
             return httpx.Response(404)
         seen.append(request)
-        region = request.headers["x-tc-region"]
+        region, action = request.headers["x-tc-region"], request.headers["x-tc-action"]
         if region == error_region:
             return httpx.Response(200, json={"Response": {"Error": {"Code": "AuthFailure.SignatureFailure"}}})
+        if zoned and region == "ap-singapore":  # the whole-region call is refused; zone 1 too, zone 3 answers
+            if action == "DescribeZones":
+                return httpx.Response(200, json={"Response": {"ZoneSet": [{"Zone": z, "ZoneState": "AVAILABLE"} for z in ("ap-singapore-1", "ap-singapore-3")]}})
+            zone = next((f["Values"][0] for f in json.loads(request.content).get("Filters", []) if f["Name"] == "zone"), None)
+            if zone != "ap-singapore-3":
+                return httpx.Response(200, json={"Response": {"Error": {"Code": "InvalidParameterValue.ZoneNotSupported"}}})
         return httpx.Response(200, json={"Response": {"InstanceTypeQuotaSet": items if region == "ap-singapore" else []}})
     return Http(settings.http, transport=httpx.MockTransport(handler), sleep=lambda s: None)
 
@@ -568,6 +574,26 @@ def test_tencent_prices_the_type_with_the_most_gpus_and_reports_errors(settings,
     assert "Tencent GPU families: GT4: NVIDIA A100" in note and "not read: ap-tokyo Tencent AuthFailure.SignatureFailure" in note
     for r in seen:
         assert "secret-example" not in str(r.headers) + str(r.url) + r.content.decode() and "AKIDexample" not in str(r.url)
+
+
+def test_tencent_asks_zone_by_zone_when_a_region_refuses_the_whole_region_call(settings, no_keys, monkeypatch):
+    """ap-singapore answered ZoneNotSupported (2026-12): its zones are asked one by one, a refusing zone skipped."""
+    monkeypatch.setenv("TENCENT_SECRET_ID", "AKIDexample")
+    monkeypatch.setenv("TENCENT_SECRET_KEY", "secret-example")
+    settings.gpu_prices.providers = [p for p in settings.gpu_prices.providers if p.key in ("azure", "tencent")]
+    settings.gpu_prices.tencent_regions = ["ap-singapore"]
+    store, seen = Store(":memory:"), []
+    note = gpu_prices.update(store, tencent_http(settings, seen, zoned=True), settings, NOW)
+    assert "Tencent Cloud A100 $3.50 (ap-singapore) [Tencent GPU families: GT4: NVIDIA A100]" in note  # no "not read"
+    assert [r.headers["x-tc-action"] for r in seen if "x-tc-action" in r.headers] == ["DescribeZoneInstanceConfigInfos", "DescribeZones",
+                                                       "DescribeZoneInstanceConfigInfos", "DescribeZoneInstanceConfigInfos"]
+
+
+def test_tencent_names_gpu_types_that_are_listed_but_sold_out(settings):
+    configs = {"ap-tokyo": [{"InstanceFamily": "GT4", "GpuCount": 8, "Remark": "NVIDIA A100", "Status": "SOLD_OUT",
+                             "Price": {"UnitPrice": 28.0, "ChargeUnit": "HOUR"}}]}
+    rows, notes = gpu_prices.tencent_best(configs, settings)
+    assert rows == [] and notes == ["Tencent listed no GPU types", "not on sale: GT4 (ap-tokyo)"]
 
 
 

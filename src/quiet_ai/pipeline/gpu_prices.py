@@ -685,26 +685,54 @@ def tc3(host: str, service: str, action: str, version: str, region: str, payload
             "Authorization": f"TC3-HMAC-SHA256 Credential={secret_id}/{scope}, SignedHeaders=content-type;host, Signature={sig}"}
 
 
-def tencent_configs(http: Http, settings: Settings, region: str, secret_id: str, secret_key: str) -> list[dict]:
-    """A region's pay-as-you-go instance types with their prices (DescribeZoneInstanceConfigInfos). Tencent reports
-    errors in the body with HTTP 200; those raise FetchError with its code."""
+def _tencent_call(http: Http, settings: Settings, action: str, region: str, payload: dict, key: str, secret_id: str, secret_key: str) -> dict:
+    """One signed CVM call. Tencent reports errors in the body with HTTP 200; those raise FetchError with its code."""
     cfg = settings.gpu_prices
-    body = json.dumps({"Filters": [{"Name": "instance-charge-type", "Values": ["POSTPAID_BY_HOUR"]}]}).encode()
-    headers = tc3(cfg.tencent_host, "cvm", "DescribeZoneInstanceConfigInfos", "2017-03-12", region, body, int(datetime.now(timezone.utc).timestamp()),
-                  secret_id, secret_key)
-    data = http.post(f"https://{cfg.tencent_host}/", key=f"gpu:tencent:{region}", body=body, headers=headers).json().get("Response") or {}
+    body = json.dumps(payload).encode()
+    headers = tc3(cfg.tencent_host, "cvm", action, "2017-03-12", region, body, int(datetime.now(timezone.utc).timestamp()), secret_id, secret_key)
+    data = http.post(f"https://{cfg.tencent_host}/", key=key, body=body, headers=headers).json().get("Response") or {}
     if data.get("Error"):
         raise FetchError(f"Tencent {data['Error'].get('Code')}")
-    return data.get("InstanceTypeQuotaSet") or []
+    return data
+
+
+def tencent_configs(http: Http, settings: Settings, region: str, secret_id: str, secret_key: str) -> list[dict]:
+    """A region's pay-as-you-go instance types with their prices (DescribeZoneInstanceConfigInfos). A region the
+    whole-region call refuses with ZoneNotSupported (ap-singapore did, 2026-12) is asked zone by zone (DescribeZones),
+    skipping the zones that refuse; it fails only if every zone does."""
+    charge = {"Name": "instance-charge-type", "Values": ["POSTPAID_BY_HOUR"]}
+    try:
+        return _tencent_call(http, settings, "DescribeZoneInstanceConfigInfos", region, {"Filters": [charge]},
+                             f"gpu:tencent:{region}", secret_id, secret_key).get("InstanceTypeQuotaSet") or []
+    except FetchError as e:
+        if "ZoneNotSupported" not in str(e):
+            raise
+        first = e
+    zones = _tencent_call(http, settings, "DescribeZones", region, {}, f"gpu:tencent:{region}:zones", secret_id, secret_key).get("ZoneSet") or []
+    out, read = [], 0
+    for z in (z.get("Zone") for z in zones if z.get("ZoneState", "AVAILABLE") == "AVAILABLE" and z.get("Zone")):
+        try:
+            out += _tencent_call(http, settings, "DescribeZoneInstanceConfigInfos", region, {"Filters": [charge, {"Name": "zone", "Values": [z]}]},
+                                 f"gpu:tencent:{region}:{z}", secret_id, secret_key).get("InstanceTypeQuotaSet") or []
+            read += 1
+        except FetchError:
+            continue
+    if not read:
+        raise first
+    return out
 
 
 def tencent_best(configs: dict[str, list[dict]], settings: Settings) -> tuple[list[dict], list[str]]:
     """Per configured GPU: Tencent's type with the most of that GPU, its cheapest zone's hourly price in each region.
     Notes for the run log: the GPU families Tencent lists (family: remark), so new ones can be mapped."""
-    gpu_items = [(region, x) for region, items in configs.items() for x in items
-                 if float(x.get("GpuCount") or x.get("Gpu") or 0) > 0 and x.get("Status", "SELL") == "SELL"]
+    listed = [(region, x) for region, items in configs.items() for x in items if float(x.get("GpuCount") or x.get("Gpu") or 0) > 0]
+    gpu_items = [(r, x) for r, x in listed if x.get("Status", "SELL") == "SELL"]
     fams = sorted({f"{x.get('InstanceFamily')}: {(x.get('Remark') or x.get('TypeName') or '').strip()[:40]}" for _, x in gpu_items})
     notes = [f"Tencent GPU families: {'; '.join(fams)[:400]}"] if fams else ["Tencent listed no GPU types"]
+    # Types listed but not on sale (SOLD_OUT): named so a chip Tencent has but can't rent now is told apart from one
+    # it doesn't have.
+    if out_of := sorted({f"{x.get('InstanceFamily')} ({r})" for r, x in listed if x.get("Status", "SELL") != "SELL"} - {f"{x.get('InstanceFamily')} ({r})" for r, x in gpu_items}):
+        notes.append(f"not on sale: {', '.join(out_of)[:300]}")
     out = []
     for g in settings.gpu_prices.gpus:
         def mine(x):
