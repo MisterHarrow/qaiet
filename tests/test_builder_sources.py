@@ -68,12 +68,38 @@ def test_rising_ranks_sources_without_trending_score_by_growth(settings):
     def ms(n, downloads, at):
         return Item(id=f"ms:model:x/m{n}", source="modelscope_models", kind="model", url=f"https://www.modelscope.cn/models/x/m{n}",
                     title=f"x/m{n}", metrics=Metrics(downloads=downloads), fetched_at=at)
+    hf_now = hf.model_copy(update={"metrics": Metrics(trending_score=40, likes=70)})
     st.upsert_items([hf, ms(1, 1000, NOW - timedelta(hours=24)), ms(2, 5000, NOW - timedelta(hours=24))], NOW - timedelta(hours=24))
-    st.upsert_items([hf, ms(1, 1500, NOW), ms(2, 5100, NOW)], NOW)
+    st.upsert_items([hf_now, ms(1, 1500, NOW), ms(2, 5100, NOW)], NOW)
     with st.conn:
         st.conn.execute("UPDATE items SET relevant = 1")
     out = momentum.rising(st, settings, NOW)
     models = [(r.item_id, r.signal) for r in out if r.kind == "model"]
-    assert models[0][0] == "hf:model:a/b"  # HF's trending list keeps its own quota and order
+    assert models[0] == ("hf:model:a/b", "+60 likes/day (70 total)")  # HF's list keeps its own quota, by likes gained
     assert ("ms:model:x/m1", "+500 downloads/day on ModelScope") in models  # growth, not size, ranks ModelScope
     assert [m for m, _ in models].index("ms:model:x/m1") < [m for m, _ in models].index("ms:model:x/m2")
+
+
+def test_rising_ranks_hugging_face_by_likes_gained_in_each_period(settings):
+    """Likes (papers: upvotes) per day over the period, not HF's current trending score (2026-12-15): a model that
+    gained most this week leads the week, one that gained most today leads the day."""
+    st = Store(":memory:")
+    def hf(name, likes, at, trending=100, kind="model", source="hf_models"):
+        return Item(id=f"hf:{kind}:{name}", source=source, kind=kind, url=f"https://huggingface.co/{name}", title=name,
+                    metrics=Metrics(trending_score=trending, likes=likes), fetched_at=at)
+    snaps = {  # hours ago: (steady likes, burst likes, paper upvotes)
+        168: (0, 0, 0), 24: (700, 10, 5), 0: (800, 310, 25)}
+    for h, (steady, burst, paper) in snaps.items():
+        at = NOW - timedelta(hours=h)
+        st.upsert_items([hf("o/steady", steady, at, trending=999), hf("o/burst", burst, at, trending=1),
+                         hf("p1", paper, at, kind="paper", source="hf_papers")], at)
+    with st.conn:
+        st.conn.execute("UPDATE items SET relevant = 1")
+    day = {r.item_id: r.signal for r in momentum.rising(st, settings, NOW, 24) if r.kind == "model"}
+    week = [r.item_id for r in momentum.rising(st, settings, NOW, 168) if r.kind == "model"]
+    assert list(day) == ["hf:model:o/burst", "hf:model:o/steady"]  # trending score no longer decides
+    assert day["hf:model:o/burst"] == "+300 likes/day (310 total)"
+    assert week == ["hf:model:o/steady", "hf:model:o/burst"]  # 800 in a week beats 310
+    (paper,) = [r for r in momentum.rising(st, settings, NOW, 24) if r.kind == "paper"]
+    assert paper.signal == "+20 upvotes/day (25 total)"
+    assert momentum.per_day(3.46) == "3.5" and momentum.per_day(1.0) == "1" and momentum.per_day(0.04) == "0.04"

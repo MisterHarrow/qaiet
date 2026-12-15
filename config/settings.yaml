@@ -318,10 +318,13 @@ model_prices:
   url: https://openrouter.ai/api/v1/models
   per_company: 4
   change_days: 30
-  # Each model's rank on LMArena's text leaderboard (people vote between two answers; CC BY 4.0, weekly), read from
+  # Each model's rank on LMArena's text leaderboard (people vote between two answers; CC BY 4.0, every few days), read from
   # its Hugging Face dataset through the dataset viewer's JSON API: about five requests per publish.
   rankings_url: https://datasets-server.huggingface.co/filter
   rankings_max: 600
+  # Which board: text_style_control is the one arena.ai shows first (length and formatting discounted); text is
+  # the raw board, which ranked differently (Opus 5.5 4th there, Muse Wonder 7th; 2026-12-15).
+  rankings_board: text_style_control
   value_tiers: [10, 25, 50]       # statistics: the cheapest model (3:1 blended price) among the arena's top N
   strip_size: 9                   # the masthead strip under the map: each company's best-ranked model, best first
   move_periods: [30, 91, 365, 0]  # price moves over 1, 3 and 12 months and all time (0); from the daily snapshots

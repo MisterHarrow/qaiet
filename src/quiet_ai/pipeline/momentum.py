@@ -30,6 +30,14 @@ from quiet_ai.text import parse_iso
 FEATURES = ("outlets", "countries", "hn_points", "star_velocity", "hf_trending", "social", "aggregators", "digests")
 COUNT_FEATURES = ("outlets", "countries", "aggregators", "digests")
 RISING_KINDS = ("repo", "model", "dataset", "space", "paper")
+LIKED_KINDS = ("model", "dataset", "space", "paper")  # ranked by likes (papers: upvotes) gained per day
+
+
+def per_day(v: float) -> str:
+    """412 -> '412', 3.46 -> '3.5', 0.04 -> '0.04': small rates keep a figure that isn't zero."""
+    if v >= 10:
+        return f"{v:,.0f}"
+    return f"{v:.1f}".removesuffix(".0") if v >= 0.95 else f"{v:.2g}"
 
 
 @dataclass
@@ -263,9 +271,13 @@ def rising(store: Store, settings: Settings, now: datetime, hours: float | None 
         (*RISING_KINDS, since),
     ).fetchall()
     velocity = star_velocities(store, [r["id"] for r in rows if r["kind"] == "repo"], now, hours)
+    own = settings.rising.by_source
+    # Hugging Face's models, spaces, datasets and papers rank by likes (papers: upvotes) gained per day over the period,
+    # from the same snapshots as stars (2026-12-15). HF's trending score is a current figure, so it made every period's
+    # list look alike. Before 6 hours of snapshots, the lifetime average (likes per day since creation).
+    liked = star_velocities(store, [r["id"] for r in rows if r["kind"] in LIKED_KINDS and r["source"] not in own], now, hours, "likes")
     # Listings without a trending score (ModelScope, Hugging Face collections) are ranked on their own, by how
     # fast one figure grows per day, with their own quota: their numbers aren't comparable with HF's trending score.
-    own = settings.rising.by_source
     grown = {src: star_velocities(store, [r["id"] for r in rows if r["source"] == src], now, hours, o.metric) for src, o in own.items()}
     by_kind: dict[str, list[RisingItem]] = defaultdict(list)
     by_source: dict[str, list[RisingItem]] = defaultdict(list)
@@ -280,12 +292,10 @@ def rising(store: Store, settings: Settings, now: datetime, hours: float | None 
         if r["kind"] == "repo":
             val = velocity.get(r["id"], 0.0)
             signal = f"+{val:,.0f} stars/day ({met.get('stars', 0):,} total)"
-        elif r["kind"] == "paper":
-            val = met.get("likes") or 0
-            signal = f"{val} upvotes on HF Papers"
         else:
-            val = met.get("trending_score") or 0
-            signal = f"trending {val:,.0f} on Hugging Face ({met.get('likes', 0):,} likes)"
+            val = liked.get(r["id"], 0.0)
+            unit = "upvotes" if r["kind"] == "paper" else "likes"
+            signal = f"+{per_day(val)} {unit}/day ({met.get('likes') or 0:,} total)"
         if val > 0:
             by_kind[r["kind"]].append(
                 RisingItem(r["id"], r["kind"], r["title"], r["url"], signal, float(val), r["story_id"], json.loads(r["extra"] or "{}"))
