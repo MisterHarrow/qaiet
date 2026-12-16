@@ -1,0 +1,3130 @@
+{
+ "generated_at": "2026-12-15T05:40:44+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Ohio reported its first measles death in over four decades, a 17-year-old who was unvaccinated, and Cabaletta Bio paused autoimmune CAR-T trials after a patient who received the therapy died.",
+ "terms": [
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 6,
+   "size": 4
+  },
+  {
+   "key": "astrazeneca",
+   "label": "AstraZeneca",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "wegovy",
+   "label": "Wegovy",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "abbvie",
+   "label": "AbbVie",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "j&j",
+   "label": "J&J",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "johnson & johnson",
+   "label": "Johnson & Johnson",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "milvexian",
+   "label": "milvexian",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "mounjaro",
+   "label": "Mounjaro",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "ohio",
+   "label": "Ohio",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "ozempic",
+   "label": "Ozempic",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "uk",
+   "label": "UK",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "ash",
+   "label": "ASH",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "bristol myers squibb",
+   "label": "Bristol Myers Squibb",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-3c1ed89d52",
+   "rank": 1,
+   "momentum": 0.3575,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Ohio reports its first measles death in more than four decades, an unvaccinated 17-year-old",
+   "track": "technical",
+   "summary": {
+    "headline": "Ohio reports its first measles death in more than four decades, an unvaccinated 17-year-old",
+    "track": "technical",
+    "coverage": "All three outlets are US news outlets and report the same death. They all stress that the teen was unvaccinated, and Fox News adds that the complications were rare.",
+    "frames": [
+     {
+      "frame": "Report the death plainly, noting the teen was unvaccinated",
+      "outlets": [
+       "The Washington Post",
+       "The Hill"
+      ]
+     },
+     {
+      "frame": "Stress the rare complications and the state's first death in decades",
+      "outlets": [
+       "Fox News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades",
+       "published_at": "2026-12-14T19:20:31+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "An unvaccinated Ohio teen's measles death"
+       ],
+       "rationale": "Reports measles death and rising toll, highlighting lack of vaccination.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ohio reports first measles death in more than 4 decades",
+       "title_en": null,
+       "url": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades",
+       "published_at": "2026-12-14T20:33:27+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "An unvaccinated 17-year-old in Ohio died of measles"
+       ],
+       "rationale": "Reports a measles death with implicit vaccination concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ohio reports first measles death in more than four decades",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/14/ohio-reports-first-measles-death-more-than-four-decades",
+       "published_at": "2026-12-14T18:03:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The death of an unvaccinated 17-year-old",
+        "Ohio reports first measles death"
+       ],
+       "rationale": "Reports a measles death plainly but the tone conveys concern over vaccination gaps.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/homenews/state-watch/6279717-ohio-first-measles-death-decades",
+    "title": "Ohio reports first measles death in more than 4 decades",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Mike DeWine",
+    "Ohio"
+   ],
+   "terms": [
+    "ohio"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4025b3bf4f",
+   "rank": 2,
+   "momentum": 0.2552,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "APR sets a target of selling 10,000 beauty medical devices to dermatology clinics over five years.",
+   "track": "economic",
+   "summary": {
+    "headline": "APR sets a target of selling 10,000 beauty medical devices to dermatology clinics over five years.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the target in a similar, upbeat way. One stresses the move into hospital energy-based devices, the other the firm's strength in home beauty devices.",
+    "frames": [
+     {
+      "frame": "Focus on the push into the hospital energy-based device market",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Present the move as building on home beauty device strength",
+      "outlets": [
+       "ZDNet Korea"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "에이피알, 5년간 피부과용 미용 의료기기 1만대 판매 목표",
+       "title_en": "APR aims to sell 10,000 dermatology beauty medical devices over five years",
+       "url": "https://www.chosun.com/economy/market_trend/2026/12/15/MQ2DOZBQMRRTGNTFMU4GEYZWGY",
+       "published_at": "2026-12-15T04:11:19+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "병원용 에너지 기반 미용 의료기기(EBD) 시장 공략을 시작한다"
+       ],
+       "rationale": "Presents the company's market expansion and sales goals as an opportunity.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "피부과 시장 뛰어든 에이피알…\"5년간 의료기기 1만대 판매 목표\"",
+       "title_en": "APR enters the dermatology market: 'Target of 10,000 medical devices sold over five years'",
+       "url": "https://zdnet.co.kr/view?no=20261215123209",
+       "published_at": "2026-12-15T04:28:32+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "에이피알이 가정용 뷰티 디바이스 시장에서 쌓은 경쟁력을 앞세워"
+       ],
+       "rationale": "Presents the company's market entry and sales targets positively as growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/market_trend/2026/12/15/MQ2DOZBQMRRTGNTFMU4GEYZWGY",
+    "title": "APR aims to sell 10,000 dermatology beauty medical devices over five years",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "롯데월드타워",
+    "메디큐브 맥스트리",
+    "신재하",
+    "에이피알"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c7e1c11734",
+   "rank": 3,
+   "momentum": 0.2463,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Cabaletta Bio paused trials of its autoimmune CAR-T therapy after a patient who received it died.",
+   "track": "technical",
+   "summary": {
+    "headline": "Cabaletta Bio paused trials of its autoimmune CAR-T therapy after a patient who received it died.",
+    "track": "technical",
+    "coverage": "All three US outlets, STAT, Bloomberg and BioPharma Dive, report the trial pause and the patient death in the same way. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the trial pause as a result of a patient's death",
+      "outlets": [
+       "STAT",
+       "Bloomberg",
+       "BioPharma Dive"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cabaletta halts testing of autoimmune cell therapy after patient death",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229",
+       "published_at": "2026-12-14T17:13:00+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "after patient death",
+        "serious safety concerns"
+       ],
+       "rationale": "Highlights a patient death and a pattern of serious safety problems in the field.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Cabaletta Pauses Autoimmune Cell Therapy Trials After a Death",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-14/cabaletta-pauses-autoimmune-cell-therapy-trials-after-a-death",
+       "published_at": "2026-12-14T15:03:13+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "after a patient died",
+        "the latest safety setback"
+       ],
+       "rationale": "Frames the trial pause as another safety setback after a death.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study",
+       "published_at": "2026-12-14T13:37:51+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "A patient with an autoimmune disease died after receiving a CAR-T therapy"
+       ],
+       "rationale": "Reports a patient death and a safety issue with the therapy, alarming tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-14/cabaletta-pauses-autoimmune-cell-therapy-trials-after-a-death",
+    "title": "Cabaletta Pauses Autoimmune Cell Therapy Trials After a Death",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Cabaletta",
+    "Cabaletta Bio"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e113741c7a",
+   "rank": 4,
+   "momentum": 0.2171,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oruka Therapeutics reported that its psoriasis drug was effective in a mid-stage study, with data pointing to possible once-yearly dosing.",
+   "track": "technical",
+   "summary": {
+    "headline": "Oruka Therapeutics reported that its psoriasis drug was effective in a mid-stage study, with data pointing to possible once-yearly dosing.",
+    "track": "technical",
+    "coverage": "Both outlets are US trade publications and report the mid-stage result positively. STAT stresses the possible rivalry with Skyrizi, while BioPharma Dive stresses the potential for once-yearly dosing.",
+    "frames": [
+     {
+      "frame": "Focus on a possible challenge to Skyrizi",
+      "outlets": [
+       "STAT"
+      ]
+     },
+     {
+      "frame": "Celebrate the data as a home run for yearly dosing",
+      "outlets": [
+       "BioPharma Dive"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: Oruka Therapeutics’ psoriasis drug succeeds in key study, setting it up to potentially rival Skyrizi",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/14/oruka-therapeutics-psoriasis-drug-trial",
+       "published_at": "2026-12-14T12:52:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "was effective in a mid-stage study",
+        "a serious challenger to AbbVie’s Skyrizi"
+       ],
+       "rationale": "Reports positive mid-stage results and competitive positioning in plain terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202",
+       "published_at": "2026-12-14T20:05:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oruka hits ‘home run’",
+        "lifting Oruka’s market value past $7 billion"
+       ],
+       "rationale": "Enthusiastic framing of strong trial results and market value gains.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202",
+    "title": "Oruka hits ‘home run’ as psoriasis drug show potential for once-yearly dosing",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "AbbVie",
+    "Oruka",
+    "Oruka Therapeutics",
+    "Skyrizi",
+    "Wall Street"
+   ],
+   "terms": [
+    "abbvie"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4450c3ffe3",
+   "rank": 5,
+   "momentum": 0.2095,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "AstraZeneca has started a clinical trial in Russia, according to Swedish and Polish outlets.",
+   "track": "political",
+   "summary": {
+    "headline": "AstraZeneca has started a clinical trial in Russia, according to Swedish and Polish outlets.",
+    "track": "political",
+    "coverage": "Two Swedish outlets, Svenska Dagbladet and Dagens industri, report the trial start plainly. Poland's Rzeczpospolita adds doubts from Swedish scientists and names a cancer drug.",
+    "frames": [
+     {
+      "frame": "Report the trial start plainly",
+      "outlets": [
+       "Svenska Dagbladet",
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Stress Swedish scientists' doubts about testing a cancer drug in Russia",
+      "outlets": [
+       "Rzeczpospolita"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "AstraZeneca testuje lek na raka w Rosji. Szwedzcy naukowcy mają wątpliwości",
+       "title_en": "AstraZeneca tests cancer drug in Russia; Swedish scientists have doubts",
+       "url": "https://www.rp.pl/biznes/art45633351-astrazeneca-testuje-lek-na-raka-w-rosji-szwedzcy-naukowcy-maja-watpliwosci",
+       "published_at": "2026-12-14T11:21:31+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Szwedzcy naukowcy mają wątpliwości",
+        "wywołała kontrowersje"
+       ],
+       "rationale": "Frames the trial in Russia as controversial, with scientists doubting it given the sanctioned health minister.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Astra Zeneca startar klinisk studie i Ryssland",
+       "title_en": "AstraZeneca starts clinical study in Russia",
+       "url": "https://www.di.se/live/astra-zeneca-startar-klinisk-studie-i-ryssland",
+       "published_at": "2026-12-14T06:53:58+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "startat en klinisk studie i Ryssland"
+       ],
+       "rationale": "Plain report that a company started a clinical study in Russia.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Astra Zeneca startar klinisk studie i Ryssland",
+       "title_en": "AstraZeneca starts clinical trial in Russia",
+       "url": "https://www.svd.se/a/ezKkXK/astra-zeneca-startar-klinisk-studie-i-ryssland",
+       "published_at": "2026-12-14T04:31:22+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "har i år startat en klinisk studie i Ryssland"
+       ],
+       "rationale": "Plain reporting that a company started a clinical trial.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Svenska Dagbladet",
+    "url": "https://www.svd.se/a/ezKkXK/astra-zeneca-startar-klinisk-studie-i-ryssland",
+    "title": "AstraZeneca starts clinical trial in Russia",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Astra Zeneca",
+    "AstraZeneca",
+    "Rosja",
+    "Ryssland",
+    "SvD",
+    "Szwecja"
+   ],
+   "terms": [
+    "astrazeneca"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-43115c1fc9",
+   "rank": 6,
+   "momentum": 0.2062,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A report finds this year's influenza vaccine gives weaker protection than expected, Swedish outlets reported on 14 December.",
+   "track": "technical",
+   "summary": {
+    "headline": "A report finds this year's influenza vaccine gives weaker protection than expected, Swedish outlets reported on 14 December.",
+    "track": "technical",
+    "coverage": "Both outlets are Swedish and cover the story the same way. They report the weaker vaccine protection in a critical tone.",
+    "frames": [
+     {
+      "frame": "Stress that the flu vaccine protects less than expected",
+      "outlets": [
+       "Svenska Dagbladet",
+       "Dagens Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Rapport: Årets influensavaccin ger sämre skydd",
+       "title_en": "Report: This year's flu vaccine gives weaker protection",
+       "url": "https://www.dn.se/sverige/rapport-arets-influensavaccin-ger-samre-skydd",
+       "published_at": "2026-12-14T17:24:12+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Årets influensavaccin ger sämre skydd",
+        "tråkigt besked"
+       ],
+       "rationale": "Questions the flu vaccine's effectiveness and frames the finding as bad news.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Årets influensavaccin sämre än väntat",
+       "title_en": "This year's flu vaccine worse than expected",
+       "url": "https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81180",
+       "published_at": "2026-12-14T09:11:41+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Årets influensavaccin sämre än väntat"
+       ],
+       "rationale": "Headline says this year's flu vaccine performed worse than expected.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens Nyheter",
+    "url": "https://www.dn.se/sverige/rapport-arets-influensavaccin-ger-samre-skydd",
+    "title": "Report: This year's flu vaccine gives weaker protection",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Ulrika Marking",
+    "influensavaccin"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-4597e57ee6",
+   "rank": 7,
+   "momentum": 0.2029,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Bristol Myers Squibb and J&J's next-generation blood thinner failed in a large Phase 3 stroke trial.",
+   "track": "technical",
+   "summary": {
+    "headline": "Bristol Myers Squibb and J&J's next-generation blood thinner failed in a large Phase 3 stroke trial.",
+    "track": "technical",
+    "coverage": "Both outlets are US trade and science publications. STAT reports the trial failure plainly, while BioPharma Dive stresses how surprising and severe the failure was.",
+    "frames": [
+     {
+      "frame": "Report the trial failure plainly as another setback",
+      "outlets": [
+       "STAT"
+      ]
+     },
+     {
+      "frame": "Stress the failure as a stunning, severe setback in the stroke study",
+      "outlets": [
+       "BioPharma Dive"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Bristol Myers, J&J blood thinner suffers ‘stunning’ failure in stroke study",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191",
+       "published_at": "2026-12-14T16:34:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "suffers ‘stunning’ failure in stroke study"
+       ],
+       "rationale": "Trial failure and share sell-off reported as a negative clinical result.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial",
+       "published_at": "2026-12-14T13:04:44+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "failed in a large Phase 3 trial"
+       ],
+       "rationale": "Plain report of a trial failure with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/12/14/bristol-myers-squibb-blood-thinner-trial",
+    "title": "STAT+: Next-generation blood thinner from Bristol Myers Squibb, J&J fails another key trial",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Bayer",
+    "Bristol Myers",
+    "Bristol Myers Squibb",
+    "Johnson & Johnson",
+    "Milvexian"
+   ],
+   "terms": [
+    "bristol myers squibb",
+    "johnson & johnson",
+    "milvexian"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-92e755b263",
+   "rank": 8,
+   "momentum": 0.1944,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Italian oncologists report over 6,000 colorectal cancer cases a year among people under 50, about one in seven",
+   "track": "technical",
+   "summary": {
+    "headline": "Italian oncologists report over 6,000 colorectal cancer cases a year among people under 50, about one in seven",
+    "track": "technical",
+    "coverage": "Both Italian outlets report the same figures on colorectal cancer in under-50s. Il Sole 24 Ore stresses the lack of targeted treatments, while ANSA reports the oncologists' call for specific care pathways.",
+    "frames": [
+     {
+      "frame": "Stress the lack of targeted treatments for young patients",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     },
+     {
+      "frame": "Report the case numbers and the call for specific care pathways",
+      "outlets": [
+       "ANSA"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Colon-retto, è under 50 un caso su 7 ma mancano cure mirate sui giovani",
+       "title_en": "Colorectal cancer, one case in seven is under 50 but targeted treatments for young people are lacking | In Italy one colorectal cancer case in seven affects someone under 50. Every year over 6,000 men and women are struck by the disease but in",
+       "url": "https://www.ilsole24ore.com/art/colon-retto-e-under-50-caso-7-ma-mancano-cure-mirate-giovani-AJ22TflC",
+       "published_at": "2026-12-14T13:59:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "mancano cure mirate sui giovani"
+       ],
+       "rationale": "Highlights a gap in targeted treatments for young patients, a concern about unmet need.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Tumore del colon-retto, in Italia oltre 6mila casi l'anno tra gli under 50",
+       "title_en": "Colorectal cancer: over 6,000 cases a year in Italy among under-50s | AIOM oncologists: 'specific care pathways are needed for patients more'",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/14/tumore-del-colon-retto-in-italia-oltre-6mila-casi-lanno-tra_0ce1d5f8-32cd-459e-9409-24bb318fa97b.html",
+       "published_at": "2026-12-14T14:20:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "necessari percorsi d'assistenza specifici per i pazienti più giovani"
+       ],
+       "rationale": "Reports oncologists calling for care pathways in plain terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Il Sole 24 Ore",
+    "url": "https://www.ilsole24ore.com/art/colon-retto-e-under-50-caso-7-ma-mancano-cure-mirate-giovani-AJ22TflC",
+    "title": "Colorectal cancer, one case in seven is under 50 but targeted treatments for young people are lacking | In Italy one colorectal cancer case in seven affects someone under 50. Every year over 6,000 men and women are struck by the disease but in",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Aiom",
+    "Italia"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6604d8599c",
+   "rank": 9,
+   "momentum": 0.1876,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea has fast-tracked medical innovations, and companies now report delays in formal regulatory reviews",
+   "track": "political",
+   "summary": {
+    "headline": "Korea has fast-tracked medical innovations, and companies now report delays in formal regulatory reviews",
+    "track": "political",
+    "coverage": "Only Korea Biomedical Review in South Korea covered the story, so there is no split to describe. It focuses on companies' worry about review delays.",
+    "frames": [
+     {
+      "frame": "Focus on companies' fear of a regulatory bottleneck after fast-tracking",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea fast-tracked medical innovations. Now companies fear a regulatory bottleneck",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34193",
+       "published_at": "2026-12-15T14:06:01+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "delays in formal reviews leave companies uncertain",
+        "calling for predictable review"
+       ],
+       "rationale": "Criticizes review delays and the regulatory bottleneck facing companies.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34193",
+    "title": "Korea fast-tracked medical innovations. Now companies fear a regulatory bottleneck",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2dd8ae7630",
+   "rank": 10,
+   "momentum": 0.1876,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "AbTis signed a licensing agreement for its antibody-drug conjugate platform with US biotech company Whitehawk.",
+   "track": "economic",
+   "summary": {
+    "headline": "AbTis signed a licensing agreement for its antibody-drug conjugate platform with US biotech company Whitehawk.",
+    "track": "economic",
+    "coverage": "One South Korean outlet, Korea Biomedical Review, covered the story. It reported the deal plainly as AbTis's first global platform licensing agreement.",
+    "frames": [
+     {
+      "frame": "Report the licensing deal plainly as a first for AbTis",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "AbTis strikes 1st global ADC platform licensing deal with US biotech Whitehawk",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34192",
+       "published_at": "2026-12-15T13:58:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "signed a licensing agreement with U.S. biotech company Whitehawk",
+        "marking the Korean company's first global licensing deal"
+       ],
+       "rationale": "Reports a licensing deal in factual terms with mild positive note on the milestone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34192",
+    "title": "AbTis strikes 1st global ADC platform licensing deal with US biotech Whitehawk",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "AbClick",
+    "AbTis",
+    "Whitehawk Therapeutics"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f90dd967d4",
+   "rank": 11,
+   "momentum": 0.1875,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South African medical aid members paid R25.36 billion directly out of pocket for healthcare, IOL reported.",
+   "track": "economic",
+   "summary": {
+    "headline": "South African medical aid members paid R25.36 billion directly out of pocket for healthcare, IOL reported.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Africa's IOL, covered the story. It framed the out-of-pocket spending as a sign of rising healthcare costs.",
+    "frames": [
+     {
+      "frame": "Stress the burden of rising healthcare costs on medical aid members",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Medical aid members pay R25.4bn from their own pockets as healthcare costs surge",
+       "title_en": null,
+       "url": "https://iol.co.za/business/2026-12-15-medical-aid-members-pay-r254bn-from-their-own-pockets-as-healthcare-costs-surge",
+       "published_at": "2026-12-15T05:30:46+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "paid R25.36 billion directly from their own pockets",
+        "healthcare costs surge"
+       ],
+       "rationale": "Frames rising out-of-pocket healthcare costs for members as a burden, with a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/business/2026-12-15-medical-aid-members-pay-r254bn-from-their-own-pockets-as-healthcare-costs-surge",
+    "title": "Medical aid members pay R25.4bn from their own pockets as healthcare costs surge",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "CMS",
+    "South Africa"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-71b750ce4b",
+   "rank": 12,
+   "momentum": 0.186,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The WHO is monitoring the Covid-19 variant PJ.2.1, nicknamed Perijove, which has been detected in more than a dozen countries.",
+   "track": "technical",
+   "summary": {
+    "headline": "The WHO is monitoring the Covid-19 variant PJ.2.1, nicknamed Perijove, which has been detected in more than a dozen countries.",
+    "track": "technical",
+    "coverage": "Most outlets explain the variant and its symptoms, with Indian, US, Mexican and Taiwanese outlets reporting plainly. Outlets in Colombia, Brazil, Italy, France, South Africa and Qatar stress rising spread and risk, while Pakistan, Indonesia and Malaysia report local case counts.",
+    "frames": [
+     {
+      "frame": "Explain the variant and its monitoring in neutral terms",
+      "outlets": [
+       "The Hindu",
+       "The Hill",
+       "El Financiero",
+       "Taipei Times"
+      ]
+     },
+     {
+      "frame": "Stress spread, transmissibility and risk, including warnings from health bodies",
+      "outlets": [
+       "Semana",
+       "IOL",
+       "Al Jazeera",
+       "Exame",
+       "la Repubblica",
+       "Le Figaro"
+      ]
+     },
+     {
+      "frame": "Report national case counts or the absence of cases",
+      "outlets": [
+       "Dawn",
+       "Antara",
+       "Free Malaysia Today"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 7,
+      "0": 12,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 7,
+    "0": 12,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 5,
+    "0": 8,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread",
+       "published_at": "2026-12-07T20:17:46+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The latest fast-growing COVID-19 variant has been detected"
+       ],
+       "rationale": "Factual reporting on a new variant spread, mildly alerting in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Nova variante da Covid-19 pode ser mais transmissível; entenda o que muda",
+       "title_en": "New Covid-19 variant may be more transmissible; here's what changes | Doctors in the United States report an increase in cases amid low vaccination uptake and the approach of winter in the Northern Hemisphere",
+       "url": "https://exame.com/ciencia/nova-variante-da-covid-19-pode-ser-mais-transmissivel-entenda-o-que-muda",
+       "published_at": "2026-12-09T12:05:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Nova variante da Covid-19 pode ser mais transmissível",
+        "em meio à baixa adesão à vacinação"
+       ],
+       "rationale": "Reports a more transmissible variant and low vaccination uptake with some concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "New Covid-19 variant PJ.2.1 detected in 18 countries: what travellers need to know",
+       "title_en": null,
+       "url": "https://iol.co.za/sundayindependent/lifestyle/2026-12-05-new-covid-19-variant-pj21-detected-in-18-countries-what-travellers-need-to-know",
+       "published_at": "2026-12-05T10:28:48+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "New Covid-19 variant PJ.2.1 detected in 18 countries"
+       ],
+       "rationale": "Alerts travellers to a new variant with precautions, worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Le Figaro",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Covid-19 : qu’est-ce que le nouveau variant «Perijove» dont les cas augmentent en France ?",
+       "title_en": "Covid-19: what is the new \"Perijove\" variant whose cases are rising in France?",
+       "url": "https://sante.lefigaro.fr/social/sante-publique/covid-19-qu-est-ce-que-le-nouveau-variant-perijove-dont-les-cas-augmentent-en-france-20261211",
+       "published_at": "2026-12-11T15:31:06+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "alerte sur la progression d’un nouveau variant"
+       ],
+       "rationale": "Reports a public health alert about a rising variant, mildly worried in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi",
+       "title_en": "Covid: profile of the new Perijove variant, how fast it spreads and its symptoms",
+       "url": "https://www.repubblica.it/salute/2026/12/09/news/covid_nuova_variante_perijove_sintomi-425783014",
+       "published_at": "2026-12-09T15:19:12+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Avanza negli Stati Uniti e in Europa, è sotto osservazione",
+        "Ha un’alta capacità di contagio"
+       ],
+       "rationale": "Warns about a spreading variant with alarm-leaning quotes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante del covid-19 llega a 21 países: ¿qué se sabe, cuáles son los riesgos y qué advierte la OMS?",
+       "title_en": "New COVID-19 Variant Reaches 21 Countries: What Is Known, What the Risks Are, and What Does the WHO Warn?",
+       "url": "https://www.semana.com/salud/articulo/nueva-variante-del-covid-19-llega-a-21-paises-que-se-sabe-cuales-son-los-riesgos-y-que-advierte-la-oms/202647",
+       "published_at": "2026-12-02T15:29:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "qué advierte la OMS"
+       ],
+       "rationale": "Reports spread of a COVID variant and WHO warnings, raising some concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indonesia detects no cases of PJ.2.1 COVID-19 variant: Ministry",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/448175/indonesia-detects-no-cases-of-pj21-covid-19-variant-ministry",
+       "published_at": "2026-12-07T12:10:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "no cases of the COVID-19 PJ.2.1 variant have been detected"
+       ],
+       "rationale": "Plain ministry statement reporting absence of cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+       "published_at": "2026-12-07T10:30:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "No case of a new coronavirus variant"
+       ],
+       "rationale": "Plain statement that no cases were detected.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante de COVID-19, ‘hija’ de ómicron: ¿Hay casos en México y cuáles son los síntomas?",
+       "title_en": "New COVID-19 variant, 'daughter' of omicron: Are there cases in Mexico and what are the symptoms? | The WHO is monitoring PJ.2.1, known as 'Perijove', a new COVID-19 variant related to",
+       "url": "https://www.elfinanciero.com.mx/salud/2026/12/05/nueva-variante-de-covid-19-hija-de-omicron-hay-casos-en-mexico-y-cuales-son-los-sintomas",
+       "published_at": "2026-12-05T23:04:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "La OMS mantiene bajo vigilancia a PJ.2.1"
+       ],
+       "rationale": "Plain reporting that WHO is monitoring a new COVID variant.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Only 1 new case of Covid-19 subvariant Perijove detected",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/13/only-1-new-case-of-covid-19-subvariant-perijove-detected",
+       "published_at": "2026-12-13T08:20:26+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Only 1 new case of Covid-19 subvariant Perijove detected"
+       ],
+       "rationale": "Reports case count and health minister's statement plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "Taiwan reports its first case of PJ.2.1 COVID-19",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868925",
+       "published_at": "2026-12-05T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Taiwan reports its first case of PJ.2.1 COVID-19"
+       ],
+       "rationale": "Plain report of a first detected case.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New COVID-19 variant Perijove is spreading in US: What to know",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know",
+       "published_at": "2026-12-04T17:46:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "but so far, it does not appear to cause more severe illness"
+       ],
+       "rationale": "Plain reporting with reassuring factual limits stated.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is PJ.2.1, or ‘Perijove’, the new Covid-19 variant? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/what-is-pj21-or-perijove-the-new-covid-19-variant-explained/article71776645.ece",
+       "published_at": "2026-12-04T13:02:39+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "under WHO monitoring with low global risk"
+       ],
+       "rationale": "Plain reporting of a variant under monitoring with low stated risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MX",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "TW",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/dailynews/news/2026-12-15-health-department-says-new-covid-19-variant-does-not-pose-greater-risk",
+    "title": "Health Department says new Covid-19 variant does not pose greater risk",
+    "official": false
+   },
+   "items": 21,
+   "entities": [
+    "Burioni",
+    "Canada",
+    "Covid-19",
+    "Department of Health",
+    "Dzulkefly Ahmad",
+    "Estados Unidos",
+    "Europa",
+    "France",
+    "Health Department",
+    "Health Ministry",
+    "Hemisfério Norte",
+    "India",
+    "Indonesia",
+    "México",
+    "National Institute for Communicable Diseases",
+    "National Institutes of Health",
+    "OMS",
+    "PJ.2.1",
+    "Pakistan",
+    "Perijove",
+    "Pregliasco",
+    "Santé publique France",
+    "South Africa",
+    "Stati Uniti",
+    "Taiwan",
+    "Tulio de Oliveira",
+    "U.S.",
+    "US",
+    "WHO",
+    "World Health Organisation",
+    "covid-19",
+    "ómicron"
+   ],
+   "terms": [
+    "us"
+   ],
+   "narrative": {
+    "id": "s-71b750ce4b",
+    "days": 14,
+    "first": "2026-12-02",
+    "last": "2026-12-15",
+    "outlets": 13,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 7,
+     "0": 12,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -0.37
+   }
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 17.25,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 6,
+  "items": [
+   {
+    "id": "s-71b750ce4b",
+    "headline": "The PJ.2.1 COVID-19 variant, nicknamed Perijove, has been detected in a growing number of countries and is under WHO monitoring.",
+    "first": "2026-12-02",
+    "last": "2026-12-15",
+    "days": 14,
+    "covered": 13,
+    "streak": 12,
+    "ongoing": true,
+    "outlets": 13,
+    "countries": 13,
+    "mean": -0.37,
+    "first_mean": 0.0,
+    "last_mean": -0.33,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 0,
+     "-1": 7,
+     "0": 12,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.35,
+   "technical": -0.8,
+   "political": -0.15,
+   "economic": 0.25
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-15",
+  "outlets": 10,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.14,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.14,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-15",
+  "at": "2026-12-16T05:39:46+00:00"
+ }
+}

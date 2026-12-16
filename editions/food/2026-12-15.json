@@ -1,0 +1,3356 @@
+{
+ "generated_at": "2026-12-15T05:40:44+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Wheat and corn prices fell on grain markets, Japan passed its first two-year cut in the food tax, and Portugal's cod fishing quota is set to rise by 100 tonnes.",
+ "terms": [
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 4
+  },
+  {
+   "key": "canada",
+   "label": "Canada",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "indonesia",
+   "label": "Indonesia",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "black sea",
+   "label": "Black Sea",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "ecuador",
+   "label": "Ecuador",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "north sea",
+   "label": "North Sea",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "québec",
+   "label": "Québec",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "soja",
+   "label": "soja",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "abrafrigo",
+   "label": "Abrafrigo",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-f3a9c0149b",
+   "rank": 1,
+   "momentum": 0.2913,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+   "track": "economic",
+   "summary": {
+    "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+    "track": "economic",
+    "coverage": "Three outlets in Australia, France and Germany report the mid-December grain price falls, with Grain Central and agrarheute using a sharper tone and Réussir staying plain. Globo Rural in Brazil covered an earlier soybean dip in Chicago on 25 November.",
+    "frames": [
+     {
+      "frame": "Stress the pressure on wheat and grain prices",
+      "outlets": [
+       "Grain Central",
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Report falling grain prices plainly despite mixed fundamentals",
+      "outlets": [
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Report a soybean dip in Chicago as profit-taking",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 4,
+      "0": 38,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 4,
+    "0": 38,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Getreidepreise fallen erneut: Getreidehändler senken Preise für Weizen, Raps und Mais",
+       "title_en": "Grain prices fall again: grain traders lower prices for wheat, rapeseed and corn",
+       "url": "https://www.agrarheute.com/markt/marktfruechte/getreidepreise-fallen-erneut-getreidehaendler-senken-preise-fuer-weizen-raps-mais-644509",
+       "published_at": "2026-12-14T08:56:56+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Die Weizenpreise stehen unter Druck."
+       ],
+       "rationale": "Reports falling grain prices and market pressure, a mildly negative tone for farmers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Grain Central",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daily Market Wire 14 December 2026",
+       "title_en": null,
+       "url": "https://www.graincentral.com/markets/daily-market-wire-14-december-2026",
+       "published_at": "2026-12-14T01:22:03+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Chicago wheat continues freefall"
+       ],
+       "rationale": "Reports a sharp price drop in wheat, framed as a worrying slump.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Soja cai na bolsa de Chicago com realização de lucros",
+       "title_en": "Soybeans fall on Chicago exchange with profit-taking",
+       "url": "https://globorural.globo.com/cotacoes/noticia/2026/11/soja-cai-na-bolsa-de-chicago-com-realizacao-de-lucros.ghtml",
+       "published_at": "2026-11-25T14:54:04+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Os contratos com entrega para janeiro de 2027 caem 0,69%"
+       ],
+       "rationale": "Plain market reporting of a small daily price move.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Marché des céréales du 11 décembre 2026 : Les cours du blé et du maïs reculent malgré des fondamentaux contrastés",
+       "title_en": "Grain market of December 11, 2026: wheat and corn prices fall despite mixed fundamentals",
+       "url": "https://www.reussir.fr/articles/marche-des-cereales-du-11-decembre-2026-les-cours-du-ble-et-du-mais-reculent-malgre-des",
+       "published_at": "2026-12-14T07:38:25+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Les cours du blé et du maïs reculent"
+       ],
+       "rationale": "Plain market-price reporting of wheat and corn price moves without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Grain Central",
+    "url": "https://www.graincentral.com/markets/daily-market-wire-14-december-2026",
+    "title": "Daily Market Wire 14 December 2026",
+    "official": false
+   },
+   "items": 43,
+   "entities": [
+    "ASW",
+    "Argentina",
+    "Argentinien",
+    "Austrália",
+    "Barchat",
+    "Bolsa de Chicago",
+    "Bradesco",
+    "Brasil",
+    "Brazil",
+    "CBOT",
+    "Cepea",
+    "Cepea/Esalq",
+    "Chicago",
+    "China",
+    "Céleres Consultoria",
+    "EUA",
+    "Esalq",
+    "Estados Unidos",
+    "Euronext",
+    "Granar",
+    "Itaú BBA",
+    "Kanada",
+    "La Dépêche",
+    "Luiz Carlos Trabuco Cappi",
+    "Luiz Inácio Lula da Silva",
+    "Mar Negro",
+    "Mato Grosso",
+    "Paranaguá",
+    "Russland",
+    "Rússia",
+    "Safras & Mercado",
+    "USDA",
+    "Ucrânia",
+    "Victoria",
+    "Vlamir Brandalizze",
+    "blé",
+    "bolsa de Chicago",
+    "colza",
+    "farelo",
+    "farelo de soja",
+    "maïs",
+    "milho",
+    "soja",
+    "tournesol",
+    "trigo",
+    "óleo"
+   ],
+   "terms": [
+    "argentina",
+    "china",
+    "soja"
+   ],
+   "narrative": {
+    "id": "s-f3a9c0149b",
+    "days": 20,
+    "first": "2026-11-25",
+    "last": "2026-12-14",
+    "outlets": 4,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.33
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 4,
+     "0": 38,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -0.07
+   }
+  },
+  {
+   "id": "s-34127b3ba9",
+   "rank": 2,
+   "momentum": 0.2341,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Japan's parliament passes a two-year cut to the consumption tax on food, backed by Prime Minister Takaichi",
+   "track": "political",
+   "summary": {
+    "headline": "Japan's parliament passes a two-year cut to the consumption tax on food, backed by Prime Minister Takaichi",
+    "track": "political",
+    "coverage": "Coverage is mostly plain reporting of the vote. Free Malaysia Today and Daily Maverick present it as a win for the prime minister, while Nikkei Asia adds a note on fiscal pressure.",
+    "frames": [
+     {
+      "frame": "Present the cut as a political win for Takaichi",
+      "outlets": [
+       "Free Malaysia Today",
+       "Daily Maverick"
+      ]
+     },
+     {
+      "frame": "Report the tax cut plainly as a first for Japan",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Link the cut to rising fiscal pressures",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+       "published_at": "2026-12-14T07:28:49+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The move marks a major fiscal shift for Japan"
+       ],
+       "rationale": "Factual description of a first-ever consumption tax cut.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Japan passes 2-year food tax cut as fiscal pressures rise"
+       ],
+       "rationale": "Plain reporting of a food tax policy with fiscal context, no evident judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ],
+      [
+       "MY",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-14-japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+       "published_at": "2026-12-14T08:54:44+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Japan passes two-year food tax cut in win for PM Takaichi"
+       ],
+       "rationale": "Reports passage of a food tax cut that will cushion households, a positive policy outcome.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Japan senkt erstmals Steuer auf Lebensmittel",
+       "title_en": "Japan cuts tax on food for the first time",
+       "url": "https://orf.at/stories/3450970",
+       "published_at": "2026-12-14T07:28:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Japan senkt erstmals Steuer auf Lebensmittel"
+       ],
+       "rationale": "Headline reports a first-time food tax cut, a plain positive policy report.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Daily Maverick",
+    "url": "https://www.dailymaverick.co.za/article/2026-12-14-japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+    "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Japan",
+    "Sanae Takaichi"
+   ],
+   "terms": [
+    "japan"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d7437027a3",
+   "rank": 3,
+   "momentum": 0.2067,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Portugal's Observador reported a guaranteed 100-tonne increase in the cod fishing quota on 14 December.",
+   "track": "economic",
+   "summary": {
+    "headline": "Portugal's Observador reported a guaranteed 100-tonne increase in the cod fishing quota on 14 December.",
+    "track": "economic",
+    "coverage": "The story is covered by two Portuguese outlets and one British trade outlet, and the headlines are about different events. ECO warns of higher cod prices, Observador reports a larger cod quota, and Undercurrent News reports Chinese shellfish prices.",
+    "frames": [
+     {
+      "frame": "Warn that cod prices may rise because of trade distortions",
+      "outlets": [
+       "ECO"
+      ]
+     },
+     {
+      "frame": "Report the cod quota increase plainly as good news",
+      "outlets": [
+       "Observador"
+      ]
+     },
+     {
+      "frame": "Report Chinese wholesale shellfish prices in neutral market terms",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Bacalhau pode voltar a ficar mais caro devido a distorções comerciais",
+       "title_en": "Codfish may get more expensive again due to trade distortions",
+       "url": "https://eco.sapo.pt/2026/12/13/bacalhau-pode-voltar-a-ficar-mais-caro-devido-a-distorcoes-comerciais",
+       "published_at": "2026-12-13T10:08:44+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "O preço do bacalhau pode voltar a subir",
+        "distorções comerciais"
+       ],
+       "rationale": "Warns codfish prices may rise again due to supply constraints.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "China wholesale shellfish prices: American lobster, king crab hold strong, but snow falls",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/14/china-wholesale-shellfish-prices-american-lobster-king-crab-hold-strong-but-snow-falls",
+       "published_at": "2026-12-14T14:24:53+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "American lobster, king crab hold strong"
+       ],
+       "rationale": "Plain wholesale price report for shellfish.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Garantida subida de 100 toneladas na pesca de bacalhau",
+       "title_en": "Increase of 100 tonnes in cod fishing quota guaranteed",
+       "url": "https://observador.pt/2026/12/14/portugal-garante-subida-de-pelo-menos-100-toneladas-na-pesca-de-bacalhau-em-2027",
+       "published_at": "2026-12-14T12:25:21+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Garantida subida de 100 toneladas na pesca de bacalhau",
+        "aumentaram 15%"
+       ],
+       "rationale": "Reports a quota increase for cod fishing plainly, with a positive-sounding outcome but no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/14/china-wholesale-shellfish-prices-american-lobster-king-crab-hold-strong-but-snow-falls",
+    "title": "China wholesale shellfish prices: American lobster, king crab hold strong, but snow falls",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "AIB",
+    "American lobster",
+    "Barents Sea",
+    "China",
+    "Lusa",
+    "Noruega",
+    "king crab"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-904d04b70b",
+   "rank": 4,
+   "momentum": 0.1737,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Bunge grain receivals in South Australia and western Victoria passed 7.35 million tonnes as the harvest peak moved east",
+   "track": "economic",
+   "summary": {
+    "headline": "Bunge grain receivals in South Australia and western Victoria passed 7.35 million tonnes as the harvest peak moved east",
+    "track": "economic",
+    "coverage": "Only one outlet, Grain Central in Australia, covered the story. It reports the harvest progress plainly.",
+    "frames": [
+     {
+      "frame": "Report harvest progress and receival volumes plainly",
+      "outlets": [
+       "Grain Central"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Grain Central",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Harvest peak moves east as Bunge receivals pass 7.3Mt",
+       "title_en": null,
+       "url": "https://www.graincentral.com/news/harvest-peak-moves-east-as-bunge-receivals-pass-7-3mt",
+       "published_at": "2026-12-15T05:18:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Growers in SA and western Vic have delivered 7.35Mt"
+       ],
+       "rationale": "Factual harvest receival update with no evaluative tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Grain Central",
+    "url": "https://www.graincentral.com/news/harvest-peak-moves-east-as-bunge-receivals-pass-7-3mt",
+    "title": "Harvest peak moves east as Bunge receivals pass 7.3Mt",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Bunge",
+    "SA",
+    "western Vic"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-84168ebb4d",
+   "rank": 5,
+   "momentum": 0.173,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Foodwatch criticizes conditions in Norway's salmon farms, according to Austrian broadcaster ORF.",
+   "track": "political",
+   "summary": {
+    "headline": "Foodwatch criticizes conditions in Norway's salmon farms, according to Austrian broadcaster ORF.",
+    "track": "political",
+    "coverage": "Only one outlet, Austria's ORF, covered the story. It reports the Foodwatch criticism of the farms.",
+    "frames": [
+     {
+      "frame": "Report Foodwatch's criticism of conditions in Norwegian salmon farms",
+      "outlets": [
+       "ORF"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Foodwatch prangert Zustände in Norwegens Lachsfarmen an",
+       "title_en": "Foodwatch denounces conditions in Norway's salmon farms",
+       "url": "https://orf.at/stories/3451065",
+       "published_at": "2026-12-15T05:04:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Foodwatch prangert Zustände in Norwegens Lachsfarmen an"
+       ],
+       "rationale": "Advocacy group criticizes conditions on salmon farms, a critical framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ORF",
+    "url": "https://orf.at/stories/3451065",
+    "title": "Foodwatch denounces conditions in Norway's salmon farms",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Foodwatch",
+    "Norwegen"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d50ed5c493",
+   "rank": 6,
+   "momentum": 0.172,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Korea Times publishes a piece arguing for a larger effort to fight hunger",
+   "track": "political",
+   "summary": {
+    "headline": "The Korea Times publishes a piece arguing for a larger effort to fight hunger",
+    "track": "political",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It frames hunger as a shortage that calls for a bigger response.",
+    "frames": [
+     {
+      "frame": "Argue that hunger needs a larger, stronger response",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why we need a larger fight against hunger",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/opinion/20261215/why-we-need-a-larger-fight-against-hunger",
+       "published_at": "2026-12-15T04:47:02+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "we need a larger fight against hunger"
+       ],
+       "rationale": "Opinion piece calling for a larger effort against hunger, critical of the situation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/opinion/20261215/why-we-need-a-larger-fight-against-hunger",
+    "title": "Why we need a larger fight against hunger",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Desert Bloom Foundation",
+    "Mount Vernon"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6e9e0e3f65",
+   "rank": 7,
+   "momentum": 0.172,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Fonterra says dumping up to 22 million litres of raw milk in Canterbury was a last resort",
+   "track": "economic",
+   "summary": {
+    "headline": "Fonterra says dumping up to 22 million litres of raw milk in Canterbury was a last resort",
+    "track": "economic",
+    "coverage": "Only RNZ in New Zealand covered the story. It reports Fonterra's explanation for the milk dumping in a critical tone.",
+    "frames": [
+     {
+      "frame": "Report Fonterra's milk dumping as a last resort, with critical scrutiny",
+      "outlets": [
+       "RNZ"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "RNZ",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fonterra says raw milk dumping in Canterbury 'a last resort'",
+       "title_en": null,
+       "url": "https://www.rnz.co.nz/news/business/3223551/fonterra-says-raw-milk-dumping-in-canterbury-a-last-resort",
+       "published_at": "2026-12-15T04:47:26+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "dumping up to 22 million litres of raw milk in Canterbury"
+       ],
+       "rationale": "Raw milk dumping signals surplus and lost supply, presented as a last resort.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RNZ",
+    "url": "https://www.rnz.co.nz/news/business/3223551/fonterra-says-raw-milk-dumping-in-canterbury-a-last-resort",
+    "title": "Fonterra says raw milk dumping in Canterbury 'a last resort'",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Canterbury",
+    "Fonterra"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e041853432",
+   "rank": 8,
+   "momentum": 0.1716,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sugarcane growers in Pakistan expect heavy losses, according to a Dawn report",
+   "track": "economic",
+   "summary": {
+    "headline": "Sugarcane growers in Pakistan expect heavy losses, according to a Dawn report",
+    "track": "economic",
+    "coverage": "Only one outlet, Dawn in Pakistan, covered the story. It frames the losses as a recurring problem for growers.",
+    "frames": [
+     {
+      "frame": "Present expected heavy losses as a recurring problem for sugarcane growers",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sugarcane growers brace for heavy losses, as usual",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2051282/sugarcane-growers-brace-for-heavy-losses-as-usual",
+       "published_at": "2026-12-15T04:40:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Sugarcane growers brace for heavy losses"
+       ],
+       "rationale": "Growers face heavy losses and are told to stop harvesting, a grim outlook.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051282/sugarcane-growers-brace-for-heavy-losses-as-usual",
+    "title": "Sugarcane growers brace for heavy losses, as usual",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Dadu",
+    "Hyderabad",
+    "Masroor Soomro"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-42d626318d",
+   "rank": 9,
+   "momentum": 0.1715,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indonesia's weather agency BMKG says a strong El Niño is followed by La Niña, bringing wetter conditions",
+   "track": "technical",
+   "summary": {
+    "headline": "Indonesia's weather agency BMKG says a strong El Niño is followed by La Niña, bringing wetter conditions",
+    "track": "technical",
+    "coverage": "Only CNN Indonesia, an Indonesian outlet, covered the story. It reports the agency's forecast plainly.",
+    "frames": [
+     {
+      "frame": "Report the weather agency's El Niño and La Niña forecast plainly",
+      "outlets": [
+       "CNN Indonesia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Sebut El Nino Kuat Pasti Diikuti La Nina, RI Bakal Lebih Basah",
+       "title_en": "BMKG says a strong El Nino is definitely followed by La Nina, Indonesia will be wetter | BMKG reveals a strong El Niño phenomenon is followed by La Niña. Data shows this pattern recurs, with La Niña predicted after El Niño until",
+       "url": "https://www.cnnindonesia.com/teknologi/20261215104109-641-1438955/bmkg-sebut-el-nino-kuat-pasti-diikuti-la-nina-ri-bakal-lebih-basah",
+       "published_at": "2026-12-15T03:44:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Data menunjukkan pola ini berulang"
+       ],
+       "rationale": "Factual explanation of El Nino and La Nina recurrence patterns.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "CNN Indonesia",
+    "url": "https://www.cnnindonesia.com/teknologi/20261215113428-641-1438993/kapan-fenomena-el-nino-berakhir-ini-kata-bmkg",
+    "title": "When does the El Nino phenomenon end? This is what BMKG says | BMKG predicts the El Nino phenomenon will continue until mid-2027 before shifting to a neutral phase and La Nina. The rainy season has begun in",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "BMKG",
+    "El Nino",
+    "Indonesia",
+    "La Nina",
+    "Teuku Faisal"
+   ],
+   "terms": [
+    "indonesia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-898edc8036",
+   "rank": 10,
+   "momentum": 0.1711,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Åkraskolan invites parents to eat school lunch with their children",
+   "track": "political",
+   "summary": {
+    "headline": "Åkraskolan invites parents to eat school lunch with their children",
+    "track": "political",
+    "coverage": "Only SVT Nyheter in Sweden covered the story. It presents the initiative in a positive light.",
+    "frames": [
+     {
+      "frame": "Present the lunch invitation as a positive new school initiative",
+      "outlets": [
+       "SVT Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "På Åkraskolan bjuds föräldrar in att äta skollunch med sina barn",
+       "title_en": "At Åkraskolan, parents are invited to eat school lunch with their children",
+       "url": "https://www.svt.se/nyheter/lokalt/vastmanland/foraldrar-i-sala-bjuds-in-att-ata-skollunch-med-sina-barn",
+       "published_at": "2026-12-15T04:30:04+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Det nya initiativet ska få både föräldrar och barn att se annorlunda…"
+       ],
+       "rationale": "Describes a school lunch initiative with a positive tone but no strong judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "SVT Nyheter",
+    "url": "https://www.svt.se/nyheter/lokalt/vastmanland/foraldrar-i-sala-bjuds-in-att-ata-skollunch-med-sina-barn",
+    "title": "At Åkraskolan, parents are invited to eat school lunch with their children",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Åkraskolan"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c91b50902a",
+   "rank": 11,
+   "momentum": 0.1703,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Argentina is exporting wheat at a fast pace, with strong demand reported by Grain Central",
+   "track": "economic",
+   "summary": {
+    "headline": "Argentina is exporting wheat at a fast pace, with strong demand reported by Grain Central",
+    "track": "economic",
+    "coverage": "Only one outlet, Grain Central in Australia, covered the story. It frames the export pace as a sign of strong demand.",
+    "frames": [
+     {
+      "frame": "Focus on strong demand and a fast export pace",
+      "outlets": [
+       "Grain Central"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Grain Central",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Argentina wheat export finds strong demand",
+       "title_en": null,
+       "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand",
+       "published_at": "2026-12-15T04:16:43+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Argentina has set a cracking export pace",
+        "helping to feed shortfalls"
+       ],
+       "rationale": "Strong export demand for Argentine wheat, a positive but factual report.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Grain Central",
+    "url": "https://www.graincentral.com/markets/argentina-wheat-export-finds-strong-demand",
+    "title": "Argentina wheat export finds strong demand",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Argentina",
+    "Black Sea"
+   ],
+   "terms": [
+    "argentina",
+    "black sea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-158bf275f9",
+   "rank": 12,
+   "momentum": 0.17,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A Senate committee in Pakistan leans against fixed export dates for kinnow and mango, Dawn reports",
+   "track": "political",
+   "summary": {
+    "headline": "A Senate committee in Pakistan leans against fixed export dates for kinnow and mango, Dawn reports",
+    "track": "political",
+    "coverage": "Only Dawn, a Pakistani outlet, covered the story. It reports the committee's lean against export date limits plainly.",
+    "frames": [
+     {
+      "frame": "Report the Senate body's lean against fixed export dates plainly",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Senate body leans against fixed export dates for kinnow, mango",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+       "published_at": "2026-12-15T04:10:29+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "questioning why the restrictions should not be abolished in favour of an…"
+       ],
+       "rationale": "Committee questions export date restrictions and favors freer trade, reported neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
+    "title": "Senate body leans against fixed export dates for kinnow, mango",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Pakistan",
+    "Senate Standing Committee on Commerce",
+    "kinnow",
+    "mango"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 17.25,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 19,
+  "items": [
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+    "first": "2026-11-25",
+    "last": "2026-12-14",
+    "days": 20,
+    "covered": 17,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -0.07,
+    "first_mean": 0.0,
+    "last_mean": -0.33,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 4,
+     "0": 38,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.33
+     }
+    ]
+   },
+   {
+    "id": "s-937f3de1a1",
+    "headline": "China approves more Brazilian meat plants for export, with the Brazilian ministry announcing the new approvals.",
+    "first": "2026-12-11",
+    "last": "2026-12-14",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 1,
+     "0": 2,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-8964589837",
+    "headline": "Cold snap on European pig farmers' incomes in 2025",
+    "first": "2026-12-11",
+    "last": "2026-12-14",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": -0.25,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.1,
+   "technical": 0.18,
+   "political": -0.29,
+   "economic": -0.38
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-15",
+  "outlets": 20,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.14,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.09,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": 0.27,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-15",
+  "at": "2026-12-16T05:39:46+00:00"
+ }
+}
