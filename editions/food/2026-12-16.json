@@ -1,0 +1,3327 @@
+{
+ "generated_at": "2026-12-16T05:39:46+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Nigeria's inflation rate fell to 13.92% in November, Conab forecast lower Brazilian soybean exports, and Irish dairy co-ops Lakeland and Tirlán opened merger talks.",
+ "terms": [
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "soja",
+   "label": "soja",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "eua",
+   "label": "EUA",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 3,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "lakeland dairies",
+   "label": "Lakeland Dairies",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "spain",
+   "label": "Spain",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "tirlán",
+   "label": "Tirlán",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-38ae7b23cd",
+   "rank": 1,
+   "momentum": 0.5024,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 59.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "MacKenzie Scott gave $1 billion to Feeding America, the hunger relief network, in her largest publicly disclosed gift.",
+   "track": "economic",
+   "summary": {
+    "headline": "MacKenzie Scott gave $1 billion to Feeding America, the hunger relief network, in her largest publicly disclosed gift.",
+    "track": "economic",
+    "coverage": "Both outlets, one in the UAE and one in South Korea, report the gift in a positive, plain way. The Korea Times adds that it is her largest publicly disclosed gift.",
+    "frames": [
+     {
+      "frame": "Report the gift plainly as a large hunger relief donation",
+      "outlets": [
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Present the gift as her largest publicly disclosed donation",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": "A Hacker News thread on the donation drew 59 points and 31 comments.",
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/americas/mackenzie-scott-gifts-1-billion-to-feeding-americas-hunger-relief-network-1.500785242",
+       "published_at": "2026-12-15T19:41:43+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "gifts $1 billion to Feeding America's hunger relief network"
+       ],
+       "rationale": "Reports a large donation to hunger relief, a positive development.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "MacKenzie Scott donates $1 bil. to Feeding America, her largest publicly disclosed gift",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261216/mackenzie-scott-donates-1-bil-to-feeding-america-her-largest-publicly-disclosed-gift",
+       "published_at": "2026-12-16T00:47:02+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "a $1 billion gift from billionaire philanthropist MacKenzie Scott"
+       ],
+       "rationale": "Reports a large charitable donation to hunger relief, mildly positive about aid arriving.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [
+     {
+      "title": "MacKenzie Scott donates $1B to Feeding America",
+      "url": "https://news.ycombinator.com/item?id=50914597",
+      "points": 59,
+      "comments": 31,
+      "about": "A discussion of a post on abcnews.com."
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 59 points, 31 comments",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261216/mackenzie-scott-donates-1-bil-to-feeding-america-her-largest-publicly-disclosed-gift",
+    "title": "MacKenzie Scott donates $1 bil. to Feeding America, her largest publicly disclosed gift",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Feeding America",
+    "MacKenzie Scott",
+    "United States"
+   ],
+   "terms": [
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-3538f2dc28",
+   "rank": 2,
+   "momentum": 0.296,
+   "features": {
+    "outlets": 4,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nigeria's headline inflation rate fell to 13.92% in November 2026, the National Bureau of Statistics reported.",
+   "track": "economic",
+   "summary": {
+    "headline": "Nigeria's headline inflation rate fell to 13.92% in November 2026, the National Bureau of Statistics reported.",
+    "track": "economic",
+    "coverage": "All four outlets are Nigerian and report the same fall to 13.92%. Most state it plainly, while Techeconomy stresses faster monthly price rises and BusinessDay notes the sixth straight month of easing.",
+    "frames": [
+     {
+      "frame": "Report the inflation decline plainly",
+      "outlets": [
+       "Nairametrics",
+       "Premium Times"
+      ]
+     },
+     {
+      "frame": "Stress the sixth straight month of slowing ahead of January elections",
+      "outlets": [
+       "BusinessDay"
+      ]
+     },
+     {
+      "frame": "Point out that prices still rose faster despite the annual fall",
+      "outlets": [
+       "Techeconomy"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 3,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Techeconomy",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria Inflation Falls to 13.92% in November, but Prices Rise Faster",
+       "title_en": null,
+       "url": "https://techeconomy.ng/nigeria-inflation-rate-november-2026",
+       "published_at": "2026-12-15T13:42:38+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Prices Rise Faster",
+        "headline inflation rose to 1.10% from 0.43%"
+       ],
+       "rationale": "Reports monthly price acceleration, a mildly worrying signal stated with figures.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Inflation slows for sixth consecutive month ahead January elections",
+       "title_en": null,
+       "url": "https://businessday.ng/business-economy/article/inflation-slows-for-sixth-straight-month-ahead-january-elections",
+       "published_at": "2026-12-16T02:45:09+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria’s headline inflation rate eased for the sixth consecutive month to 13.92…"
+       ],
+       "rationale": "Factual inflation figures reported without strong judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s headline inflation eases to 13.92% in November 2026",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/15/nigerias-headline-inflation-eases-to-13-92-in-november-2026",
+       "published_at": "2026-12-15T12:52:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nigeria’s headline inflation rate declined to 13.92%"
+       ],
+       "rationale": "Plain statistical report of an inflation decline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s inflation falls to 13.92% in November – NBS",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/business/business-news/932750-nigerias-inflation-falls-to-13-92-in-november-nbs.html",
+       "published_at": "2026-12-15T20:04:51+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nigeria’s inflation falls to 13.92% in November",
+        "Annual food inflation also declined to 17.94 per cent"
+       ],
+       "rationale": "Reports falling inflation and food inflation figures neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Techeconomy",
+    "url": "https://techeconomy.ng/nigeria-inflation-rate-november-2026",
+    "title": "Nigeria Inflation Falls to 13.92% in November, but Prices Rise Faster",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "NBS",
+    "National Bureau of Statistics",
+    "Nigeria",
+    "Premium Times Nigeria"
+   ],
+   "terms": [
+    "nigeria"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-763e247517",
+   "rank": 3,
+   "momentum": 0.2524,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Two COFCO subsidiaries are to pay a combined $15M in penalties over manipulation of ASX wheat futures in Australia.",
+   "track": "economic",
+   "summary": {
+    "headline": "Two COFCO subsidiaries are to pay a combined $15M in penalties over manipulation of ASX wheat futures in Australia.",
+    "track": "economic",
+    "coverage": "Both outlets, one Australian and one American, report the penalties plainly. Neither adds a distinct angle.",
+    "frames": [
+     {
+      "frame": "Report the penalties on COFCO units plainly",
+      "outlets": [
+       "Grain Central",
+       "Bloomberg"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Australia Fines Cofco Units for Manipulating Wheat Futures",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/australia-fines-cofco-units-for-manipulating-wheat-futures",
+       "published_at": "2026-12-16T02:01:38+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "fined two subsidiaries of agricultural trader Cofco International Ltd."
+       ],
+       "rationale": "Factual court outcome reported without judgment beyond the fine.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Grain Central",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "COFCO to pay $15M in ASX wheat futures manipulation case",
+       "title_en": null,
+       "url": "https://www.graincentral.com/news/cofco-to-pay-15m-in-asx-wheat-futures-manipulation-case",
+       "published_at": "2026-12-16T01:44:34+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Two COFCO entities are to pay a combined $15M in penalties"
+       ],
+       "rationale": "Factual report of a penalty for market manipulation in wheat futures, without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Grain Central",
+    "url": "https://www.graincentral.com/news/cofco-to-pay-15m-in-asx-wheat-futures-manipulation-case",
+    "title": "COFCO to pay $15M in ASX wheat futures manipulation case",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "ASX",
+    "Australia",
+    "COFCO",
+    "Cofco International Ltd.",
+    "Federal Court of Australia"
+   ],
+   "terms": [
+    "australia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-60e8ae6be5",
+   "rank": 4,
+   "momentum": 0.2404,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Conab forecasts lower Brazilian soybean exports as US competition grows, while rain falls in Matopiba planting areas.",
+   "track": "economic",
+   "summary": {
+    "headline": "Conab forecasts lower Brazilian soybean exports as US competition grows, while rain falls in Matopiba planting areas.",
+    "track": "economic",
+    "coverage": "All three outlets are Brazilian and cover different angles of Brazil's crop and trade picture. Two take a worried tone, on weather and on export competition, and one reports a tariff decision plainly.",
+    "frames": [
+     {
+      "frame": "Warn of risks to Brazil's soybean crop and exports",
+      "outlets": [
+       "Globo Rural",
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Report the palm oil tariff decision as a fiscal question",
+      "outlets": [
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 7,
+      "0": 7,
+      "1": 4,
+      "2": 2,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 7,
+    "0": 7,
+    "1": 4,
+    "2": 2,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
+       "title_en": "Brazil may export less soybean with greater US competition, Conab predicts | Soybean harvest, the flagship summer crop in the Campos Gerais; Conab reduced its projections for the",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml",
+       "published_at": "2026-12-15T12:58:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Brasil pode exportar menos soja com maior concorrência dos EUA",
+        "reduziu nesta terça-feira (15) suas projeções"
+       ],
+       "rationale": "Reports reduced export projections amid competition, mildly negative in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Redução da chuva no Matopiba acende alerta na reta final do plantio de soja",
+       "title_en": "Reduced rain in Matopiba raises alarm at the end of soybean planting",
+       "url": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/reducao-da-chuva-no-matopiba-acende-alerta-na-reta-final-do-plantio-de-soja.ghtml",
+       "published_at": "2026-12-14T13:24:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Redução da chuva no Matopiba acende alerta",
+        "As condições climáticas continuam favoráveis às"
+       ],
+       "rationale": "Reports planting progress and reduced rain with a mild alert, mostly plain data.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Em meio a ajuste fiscal, governo decide se renova tarifa zero para óleo de palma importado",
+       "title_en": "Amid fiscal adjustment, government decides whether to renew zero tariff on imported palm oil",
+       "url": "https://exame.com/exame-in/em-meio-a-ajuste-fiscal-governo-decide-se-renova-tarifa-zero-para-oleo-de-palma-importado",
+       "published_at": "2026-12-15T17:37:51+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "governo decide se renova tarifa zero para óleo de palma importado"
+       ],
+       "rationale": "Reports a pending government decision on tariffs without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/agricultura/noticia/2026/12/safra-de-2027-deve-ser-de-3489-milhoes-de-toneladas-queda-de-2percent-ante-2026-diz-ibge.ghtml",
+    "title": "2027 harvest expected at 348.9 million tons, down 2% from 2026, IBGE says",
+    "official": false
+   },
+   "items": 22,
+   "entities": [
+    "AgRural",
+    "Bahia",
+    "Brasil",
+    "Brazil",
+    "Campos Gerais",
+    "Cassiano Ribeiro",
+    "Censo Agropecuário de 2017",
+    "Conab",
+    "Cup of Excellence Brazil",
+    "EUA",
+    "El Niño",
+    "IBGE",
+    "ICCT",
+    "Imea",
+    "Juliana Torres",
+    "Maranhão",
+    "Mato Grosso",
+    "Matopiba",
+    "Ministério da Agricultura",
+    "Ministério da Agricultura e Pecuária",
+    "Piauí",
+    "Porto de Santos",
+    "Reuters",
+    "Rio Grande do Sul",
+    "Scot Consultoria",
+    "Silvio Porto",
+    "StoneX",
+    "Tocantins",
+    "algodão",
+    "arroz",
+    "açúcar",
+    "feijão",
+    "milho",
+    "soja",
+    "trigo"
+   ],
+   "terms": [
+    "brasil",
+    "el niño",
+    "eua",
+    "soja"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-47b062e889",
+   "rank": 5,
+   "momentum": 0.2251,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "World sugar prices rebounded on 15 December, with Réussir pointing to Indian demand, after a New York fall reported on 12 December.",
+   "track": "economic",
+   "summary": {
+    "headline": "World sugar prices rebounded on 15 December, with Réussir pointing to Indian demand, after a New York fall reported on 12 December.",
+    "track": "economic",
+    "coverage": "Both outlets report sugar prices in a neutral tone. Globo Rural in Brazil looks at a market split between macro conditions and fundamentals, while Réussir in France reports a price rebound tied to India.",
+    "frames": [
+     {
+      "frame": "Describe a sugar market torn between macro conditions and fundamentals",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report a world price rebound driven by Indian demand",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 6,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 6,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Mercado de açúcar deve se ‘dividir’ entre ambiente macro e fundamentos",
+       "title_en": "Sugar market should 'split' between the macro environment and fundamentals",
+       "url": "https://globorural.globo.com/agricultura/cana/noticia/2026/12/mercado-de-acucar-deve-se-dividir-entre-ambiente-macro-e-fundamentos.ghtml",
+       "published_at": "2026-12-12T11:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Os preços do açúcar acumulam queda na bolsa de Nova York"
+       ],
+       "rationale": "Descriptive market update on sugar price movements.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Rebond des prix du sucre dans le monde avec l’appel d’air de l’Inde",
+       "title_en": "Rebound in world sugar prices with India's pull",
+       "url": "https://www.reussir.fr/articles/rebond-des-prix-du-sucre-dans-le-monde-avec-lappel-dair-de-linde",
+       "published_at": "2026-12-15T12:58:12+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Rebond des prix du sucre dans le monde avec l’appel d’air de…"
+       ],
+       "rationale": "Neutral market reporting of a sugar price rebound.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cacau-e-acucar-sobem-na-bolsa-de-nova-york.ghtml",
+    "title": "Sugar and Cocoa Rise on New York Exchange",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Inde",
+    "La Dépêche-Le Petit",
+    "Nova York",
+    "Valor Data",
+    "algodão",
+    "açúcar",
+    "bolsa de Nova York",
+    "cacau",
+    "café",
+    "suco de laranja",
+    "Índia"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-95a32fa236",
+   "rank": 6,
+   "momentum": 0.216,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sweden's Livsmedelsverket bought freeze-dried food with a 25-year shelf life for crisis stocks in four northern regions",
+   "track": "political",
+   "summary": {
+    "headline": "Sweden's Livsmedelsverket bought freeze-dried food with a 25-year shelf life for crisis stocks in four northern regions",
+    "track": "political",
+    "coverage": "A Swedish business daily and a Polish daily both report the purchase plainly. Dagens industri stresses the food and its scale. Rzeczpospolita adds the crisis and war preparedness and the northern regions' strategic role.",
+    "frames": [
+     {
+      "frame": "Report the purchase as preparation for crisis or war in northern Sweden",
+      "outlets": [
+       "Rzeczpospolita"
+      ]
+     },
+     {
+      "frame": "Report the purchase of long-life food to feed millions in a crisis",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Frystorkat för miljoner ska mätta i kris",
+       "title_en": "Freeze-dried food for millions to feed in crisis",
+       "url": "https://www.di.se/nyheter/frystorkat-for-miljoner-ska-matta-i-kris",
+       "published_at": "2026-12-15T16:59:26+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Livsmedelsverket köpt in frystorkad mat som håller i 25 år"
+       ],
+       "rationale": "Reports emergency food stockpiling as preparedness, neutrally.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Szwecja przygotowuje się na kryzys. Kupiła żywność z 25-letnim terminem przydatności",
+       "title_en": "Sweden prepares for crisis. It bought food with a 25-year shelf life | Four regions in northern Sweden will receive food stocks prepared for crisis or war. Authorities stress that the area is of strategic importance for the country's defense and its allies from",
+       "url": "https://www.rp.pl/konflikty-zbrojne/art45642451-szwecja-przygotowuje-sie-na-kryzys-kupila-zywnosc-z-25-letnim-terminem-przydatnosci",
+       "published_at": "2026-12-15T17:56:12+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Cztery regiony na północy Szwecji otrzymają zapasy żywności przygotowane na wypadek kryzysu…"
+       ],
+       "rationale": "Factual report of food stockpiling for emergency preparedness.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PL",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/nyheter/frystorkat-for-miljoner-ska-matta-i-kris",
+    "title": "Freeze-dried food for millions to feed in crisis",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Livsmedelsverket",
+    "NATO",
+    "Sverige",
+    "Sweden",
+    "Szwecja"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d5d43b4fd5",
+   "rank": 7,
+   "momentum": 0.2134,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "US trade deals with India and Vietnam set out tariff terms for seafood imports from both countries",
+   "track": "economic",
+   "summary": {
+    "headline": "US trade deals with India and Vietnam set out tariff terms for seafood imports from both countries",
+    "track": "economic",
+    "coverage": "Both outlets cover the US trade deals and seafood tariffs. The Indian outlet stresses a likely export boost, while the UK trade outlet describes a clearer tariff picture.",
+    "frames": [
+     {
+      "frame": "Expect the deal to boost India's seafood exports",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     },
+     {
+      "frame": "Report that the deals clarify tariffs on India and Vietnam seafood",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "US trade deals clarify tariff picture for India, Vietnam seafood imports",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/15/us-trade-deals-clarify-tariff-picture-for-india-vietnam-seafood-imports",
+       "published_at": "2026-12-15T17:19:11+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "US trade deals clarify tariff picture for India, Vietnam seafood imports"
+       ],
+       "rationale": "Reports trade deals and tariffs affecting seafood imports in a descriptive way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "US trade deal likely to boost India’s seafood exports",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/us-trade-deal-likely-to-boost-indias-seafood-exports/article71817438.ece",
+       "published_at": "2026-12-15T09:33:27+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "US trade deal likely to boost India's seafood exports"
+       ],
+       "rationale": "Trade deal framed as a boost to seafood export growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/15/us-trade-deals-clarify-tariff-picture-for-india-vietnam-seafood-imports",
+    "title": "US trade deals clarify tariff picture for India, Vietnam seafood imports",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "India",
+    "US",
+    "Vietnam"
+   ],
+   "terms": [
+    "india",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2736fe41ac",
+   "rank": 8,
+   "momentum": 0.2128,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "North Korean leader Kim Jong-un visited a new vegetable processing plant and leisure complex at the Sinuiju greenhouse farm.",
+   "track": "political",
+   "summary": {
+    "headline": "North Korean leader Kim Jong-un visited a new vegetable processing plant and leisure complex at the Sinuiju greenhouse farm.",
+    "track": "political",
+    "coverage": "Both outlets are South Korean and report the visit plainly in near-identical terms. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report Kim's visit to the Sinuiju greenhouse farm plainly",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "N. Korea's Kim visits new vegetable plant, leisure complex in Sinuiju greenhouse complex",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-koreas-kim-visits-new-vegetable-plant-leisure-complex-in-sinuiju-greenhouse-complex",
+       "published_at": "2026-12-16T00:47:02+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "attended the opening of a new vegetable processing factory"
+       ],
+       "rationale": "Plain reporting of a facility opening in state media.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "N. Korea's Kim visits new vegetable plant, leisure complex at Sinuiju greenhouse farm",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261216002200315",
+       "published_at": "2026-12-15T23:16:48+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "North Korean leader Kim Jong-un has attended the open"
+       ],
+       "rationale": "Plain event reporting on a state greenhouse farm visit.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261216/n-koreas-kim-visits-new-vegetable-plant-leisure-complex-in-sinuiju-greenhouse-complex",
+    "title": "N. Korea's Kim visits new vegetable plant, leisure complex in Sinuiju greenhouse complex",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Kim Jong-un",
+    "North Korea",
+    "Sinuiju"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-869ef47e40",
+   "rank": 9,
+   "momentum": 0.21,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Irish dairy co-ops Lakeland Dairies and Tirlán have entered discussions on a potential merger.",
+   "track": "economic",
+   "summary": {
+    "headline": "Irish dairy co-ops Lakeland Dairies and Tirlán have entered discussions on a potential merger.",
+    "track": "economic",
+    "coverage": "All three outlets are Irish. Agriland reports the talks plainly, while The Irish Times and RTÉ stress the scale and competitiveness a merged co-op could have.",
+    "frames": [
+     {
+      "frame": "Stress scale and competitiveness a merged co-op could gain",
+      "outlets": [
+       "The Irish Times",
+       "RTÉ"
+      ]
+     },
+     {
+      "frame": "Report the start of merger talks plainly",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Lakeland Dairies and Tirlán enter discussions on potential merger",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/lakeland-dairies-and-tirlan-enter-discussions-on-potential-merger",
+       "published_at": "2026-12-15T10:58:59+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Lakeland Dairies and Tirlán enter discussions on potential merger"
+       ],
+       "rationale": "Factual report of merger talks between two co-ops.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Irish Times",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Co-ops Tirlán and Lakeland Dairies to explore merger",
+       "title_en": null,
+       "url": "https://www.irishtimes.com/business/2026/12/15/tirlan-and-lakeland-dairies-to-explore-merger",
+       "published_at": "2026-12-15T11:32:07+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "capable of competing in international markets"
+       ],
+       "rationale": "Frames the merger positively as enabling international competitiveness.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Lakeland Dairies and Tirlán enter merger talks",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1215/1602980-lakeland-dairies-and-tirlan-enter-talks",
+       "published_at": "2026-12-15T11:32:35+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "could create a farmer-owned and controlled Co-op with the scale, resilience and…"
+       ],
+       "rationale": "Presents the proposed merger as creating growth and competitive capacity for the co-op.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/lakeland-dairies-and-tirlan-enter-discussions-on-potential-merger",
+    "title": "Lakeland Dairies and Tirlán enter discussions on potential merger",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Ireland",
+    "Lakeland Dairies",
+    "Tirlán"
+   ],
+   "terms": [
+    "lakeland dairies",
+    "tirlán"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-83b411ed38",
+   "rank": 10,
+   "momentum": 0.1701,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A Korean culinary school introduced a course on Korean culinary traditions in September, and officials say student interest must grow",
+   "track": "economic",
+   "summary": {
+    "headline": "A Korean culinary school introduced a course on Korean culinary traditions in September, and officials say student interest must grow",
+    "track": "economic",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It reports the matter plainly, centered on student interest in Korean cuisine as a major.",
+    "frames": [
+     {
+      "frame": "Report the need for more student interest in Korean cuisine majors",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korean cuisine needs greater student interest to become major at culinary schools",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261216/korean-cuisine-needs-greater-student-interest-to-become-major-at-culinary-schools",
+       "published_at": "2026-12-16T05:27:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "introduced a course in September on Korean culinary traditions"
+       ],
+       "rationale": "Plain reporting on a culinary school adding a Korean cuisine course.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261216/korean-cuisine-needs-greater-student-interest-to-become-major-at-culinary-schools",
+    "title": "Korean cuisine needs greater student interest to become major at culinary schools",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Culinary Institute of America",
+    "Korea",
+    "New York",
+    "hansik"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a2e7df05ba",
+   "rank": 11,
+   "momentum": 0.1692,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sheikh Mansour bin Zayed launches Ihya'a, a fishing conservation initiative to revive UAE waters and boost food security.",
+   "track": "political",
+   "summary": {
+    "headline": "Sheikh Mansour bin Zayed launches Ihya'a, a fishing conservation initiative to revive UAE waters and boost food security.",
+    "track": "political",
+    "coverage": "Both outlets are UAE news outlets and report the launch in a similar way. They tie the project to food security.",
+    "frames": [
+     {
+      "frame": "Present the launch as a project to revive waters and boost food security",
+      "outlets": [
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Describe the launch as a fishing conservation project for food security",
+      "outlets": [
+       "The National"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mansour bin Zayed launches Ihya’a initiative to revive UAE waters and boost food security",
+       "title_en": null,
+       "url": "https://gulfnews.com/uae/environment/mansour-bin-zayed-launches-ihyaa-initiative-to-revive-uae-waters-and-boost-food-security-1.500784302",
+       "published_at": "2026-12-15T08:28:44+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "launches Ihya’a initiative to revive UAE waters and boost food security"
+       ],
+       "rationale": "Announces a government initiative framed positively around food security.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sheikh Mansour announces fishing conservation project to boost UAE food security",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/uae/2026/12/15/sheikh-mansour-announces-fishing-conservation-project-to-boost-uae-food-security",
+       "published_at": "2026-12-15T10:30:04+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Sheikh Mansour announces fishing conservation project to boost UAE food security"
+       ],
+       "rationale": "Announces a conservation and food security project, a positive policy framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/uae/environment/mansour-bin-zayed-launches-ihyaa-initiative-to-revive-uae-waters-and-boost-food-security-1.500784302",
+    "title": "Mansour bin Zayed launches Ihya’a initiative to revive UAE waters and boost food security",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Ihya’a",
+    "Mansour bin Zayed",
+    "Sheikh Mansour",
+    "UAE"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-27a4be7431",
+   "rank": 12,
+   "momentum": 0.1686,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea's government plans to support 314 traditional markets, with up to 5 billion won for Centennial markets.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korea's government plans to support 314 traditional markets, with up to 5 billion won for Centennial markets.",
+    "track": "economic",
+    "coverage": "Only one outlet, Electronic Times (etnews) in South Korea, covered the story. It reports the support plan plainly.",
+    "frames": [
+     {
+      "frame": "Report the market support plan and its funding plainly",
+      "outlets": [
+       "Electronic Times (etnews)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "전통시장 314곳 집중 육성…백년시장엔 최대 50억 지원",
+       "title_en": "Intensive support for 314 traditional markets; up to 5 billion won for Centennial markets",
+       "url": "https://www.etnews.com/20261216000277",
+       "published_at": "2026-12-16T05:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "정부가 전통시장 지원체계를 관광수요 유입형과 생활수요 기반형으로 이원화해"
+       ],
+       "rationale": "Descriptive account of a government support program with a modest positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Electronic Times (etnews)",
+    "url": "https://www.etnews.com/20261216000277",
+    "title": "Intensive support for 314 traditional markets; up to 5 billion won for Centennial markets",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea",
+    "광주 양동시장",
+    "백년시장",
+    "전통시장",
+    "중소벤처기업부"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 18.6429,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 19,
+  "items": [
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+    "first": "2026-11-25",
+    "last": "2026-12-15",
+    "days": 21,
+    "covered": 18,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -0.08,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 42,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.38
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-937f3de1a1",
+    "headline": "China approves more Brazilian meat plants for export, with the Brazilian ministry announcing the new approvals.",
+    "first": "2026-12-11",
+    "last": "2026-12-15",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 1,
+     "0": 3,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.09,
+   "technical": 0.17,
+   "political": 0.25,
+   "economic": -0.43
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-16",
+  "outlets": 13,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.18,
+     "technical": 0.33,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.52,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.52,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-16",
+  "at": "2026-12-17T05:39:05+00:00"
+ }
+}
