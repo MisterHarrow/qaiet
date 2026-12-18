@@ -1,0 +1,3547 @@
+{
+ "generated_at": "2026-12-17T05:39:05+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The US FDA approved Grail's Galleri blood test to screen adults 50 and older for multiple cancers, while a Lancet study found Tamiflu did not improve survival in critically ill flu patients.",
+ "terms": [
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 14,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "galleri",
+   "label": "Galleri",
+   "outlets": 10,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "grail",
+   "label": "Grail",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "glp-1",
+   "label": "GLP-1",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "alzheimer",
+   "label": "Alzheimer",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "anvisa",
+   "label": "Anvisa",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "ash",
+   "label": "ASH",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "commissione europea",
+   "label": "Commissione europea",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "ema",
+   "label": "EMA",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "gsk",
+   "label": "GSK",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "italia",
+   "label": "Italia",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-7e877f62b7",
+   "rank": 1,
+   "momentum": 0.3434,
+   "features": {
+    "outlets": 17,
+    "countries": 12,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US FDA approved Grail's Galleri blood test to screen adults aged 50 and older for multiple cancers.",
+   "track": "technical",
+   "summary": {
+    "headline": "The US FDA approved Grail's Galleri blood test to screen adults aged 50 and older for multiple cancers.",
+    "track": "technical",
+    "coverage": "Most outlets report the approval as a first-of-its-kind milestone, while some US, Italian, Brazilian and Mexican outlets stress doubts about proven patient benefit. Korean and Indian outlets lean toward enthusiasm about detecting around 100 cancers.",
+    "frames": [
+     {
+      "frame": "Report the approval plainly as the first multi-cancer blood test",
+      "outlets": [
+       "STAT",
+       "The Hill",
+       "New York Post",
+       "Semana",
+       "Asharq Al-Awsat (English)",
+       "Sky News Arabia",
+       "g1 (Globo)",
+       "pharmaphorum",
+       "La Tercera",
+       "1News (TVNZ)",
+       "Folha de S.Paulo",
+       "U.S. FDA press releases"
+      ]
+     },
+     {
+      "frame": "Present the approval as a landmark step for early cancer detection",
+      "outlets": [
+       "Gulf News",
+       "Semafor",
+       "Fox News",
+       "Electronic Times (etnews)",
+       "ZDNet Korea",
+       "Rzeczpospolita",
+       "MedTech Dive",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Stress doubts that the test is proven to benefit patients",
+      "outlets": [
+       "The Washington Post",
+       "The New York Times",
+       "ANSA",
+       "El Financiero",
+       "la Repubblica",
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Ask whether healthy people should get the test",
+      "outlets": [
+       "The Hindu"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 7,
+      "0": 10,
+      "1": 13,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 17,
+   "countries": 12,
+   "stance": {
+    "-2": 0,
+    "-1": 7,
+    "0": 10,
+    "1": 13,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 6,
+    "0": 10,
+    "1": 10,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fda Usa approva primo esame del sangue che individua diversi tipi di tumore",
+       "title_en": "US FDA approves first blood test that detects several types of cancer",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
+       "published_at": "2026-12-15T18:42:47+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "I dubbi degli oncologi"
+       ],
+       "rationale": "Notes oncologists' doubts about the blood test's value and cost.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "¿Lo que prometía Theranos? FDA avala prueba de sangre para detectar decenas de tipos de cáncer",
+       "title_en": "Theranos Promise Revisited? FDA Approves Blood Test to Detect Dozens of Cancer Types",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/15/lo-que-prometia-theranos-fda-avala-prueba-de-sangre-para-detectar-decenas-de-tipos-de-cancer",
+       "published_at": "2026-12-16T02:59:39+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "¿Lo que prometía Theranos?",
+        "El sueño de Elizabeth Holmes."
+       ],
+       "rationale": "Framing the approval through Theranos invites doubt about the test's promises.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Exame de sangue de R$ 6.990 busca sinais de dezenas de tipos de câncer; veja como funciona",
+       "title_en": "R$ 6,990 blood test looks for signs of dozens of cancer types; see how it works | The Galleri test can identify signs of different tumors, but has not yet demonstrated the ability to reduce mortality from the",
+       "url": "https://exame.com/ciencia/exame-de-sangue-de-r-6-990-busca-sinais-de-dezenas-de-tipos-de-cancer-veja-como-funciona",
+       "published_at": "2026-12-16T10:39:01+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "ainda não demonstrou capacidade de reduzir a mortalidade"
+       ],
+       "rationale": "Notes the test lacks evidence of reducing mortality, questioning its value.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+       "published_at": "2026-12-15T18:03:58+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Many cancer specialists say it has not been proven to benefit patients."
+       ],
+       "rationale": "Approval is reported alongside specialists' doubts about proven patient benefit.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fda approva test su sangue per trovare 100 tipi di tumore. Ma gli esperti sono dubbiosi",
+       "title_en": "FDA approves blood test to detect 100 types of cancer, but experts are doubtful",
+       "url": "https://www.repubblica.it/salute/2026/12/16/news/fda_approva_test_su_sangue_per_trovare_100_tipi_di_tumore_ma_gli_esperti_sono_dubbiosi-425799472",
+       "published_at": "2026-12-16T10:30:46+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "ma gli esperti sono dubbiosi",
+        "non è ancora dimostrato che salvi vite"
+       ],
+       "rationale": "Headline and summary question the test's evidence and its ability to save lives.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approved a blood test that screens for several cancers. Should you get it?",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers",
+       "published_at": "2026-12-15T17:58:03+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "a divided FDA advisory panel voted to affirm that the Galleri test…"
+       ],
+       "rationale": "Emphasizes a divided panel and questions whether patients should take the test.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "MX",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "FDA aprova exame de sangue que detecta sinais precoces de câncer; teste já é oferecido no Brasil",
+       "title_en": "FDA approves blood test that detects early signs of cancer; test is already offered in Brazil",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/fda-aprova-exame-de-sangue-que-detecta-sinais-precoces-de-cancer-teste-ja-e-oferecido-no-brasil.shtml",
+       "published_at": "2026-12-16T19:15:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "aprovou, nesta terça-feira (15), um exame de sangue"
+       ],
+       "rationale": "Plainly reports an FDA approval without evaluating it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "FDA aprova 1º exame de sangue que busca dezenas de tipos de câncer; no Brasil, teste está disponível na rede privada por R$ 6,9 mil",
+       "title_en": "FDA approves first blood test that screens for dozens of cancer types; in Brazil, test is available in private network for R$ 6.9 thousand",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/16/fda-aprova-1o-exame-de-sangue-que-busca-dezenas-de-tipos-de-cancer-no-brasil-teste-esta-disponivel-na-rede-privada-por-r-69-mil.ghtml",
+       "published_at": "2026-12-16T08:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "FDA aprova 1º exame de sangue que busca dezenas de tipos de…"
+       ],
+       "rationale": "Plain report of an FDA approval and its availability price.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "La FDA aprueba el primer examen de sangre para detectar varios tipos de cáncer: quiénes deberían realizarlo",
+       "title_en": "FDA approves first blood test to detect several types of cancer: who should take it",
+       "url": "https://www.latercera.com/tendencias/noticia/la-fda-aprueba-el-primer-examen-de-sangre-para-detectar-varios-tipos-de-cancer-quienes-deberian-realizarlo",
+       "published_at": "2026-12-16T13:32:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "por qué los expertos piden cautela"
+       ],
+       "rationale": "Reports the approval while noting experts urge caution.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves blood test that can detect more than 50 types of cancer",
+       "title_en": null,
+       "url": "https://nypost.com/2026/12/15/health/fda-approves-blood-test-that-can-detect-dozens-of-types-of-cancer",
+       "published_at": "2026-12-15T20:41:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The FDA approved Galleri, which uses a simple blood draw"
+       ],
+       "rationale": "Plain factual reporting of an approval.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Blood test to check for cancer in healthy people approved in US",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/17/blood-test-to-check-for-cancer-in-healthy-people-approved-in-us",
+       "published_at": "2026-12-16T17:00:51+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Blood test to check for cancer in healthy people approved in US",
+        "screens for dozens of types of cancer from a single sample"
+       ],
+       "rationale": "Plain reporting of an approval and what the test does, with no hype.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pharmaphorum",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves Grail's Galleri as first multi-cancer test",
+       "title_en": null,
+       "url": "https://pharmaphorum.com/news/fda-approves-grails-galleri-first-multi-cancer-test",
+       "published_at": "2026-12-16T10:09:21+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "FDA approves Grail's Galleri as first multi-cancer test"
+       ],
+       "rationale": "Plain report of an FDA approval with no judgement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Estados Unidos aprobó análisis de sangre que puede detectar múltiples tipos de cáncer",
+       "title_en": "United States approves blood test that can detect multiple types of cancer",
+       "url": "https://www.semana.com/mundo/articulo/estados-unidos-aprobo-analisis-de-sangre-que-puede-detectar-multiples-tipos-de-cancer/202603",
+       "published_at": "2026-12-16T02:35:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "aprobó análisis de sangre que puede detectar múltiples tipos de cáncer"
+       ],
+       "rationale": "Plain report of an approval.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Sky News Arabia",
+       "country": "AE",
+       "kind": "news",
+       "lang": "ar",
+       "title": "بعينة دم واحدة.. أميركا تقر اختبارا لرصد عشرات السرطانات",
+       "title_en": "With one blood sample.. America approves a test to detect dozens of cancers | The US Food and Drug Administration on Tuesday approved the Galleri blood test to detect indicators of multiple cancer types before symptoms appear, becoming the first test of its kind to receive",
+       "url": "https://www.skynewsarabia.com/technology/1911567-%D8%A8%D8%B9%D9%8A%D9%86%D8%A9-%D8%AF%D9%85-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%82%D8%B1-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%84%D8%B1%D8%B5%D8%AF-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86%D8%A7%D8%AA",
+       "published_at": "2026-12-16T07:09:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "أميركا تقر اختبارا لرصد عشرات السرطانات"
+       ],
+       "rationale": "Factual report of the FDA approving a multi-cancer blood test.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test",
+       "published_at": "2026-12-15T20:37:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "FDA approves first-of-its-kind blood test",
+        "granted approval to Galleri"
+       ],
+       "rationale": "Plain announcement of a regulatory approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Grail's Galleri Becomes First Multi-Cancer Blood Test to Win US Approval",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5353223",
+       "published_at": "2026-12-16T06:09:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Becomes First Multi-Cancer Blood Test to Win US Approval"
+       ],
+       "rationale": "Reports a regulatory approval milestone in a positive but plain way.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "피 검사 만으로 암 100종 찾는다…美 FDA, 다중 암 혈액검사 최초 승인",
+       "title_en": "Blood test can detect about 100 cancers... US FDA approves first multi-cancer blood test",
+       "url": "https://www.etnews.com/20261216000270",
+       "published_at": "2026-12-16T04:51:38+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "별다른 증상이 없는 사람에게서도 암의 징후를 발견할 수 있다는 점에서 기대를 모으고…",
+        "낮은 정확도로 인해 전문가들의 의견이 엇갈리고 있다"
+       ],
+       "rationale": "Presents the multi-cancer test as promising while noting expert doubts about accuracy, leaning optimistic.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "U.S. FDA press releases",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+       "title_en": null,
+       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+       "published_at": "2026-12-15T16:37:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "First FDA Approval for Multi-Cancer Detection Blood Test"
+       ],
+       "rationale": "Reports a regulatory approval plainly with scope limits stated, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
+       "published_at": "2026-12-15T23:02:51+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "FDA's landmark approval of Galleri follows trials of more than 175,000 adults"
+       ],
+       "rationale": "Reports a regulatory approval with trial scale and detection rate stated, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "US approves a blood test that spots early signs of cancers",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/americas/us-approves-a-blood-test-that-spots-early-signs-of-cancers-2-1.500785222",
+       "published_at": "2026-12-15T19:20:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "US approves a blood test that spots early signs of cancers"
+       ],
+       "rationale": "Reports an FDA approval of a diagnostic test in plain terms, mildly positive about the new capability.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MedTech Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Grail’s multi-cancer blood test lands FDA approval",
+       "title_en": null,
+       "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042",
+       "published_at": "2026-12-16T16:12:40+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Approval of the test, which aims to improve early detection of cancer…"
+       ],
+       "rationale": "Reports an FDA approval, calling it a landmark moment with mild positivity.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "अब एक ब्लड टेस्ट से 100 तरह के कैंसर का चलेगा पता! FDA ने दी Galleri टेस्ट को मंजूरी, जानें कैसे करता है काम",
+       "title_en": "Now a single blood test can detect 100 types of cancer! FDA approves Galleri test, know how it works | FDA Cancer Test",
+       "url": "https://ndtv.in/health/galleri-blood-test-detects-100-types-of-cancer-fda-approval-how-it-works-12475627",
+       "published_at": "2026-12-17T04:40:04+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "अब एक ब्लड टेस्ट से 100 तरह के कैंसर का चलेगा पता!"
+       ],
+       "rationale": "Headline promotes the test as detecting 100 cancer types, a claim larger than typical evidence suggests.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Jedno pobranie krwi, sygnały około 100 nowotworów. FDA zatwierdziła pierwszy taki test",
+       "title_en": "One blood draw, signals for about 100 cancers. FDA approved the first such test",
+       "url": "https://www.rp.pl/profilaktyka/art45645471-jedno-pobranie-krwi-sygnaly-okolo-100-nowotworow-fda-zatwierdzila-pierwszy-taki-test",
+       "published_at": "2026-12-16T12:15:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "FDA zatwierdziła pierwszy taki test",
+        "Badanie nie zastępuje jednak innych badań przesiewowych."
+       ],
+       "rationale": "Reports the FDA approval plainly and notes the test does not replace other screening.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "US approves blood test to detect cancer",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/15/2026/us-approves-blood-test-to-detect-cancer",
+       "published_at": "2026-12-15T22:12:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The test, from healthcare company Grail, scans blood for small traces of…"
+       ],
+       "rationale": "Reports a US approval of a blood cancer test plainly with mild positivity.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "피 한 방울로 100가지 암 조기 포착…美 FDA, 혈액검사 승인",
+       "title_en": "One drop of blood to detect 100 types of cancer early: US FDA approves blood test | ZDNet Korea",
+       "url": "https://zdnet.co.kr/view?no=20261216162547",
+       "published_at": "2026-12-16T08:01:07+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "FDA가 여러 종류의 암을 한 번에 선별할 수 있도록",
+        "양성 반응이 나온 경우에는"
+       ],
+       "rationale": "Reports FDA approval of a multi-cancer blood test and explains how positive results are handled.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       4
+      ],
+      [
+       "KR",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "PL",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test",
+       "published_at": "2026-12-15T16:45:31+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "FDA grants broad approval to Grail’s cancer detection blood test"
+       ],
+       "rationale": "Plain report of a first-ever approval of a multi-cancer screening test, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/article71822857.ece",
+       "published_at": "2026-12-16T13:03:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Study finding reported plainly as research news without overstated claims.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test",
+    "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+    "official": false
+   },
+   "items": 33,
+   "entities": [
+    "AP통신",
+    "America",
+    "Austria",
+    "Binghamton University",
+    "Brasil",
+    "EGFR",
+    "Elizabeth Holmes",
+    "Estados Unidos",
+    "F.D.A.",
+    "FDA",
+    "GRAIL",
+    "Galleri",
+    "Grail",
+    "Theranos",
+    "US",
+    "US FDA",
+    "USA",
+    "ZDNet Korea",
+    "interleukin-6",
+    "أميركا",
+    "갤러리(Galleri)"
+   ],
+   "terms": [
+    "brasil",
+    "fda",
+    "galleri",
+    "grail",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-538c5de35b",
+   "rank": 2,
+   "momentum": 0.176,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Democrats press legislation requiring certain pharmaceutical companies to invest part of their profits in domestic production, NIH and FDA",
+   "track": "political",
+   "summary": {
+    "headline": "Democrats press legislation requiring certain pharmaceutical companies to invest part of their profits in domestic production, NIH and FDA",
+    "track": "political",
+    "coverage": "Two US outlets, STAT and The Hill, report the Democratic push in a mostly neutral way. STAT centers on domestic drug production, while The Hill centers on directing industry profits to the NIH and FDA.",
+    "frames": [
+     {
+      "frame": "Focus on bolstering domestic pharmaceutical production",
+      "outlets": [
+       "STAT"
+      ]
+     },
+     {
+      "frame": "Describe a push to steer drug company profits into NIH and FDA",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Democrats renew push to have Big Pharma invest profits into NIH, FDA",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6284542-senate-democrats-big-pharma-profits-nih-fda",
+       "published_at": "2026-12-16T16:02:36+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "would require certain pharmaceutical companies to invest a part of their profits"
+       ],
+       "rationale": "Reports reintroduced legislation requiring pharma investment, factually framed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: Democrats press legislation to bolster domestic pharmaceutical production",
+       "title_en": null,
+       "url": "https://www.statnews.com/pharmalot/2026/12/16/democrats-press-legislation-bolster-domestic-pharma-production",
+       "published_at": "2026-12-16T14:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Thought-leadership piece on launch planning, descriptive with no clear tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6284542-senate-democrats-big-pharma-profits-nih-fda",
+    "title": "Democrats renew push to have Big Pharma invest profits into NIH, FDA",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Elizabeth Warren",
+    "FDA",
+    "NIH",
+    "Peter"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-83e157c872",
+   "rank": 3,
+   "momentum": 0.1664,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A study published in The Lancet found Tamiflu did not improve survival in critically ill flu patients in intensive care.",
+   "track": "technical",
+   "summary": {
+    "headline": "A study published in The Lancet found Tamiflu did not improve survival in critically ill flu patients in intensive care.",
+    "track": "technical",
+    "coverage": "All three outlets report the same study on Tamiflu in ICU flu patients. The Guardian and NDTV India stress the drug's failure and possible harm, while g1 reports the finding plainly.",
+    "frames": [
+     {
+      "frame": "Stress that the drug fails critically ill patients and may harm",
+      "outlets": [
+       "The Guardian",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Report the study result plainly",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+       "title_en": null,
+       "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+       "published_at": "2026-12-16T23:30:57+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "does not improve survival in critically ill patients and may even cause…"
+       ],
+       "rationale": "Trial findings question the drug's benefit and suggest possible harm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "ICU में एडमिट फ्लू के गंभीर मरीजों की जान बचाने में असरदार नहीं है टैमीफ्लू, नई स्टडी में खुलासा",
+       "title_en": "Tamiflu not effective for severe flu patients admitted to ICU, new study reveals | Tamiflu Side Effects: Tamiflu not effective in severe flu",
+       "url": "https://ndtv.in/health/popular-anti-flu-drug-tamiflu-does-not-improve-survival-in-critically-ill-flu-patients-new-study-12475761",
+       "published_at": "2026-12-17T03:20:13+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Tamiflu not effective for severe flu patients admitted to ICU"
+       ],
+       "rationale": "Emphasizes the drug's lack of effectiveness in severe cases.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet",
+       "title_en": "Tamiflu does not reduce deaths from severe flu in ICU patients, study published in The Lancet finds",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/17/tamiflu-nao-reduz-mortes-por-gripe-grave-em-pacientes-na-uti-aponta-estudo-publicado-na-the-lancet.ghtml",
+       "published_at": "2026-12-17T03:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tamiflu não reduz mortes por gripe grave em pacientes na UTI"
+       ],
+       "rationale": "Reports a trial's negative result plainly, without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+    "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Tamiflu",
+    "The Lancet",
+    "oseltamivir"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-288306708a",
+   "rank": 4,
+   "momentum": 0.1431,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nature retracted a Chinese gene-editing study linked to the death of a six-year-old girl.",
+   "track": "technical",
+   "summary": {
+    "headline": "Nature retracted a Chinese gene-editing study linked to the death of a six-year-old girl.",
+    "track": "technical",
+    "coverage": "All three outlets, in the US, Spain and Brazil, report the retraction with a critical tone. Bloomberg and Folha stress the link to the child's death, while El País stresses that the study had presented the therapy as a success.",
+    "frames": [
+     {
+      "frame": "Stress the link between the retracted study and the girl's death",
+      "outlets": [
+       "Bloomberg",
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Criticize the study for presenting the fatal therapy as a success",
+      "outlets": [
+       "El País"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nature Retracts Chinese Gene-Editing Study Linked to Death of Six-Year-Old Girl",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/nature-retracts-chinese-gene-editing-study-linked-to-death-of-six-year-old-girl",
+       "published_at": "2026-12-16T13:57:39+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "whose experimental gene-editing treatment was previously linked to the death",
+        "renewing scrutiny of safety standards"
+       ],
+       "rationale": "Retraction tied to a child's death and raises safety concerns about clinical research.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "‘Nature’ retira el estudio que vendió como un éxito la terapia génica que mató a una niña en China",
+       "title_en": "\"Nature\" retracts study that sold gene therapy killing a girl in China as a success",
+       "url": "https://elpais.com/ciencia/2026-12-16/nature-retira-el-estudio-que-vendio-como-un-exito-la-terapia-genica-que-mato-a-una-nina-en-china.html",
+       "published_at": "2026-12-16T15:12:34+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "retira el estudio que vendió como un éxito",
+        "la terapia génica que mató a una niña"
+       ],
+       "rationale": "Reports a retraction over a gene therapy death and misrepresentation, strongly critical.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Nature 'despublica' estudo chinês sobre edição genética associado à morte de criança",
+       "title_en": "Nature 'unpublishes' Chinese study on gene editing linked to death of child",
+       "url": "https://redir.folha.com.br/redir/online/ciencia/rss091/*https://www1.folha.uol.com.br/ciencia/2026/12/nature-despublica-estudo-chines-sobre-edicao-genetica-associado-a-morte-de-crianca.shtml",
+       "published_at": "2026-12-16T19:30:00+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "associado à morte de uma menina de seis anos",
+        "reacende o escrutínio sobre os padrões de segurança"
+       ],
+       "rationale": "Retraction tied to a child's death questions safety standards in gene-editing research.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-16/nature-retracts-chinese-gene-editing-study-linked-to-death-of-six-year-old-girl",
+    "title": "Nature Retracts Chinese Gene-Editing Study Linked to Death of Six-Year-Old Girl",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "China",
+    "Nature",
+    "six-year-old girl"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9231f121ab",
+   "rank": 5,
+   "momentum": 0.1326,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Three outlets on 16 December reported separate Brazilian and French health stories: clinical research, mpox vaccine delivery, and a proposed HPV mandate.",
+   "track": "political",
+   "summary": {
+    "headline": "Three outlets on 16 December reported separate Brazilian and French health stories: clinical research, mpox vaccine delivery, and a proposed HPV mandate.",
+    "track": "political",
+    "coverage": "The two Brazilian outlets cover different stories: Folha reports on clinical research, while g1 criticizes the slow mpox vaccine rollout. The French outlet franceinfo covers a proposed HPV vaccine mandate favorably.",
+    "frames": [
+     {
+      "frame": "Report Brazil's clinical research growth alongside concerns over volunteer protection",
+      "outlets": [
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Criticize undelivered mpox vaccines and the lack of a campaign date",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Present a mandatory HPV vaccine for 11-14 year olds as a plan",
+      "outlets": [
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 1,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Apesar de 25 mil doses compradas, novas vacinas contra mpox não chegaram aos postos e ministério não tem prazo campanha nacional",
+       "title_en": "Despite 25,000 doses purchased, new mpox vaccines have not reached clinics and the ministry has no deadline for a national campaign",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/16/apesar-do-anuncio-de-25-mil-doses-novas-vacinas-contra-mpox-nao-chegaram-aos-postos-e-nao-ha-distribuicao-nacional.ghtml",
+       "published_at": "2026-12-16T18:30:59+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "As 25 mil doses de vacina contra a mpox anunciadas pelo Ministério…"
+       ],
+       "rationale": "Highlights vaccine doses not reaching clinics and no campaign deadline, framing a supply gap critically.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Le vaccin contre le papillomavirus bientôt obligatoire pour les 11-14 ans ?",
+       "title_en": "HPV vaccine soon mandatory for 11-14 year olds?",
+       "url": "https://www.franceinfo.fr/sante/cancer/vaccin-gardasil/le-vaccin-contre-le-papillomavirus-bientot-obligatoire-pour-les-11-14-ans_8332431.html",
+       "published_at": "2026-12-16T19:00:03+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "veut rendre le vaccin obligatoire pour les filles et les garçons"
+       ],
+       "rationale": "Academy argues for making HPV vaccination mandatory, a pro-regulation position.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Brasil avança como polo de pesquisa clínica, mas enfrenta críticas sobre proteção a voluntários",
+       "title_en": "Brazil advances as clinical research hub, but faces criticism over volunteer protection",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/brasil-avanca-como-polo-de-pesquisa-clinica-mas-enfrenta-criticas-sobre-protecao-a-voluntarios.shtml",
+       "published_at": "2026-12-16T07:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Brasil avança como polo de pesquisa clínica",
+        "enfrenta críticas sobre proteção a voluntários"
+       ],
+       "rationale": "Balanced report on Brazil's clinical research growth alongside criticism.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Folha de S.Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/infeccao-por-mpox-pode-deixar-cicatrizes-e-danos-neurologicos-permanentes-em-casos-graves.shtml",
+    "title": "Mpox infection can leave scars and permanent neurological damage in severe cases",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Académie nationale de médecine",
+    "Anvisa",
+    "Brasil",
+    "France",
+    "Ministério da Saúde",
+    "Rio de Janeiro",
+    "São Paulo",
+    "mpox"
+   ],
+   "terms": [
+    "anvisa",
+    "brasil",
+    "france"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-eee8c4f0e7",
+   "rank": 6,
+   "momentum": 0.1216,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Celltrion launched its aflibercept biosimilar eye drug Eydenzelt in Brazil, the company said on Thursday.",
+   "track": "economic",
+   "summary": {
+    "headline": "Celltrion launched its aflibercept biosimilar eye drug Eydenzelt in Brazil, the company said on Thursday.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the launch plainly as a company market move. One stresses the push into Brazil, the other the expansion into eye diseases.",
+    "frames": [
+     {
+      "frame": "Report the launch as a market push into Brazil",
+      "outlets": [
+       "The Korea Times"
+      ]
+     },
+     {
+      "frame": "Report the launch as an expansion into eye disease treatments",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34219",
+       "published_at": "2026-12-17T10:35:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Celltrion said Thursday it has launched its aflibercept biosimilar Eydenzelt in Brazil"
+       ],
+       "rationale": "Factual report of a product launch in a new market.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Celltrion brings eye drug Eydenzelt to Brazil in market push",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261217/celltrion-brings-eye-drug-eydenzelt-to-brazil-in-market-push",
+       "published_at": "2026-12-17T05:27:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Celltrion has rolled out its eye disease drug Eydenzelt in Brazil"
+       ],
+       "rationale": "Plain report of a market launch with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34219",
+    "title": "Celltrion expands into eye diseases in Brazil with Eydenzelt launch",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brazil",
+    "Celltrion",
+    "Eydenzelt",
+    "Eylea",
+    "aflibercept"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-a329ea8d74",
+   "rank": 7,
+   "momentum": 0.1191,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "São Paulo state health authorities confirmed a mpox death in a 30-year-old man, with 897 cases recorded in 2026.",
+   "track": "technical",
+   "summary": {
+    "headline": "São Paulo state health authorities confirmed a mpox death in a 30-year-old man, with 897 cases recorded in 2026.",
+    "track": "technical",
+    "coverage": "All three outlets are Brazilian and report the mpox death plainly. Globo and Folha call it the first death of 2026 in the state, while Exame, a day later, calls it the second.",
+    "frames": [
+     {
+      "frame": "Report the first mpox death of 2026 in the state",
+      "outlets": [
+       "g1 (Globo)",
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Report a second mpox death in 2026",
+      "outlets": [
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 5,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 5,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "São Paulo confirma segunda morte por mpox em 2026",
+       "title_en": "São Paulo confirms second mpox death in 2026",
+       "url": "https://exame.com/brasil/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+       "published_at": "2026-12-16T17:13:52+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "São Paulo confirma segunda morte por mpox em 2026"
+       ],
+       "rationale": "Reports a mpox death plainly, a mildly negative public health event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Estado de SP registra primeira morte por mpox",
+       "title_en": "São Paulo state records first mpox death | The state of São Paulo recorded the first mpox death. The victim is a 30-year-old man, a resident of the state capital, with a history of travel abroad. On November 24, he was hospitalized",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sp-registra-primeira-morte-por-mpox.shtml",
+       "published_at": "2026-12-15T12:59:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "O estado de São Paulo registrou a primeira morte por mpox"
+       ],
+       "rationale": "Reports a first mpox death, a serious event stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "São Paulo confirma primeira morte por Mpox em 2026; estado tem 897 casos",
+       "title_en": "São Paulo confirms first Mpox death in 2026; state has 897 cases | Mpox Reproduction The São Paulo State Health Secretariat (SES-SP) confirmed on Monday night (14) the first Mpox death recorded in the state in 2026. The victim was a 30-year-old man...",
+       "url": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/15/sao-paulo-confirma-primeira-morte-por-mpox-em-2026-estado-tem-897-casos.ghtml",
+       "published_at": "2026-12-15T05:37:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "confirmou, na noite desta segunda-feira (14), a primeira morte por Mpox"
+       ],
+       "rationale": "Reports an official confirmation of a first Mpox death, a plainly alarming public-health event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       3
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Folha de S.Paulo",
+    "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/estado-de-sao-paulo-confirma-segunda-morte-por-mpox-em-2026.shtml",
+    "title": "State of São Paulo confirms second mpox death in 2026",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Instituto de Infectologia Emílio Ribas",
+    "Mogi Guaçu",
+    "Mpox",
+    "SES-SP",
+    "Secretaria de Estado da Saúde de São Paulo",
+    "São Paulo",
+    "mpox"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-89e58097b6",
+   "rank": 8,
+   "momentum": 0.1179,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The European Commission approved orforglipron, a once-daily pill for obesity and diabetes, on 16 December 2026.",
+   "track": "political",
+   "summary": {
+    "headline": "The European Commission approved orforglipron, a once-daily pill for obesity and diabetes, on 16 December 2026.",
+    "track": "political",
+    "coverage": "All three Italian outlets report the approval. La Repubblica and ANSA state it plainly, while Il Sole 24 Ore stresses that it is the first oral therapy and is expected in Italy.",
+    "frames": [
+     {
+      "frame": "Report the EU approval plainly",
+      "outlets": [
+       "la Repubblica",
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Welcome the first oral therapy and its expected arrival in Italy",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Obesità e diabete, l'Ue approva la pillola a somministrazione giornaliera",
+       "title_en": "Obesity and diabetes, EU approves once-daily pill",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
+       "published_at": "2026-12-16T18:00:55+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Ok della Commissione Europea a orforglipron"
+       ],
+       "rationale": "Plain report of an EU approval, no judgement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Via libera in Europa alla pillola contro obesità e diabete",
+       "title_en": "Green light in Europe for pill against obesity and diabetes",
+       "url": "https://www.repubblica.it/salute/dossier/stop-obesity/2026/12/16/news/orforglipron_via_libera_europa_pillola_obesita_diabete-425799425",
+       "published_at": "2026-12-16T10:33:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Via libera in Europa alla pillola contro obesità e diabete",
+        "La Commissione europea ha autorizzato orforglipron"
+       ],
+       "rationale": "Reports the EU authorization of a new oral drug plainly, without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Obesità e diabete: via libera in Europa alla prima terapia orale, attesa anche in Italia",
+       "title_en": "Obesity and diabetes: green light in Europe for the first oral therapy, also expected in Italy",
+       "url": "https://www.ilsole24ore.com/art/obesita-e-diabete-via-libera-europa-prima-terapia-orale-attesa-anche-italia-AJ79yBoC",
+       "published_at": "2026-12-16T18:14:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "via libera in Europa alla prima terapia orale, attesa anche in Italia"
+       ],
+       "rationale": "Celebrates a European Commission authorization as a welcome approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/diabete/2026/12/15/obesita-e-diabete-lue-approva-la-pillola-a-somministrazione-giornaliera_5a7d8d57-f1a6-44d0-90da-21662f71da23.html",
+    "title": "Obesity and diabetes, EU approves once-daily pill",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Commissione Europea",
+    "Commissione europea",
+    "Europa",
+    "Italia",
+    "Ue",
+    "orforglipron"
+   ],
+   "terms": [
+    "commissione europea",
+    "italia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-1178bf84c9",
+   "rank": 9,
+   "momentum": 0.1165,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Anvisa suspended imports of ingredients that compounding pharmacies use for weight-loss pens, including tirzepatide, for 270 days.",
+   "track": "political",
+   "summary": {
+    "headline": "Anvisa suspended imports of ingredients that compounding pharmacies use for weight-loss pens, including tirzepatide, for 270 days.",
+    "track": "political",
+    "coverage": "All three outlets are Brazilian and report the same precautionary suspension. Exame and Folha stress the regulatory caution, while g1 reports it plainly.",
+    "frames": [
+     {
+      "frame": "Present the suspension as a precautionary regulatory measure",
+      "outlets": [
+       "Exame",
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Report the temporary import suspension plainly",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa suspende por 270 dias importação de insumos para canetas emagrecedoras manipuladas",
+       "title_en": "Anvisa suspends imports of ingredients for compounded weight-loss pens for 270 days",
+       "url": "https://exame.com/brasil/anvisa-suspende-por-270-dias-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
+       "published_at": "2026-12-16T14:57:43+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Medida tem caráter cautelar e ocorre em meio à revisão das regras…"
+       ],
+       "rationale": "Reports a precautionary regulatory suspension tied to a review of compounding pharmacy rules, with stricter oversight framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa suspende importação de insumos para manipulação de canetas emagrecedoras",
+       "title_en": "Anvisa suspends import of inputs for making weight-loss pens",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-suspende-importacao-de-insumos-para-manipulacao-de-canetas-emagrecedoras.shtml",
+       "published_at": "2026-12-16T17:35:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "suspendeu nesta quarta-feira (16), em caráter cautelar e imediato, por 270 dias"
+       ],
+       "rationale": "Regulator imposes a restrictive suspension on compounded weight-loss ingredients, an oversight action.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Anvisa suspende temporariamente a importação de insumos para farmácias de manipulação produzirem tirzepatida",
+       "title_en": "Anvisa temporarily suspends import of inputs for compounding pharmacies to produce tirzepatide",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/16/anvisa-suspende-temporariamente-a-importacao-de-insumos-para-farmacia-de-manipulacao-da-glp-1.ghtml",
+       "published_at": "2026-12-16T16:50:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Anvisa suspendeu nesta quarta-feira (16), de forma cautelar, a importação"
+       ],
+       "rationale": "Factual report of a regulatory suspension.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Exame",
+    "url": "https://exame.com/brasil/anvisa-suspende-por-270-dias-importacao-de-insumos-para-canetas-emagrecedoras-manipuladas",
+    "title": "Anvisa suspends imports of ingredients for compounded weight-loss pens for 270 days",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Agência Brasil",
+    "Agência Nacional de Vigilância Sanitária",
+    "Anvisa",
+    "Polícia Federal",
+    "tirzepatida"
+   ],
+   "terms": [
+    "anvisa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-92e755b263",
+   "rank": 10,
+   "momentum": 0.1056,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Italian oncologists' AIOM cancer report says over 6,000 people under 50 get colorectal cancer in Italy each year.",
+   "track": "technical",
+   "summary": {
+    "headline": "Italian oncologists' AIOM cancer report says over 6,000 people under 50 get colorectal cancer in Italy each year.",
+    "track": "technical",
+    "coverage": "All three outlets are Italian and cover the AIOM cancer figures. Il Sole 24 Ore stresses the lack of targeted treatments for young patients, ANSA reports the under-50 numbers and the call for care pathways, and la Repubblica reports the wider 2026 figures.",
+    "frames": [
+     {
+      "frame": "Stress the lack of targeted treatments for young colorectal cancer patients",
+      "outlets": [
+       "Il Sole 24 Ore"
+      ]
+     },
+     {
+      "frame": "Report the under-50 case numbers and the call for specific care pathways",
+      "outlets": [
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Report the overall 2026 figures, with some cancers rising in women",
+      "outlets": [
+       "la Repubblica"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Colon-retto, è under 50 un caso su 7 ma mancano cure mirate sui giovani",
+       "title_en": "Colorectal cancer, one case in seven is under 50 but targeted treatments for young people are lacking | In Italy one colorectal cancer case in seven affects someone under 50. Every year over 6,000 men and women are struck by the disease but in",
+       "url": "https://www.ilsole24ore.com/art/colon-retto-e-under-50-caso-7-ma-mancano-cure-mirate-giovani-AJ22TflC",
+       "published_at": "2026-12-14T13:59:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "mancano cure mirate sui giovani"
+       ],
+       "rationale": "Highlights a gap in targeted treatments for young patients, a concern about unmet need.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Tumore del colon-retto, in Italia oltre 6mila casi l'anno tra gli under 50",
+       "title_en": "Colorectal cancer: over 6,000 cases a year in Italy among under-50s | AIOM oncologists: 'specific care pathways are needed for patients more'",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/14/tumore-del-colon-retto-in-italia-oltre-6mila-casi-lanno-tra_0ce1d5f8-32cd-459e-9409-24bb318fa97b.html",
+       "published_at": "2026-12-14T14:20:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "necessari percorsi d'assistenza specifici per i pazienti più giovani"
+       ],
+       "rationale": "Reports oncologists calling for care pathways in plain terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "I numeri del cancro 2026: aumentano i casi di melanoma, tumore al pancreas e polmone nelle donne",
+       "title_en": "The cancer numbers 2026: cases of melanoma, pancreatic and lung cancer rising in women | The number of new cases is stable, but some cancers are growing. The new Aiom report shows a country with nearly 2 million people alive 10 years after an oncological diagnosis. Still",
+       "url": "https://www.repubblica.it/salute/dossier/oncoline/2026/12/16/news/tumori_4_milioni_italiani_vivono_10_dieci_anni_diagnosi-425797771",
+       "published_at": "2026-12-16T08:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Stabile il numero dei nuovi casi, ma alcune neoplasie sono in crescita"
+       ],
+       "rationale": "Plainly reports the Aiom cancer statistics, noting stable totals and rising specific cancers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ANSA",
+    "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/16/tumori-migliora-la-sopravvivenza-con-71-donne-e-67-uomini-vivi-dopo-5-anni_3272e786-7ece-4356-97b9-27b9ab3a18ef.html",
+    "title": "Cancers, survival improves. Melanomas and pancreatic cancer increase | Report 'Cancer numbers in Italy 2026'. 71% of women and 67% of men alive after 5",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "ANSA",
+    "Aiom",
+    "Ascierto",
+    "Italia",
+    "Numeri cancro in Italia 2026",
+    "Sud"
+   ],
+   "terms": [
+    "italia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-cab3f603d5",
+   "rank": 11,
+   "momentum": 0.1033,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "GSK agreed to buy US biotech Clement Therapeutics in a deal worth up to $1.4 billion for an experimental COPD drug.",
+   "track": "economic",
+   "summary": {
+    "headline": "GSK agreed to buy US biotech Clement Therapeutics in a deal worth up to $1.4 billion for an experimental COPD drug.",
+    "track": "economic",
+    "coverage": "Both outlets, BioPharma Dive and Bloomberg, are US-based and report the acquisition plainly. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the acquisition and its COPD drug plainly",
+      "outlets": [
+       "BioPharma Dive",
+       "Bloomberg"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "GSK gains COPD drug in buyout of stealthy startup",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312",
+       "published_at": "2026-12-16T21:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "A potentially $1.4 billion acquisition of Clement Therapeutics"
+       ],
+       "rationale": "Plain reporting of a deal with no judgement on its merits.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "GSK to Buy Clement Therapeutics in $1.4 Billion Deal for Experimental COPD Drug",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-16/gsk-to-buy-clement-therapeutics-in-1-4-billion-deal-for-experimental-copd-drug",
+       "published_at": "2026-12-16T21:00:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "agreed to buy closely held US biotech Clement Therapeutics Inc."
+       ],
+       "rationale": "Plain reporting of an acquisition deal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BioPharma Dive",
+    "url": "https://www.biopharmadive.com/news/gsk-acquire-clement-copd-drug-tcg-labs-soleil/877312",
+    "title": "GSK gains COPD drug in buyout of stealthy startup",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Clement Therapeutics",
+    "GSK"
+   ],
+   "terms": [
+    "gsk"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ecea39bb98",
+   "rank": 12,
+   "momentum": 0.0977,
+   "features": {
+    "outlets": 0,
+    "countries": 0,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "No news outlet coverage of this biotech and health tech story was provided for this entry.",
+   "track": "technical",
+   "summary": {
+    "headline": "No news outlet coverage of this biotech and health tech story was provided for this entry.",
+    "track": "technical",
+    "coverage": null,
+    "frames": [],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 0,
+   "countries": 0,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": null,
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 19.9345,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 7,
+  "items": [
+   {
+    "id": "s-eccf6e22cc",
+    "headline": "AstraZeneca agreed to buy US drugmaker Rhythm Pharmaceuticals in a deal worth up to $11.2 billion.",
+    "first": "2026-12-13",
+    "last": "2026-12-16",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 7,
+    "mean": 0.35,
+    "first_mean": 0.0,
+    "last_mean": 0.36,
+    "trend": "turned more positive",
+    "desk": "biotech",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 13,
+     "1": 7,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 10,
+      "mean": 0.36
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     }
+    ]
+   },
+   {
+    "id": "s-71b750ce4b",
+    "headline": "The WHO is monitoring the Covid-19 variant PJ.2.1, nicknamed Perijove, which has been detected in more than a dozen countries.",
+    "first": "2026-12-02",
+    "last": "2026-12-16",
+    "days": 15,
+    "covered": 14,
+    "streak": 13,
+    "ongoing": true,
+    "outlets": 13,
+    "countries": 13,
+    "mean": -0.25,
+    "first_mean": 0.0,
+    "last_mean": 0.2,
+    "trend": "held steady",
+    "desk": "biotech",
+    "stance": {
+     "-2": 0,
+     "-1": 7,
+     "0": 16,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.2
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.35,
+   "technical": -0.2,
+   "political": -1.33,
+   "economic": 0.0
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-17",
+  "outlets": 16,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": 0.0,
+     "technical": 0.0,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.65,
+     "technical": -0.5,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.25,
+     "technical": null,
+     "political": null,
+     "economic": 0.25
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.25,
+     "technical": null,
+     "political": null,
+     "economic": 0.25
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-17",
+  "at": "2026-12-18T05:39:54+00:00"
+ }
+}

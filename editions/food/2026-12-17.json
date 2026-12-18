@@ -1,0 +1,3828 @@
+{
+ "generated_at": "2026-12-17T05:39:05+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Five people died in Kenya after eating meat from an anthrax-infected hippo, the European Commission reported EU farmers have not been seriously penalized by the Mercosur deal, and the EU agreed 2027 fishing quotas.",
+ "terms": [
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 11,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "kenya",
+   "label": "Kenya",
+   "outlets": 7,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 6,
+   "size": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 5,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 5,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "brussels",
+   "label": "Brussels",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "norway",
+   "label": "Norway",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "vietnam",
+   "label": "Vietnam",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "chicago",
+   "label": "Chicago",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "conab",
+   "label": "Conab",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "european commission",
+   "label": "European Commission",
+   "outlets": 2,
+   "size": 1,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-f6216a4c45",
+   "rank": 1,
+   "momentum": 0.2909,
+   "features": {
+    "outlets": 8,
+    "countries": 8,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Five people died and others were hospitalized in Kenya after eating meat from a hippo infected with anthrax.",
+   "track": "technical",
+   "summary": {
+    "headline": "Five people died and others were hospitalized in Kenya after eating meat from a hippo infected with anthrax.",
+    "track": "technical",
+    "coverage": "Outlets in all eight countries report the deaths plainly and in similar terms. Most give the toll of 5 dead and 23 hospitalized, while Premium Times cites over 150 people with symptoms and Rzeczpospolita adds that a 12-year-old girl is among the dead.",
+    "frames": [
+     {
+      "frame": "Report the deaths and hospitalizations from infected hippo meat plainly",
+      "outlets": [
+       "Gulf News",
+       "Deutsche Welle",
+       "1News (TVNZ)",
+       "Breitbart",
+       "Global News",
+       "Helsingin Sanomat"
+      ]
+     },
+     {
+      "frame": "Stress the human toll and the risk of further illness",
+      "outlets": [
+       "Rzeczpospolita",
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 6,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 8,
+   "stance": {
+    "-2": 6,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "5 People Dead, 23 Hospitalized in Kenya After Consuming Anthrax-Infected Hippo Meat",
+       "title_en": null,
+       "url": "https://www.breitbart.com/health/2026/12/16/5-people-dead-23-hospitalized-in-kenya-after-consuming-anthrax-infected-hippo-meat",
+       "published_at": "2026-12-16T20:00:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "5 People Dead, 23 Hospitalized"
+       ],
+       "rationale": "Reports deadly contaminated meat outbreak, strongly alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Global News",
+       "country": "CA",
+       "kind": "news",
+       "lang": "en",
+       "title": "5 dead, 23 infected after eating anthrax-contaminated hippo meat in Kenya",
+       "title_en": null,
+       "url": "https://globalnews.ca/news/12194821/anthrax-contaminated-hippo-meat-kenya",
+       "published_at": "2026-12-16T20:02:22+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "5 dead, 23 infected after eating anthrax-contaminated hippo meat"
+       ],
+       "rationale": "Reports deaths and infections from contaminated meat, a severe food-safety event stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Helsingin Sanomat",
+       "country": "FI",
+       "kind": "news",
+       "lang": "fi",
+       "title": "Kenia | Viisi ihmistä kuoli syötyään perna­ruttoa sairastaneen virta­hevon lihaa",
+       "title_en": "Kenya | Five people died after eating meat from a hippopotamus that had died of anthrax | Eating hippopotamus meat is not common in Kenya. According to a local resident interviewed by Reuters, the incident occurred in an area where food is...",
+       "url": "https://www.hs.fi/maailma/art-2000012484759.html",
+       "published_at": "2026-12-16T17:50:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Viisi ihmistä kuoli syötyään perna­ruttoa",
+        "alueella, jossa ruuasta on pulaa"
+       ],
+       "rationale": "Reports five deaths from anthrax-infected hippo meat in an area short of food.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Anthrax-infected hippo meat kills 5, sends 23 others to hospital in Kenya",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/17/anthrax-infected-hippo-meat-kills-5-sends-23-others-to-hospital-in-kenya",
+       "published_at": "2026-12-16T18:44:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Anthrax-infected hippo meat kills 5",
+        "sends 23 others to hospital"
+       ],
+       "rationale": "Reports deaths from contaminated meat, a severe food safety harm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Anthrax outbreak: Five die, over 150 develop symptoms after eating hippo meat in Kenya",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/932965-anthrax-outbreak-five-die-over-150-develop-symptoms-after-eating-hippo-meat-in-kenya.html",
+       "published_at": "2026-12-16T16:36:57+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Five die, over 150 develop symptoms after eating hippo meat"
+       ],
+       "rationale": "Reports deaths and illness from contaminated meat, strongly alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Pięć osób zmarło po zjedzeniu mięsa hipopotama. Wśród ofiar 12-letnia dziewczynka",
+       "title_en": "Five people die after eating hippo meat. Among the victims is a 12-year-old girl",
+       "url": "https://www.rp.pl/spoleczenstwo/art45645241-piec-osob-zmarlo-po-zjedzeniu-miesa-hipopotama-wsrod-ofiar-12-letnia-dziewczynka",
+       "published_at": "2026-12-16T11:39:55+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Lokalne władze obawiają się kolejnych zachorowań"
+       ],
+       "rationale": "Report of deaths from anthrax-infected meat is alarming but reported plainly as an event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ],
+      [
+       "FI",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ],
+      [
+       "PL",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+       "title_en": null,
+       "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-16T11:11:00+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Anthrax-infected hippo meat kills 5, infects dozens"
+       ],
+       "rationale": "Alarming food safety incident with deaths and hospitalizations from contaminated meat.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/africa/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya-1.500785672",
+       "published_at": "2026-12-16T08:15:26+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Describes children dying of hunger amid war and aid cuts, strongly alarmed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Deutsche Welle",
+    "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
+    "title": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "Breitbart",
+    "Kenia",
+    "Kenya",
+    "Kilifi",
+    "Kilifi County",
+    "Reuters",
+    "Sudan"
+   ],
+   "terms": [
+    "kenya"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-f17ffab1b0",
+   "rank": 2,
+   "momentum": 0.2029,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The European Commission published a report finding European farmers not seriously penalized so far by the EU-Mercosur trade agreement.",
+   "track": "economic",
+   "summary": {
+    "headline": "The European Commission published a report finding European farmers not seriously penalized so far by the EU-Mercosur trade agreement.",
+    "track": "economic",
+    "coverage": "The five outlets cover five different EU farm-policy items, so there is no single split. Most report them plainly, while agrarheute stresses a warning about budget competition and ECO stresses a positive productivity result.",
+    "frames": [
+     {
+      "frame": "Report EU farm funding and aid measures plainly",
+      "outlets": [
+       "Agriland",
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Warn of a struggle over EU budget shares",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Highlight Portugal's rise in farm productivity",
+      "outlets": [
+       "ECO"
+      ]
+     },
+     {
+      "frame": "Report the Commission's Mercosur impact finding for farmers",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 3,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "EU-Agrarförderung gegen Straßenbau: Beirat warnt vor Verteilungskampf",
+       "title_en": "EU agricultural subsidies vs. road construction: advisory board warns of a distribution struggle",
+       "url": "https://www.agrarheute.com/politik/eu-agrarfoerderung-gegen-strassenbau-beirat-warnt-verteilungskampf-644532",
+       "published_at": "2026-12-15T08:34:42+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Der Agrarbeirat warnt vor Verteilungskampf"
+       ],
+       "rationale": "Advisory board warns of a funding struggle over EU agricultural money.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "€157 million in EU grants available for agri-food promotion in 2027",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/e157-million-in-eu-grants-available-for-agri-food-promotion-in-2027",
+       "published_at": "2026-12-13T12:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "will allocate €167 million in 2027"
+       ],
+       "rationale": "Factual report on EU promotion funding allocation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Accord UE-Mercosur : les agriculteurs européens ne sont pas gravement pénalisés pour le moment, selon un rapport de la Commission européenne",
+       "title_en": "EU-Mercosur agreement: European farmers not seriously penalized for now, according to European Commission report | The European Commission published on December 14 its report assessing the impact of the free trade agreement between",
+       "url": "https://www.reussir.fr/articles/accord-ue-mercosur-les-agriculteurs-europeens-ne-sont-pas-gravement-penalises-pour-le",
+       "published_at": "2026-12-16T12:19:49+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "les agriculteurs européens ne sont pas gravement pénalisés pour le moment",
+        "publié le 14 décembre son rapport"
+       ],
+       "rationale": "Factual summary of a Commission report on trade deal impact.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Portugal entre os cinco países europeus com subida na produtividade agrícola",
+       "title_en": "Portugal among five European countries with rising agricultural productivity",
+       "url": "https://eco.sapo.pt/2026/12/16/portugal-entre-os-cinco-paises-europeus-com-subida-na-produtividade-agricola",
+       "published_at": "2026-12-16T10:58:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Portugal está entre os cinco Estados-membros"
+       ],
+       "rationale": "Reports Eurostat productivity figures plainly, with a modest positive note for Portugal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Hansen, 'in arrivo la proroga degli aiuti Ue contro il caro-fertilizzanti'",
+       "title_en": "Hansen, 'extension of EU aid against fertilizer price increases on the way' | 'Without agreement on EU budget, transitional phase likely for the",
+       "url": "https://www.ansa.it/canale_terraegusto/notizie/istituzioni/2026/12/14/-hansen-in-arrivo-proroga-aiuti-ue-contro-il-caro-fertilizzanti-_6804d1ce-aa80-4cbc-8097-1266ec2d2697.html",
+       "published_at": "2026-12-14T14:42:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "caro-fertilizzanti",
+        "Senza intesa sul bilancio Ue probabile fase transitoria per la Pac"
+       ],
+       "rationale": "Covers EU aid against fertilizer price rises and budget uncertainty for CAP, a worried policy framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/e157-million-in-eu-grants-available-for-agri-food-promotion-in-2027",
+    "title": "€157 million in EU grants available for agri-food promotion in 2027",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Agrarbeirat",
+    "Bulgária",
+    "DG AGRI",
+    "Diego Canga Fano",
+    "EU",
+    "European Commission",
+    "Eurostat",
+    "France",
+    "Hansen",
+    "Mercosur",
+    "Pac",
+    "Portugal",
+    "Rainer",
+    "Ue",
+    "União Europeia"
+   ],
+   "terms": [
+    "eu",
+    "european commission",
+    "france"
+   ],
+   "narrative": {
+    "id": "s-f17ffab1b0",
+    "days": 4,
+    "first": "2026-12-13",
+    "last": "2026-12-16",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 3,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -0.29
+   }
+  },
+  {
+   "id": "s-a0b21be221",
+   "rank": 3,
+   "momentum": 0.1653,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sick and dying pigs were allegedly slaughtered and sold as meat in China, according to reports.",
+   "track": "political",
+   "summary": {
+    "headline": "Sick and dying pigs were allegedly slaughtered and sold as meat in China, according to reports.",
+    "track": "political",
+    "coverage": "Both outlets report the allegation. ABC News in Australia stresses the alleged slaughter and sale of sick pigs. The Korea Times in South Korea stresses food safety checks that diseased pork reportedly passed.",
+    "frames": [
+     {
+      "frame": "Report the alleged sale of sick pigs as meat",
+      "outlets": [
+       "ABC News"
+      ]
+     },
+     {
+      "frame": "Focus on food safety checks failing to stop diseased pork",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sick and dying pigs allegedly slaughtered and sold for meat in China",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-16/alleged-sick-pig-slaughter-scandal-rocks-china/107506390",
+       "published_at": "2026-12-16T06:23:49+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Sick and dying pigs allegedly slaughtered and sold for meat in China",
+        "renewed concerns about pork safety in China"
+       ],
+       "rationale": "Reports alleged food safety abuses and raises alarm over pork safety.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "China's food safety under fire after diseased pork reportedly clears checks",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261217/chinas-food-safety-under-fire-after-diseased-pork-reportedly-clears-checks",
+       "published_at": "2026-12-17T02:42:03+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "diseased pork reportedly clears checks",
+        "There were clear warning signs that routine oversight should have caught"
+       ],
+       "rationale": "Food safety failure with tainted pork clearing inspection is alarming and critical of oversight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261217/chinas-food-safety-under-fire-after-diseased-pork-reportedly-clears-checks",
+    "title": "China's food safety under fire after diseased pork reportedly clears checks",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "China",
+    "Harbin",
+    "Shanghai",
+    "Xinhua Daily"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-42d626318d",
+   "rank": 4,
+   "momentum": 0.1549,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in Indonesia, Brazil and Argentina report on El Niño forecasts, including its timing, its end and expected weather impacts.",
+   "track": "technical",
+   "summary": {
+    "headline": "Outlets in Indonesia, Brazil and Argentina report on El Niño forecasts, including its timing, its end and expected weather impacts.",
+    "track": "technical",
+    "coverage": "Coverage is spread across three countries, with each outlet focusing on a different forecast angle. Indonesia's CNN Indonesia looks ahead to La Niña, while Globo Rural (Brazil) and La Nación (Argentina) focus on El Niño's peak and its effects. The material lists two outlets, but three headlines were given.",
+    "frames": [
+     {
+      "frame": "Warn of strong storms and heat from El Niño in the Pampas",
+      "outlets": [
+       "La Nación"
+      ]
+     },
+     {
+      "frame": "Ask when El Niño ends and review the forecasts",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report that a strong El Niño is followed by wetter La Niña",
+      "outlets": [
+       "CNN Indonesia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Quando acaba o El Niño? Veja o que dizem as previsões",
+       "title_en": "When does El Niño end? See what the forecasts say",
+       "url": "https://globorural.globo.com/previsao-do-tempo/noticia/2026/12/quando-acaba-o-el-nino-veja-o-que-dizem-as-previsoes.ghtml",
+       "published_at": "2026-12-16T18:48:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "O El Niño deve atingir seu ápice entre dezembro e janeiro",
+        "o fenômeno tem 96% de seguir no nível 'muito forte'"
+       ],
+       "rationale": "Reports NOAA forecast of a very strong El Niño persisting, a weather risk to harvests, stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El Niño: el verano comenzará con fuertes tormentas, de más de 100 milímetros, y temperaturas de hasta 40°C",
+       "title_en": "El Niño: summer will begin with strong storms of over 100 millimeters and temperatures up to 40°C | The Buenos Aires Grain Exchange anticipated heavy rains in various areas of the Pampas region; a new [system] is expected toward the end of the year",
+       "url": "https://www.lanacion.com.ar/economia/campo/el-nino-el-verano-comenzara-con-fuertes-tormentas-de-mas-de-100-milimetros-y-temperaturas-de-hasta-nid16122026",
+       "published_at": "2026-12-16T23:18:27+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "fuertes tormentas, de más de 100 milímetros",
+        "temperaturas de hasta 40°C"
+       ],
+       "rationale": "Warns of severe weather for the season, mildly worried about harvest conditions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Sebut El Nino Kuat Pasti Diikuti La Nina, RI Bakal Lebih Basah",
+       "title_en": "BMKG says a strong El Nino is definitely followed by La Nina, Indonesia will be wetter | BMKG reveals a strong El Niño phenomenon is followed by La Niña. Data shows this pattern recurs, with La Niña predicted after El Niño until",
+       "url": "https://www.cnnindonesia.com/teknologi/20261215104109-641-1438955/bmkg-sebut-el-nino-kuat-pasti-diikuti-la-nina-ri-bakal-lebih-basah",
+       "published_at": "2026-12-15T03:44:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Data menunjukkan pola ini berulang"
+       ],
+       "rationale": "Factual explanation of El Nino and La Nina recurrence patterns.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "CNN Indonesia",
+    "url": "https://www.cnnindonesia.com/teknologi/20261215113428-641-1438993/kapan-fenomena-el-nino-berakhir-ini-kata-bmkg",
+    "title": "When does the El Nino phenomenon end? This is what BMKG says | BMKG predicts the El Nino phenomenon will continue until mid-2027 before shifting to a neutral phase and La Nina. The rainy season has begun in",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "BMKG",
+    "Bolsa de Cereales de Buenos Aires",
+    "El Nino",
+    "El Niño",
+    "Estados Unidos",
+    "Indonesia",
+    "La Nina",
+    "NOAA",
+    "Pampas",
+    "Teuku Faisal"
+   ],
+   "terms": [
+    "el niño"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-f59fb16d7d",
+   "rank": 5,
+   "momentum": 0.1451,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The EU reached agreement on 2027 fishing quotas, and Norway and the EU agreed 2027 North Sea arrangements.",
+   "track": "political",
+   "summary": {
+    "headline": "The EU reached agreement on 2027 fishing quotas, and Norway and the EU agreed 2027 North Sea arrangements.",
+    "track": "political",
+    "coverage": "The UK trade outlet Undercurrent News reports the Norway-EU deal for the North Sea and Skagerrak. The two Portuguese outlets, Observador and ECO, report the EU's own quota agreement, with ECO noting a long round of negotiations.",
+    "frames": [
+     {
+      "frame": "Report the EU's 2027 quota agreement plainly",
+      "outlets": [
+       "Observador",
+       "ECO"
+      ]
+     },
+     {
+      "frame": "Report the Norway-EU North Sea fishing arrangement plainly",
+      "outlets": [
+       "Undercurrent News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Norway, EU agree on 2027 fishing arrangements for North Sea, Skagerrak",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/14/norway-eu-agree-on-2027-fishing-arrangements-for-north-sea-skagerrak",
+       "published_at": "2026-12-14T10:44:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Norway, EU agree on 2027 fishing arrangements"
+       ],
+       "rationale": "Plain factual report of a fisheries agreement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "União Europeia chega a acordo sobre quotas de pesca para 2027",
+       "title_en": "European Union reaches agreement on fishing quotas for 2027 | European Union countries reached agreement this Wednesday on fishing opportunities for fleets in the Atlantic and Mediterranean in 2027, after a long round of negotiations,",
+       "url": "https://eco.sapo.pt/2026/12/16/uniao-europeia-chega-a-acordo-sobre-quotas-de-pesca-para-2027",
+       "published_at": "2026-12-16T07:20:08+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Light, humorous mention of egg inflation and expensive Christmas dinner, mildly critical.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "UE chega a acordo sobre quotas de pesca para 2027",
+       "title_en": "EU reaches agreement on fishing quotas for 2027",
+       "url": "https://observador.pt/2026/12/16/uniao-europeia-chega-a-acordo-sobre-quotas-de-pesca-para-2027",
+       "published_at": "2026-12-16T06:55:13+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Local crime appeal about a stolen van, not really about the food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Undercurrent News",
+    "url": "https://www.undercurrentnews.com/2026/12/14/norway-eu-agree-on-2027-fishing-arrangements-for-north-sea-skagerrak",
+    "title": "Norway, EU agree on 2027 fishing arrangements for North Sea, Skagerrak",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Cavan Vet Group",
+    "Corlurgan Business Park",
+    "EU",
+    "Marte",
+    "North Sea",
+    "Norway",
+    "Norway lobster",
+    "Peugeot Partner",
+    "Skagerrak",
+    "hake",
+    "sole"
+   ],
+   "terms": [
+    "eu",
+    "norway"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-84168ebb4d",
+   "rank": 6,
+   "momentum": 0.1379,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Foodwatch calls for a ban on Norwegian farmed salmon in European shops, citing video from Norwegian farms",
+   "track": "political",
+   "summary": {
+    "headline": "Foodwatch calls for a ban on Norwegian farmed salmon in European shops, citing video from Norwegian farms",
+    "track": "political",
+    "coverage": "Outlets in Austria, Saudi Arabia and France report the call and the video, mostly in critical terms. The Norwegian outlet E24 quotes the campaign's language and notes that the footage is said to come from Norwegian farms.",
+    "frames": [
+     {
+      "frame": "Present the video as shocking and back the call for a ban",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "France 24"
+      ]
+     },
+     {
+      "frame": "Report Foodwatch's criticism of conditions in the salmon farms",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Quote the 'massive food scandal' charge and describe the footage as alleged",
+      "outlets": [
+       "E24"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Shocking video of farmed Norwegian salmon prompts call for ban",
+       "title_en": null,
+       "url": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+       "published_at": "2026-12-16T17:16:50+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "calling for a ban on Norwegian salmon",
+        "describes as a \"food scandal\" at fish farms"
+       ],
+       "rationale": "Consumer group demands a ban and calls the fish farm conditions a food scandal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Shocking Video of Farmed Norwegian Salmon Prompts Call for Ban",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5353433",
+       "published_at": "2026-12-16T14:34:01+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Shocking Video of Farmed Norwegian Salmon Prompts Call for Ban"
+       ],
+       "rationale": "Highlights shocking footage and calls for a ban, critical of farming practice.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Foodwatch prangert Zustände in Norwegens Lachsfarmen an",
+       "title_en": "Foodwatch denounces conditions in Norway's salmon farms",
+       "url": "https://orf.at/stories/3451065",
+       "published_at": "2026-12-15T05:04:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Foodwatch prangert Zustände in Norwegens Lachsfarmen an"
+       ],
+       "rationale": "Advocacy group criticizes conditions on salmon farms, a critical framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "E24",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "Vil fjerne norsk laks fra europeiske butikker: – En massiv matskandale",
+       "title_en": "Want to remove Norwegian salmon from European shops: \"A massive food scandal\" | Foodwatch refers to film footage said to be from Norwegian farms with injured, lice-infested",
+       "url": "https://e24.no/hav-og-sjoemat/i/vkA2Wj/vil-fjerne-norsk-laks-fra-europeiske-butikker-en-massiv-matskandale",
+       "published_at": "2026-12-15T14:56:45+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "En massiv matskandale",
+        "skadet, lusebefengt og"
+       ],
+       "rationale": "Calls it a massive food scandal over injured, lice-infested farmed salmon and urges removal from shops.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NO",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "France 24",
+    "url": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+    "title": "Shocking video of farmed Norwegian salmon prompts call for ban",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Europe",
+    "Foodwatch",
+    "Mowi",
+    "Noruega",
+    "Norway",
+    "Norwegen"
+   ],
+   "terms": [
+    "norway"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e8c55f5c07",
+   "rank": 7,
+   "momentum": 0.1287,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Philippine official Dy calls for early delivery of government El Niño assistance to farmers",
+   "track": "political",
+   "summary": {
+    "headline": "Philippine official Dy calls for early delivery of government El Niño assistance to farmers",
+    "track": "political",
+    "coverage": "Three outlets in three countries cover El Niño from different angles. Argentine and Brazilian outlets explain effects on plants and forests, while the Philippine outlet reports a call for aid to farmers.",
+    "frames": [
+     {
+      "frame": "Explain El Niño's effect on flowering of jacaranda trees",
+      "outlets": [
+       "La Nación"
+      ]
+     },
+     {
+      "frame": "Report research on protecting planted forests from El Niño",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Stress the need for early government aid to farmers",
+      "outlets": [
+       "BusinessWorld"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 2,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 1
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dy calls for early El Niño aid to farmers",
+       "title_en": null,
+       "url": "https://bworldonline.com/the-nation/2026/12/16/801725/dy-calls-for-early-el-nino-aid-to-farmers",
+       "published_at": "2026-12-16T13:41:08+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "called for the early delivery of government assistance to"
+       ],
+       "rationale": "Calls for government aid to farmers during El Niño, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+       "title_en": "Research indicates measures to protect planted forests from the effects of El Niño",
+       "url": "https://globorural.globo.com/clima/noticia/2026/12/pesquisa-indica-medidas-para-proteger-florestas-plantadas-dos-efeitos-do-el-nino.ghtml",
+       "published_at": "2026-12-15T04:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Diferentemente das lavouras anuais, cujos ciclos permitem a renovação a cada safra"
+       ],
+       "rationale": "Research on protecting planted forests from El Niño, reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Jacarandás fuera de temporada: cómo influyó el Súper Niño en la floración tardía",
+       "title_en": "Jacarandas out of season: how the Super El Niño influenced late flowering | Speaking with LN+, farmer Carlos Bustazo analyzed the climatic and biological reasons behind the delayed flowering of the iconic specimens of the",
+       "url": "https://www.lanacion.com.ar/sociedad/jacarandas-fuera-de-temporada-como-influyo-el-super-nino-en-la-floracion-tardia-nid12122026",
+       "published_at": "2026-12-12T13:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "analizó las razones climáticas y biológicas detrás del retraso en la floración"
+       ],
+       "rationale": "Descriptive explanation of delayed flowering linked to climate, no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessWorld",
+    "url": "https://bworldonline.com/the-nation/2026/12/16/801725/dy-calls-for-early-el-nino-aid-to-farmers",
+    "title": "Dy calls for early El Niño aid to farmers",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Carlos Bustazo",
+    "El Niño",
+    "Faustino Bojie Dy III",
+    "Fernanda Machiaveli",
+    "Hedgepoint Global Markets",
+    "LN+",
+    "Philippines",
+    "Super El Niño",
+    "região Norte"
+   ],
+   "terms": [
+    "el niño"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-bf3a1ce234",
+   "rank": 8,
+   "momentum": 0.1235,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agricultural statistics for 2026 showed lower milk, cattle and pig prices and higher input costs, with farm income shrinking.",
+   "track": "economic",
+   "summary": {
+    "headline": "Agricultural statistics for 2026 showed lower milk, cattle and pig prices and higher input costs, with farm income shrinking.",
+    "track": "economic",
+    "coverage": "All three outlets, in Germany, Austria and Ireland, report falling farm incomes or prices. They differ in emphasis: price moves, drought losses or input costs.",
+    "frames": [
+     {
+      "frame": "Focus on falling milk and meat prices, with grain and potatoes rising",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Link shrinking farm income to drought and heat crop losses",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Stress falling livestock and milk prices alongside a 10% rise in input costs",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Agrarpreise fallen heftig für Milch und Fleisch - Mehr Geld für Getreide, Kartoffeln",
+       "title_en": "Agricultural prices fall sharply for milk and meat, more money for grain and potatoes",
+       "url": "https://www.agrarheute.com/markt/tiere/agrarpreise-fallen-heftig-fuer-milch-fleisch-mehr-geld-fuer-getreide-kartoffeln-644535",
+       "published_at": "2026-12-15T09:15:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Preissturz für tierische Erzeugnisse"
+       ],
+       "rationale": "Reports a sharp price drop for animal products, mildly negative for producers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "CSO: Cattle, pig and milk prices fell while input costs rose by 10%",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/cso-cattle-pig-and-milk-prices-fell-while-input-costs-rose-by-10",
+       "published_at": "2026-12-16T11:33:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Cattle, pig and milk prices fell while input costs rose by 10%"
+       ],
+       "rationale": "Statistical report showing falling output prices and rising input costs, stated descriptively with a mildly negative tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Einkommen aus Landwirtschaft geschrumpft",
+       "title_en": "Agricultural income shrinks",
+       "url": "https://orf.at/stories/3451185",
+       "published_at": "2026-12-16T10:58:18+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Ernteausfälle infolge monatelanger Trockenheit und Hitze haben"
+       ],
+       "rationale": "Reports shrinking farm income from drought and rising costs, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "IE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/cso-cattle-pig-and-milk-prices-fell-while-input-costs-rose-by-10",
+    "title": "CSO: Cattle, pig and milk prices fell while input costs rose by 10%",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Central Statistics Office",
+    "Fleisch",
+    "Getreide",
+    "Kartoffeln",
+    "Milch",
+    "Statistik Austria"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-3d5a9c62de",
+   "rank": 9,
+   "momentum": 0.1102,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dense fog in Gazipur kept farmers out of their fields, and they fear damage to seedbeds and crops",
+   "track": "technical",
+   "summary": {
+    "headline": "Dense fog in Gazipur kept farmers out of their fields, and they fear damage to seedbeds and crops",
+    "track": "technical",
+    "coverage": "Only one outlet, The Daily Star in Bangladesh, covered the story. It frames the fog as a threat to local crops and farm work.",
+    "frames": [
+     {
+      "frame": "Frame the fog as a threat to crops and farm work",
+      "outlets": [
+       "The Daily Star"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Daily Star",
+       "country": "BD",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dense fog keeps Gazipur farmers out of fields, threatens crops",
+       "title_en": null,
+       "url": "https://www.thedailystar.net/news/environment/weather/news/dense-fog-keeps-gazipur-farmers-out-fields-threatens-crops-4363076",
+       "published_at": "2026-12-17T05:33:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "farmers fear the fog could ruin seedbeds and prevent harvested straw from…"
+       ],
+       "rationale": "Plain reporting of weather affecting fields, with farmers' fears signalling worry about crop damage.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BD",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Daily Star",
+    "url": "https://www.thedailystar.net/news/environment/weather/news/dense-fog-keeps-gazipur-farmers-out-fields-threatens-crops-4363076",
+    "title": "Dense fog keeps Gazipur farmers out of fields, threatens crops",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Gazipur"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-20c2ba787a",
+   "rank": 10,
+   "momentum": 0.1102,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Peru's official plan to protect the health of people affected by heavy metals reaches its expiry date",
+   "track": "political",
+   "summary": {
+    "headline": "Peru's official plan to protect the health of people affected by heavy metals reaches its expiry date",
+    "track": "political",
+    "coverage": "Only one outlet, El Comercio in Peru, covered the story. It pairs the plan's expiry with testimonies from affected people.",
+    "frames": [
+     {
+      "frame": "Highlight the plan's expiry through testimonies of affected people",
+      "outlets": [
+       "El Comercio"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "El Comercio",
+       "country": "PE",
+       "kind": "news",
+       "lang": "es",
+       "title": "Se vence en Perú el plan oficial para proteger la salud de afectados por metales pesados: estos son sus testimonios",
+       "title_en": "Peru's official plan to protect the health of people affected by heavy metals expires: these are their testimonies",
+       "url": "https://elcomercio.pe/tecnologia/ecologia/se-vence-en-peru-el-plan-oficial-para-proteger-la-salud-de-afectados-por-metales-pesados-estos-son-sus-testimonios-noticia",
+       "published_at": "2026-12-17T12:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "vence en Perú el plan oficial para proteger la salud de afectados…"
+       ],
+       "rationale": "Reports the expiry of a government health plan for heavy-metal-affected people, a critical but descriptive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "El Comercio",
+    "url": "https://elcomercio.pe/tecnologia/ecologia/se-vence-en-peru-el-plan-oficial-para-proteger-la-salud-de-afectados-por-metales-pesados-estos-son-sus-testimonios-noticia",
+    "title": "Peru's official plan to protect the health of people affected by heavy metals expires: these are their testimonies",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Perú"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e485c47119",
+   "rank": 11,
+   "momentum": 0.1084,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Amit Shah sets a three-year roadmap for BBSSL to become India's largest seed producer",
+   "track": "political",
+   "summary": {
+    "headline": "Amit Shah sets a three-year roadmap for BBSSL to become India's largest seed producer",
+    "track": "political",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It reports the roadmap as a positive growth plan.",
+    "frames": [
+     {
+      "frame": "Present the roadmap as a growth plan for BBSSL",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Amit Shah sets 3-year roadmap to make BBSSL India’s largest seed producer",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/amit-shah-sets-3-year-roadmap-to-make-bbssl-indias-largest-seed-producer/article71825644.ece",
+       "published_at": "2026-12-17T04:41:11+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "make BBSSL India’s largest seed producer"
+       ],
+       "rationale": "Promotional framing of a roadmap to expand seed production and self-reliance.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/amit-shah-sets-3-year-roadmap-to-make-bbssl-indias-largest-seed-producer/article71825644.ece",
+    "title": "Amit Shah sets 3-year roadmap to make BBSSL India’s largest seed producer",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Amit Shah",
+    "BBSSL",
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-65c3813344",
+   "rank": 12,
+   "momentum": 0.1083,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Malaysia awards halal certification to 218 slaughterhouses under its Slaughterhouse Scheme, Free Malaysia Today reports.",
+   "track": "political",
+   "summary": {
+    "headline": "Malaysia awards halal certification to 218 slaughterhouses under its Slaughterhouse Scheme, Free Malaysia Today reports.",
+    "track": "political",
+    "coverage": "Only Free Malaysia Today, a Malaysian outlet, covered the story. It reported the certification plainly.",
+    "frames": [
+     {
+      "frame": "Report the halal certification of slaughterhouses plainly",
+      "outlets": [
+       "Free Malaysia Today"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "218 rumah sembelihan dapat sijil halal",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/17/218-rumah-sembelihan-peroleh-sijil-halal",
+       "published_at": "2026-12-17T04:38:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Premis terbabit peroleh Sijil Pengesahan Halal Malaysia di bawah Skim Rumah Sembelihan."
+       ],
+       "rationale": "Factual report of slaughterhouses receiving halal certification under a government scheme.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/17/218-rumah-sembelihan-peroleh-sijil-halal",
+    "title": "218 rumah sembelihan dapat sijil halal",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Malaysia",
+    "Sijil Pengesahan Halal Malaysia",
+    "Skim Rumah Sembelihan"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 19.9345,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 22,
+  "items": [
+   {
+    "id": "s-4885cb2522",
+    "headline": "Outlets in several countries published Christmas food price comparisons, with Ireland reporting its Christmas dinner for four up 8.6%.",
+    "first": "2026-12-10",
+    "last": "2026-12-16",
+    "days": 7,
+    "covered": 6,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 6,
+    "mean": -0.3,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 3,
+     "1": 2,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f17ffab1b0",
+    "headline": "The European Commission published a report finding European farmers not seriously penalized so far by the EU-Mercosur trade agreement.",
+    "first": "2026-12-13",
+    "last": "2026-12-16",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 5,
+    "mean": -0.29,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 3,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+    "first": "2026-11-25",
+    "last": "2026-12-16",
+    "days": 22,
+    "covered": 19,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -0.08,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 44,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.38
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-ce8791e2eb",
+    "headline": "School meals in Sudan become scarce, sparking fears about children’s health",
+    "first": "2026-12-13",
+    "last": "2026-12-16",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": -2.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 3,
+     "-1": 0,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-8964589837",
+    "headline": "Cold snap on European pig farmers' incomes in 2025",
+    "first": "2026-12-11",
+    "last": "2026-12-16",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": -0.6,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 2,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-11-30",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 218.78,
+    "change_pct": 7.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 208.43
+     },
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 211.08,
+    "change_pct": -1.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 228.5
+     },
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 184.32,
+    "change_pct": 12.2,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 177.39
+     },
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 383.78,
+    "change_pct": -5.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 416.42
+     },
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-11-30",
+    "monthly": false,
+    "value": 365.75,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-14",
+      "value": 308.73
+     },
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": 0.08,
+   "technical": -0.06,
+   "political": 0.26,
+   "economic": 0.17
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-17",
+  "outlets": 19,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.02,
+     "technical": null,
+     "political": null,
+     "economic": 0.17
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.17,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-17",
+  "at": "2026-12-18T05:39:54+00:00"
+ }
+}
