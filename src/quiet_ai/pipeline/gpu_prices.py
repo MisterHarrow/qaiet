@@ -40,6 +40,8 @@ Each provider is fetched on its own: one failing, or without its key, leaves the
 
 from __future__ import annotations
 
+from collections import defaultdict
+
 import hashlib
 import hmac
 import json
@@ -730,9 +732,17 @@ def tencent_best(configs: dict[str, list[dict]], settings: Settings) -> tuple[li
     fams = sorted({f"{x.get('InstanceFamily')}: {(x.get('Remark') or x.get('TypeName') or '').strip()[:40]}" for _, x in gpu_items})
     notes = [f"Tencent GPU families: {'; '.join(fams)[:400]}"] if fams else ["Tencent listed no GPU types"]
     # Types listed but not on sale (SOLD_OUT): named so a chip Tencent has but can't rent now is told apart from one
-    # it doesn't have.
-    if out_of := sorted({f"{x.get('InstanceFamily')} ({r})" for r, x in listed if x.get("Status", "SELL") != "SELL"} - {f"{x.get('InstanceFamily')} ({r})" for r, x in gpu_items}):
-        notes.append(f"not on sale: {', '.join(out_of)[:300]}")
+    # it doesn't have. One entry per family with its regions, the table's families first, so none is cut off
+    # (2026-12-15: GT4, the A100, fell past a 300-character cut).
+    sold: dict[str, set[str]] = defaultdict(set)
+    on_sale = {(r, x.get("InstanceFamily")) for r, x in gpu_items}
+    for r, x in listed:
+        if x.get("Status", "SELL") != "SELL" and (r, x.get("InstanceFamily")) not in on_sale:
+            sold[x.get("InstanceFamily") or "?"].add(r)
+    ours = {g.tencent_family for g in settings.gpu_prices.gpus if g.tencent_family}
+    if sold:
+        fams_out = sorted(sold, key=lambda f: (f not in ours, f))
+        notes.append("not on sale: " + "; ".join(f"{f} ({', '.join(sorted(sold[f]))})" for f in fams_out)[:600])
     out = []
     for g in settings.gpu_prices.gpus:
         def mine(x):
