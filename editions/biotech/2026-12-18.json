@@ -1,0 +1,4531 @@
+{
+ "generated_at": "2026-12-18T05:39:54+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Moderna and Merck reported early bladder cancer results for their individualized mRNA vaccine, the FDA approved Novo Nordisk's obesity injection Glemway, and a Lancet study found Tamiflu did not improve ICU flu survival.",
+ "terms": [
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 9,
+   "size": 4,
+   "stories": 3
+  },
+  {
+   "key": "moderna",
+   "label": "Moderna",
+   "outlets": 8,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "merck",
+   "label": "Merck",
+   "outlets": 7,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "ebola",
+   "label": "Ebola",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "novo nordisk",
+   "label": "Novo Nordisk",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "tamiflu",
+   "label": "Tamiflu",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 3,
+   "stories": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "glp-1",
+   "label": "GLP-1",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "mpox",
+   "label": "mpox",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "senate",
+   "label": "Senate",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "wegovy",
+   "label": "Wegovy",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "academia sinica",
+   "label": "Academia Sinica",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "africa cdc",
+   "label": "Africa CDC",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "american heart association",
+   "label": "American Heart Association",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-a32448e6bd",
+   "rank": 1,
+   "momentum": 0.2947,
+   "features": {
+    "outlets": 8,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Moderna and Merck report early trial results for their individualized mRNA cancer vaccine in bladder cancer.",
+   "track": "technical",
+   "summary": {
+    "headline": "Moderna and Merck report early trial results for their individualized mRNA cancer vaccine in bladder cancer.",
+    "track": "technical",
+    "coverage": "Most outlets, in the US, Brazil and the UK, report the early bladder cancer result as promising. STAT, Bloomberg and CNBC keep to the trial data, while Clinical Trials Arena, BioPharma Dive and Exame stress wider promise or market effects.",
+    "frames": [
+     {
+      "frame": "Report early efficacy signals from the trial in measured terms",
+      "outlets": [
+       "Bloomberg",
+       "STAT",
+       "CNBC",
+       "BioPharma Dive"
+      ]
+     },
+     {
+      "frame": "Present the vaccine as showing promise for bladder cancer",
+      "outlets": [
+       "The New York Times",
+       "Semafor",
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Stress promise across several cancer types after a Phase II win",
+      "outlets": [
+       "Clinical Trials Arena"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 8,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 8,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 7,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+       "published_at": "2026-12-17T12:33:02+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "will continue as planned until more data mature"
+       ],
+       "rationale": "Reports early trial results and states that final efficacy data are still pending.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Moderna, Merck vaccine shows ‘early signal’ of activity in bladder cancer",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/moderna-intismeran-autogene-bladder-cancer-interim-analysis/886154",
+       "published_at": "2026-12-17T17:13:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "added billions to both companies' stock prices",
+        "could be useful treating more than just melanoma"
+       ],
+       "rationale": "Emphasizes investor gains and expanded opportunity from an early signal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Merck-Moderna Shot Shows Early Promise in Bladder Cancer",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/merck-moderna-cancer-shot-shows-early-promise-in-bladder-cancer",
+       "published_at": "2026-12-17T11:45:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "showed early signs of helping patients",
+        "boosting the prospects"
+       ],
+       "rationale": "Reports early signs of benefit with cautious wording, though it notes improved prospects positively.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Clinical Trials Arena",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "MSD, Moderna’s cancer vaccine shows multi-indication promise on Phase II UC win",
+       "title_en": null,
+       "url": "https://www.clinicaltrialsarena.com/news/msd-moderna-intismeran-autogene-phase-ii-urothelial-cancer",
+       "published_at": "2026-12-17T14:42:58+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "shows multi-indication promise on Phase II UC win",
+        "follows a landmark victory in adjuvant melanoma"
+       ],
+       "rationale": "Describes a Phase II result as promising and a landmark win, framing it more positively than the phase data alone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Vacina contra o câncer da Moderna e Merck tem resultados iniciais positivos contra tumor de bexiga",
+       "title_en": "Moderna and Merck cancer vaccine shows positive initial results against bladder tumor",
+       "url": "https://exame.com/ciencia/vacina-contra-o-cancer-da-moderna-apresenta-resultados-iniciais-positivos-contra-tumor-de-bexiga",
+       "published_at": "2026-12-17T11:00:16+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "tem resultados iniciais positivos contra tumor de bexiga",
+        "ações da Moderna subiram 25% no pré-mercado"
+       ],
+       "rationale": "Positive initial results are paired with a stock jump, promoting the vaccine's promise.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "An mRNA Vaccine Shows Promise for Bladder Cancer",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/17/business/mrna-cancer-vaccine-bladder-merck-moderna.html",
+       "published_at": "2026-12-17T11:45:04+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "An mRNA Vaccine Shows Promise for Bladder Cancer",
+        "they were so encouraged"
+       ],
+       "rationale": "Frames an early trial analysis as promising and encouraging enough to expand research.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Merck, Moderna tout promising trial result for cancer vaccine",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/17/2026/merck-moderna-tout-promising-trial-result-for-cancer-vaccine",
+       "published_at": "2026-12-17T22:49:49+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "promising trial result for cancer vaccine"
+       ],
+       "rationale": "Headline and summary emphasize a promising result and stock gains for an early-stage cancer vaccine.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna",
+       "published_at": "2026-12-17T11:45:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "shows sign of efficacy in bladder cancer",
+        "preliminary efficacy"
+       ],
+       "rationale": "Reports preliminary results with appropriate hedging.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       5
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "GB",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/merck-moderna-cancer-shot-shows-early-promise-in-bladder-cancer",
+    "title": "Merck-Moderna Shot Shows Early Promise in Bladder Cancer",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Clinical Trials Arena",
+    "MSD",
+    "Merck",
+    "Merck & Co.",
+    "Moderna",
+    "Moderna Inc.",
+    "STAT",
+    "intismeran",
+    "mRNA"
+   ],
+   "terms": [
+    "merck",
+    "moderna"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-22e62c0979",
+   "rank": 2,
+   "momentum": 0.2483,
+   "features": {
+    "outlets": 4,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The FDA approved Novo Nordisk's next-generation obesity injection, Glemway, which combines GLP-1 and amylin, on December 17.",
+   "track": "technical",
+   "summary": {
+    "headline": "The FDA approved Novo Nordisk's next-generation obesity injection, Glemway, which combines GLP-1 and amylin, on December 17.",
+    "track": "technical",
+    "coverage": "US outlets Bloomberg, STAT and CNBC report the approval plainly, and Bloomberg adds that it gives patients a stronger option. South Korea's Chosun Ilbo presents it as the successor to Wegovy and notes the drug's GLP-1 and amylin combination.",
+    "frames": [
+     {
+      "frame": "Report the FDA approval plainly",
+      "outlets": [
+       "STAT",
+       "CNBC"
+      ]
+     },
+     {
+      "frame": "Present the drug as a stronger option for patients wanting more weight loss",
+      "outlets": [
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Cast the drug as Wegovy's successor with a GLP-1 and amylin mechanism",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+       "published_at": "2026-12-17T23:15:12+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "FDA approves Novo's next-generation obesity injection"
+       ],
+       "rationale": "Plain report of an FDA approval with a factual description of the product.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+       "published_at": "2026-12-17T22:22:42+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "received FDA approval, making it the first approved obesity drug"
+       ],
+       "rationale": "Plain reporting of an approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Novo Gets Approval for Stronger Next-Generation Obesity Shot",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/novo-gets-us-approval-for-stronger-next-generation-obesity-shot",
+       "published_at": "2026-12-17T22:12:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "creating a new option for patients who want more weight loss"
+       ],
+       "rationale": "Reports an approval and its benefit with mild positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "노보, 위고비 이을 차세대 비만약 美 허가…GLP-1·아밀린 결합",
+       "title_en": "Novo Nordisk gets US approval for next-generation obesity drug following Wegovy, combining GLP-1 and amylin",
+       "url": "https://www.chosun.com/economy/science/2026/12/18/MQZTCOJTHE2TQNLFMM3TAN3FGI",
+       "published_at": "2026-12-18T05:00:56+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "US approval of a next-generation obesity drug framed as a competitive comeback for Novo Nordisk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway",
+    "title": "STAT+: FDA approves next-generation weight loss treatment from Novo Nordisk",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Eli Lilly",
+    "FDA",
+    "GLP-1",
+    "Glemway",
+    "Mounjaro",
+    "Novo",
+    "Novo Nordisk",
+    "US",
+    "US FDA",
+    "Wegovy",
+    "amylin"
+   ],
+   "terms": [
+    "fda",
+    "glp-1",
+    "novo nordisk",
+    "us",
+    "wegovy"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-83e157c872",
+   "rank": 3,
+   "momentum": 0.2253,
+   "features": {
+    "outlets": 5,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A study in The Lancet finds Tamiflu does not improve survival of critically ill flu patients in intensive care.",
+   "track": "technical",
+   "summary": {
+    "headline": "A study in The Lancet finds Tamiflu does not improve survival of critically ill flu patients in intensive care.",
+    "track": "technical",
+    "coverage": "Most outlets across Europe, Asia, the Americas and the UK report the finding as a failure of the drug in severe cases, and some add that it may be harmful. Brazil's g1 and STAT in the US report it in a more neutral way, and STAT stresses when the drug does work.",
+    "frames": [
+     {
+      "frame": "Stress that Tamiflu fails to help, or may harm, critically ill patients",
+      "outlets": [
+       "The Guardian",
+       "NDTV India",
+       "Le Figaro",
+       "Bloomberg",
+       "Infobae",
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Report the study result plainly, without alarm",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Ask when Tamiflu works, noting it helps early in infection",
+      "outlets": [
+       "STAT"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 5,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 4,
+   "stance": {
+    "-2": 1,
+    "-1": 5,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 5,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Tamiflu no mejora la supervivencia de pacientes con influenza en estado crítico y podría aumentar el riesgo de muerte",
+       "title_en": "Tamiflu does not improve survival of critically ill influenza patients and could increase the risk of death | Healthday",
+       "url": "https://www.infobae.com/salud/2026/12/17/tamiflu-no-mejora-la-supervivencia-de-pacientes-con-influenza-en-estado-critico-y-podria-aumentar-el-riesgo-de-muerte",
+       "published_at": "2026-12-17T12:30:51+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "no mejora la supervivencia",
+        "podría aumentar el riesgo de muerte"
+       ],
+       "rationale": "Reports that Tamiflu fails to improve survival and may raise death risk, strongly questioning its value.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Antivirale per influenza non migliora la sopravvivenza dei pazienti ricoverati",
+       "title_en": "Influenza antiviral does not improve survival of hospitalized patients | Lancet, study on critical cases, 20% of those treated die and 14% of those not treated",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/17/antivirale-per-influenza-non-migliora-la-sopravvivenza-dei-pazienti-ricoverati_cb99ed44-44c5-4943-ae14-7b19b01c9a06.html",
+       "published_at": "2026-12-17T14:08:18+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Antivirale per influenza non migliora la sopravvivenza",
+        "muore il 20% di quelli trattati"
+       ],
+       "rationale": "Questions the value of the antiviral by stating it does not improve survival and citing higher death rates among treated patients.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tamiflu Offers No Survival Benefit for Flu Patients in Intensive Care: Study",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/tamiflu-offers-no-survival-benefit-flu-patients-intensive-care-study",
+       "published_at": "2026-12-17T06:34:10+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "failed to improve survival",
+        "calling into question its routine use"
+       ],
+       "rationale": "Questions the value of Tamiflu based on a negative trial.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Popular anti-flu drug does not improve survival of critically ill patients, study finds",
+       "title_en": null,
+       "url": "https://www.theguardian.com/science/2026/dec/16/tamiflu-influenza-flu-critically-ill-patients-study",
+       "published_at": "2026-12-16T23:30:57+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "does not improve survival in critically ill patients and may even cause…"
+       ],
+       "rationale": "Trial findings question the drug's benefit and suggest possible harm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Le Figaro",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Grippe : le Tamiflu inefficace, voire dangereux dans les formes graves",
+       "title_en": "Flu: Tamiflu ineffective, even dangerous, in severe cases",
+       "url": "https://sante.lefigaro.fr/medecine/grippe-le-tamiflu-inefficace-voire-dangereux-dans-les-formes-graves-20261217",
+       "published_at": "2026-12-17T06:15:00+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tamiflu inefficace, voire dangereux dans les formes graves"
+       ],
+       "rationale": "The headline questions the drug's efficacy and warns it could be harmful in severe cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "ICU में एडमिट फ्लू के गंभीर मरीजों की जान बचाने में असरदार नहीं है टैमीफ्लू, नई स्टडी में खुलासा",
+       "title_en": "Tamiflu not effective for severe flu patients admitted to ICU, new study reveals | Tamiflu Side Effects: Tamiflu not effective in severe flu",
+       "url": "https://ndtv.in/health/popular-anti-flu-drug-tamiflu-does-not-improve-survival-in-critically-ill-flu-patients-new-study-12475761",
+       "published_at": "2026-12-17T03:20:13+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Tamiflu not effective for severe flu patients admitted to ICU"
+       ],
+       "rationale": "Emphasizes the drug's lack of effectiveness in severe cases.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Tamiflu não reduz mortes por gripe grave em pacientes na UTI, aponta estudo publicado na The Lancet",
+       "title_en": "Tamiflu does not reduce deaths from severe flu in ICU patients, study published in The Lancet finds",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/17/tamiflu-nao-reduz-mortes-por-gripe-grave-em-pacientes-na-uti-aponta-estudo-publicado-na-the-lancet.ghtml",
+       "published_at": "2026-12-17T03:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tamiflu não reduz mortes por gripe grave em pacientes na UTI"
+       ],
+       "rationale": "Reports a trial's negative result plainly, without judging it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "When is Tamiflu actually effective? New research puts antiviral to test",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/17/health-news-when-is-tamiflu-actually-effective-its-not-in-the-hospital",
+       "published_at": "2026-12-17T13:22:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tamiflu helps early in flu infection but it isn’t useful once people…"
+       ],
+       "rationale": "Reports study findings on when the antiviral works and does not work, stating limits plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/tamiflu-offers-no-survival-benefit-flu-patients-intensive-care-study",
+    "title": "Tamiflu Offers No Survival Benefit for Flu Patients in Intensive Care: Study",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "18 countries",
+    "Healthday",
+    "Lancet",
+    "Tamiflu",
+    "The Lancet",
+    "oseltamivir"
+   ],
+   "terms": [
+    "tamiflu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-6c3d26c53e",
+   "rank": 4,
+   "momentum": 0.2188,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Vaccine advisory committee selects a new chair who has ties to the anti-vaccine movement, Politico reports.",
+   "track": "political",
+   "summary": {
+    "headline": "Vaccine advisory committee selects a new chair who has ties to the anti-vaccine movement, Politico reports.",
+    "track": "political",
+    "coverage": "Only Politico, a US outlet, covered the story. It stressed the new chair's ties to the anti-vaccine movement.",
+    "frames": [
+     {
+      "frame": "Stress the new chair's anti-vaccine ties and criticize the choice",
+      "outlets": [
+       "Politico"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Politico",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Vaccine advisory committee selects chair with ties to anti-vaccine movement",
+       "title_en": null,
+       "url": "https://www.politico.com/news/2026/12/17/vaccine-advisory-committee-selects-chair-with-ties-to-anti-vaccine-group-01219831",
+       "published_at": "2026-12-17T23:04:34+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "selects chair with ties to anti-vaccine movement"
+       ],
+       "rationale": "Frames the advisory committee choice as alarming for vaccine oversight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Politico",
+    "url": "https://www.politico.com/news/2026/12/17/vaccine-advisory-committee-selects-chair-with-ties-to-anti-vaccine-group-01219831",
+    "title": "Vaccine advisory committee selects chair with ties to anti-vaccine movement",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "vaccine advisory committee"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-b56091b043",
+   "rank": 5,
+   "momentum": 0.19,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Push to cap insulin costs stalls in the Senate during the end-of-year legislative rush",
+   "track": "political",
+   "summary": {
+    "headline": "Push to cap insulin costs stalls in the Senate during the end-of-year legislative rush",
+    "track": "political",
+    "coverage": "Only one outlet, The Hill in the US, covered the story. It reports the stall in the Senate and the year-end scramble.",
+    "frames": [
+     {
+      "frame": "Report the insulin cost cap stalling in the Senate",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls",
+       "published_at": "2026-12-17T20:40:19+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Push to cap insulin costs stalls in Senate"
+       ],
+       "rationale": "Reports a stalled pricing bill, a setback framed as worrying.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6289000-bipartisan-senate-insulin-cap-stalls",
+    "title": "Push to cap insulin costs stalls in Senate amid end-of-year scramble",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Senate",
+    "insulin"
+   ],
+   "terms": [
+    "senate"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-be45af777f",
+   "rank": 6,
+   "momentum": 0.1702,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ebola outbreak in Central Africa has killed about half of confirmed patients in Congo, according to reported figures",
+   "track": "technical",
+   "summary": {
+    "headline": "Ebola outbreak in Central Africa has killed about half of confirmed patients in Congo, according to reported figures",
+    "track": "technical",
+    "coverage": "The story says 5 outlets, but only the listed ones: Nigerian, Swiss, Ghanaian and Turkish outlets all report the outbreak's toll as severe. Most give case and death figures, while BusinessDay stresses fear as the virus nears a large city.",
+    "frames": [
+     {
+      "frame": "Report the death toll and fatality rate in Congo",
+      "outlets": [
+       "Premium Times",
+       "Neue Zürcher Zeitung",
+       "MyJoyOnline",
+       "Anadolu Agency"
+      ]
+     },
+     {
+      "frame": "Stress panic and desperation as Ebola nears a large city",
+      "outlets": [
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 5,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 5,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
+       "published_at": "2026-12-17T23:03:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola has killed more than half of those infected"
+       ],
+       "rationale": "Reports case and death counts plainly, though the outbreak itself is grim.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "In Congo, Ebola inches close to a mega city sparking panic and desperation",
+       "title_en": null,
+       "url": "https://businessday.ng/africa/article/in-congo-ebola-inches-close-to-a-mega-city-sparking-panic-and-desperation",
+       "published_at": "2026-12-17T20:03:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "sparking panic and desperation",
+        "Ebola has marched across"
+       ],
+       "rationale": "Alarming framing of an Ebola outbreak approaching a city.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fatality rate in Congo’s Ebola outbreak reaches 50%",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/fatality-rate-in-congos-ebola-outbreak-reaches-50",
+       "published_at": "2026-12-16T05:02:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Half of all confirmed Ebola patients",
+        "have died"
+       ],
+       "rationale": "Reports a rising Ebola fatality rate, presented as alarming outbreak data.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "DIE NEUESTEN ENTWICKLUNGEN - Ebola-Ausbruch in Zentralafrika: Die Hälfte aller bestätigten Patienten in Kongo ist verstorben",
+       "title_en": "THE LATEST DEVELOPMENTS - Ebola outbreak in Central Africa: Half of all confirmed patients in Congo have died | The World Health Organization (WHO) has declared a health emergency. Infection numbers continue to rise. The most important answers on the",
+       "url": "https://www.nzz.ch/wissenschaft/ebola-ausbruch-in-zentralafrika-mehr-als-300-ebola-tote-in-kongo-erster-fall-in-frankreich-nachgewiesen-ld.10007509",
+       "published_at": "2026-12-15T15:34:29+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Die Hälfte aller bestätigten Patienten in Kongo ist verstorben",
+        "steigen weiterhin an"
+       ],
+       "rationale": "Alarmed coverage of a deadly Ebola outbreak with rising infections.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/932638-ebola-cases-surpass-13000-deaths-hit-6602-across-five-countries.html",
+       "published_at": "2026-12-15T14:04:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries"
+       ],
+       "rationale": "Reports a major outbreak with rising toll, alarming in tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ],
+      [
+       "CH",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
+    "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Africa CDC",
+    "DR Congo",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo",
+    "Ebola",
+    "Kongo",
+    "WHO"
+   ],
+   "terms": [
+    "africa cdc",
+    "ebola"
+   ],
+   "narrative": {
+    "id": "s-be45af777f",
+    "days": 4,
+    "first": "2026-12-15",
+    "last": "2026-12-18",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ],
+    "stance": {
+     "-2": 5,
+     "-1": 0,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": -2.0
+   }
+  },
+  {
+   "id": "s-c5710353b1",
+   "rank": 7,
+   "momentum": 0.1653,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "G2GBIO licensed European rights to its long-acting dementia drug to G.L. Pharma in a deal worth up to $99 million.",
+   "track": "economic",
+   "summary": {
+    "headline": "G2GBIO licensed European rights to its long-acting dementia drug to G.L. Pharma in a deal worth up to $99 million.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the licensing deal as good news for the company. Chosun Ilbo gives the value in won and Korea Biomedical Review gives it in dollars.",
+    "frames": [
+     {
+      "frame": "Present the licensing deal as a positive business win for the Korean biotech",
+      "outlets": [
+       "Chosun Ilbo",
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "지투지바이오, 장기지속형 치매약 유럽 기술수출…최대 1326억원 규모",
+       "title_en": "G2G Bio to export long-acting dementia drug technology to Europe, deal worth up to 132.6 billion won",
+       "url": "https://www.chosun.com/economy/science/2026/12/17/MY2TSYRUGY4TGYJTGI2DKM3CG4",
+       "published_at": "2026-12-17T05:58:12+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "장기지속형 치매약 유럽 기술수출…최대 1326억원 규모"
+       ],
+       "rationale": "Reports a large licensing deal for a dementia drug, framed as a commercial success.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "G2GBIO licenses long-acting dementia drug to G.L. Pharma in deal worth up to $99 million",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34243",
+       "published_at": "2026-12-18T12:51:23+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Korean biotech G2GBIO has licensed European rights"
+       ],
+       "rationale": "Licensing deal reported as a commercial win for a Korean biotech with a large potential payout.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34243",
+    "title": "G2GBIO licenses long-acting dementia drug to G.L. Pharma in deal worth up to $99 million",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Austria",
+    "G.L. Pharma",
+    "G2GBIO",
+    "GB-5001",
+    "ジーエルファーマ",
+    "ジーツージーバイオ",
+    "지엘파마",
+    "지투지바이오"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-7e877f62b7",
+   "rank": 8,
+   "momentum": 0.1637,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US FDA approved Grail's Galleri blood test to screen adults aged 50 and older for multiple cancers.",
+   "track": "technical",
+   "summary": {
+    "headline": "The US FDA approved Grail's Galleri blood test to screen adults aged 50 and older for multiple cancers.",
+    "track": "technical",
+    "coverage": "Most outlets report the approval as a first-of-its-kind milestone, while some US, Italian, Brazilian and Mexican outlets stress doubts about proven patient benefit. Korean and Indian outlets lean toward enthusiasm about detecting around 100 cancers.",
+    "frames": [
+     {
+      "frame": "Report the approval plainly as the first multi-cancer blood test",
+      "outlets": [
+       "STAT",
+       "The Hill",
+       "New York Post",
+       "Semana",
+       "Asharq Al-Awsat (English)",
+       "Sky News Arabia",
+       "g1 (Globo)",
+       "pharmaphorum",
+       "La Tercera",
+       "1News (TVNZ)",
+       "Folha de S.Paulo",
+       "U.S. FDA press releases"
+      ]
+     },
+     {
+      "frame": "Present the approval as a landmark step for early cancer detection",
+      "outlets": [
+       "Gulf News",
+       "Semafor",
+       "Fox News",
+       "Electronic Times (etnews)",
+       "ZDNet Korea",
+       "Rzeczpospolita",
+       "MedTech Dive",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Stress doubts that the test is proven to benefit patients",
+      "outlets": [
+       "The Washington Post",
+       "The New York Times",
+       "ANSA",
+       "El Financiero",
+       "la Repubblica",
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Ask whether healthy people should get the test",
+      "outlets": [
+       "The Hindu"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 7,
+      "0": 10,
+      "1": 13,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 7,
+    "0": 11,
+    "1": 13,
+    "2": 1,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 6,
+    "0": 11,
+    "1": 10,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fda Usa approva primo esame del sangue che individua diversi tipi di tumore",
+       "title_en": "US FDA approves first blood test that detects several types of cancer",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/focus_tumore/2026/12/15/fda-usa-approva-primo-esame-del-sangue-che-individua-diversi_d77a81d2-a015-4d4f-9805-36aabb38b09b.html",
+       "published_at": "2026-12-15T18:42:47+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "I dubbi degli oncologi"
+       ],
+       "rationale": "Notes oncologists' doubts about the blood test's value and cost.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "¿Lo que prometía Theranos? FDA avala prueba de sangre para detectar decenas de tipos de cáncer",
+       "title_en": "Theranos Promise Revisited? FDA Approves Blood Test to Detect Dozens of Cancer Types",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/15/lo-que-prometia-theranos-fda-avala-prueba-de-sangre-para-detectar-decenas-de-tipos-de-cancer",
+       "published_at": "2026-12-16T02:59:39+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "¿Lo que prometía Theranos?",
+        "El sueño de Elizabeth Holmes."
+       ],
+       "rationale": "Framing the approval through Theranos invites doubt about the test's promises.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Exame de sangue de R$ 6.990 busca sinais de dezenas de tipos de câncer; veja como funciona",
+       "title_en": "R$ 6,990 blood test looks for signs of dozens of cancer types; see how it works | The Galleri test can identify signs of different tumors, but has not yet demonstrated the ability to reduce mortality from the",
+       "url": "https://exame.com/ciencia/exame-de-sangue-de-r-6-990-busca-sinais-de-dezenas-de-tipos-de-cancer-veja-como-funciona",
+       "published_at": "2026-12-16T10:39:01+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "ainda não demonstrou capacidade de reduzir a mortalidade"
+       ],
+       "rationale": "Notes the test lacks evidence of reducing mortality, questioning its value.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+       "published_at": "2026-12-15T18:03:58+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Many cancer specialists say it has not been proven to benefit patients."
+       ],
+       "rationale": "Approval is reported alongside specialists' doubts about proven patient benefit.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Fda approva test su sangue per trovare 100 tipi di tumore. Ma gli esperti sono dubbiosi",
+       "title_en": "FDA approves blood test to detect 100 types of cancer, but experts are doubtful",
+       "url": "https://www.repubblica.it/salute/2026/12/16/news/fda_approva_test_su_sangue_per_trovare_100_tipi_di_tumore_ma_gli_esperti_sono_dubbiosi-425799472",
+       "published_at": "2026-12-16T10:30:46+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "ma gli esperti sono dubbiosi",
+        "non è ancora dimostrato che salvi vite"
+       ],
+       "rationale": "Headline and summary question the test's evidence and its ability to save lives.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approved a blood test that screens for several cancers. Should you get it?",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers",
+       "published_at": "2026-12-15T17:58:03+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "a divided FDA advisory panel voted to affirm that the Galleri test…"
+       ],
+       "rationale": "Emphasizes a divided panel and questions whether patients should take the test.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "MX",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "FDA aprova exame de sangue que detecta sinais precoces de câncer; teste já é oferecido no Brasil",
+       "title_en": "FDA approves blood test that detects early signs of cancer; test is already offered in Brazil",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/fda-aprova-exame-de-sangue-que-detecta-sinais-precoces-de-cancer-teste-ja-e-oferecido-no-brasil.shtml",
+       "published_at": "2026-12-16T19:15:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "aprovou, nesta terça-feira (15), um exame de sangue"
+       ],
+       "rationale": "Plainly reports an FDA approval without evaluating it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "FDA aprova 1º exame de sangue que busca dezenas de tipos de câncer; no Brasil, teste está disponível na rede privada por R$ 6,9 mil",
+       "title_en": "FDA approves first blood test that screens for dozens of cancer types; in Brazil, test is available in private network for R$ 6.9 thousand",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/16/fda-aprova-1o-exame-de-sangue-que-busca-dezenas-de-tipos-de-cancer-no-brasil-teste-esta-disponivel-na-rede-privada-por-r-69-mil.ghtml",
+       "published_at": "2026-12-16T08:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "FDA aprova 1º exame de sangue que busca dezenas de tipos de…"
+       ],
+       "rationale": "Plain report of an FDA approval and its availability price.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "La FDA aprueba el primer examen de sangre para detectar varios tipos de cáncer: quiénes deberían realizarlo",
+       "title_en": "FDA approves first blood test to detect several types of cancer: who should take it",
+       "url": "https://www.latercera.com/tendencias/noticia/la-fda-aprueba-el-primer-examen-de-sangre-para-detectar-varios-tipos-de-cancer-quienes-deberian-realizarlo",
+       "published_at": "2026-12-16T13:32:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "por qué los expertos piden cautela"
+       ],
+       "rationale": "Reports the approval while noting experts urge caution.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves blood test that can detect more than 50 types of cancer",
+       "title_en": null,
+       "url": "https://nypost.com/2026/12/15/health/fda-approves-blood-test-that-can-detect-dozens-of-types-of-cancer",
+       "published_at": "2026-12-15T20:41:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The FDA approved Galleri, which uses a simple blood draw"
+       ],
+       "rationale": "Plain factual reporting of an approval.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Blood test to check for cancer in healthy people approved in US",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/17/blood-test-to-check-for-cancer-in-healthy-people-approved-in-us",
+       "published_at": "2026-12-16T17:00:51+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Blood test to check for cancer in healthy people approved in US",
+        "screens for dozens of types of cancer from a single sample"
+       ],
+       "rationale": "Plain reporting of an approval and what the test does, with no hype.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pharmaphorum",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves Grail's Galleri as first multi-cancer test",
+       "title_en": null,
+       "url": "https://pharmaphorum.com/news/fda-approves-grails-galleri-first-multi-cancer-test",
+       "published_at": "2026-12-16T10:09:21+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "FDA approves Grail's Galleri as first multi-cancer test"
+       ],
+       "rationale": "Plain report of an FDA approval with no judgement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Estados Unidos aprobó análisis de sangre que puede detectar múltiples tipos de cáncer",
+       "title_en": "United States approves blood test that can detect multiple types of cancer",
+       "url": "https://www.semana.com/mundo/articulo/estados-unidos-aprobo-analisis-de-sangre-que-puede-detectar-multiples-tipos-de-cancer/202603",
+       "published_at": "2026-12-16T02:35:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "aprobó análisis de sangre que puede detectar múltiples tipos de cáncer"
+       ],
+       "rationale": "Plain report of an approval.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Sky News Arabia",
+       "country": "AE",
+       "kind": "news",
+       "lang": "ar",
+       "title": "بعينة دم واحدة.. أميركا تقر اختبارا لرصد عشرات السرطانات",
+       "title_en": "With one blood sample.. America approves a test to detect dozens of cancers | The US Food and Drug Administration on Tuesday approved the Galleri blood test to detect indicators of multiple cancer types before symptoms appear, becoming the first test of its kind to receive",
+       "url": "https://www.skynewsarabia.com/technology/1911567-%D8%A8%D8%B9%D9%8A%D9%86%D8%A9-%D8%AF%D9%85-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%82%D8%B1-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%84%D8%B1%D8%B5%D8%AF-%D8%B9%D8%B4%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D8%B1%D8%B7%D8%A7%D9%86%D8%A7%D8%AA",
+       "published_at": "2026-12-16T07:09:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "أميركا تقر اختبارا لرصد عشرات السرطانات"
+       ],
+       "rationale": "Factual report of the FDA approving a multi-cancer blood test.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Il Sole 24 Ore",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Tumori, arriva il prelievo del sangue per scovarli: promesse e limiti del test approvato negli Usa",
+       "title_en": "Tumors, blood test arrives to detect them: promises and limits of test approved in the US",
+       "url": "https://www.ilsole24ore.com/art/tumori-arriva-prelievo-sangue-scovarli-promesse-e-limiti-test-approvato-usa-AJJv5EpC",
+       "published_at": "2026-12-17T21:03:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "promesse e limiti del test approvato negli Usa"
+       ],
+       "rationale": "Notes both promises and limits of the approved blood test.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test",
+       "published_at": "2026-12-15T20:37:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "FDA approves first-of-its-kind blood test",
+        "granted approval to Galleri"
+       ],
+       "rationale": "Plain announcement of a regulatory approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Grail's Galleri Becomes First Multi-Cancer Blood Test to Win US Approval",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5353223",
+       "published_at": "2026-12-16T06:09:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Becomes First Multi-Cancer Blood Test to Win US Approval"
+       ],
+       "rationale": "Reports a regulatory approval milestone in a positive but plain way.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "피 검사 만으로 암 100종 찾는다…美 FDA, 다중 암 혈액검사 최초 승인",
+       "title_en": "Blood test can detect about 100 cancers... US FDA approves first multi-cancer blood test",
+       "url": "https://www.etnews.com/20261216000270",
+       "published_at": "2026-12-16T04:51:38+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "별다른 증상이 없는 사람에게서도 암의 징후를 발견할 수 있다는 점에서 기대를 모으고…",
+        "낮은 정확도로 인해 전문가들의 의견이 엇갈리고 있다"
+       ],
+       "rationale": "Presents the multi-cancer test as promising while noting expert doubts about accuracy, leaning optimistic.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "U.S. FDA press releases",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "First FDA Approval for Multi-Cancer Detection Blood Test for Adults Aged 50 and Older",
+       "title_en": null,
+       "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+       "published_at": "2026-12-15T16:37:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "First FDA Approval for Multi-Cancer Detection Blood Test"
+       ],
+       "rationale": "Reports a regulatory approval plainly with scope limits stated, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
+       "published_at": "2026-12-15T23:02:51+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "FDA's landmark approval of Galleri follows trials of more than 175,000 adults"
+       ],
+       "rationale": "Reports a regulatory approval with trial scale and detection rate stated, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "US approves a blood test that spots early signs of cancers",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/americas/us-approves-a-blood-test-that-spots-early-signs-of-cancers-2-1.500785222",
+       "published_at": "2026-12-15T19:20:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "US approves a blood test that spots early signs of cancers"
+       ],
+       "rationale": "Reports an FDA approval of a diagnostic test in plain terms, mildly positive about the new capability.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MedTech Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Grail’s multi-cancer blood test lands FDA approval",
+       "title_en": null,
+       "url": "https://www.medtechdive.com/news/grails-multi-cancer-blood-test-lands-fda-approval/886042",
+       "published_at": "2026-12-16T16:12:40+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Approval of the test, which aims to improve early detection of cancer…"
+       ],
+       "rationale": "Reports an FDA approval, calling it a landmark moment with mild positivity.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "अब एक ब्लड टेस्ट से 100 तरह के कैंसर का चलेगा पता! FDA ने दी Galleri टेस्ट को मंजूरी, जानें कैसे करता है काम",
+       "title_en": "Now a single blood test can detect 100 types of cancer! FDA approves Galleri test, know how it works | FDA Cancer Test",
+       "url": "https://ndtv.in/health/galleri-blood-test-detects-100-types-of-cancer-fda-approval-how-it-works-12475627",
+       "published_at": "2026-12-17T04:40:04+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "अब एक ब्लड टेस्ट से 100 तरह के कैंसर का चलेगा पता!"
+       ],
+       "rationale": "Headline promotes the test as detecting 100 cancer types, a claim larger than typical evidence suggests.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Jedno pobranie krwi, sygnały około 100 nowotworów. FDA zatwierdziła pierwszy taki test",
+       "title_en": "One blood draw, signals for about 100 cancers. FDA approved the first such test",
+       "url": "https://www.rp.pl/profilaktyka/art45645471-jedno-pobranie-krwi-sygnaly-okolo-100-nowotworow-fda-zatwierdzila-pierwszy-taki-test",
+       "published_at": "2026-12-16T12:15:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "FDA zatwierdziła pierwszy taki test",
+        "Badanie nie zastępuje jednak innych badań przesiewowych."
+       ],
+       "rationale": "Reports the FDA approval plainly and notes the test does not replace other screening.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "US approves blood test to detect cancer",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/15/2026/us-approves-blood-test-to-detect-cancer",
+       "published_at": "2026-12-15T22:12:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The test, from healthcare company Grail, scans blood for small traces of…"
+       ],
+       "rationale": "Reports a US approval of a blood cancer test plainly with mild positivity.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "피 한 방울로 100가지 암 조기 포착…美 FDA, 혈액검사 승인",
+       "title_en": "One drop of blood to detect 100 types of cancer early: US FDA approves blood test | ZDNet Korea",
+       "url": "https://zdnet.co.kr/view?no=20261216162547",
+       "published_at": "2026-12-16T08:01:07+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "FDA가 여러 종류의 암을 한 번에 선별할 수 있도록",
+        "양성 반응이 나온 경우에는"
+       ],
+       "rationale": "Reports FDA approval of a multi-cancer blood test and explains how positive results are handled.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       4
+      ],
+      [
+       "KR",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "PL",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "Reason",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "The FDA Just Approved a Blood Test That Can Detect More Than 50 Cancers",
+       "title_en": null,
+       "url": "https://reason.com/2026/12/17/the-fda-just-approved-a-blood-test-that-can-detect-more-than-50-cancers",
+       "published_at": "2026-12-17T17:16:09+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The FDA Just Approved a Blood Test That Can Detect More Than…",
+        "a powerful adjunct to standard recommended cancer screening tests"
+       ],
+       "rationale": "Enthusiastic framing of a newly approved cancer blood test.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: FDA grants broad approval to Grail’s cancer detection blood test",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/15/fda-grants-broad-approval-to-grail-cancer-detection-blood-test",
+       "published_at": "2026-12-15T16:45:31+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "FDA grants broad approval to Grail’s cancer detection blood test"
+       ],
+       "rationale": "Plain report of a first-ever approval of a multi-cancer screening test, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/the-fda-just-approved-a-blood-test-that-can-look-for-cancer-in-healthy-people-should-you-get-one/article71822857.ece",
+       "published_at": "2026-12-16T13:03:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Study finding reported plainly as research news without overstated claims.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "New York Post",
+    "url": "https://nypost.com/2026/12/15/health/fda-approves-blood-test-that-can-detect-dozens-of-types-of-cancer",
+    "title": "FDA approves blood test that can detect more than 50 types of cancer",
+    "official": false
+   },
+   "items": 35,
+   "entities": [
+    "AP통신",
+    "America",
+    "Austria",
+    "Binghamton University",
+    "Brasil",
+    "EGFR",
+    "Elizabeth Holmes",
+    "Estados Unidos",
+    "F.D.A.",
+    "FDA",
+    "GRAIL",
+    "Galleri",
+    "Grail",
+    "Stati Uniti",
+    "Theranos",
+    "US",
+    "US FDA",
+    "USA",
+    "ZDNet Korea",
+    "interleukin-6",
+    "أميركا",
+    "갤러리(Galleri)"
+   ],
+   "terms": [
+    "brasil",
+    "fda",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-21be1a23e1",
+   "rank": 9,
+   "momentum": 0.1635,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Africa CDC's director general said its directly managed funds rose from $52m to $463m, two days after Ghana's pledge.",
+   "track": "economic",
+   "summary": {
+    "headline": "Africa CDC's director general said its directly managed funds rose from $52m to $463m, two days after Ghana's pledge.",
+    "track": "economic",
+    "coverage": "Two African outlets covered it, each from a different angle. Ghana's MyJoyOnline reported a presidential pledge, while Nigeria's Premium Times reported Africa CDC's funding growth.",
+    "frames": [
+     {
+      "frame": "Report Ghana's $1m pledge and call for regional health cooperation",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     },
+     {
+      "frame": "Report the rise in Africa CDC's directly managed funds plainly",
+      "outlets": [
+       "Premium Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Africa CDC increases directly managed funds from $52m to $463m – DG",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/933268-africa-cdc-increases-directly-managed-funds-from-52m-to-463m-dg.html",
+       "published_at": "2026-12-17T20:59:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Africa CDC increases directly managed funds from $52m to $463m"
+       ],
+       "rationale": "Neutral reporting of a funding and governance change.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mahama pledges $1m to Africa CDC’s West Africa centre, urges ECOWAS-AES health cooperation",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/mahama-pledges-1m-to-africa-cdcs-west-africa-centre-urges-ecowas-aes-health-cooperation",
+       "published_at": "2026-12-15T12:35:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "has pledged $1 million on behalf of Ghana",
+        "calling for stronger health cooperation between ECOWAS"
+       ],
+       "rationale": "Reports a funding pledge and call for cooperation in a positive, factual way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/mahama-pledges-1m-to-africa-cdcs-west-africa-centre-urges-ecowas-aes-health-cooperation",
+    "title": "Mahama pledges $1m to Africa CDC’s West Africa centre, urges ECOWAS-AES health cooperation",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Africa CDC",
+    "ECOWAS",
+    "Ghana",
+    "John Dramani Mahama",
+    "Mahama",
+    "Mr Kaseya",
+    "Western Africa Regional Coordinating Centre"
+   ],
+   "terms": [
+    "africa cdc"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e666bc2241",
+   "rank": 10,
+   "momentum": 0.1591,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "HLB subsidiary Elevar launched its bile duct cancer drug in the United States on December 18, the company said.",
+   "track": "economic",
+   "summary": {
+    "headline": "HLB subsidiary Elevar launched its bile duct cancer drug in the United States on December 18, the company said.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the launch plainly, citing the company's announcement. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the US launch of the bile duct cancer drug plainly",
+      "outlets": [
+       "Electronic Times (etnews)",
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "HLB 자회사 엘레바, 담관암 신약 '리픽투' 美 공식 출시",
+       "title_en": "HLB subsidiary Elevar launches bile duct cancer drug 'Lifitu' officially in US",
+       "url": "https://www.etnews.com/20261218000153",
+       "published_at": "2026-12-18T01:05:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "공식 출시했다고 18일 밝혔다"
+       ],
+       "rationale": "Factual announcement of a US drug launch and distribution setup.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34238",
+       "published_at": "2026-12-18T10:27:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "is now commercially available in the United States"
+       ],
+       "rationale": "Factual report of a commercial launch following FDA approval.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34238",
+    "title": "HLB’s Elevar launches bile duct cancer drug Lyrfigtu in US",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Elevar Therapeutics",
+    "FDA",
+    "HLB",
+    "Lyrfigtu",
+    "lirafugratinib",
+    "리라푸그라티닙",
+    "리픽투",
+    "미국"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-8db2787fc8",
+   "rank": 11,
+   "momentum": 0.1491,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Researchers report discovering a new antibiotic in soil that targets the bacteria causing tuberculosis, published in Nature.",
+   "track": "technical",
+   "summary": {
+    "headline": "Researchers report discovering a new antibiotic in soil that targets the bacteria causing tuberculosis, published in Nature.",
+    "track": "technical",
+    "coverage": "Both outlets report the discovery as a straightforward science item. ANSA in Italy stresses the antibiotic's strength and possible use against other superbugs, while Asharq Al-Awsat in Saudi Arabia notes the Canadian soil source.",
+    "frames": [
+     {
+      "frame": "Stress the antibiotic's potency and wider superbug potential",
+      "outlets": [
+       "ANSA"
+      ]
+     },
+     {
+      "frame": "Report the find and its Canadian soil origin plainly",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Scoperto nel suolo potentissimo antibiotico, efficace contro tubercolosi",
+       "title_en": "Powerful antibiotic discovered in soil, effective against tuberculosis | Nature, and potentially against other superbugs",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/17/scoperto-nel-suolo-potentissimo-antibiotico-efficace-contro-tubercolosi_39d60e5e-9760-4d39-aa44-ff9280e6575d.html",
+       "published_at": "2026-12-17T14:08:20+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "potentissimo antibiotico",
+        "potenzialmente contro altri superbatteri"
+       ],
+       "rationale": "Describes the antibiotic as very powerful and potentially effective against other superbugs, beyond what the discovery alone shows.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "New Antibiotic Found in Canadian Soil Targets Bacteria that Causes Tuberculosis",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5353873",
+       "published_at": "2026-12-17T16:10:56+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "New Antibiotic Found in Canadian Soil Targets Bacteria"
+       ],
+       "rationale": "Presents a discovery as a promising breakthrough with an upbeat headline.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Asharq Al-Awsat (English)",
+    "url": "https://english.aawsat.com/node/5353873",
+    "title": "New Antibiotic Found in Canadian Soil Targets Bacteria that Causes Tuberculosis",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Canada",
+    "Italia",
+    "Nature",
+    "tubercolosi",
+    "tuberculosis"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-71b750ce4b",
+   "rank": 12,
+   "momentum": 0.1473,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The WHO is monitoring PJ.2.1, a new COVID-19 variant nicknamed Perijove, which has been detected in about 18 to 21 countries.",
+   "track": "technical",
+   "summary": {
+    "headline": "The WHO is monitoring PJ.2.1, a new COVID-19 variant nicknamed Perijove, which has been detected in about 18 to 21 countries.",
+    "track": "technical",
+    "coverage": "Most outlets explain the variant and its spread, with a mix of neutral explainers and more cautionary pieces, notably in Europe, Brazil and Qatar. Asian outlets mostly report local case counts or the absence of cases, while the Ghanaian outlet turns to COVID recovery in general.",
+    "frames": [
+     {
+      "frame": "Explain the variant and what is known, in neutral terms",
+      "outlets": [
+       "The Hindu",
+       "The Hill",
+       "El Financiero"
+      ]
+     },
+     {
+      "frame": "Stress spread, transmissibility and rising case numbers as a warning",
+      "outlets": [
+       "Semana",
+       "Al Jazeera",
+       "Exame",
+       "la Repubblica",
+       "Le Figaro",
+       "IOL"
+      ]
+     },
+     {
+      "frame": "Report local case counts or the absence of cases",
+      "outlets": [
+       "Taipei Times",
+       "Dawn",
+       "Antara",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Look past the variant to long-term recovery from COVID-19",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 8,
+      "0": 18,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 8,
+    "0": 18,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 6,
+    "0": 8,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread",
+       "published_at": "2026-12-07T20:17:46+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "The latest fast-growing COVID-19 variant has been detected"
+       ],
+       "rationale": "Factual reporting on a new variant spread, mildly alerting in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Nova variante da Covid-19 pode ser mais transmissível; entenda o que muda",
+       "title_en": "New Covid-19 variant may be more transmissible; here's what changes | Doctors in the United States report an increase in cases amid low vaccination uptake and the approach of winter in the Northern Hemisphere",
+       "url": "https://exame.com/ciencia/nova-variante-da-covid-19-pode-ser-mais-transmissivel-entenda-o-que-muda",
+       "published_at": "2026-12-09T12:05:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Nova variante da Covid-19 pode ser mais transmissível",
+        "em meio à baixa adesão à vacinação"
+       ],
+       "rationale": "Reports a more transmissible variant and low vaccination uptake with some concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "New Covid-19 variant PJ.2.1 detected in 18 countries: what travellers need to know",
+       "title_en": null,
+       "url": "https://iol.co.za/sundayindependent/lifestyle/2026-12-05-new-covid-19-variant-pj21-detected-in-18-countries-what-travellers-need-to-know",
+       "published_at": "2026-12-05T10:28:48+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "New Covid-19 variant PJ.2.1 detected in 18 countries"
+       ],
+       "rationale": "Alerts travellers to a new variant with precautions, worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Le Figaro",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Covid-19 : qu’est-ce que le nouveau variant «Perijove» dont les cas augmentent en France ?",
+       "title_en": "Covid-19: what is the new \"Perijove\" variant whose cases are rising in France?",
+       "url": "https://sante.lefigaro.fr/social/sante-publique/covid-19-qu-est-ce-que-le-nouveau-variant-perijove-dont-les-cas-augmentent-en-france-20261211",
+       "published_at": "2026-12-11T15:31:06+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "alerte sur la progression d’un nouveau variant"
+       ],
+       "rationale": "Reports a public health alert about a rising variant, mildly worried in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "The Second Epidemic: What COVID-19 never told us about recovery",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/the-second-epidemic-what-covid-19-never-told-us-about-recovery",
+       "published_at": "2026-12-17T10:35:32+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "What COVID-19 never told us about recovery",
+        "a second, quieter epidemic"
+       ],
+       "rationale": "Critically frames the aftermath of pandemic measures as a second epidemic.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Covid, identikit della nuova variante Perijove: quanto cresce e quali sono i sintomi",
+       "title_en": "Covid: profile of the new Perijove variant, how fast it spreads and its symptoms",
+       "url": "https://www.repubblica.it/salute/2026/12/09/news/covid_nuova_variante_perijove_sintomi-425783014",
+       "published_at": "2026-12-09T15:19:12+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Avanza negli Stati Uniti e in Europa, è sotto osservazione",
+        "Ha un’alta capacità di contagio"
+       ],
+       "rationale": "Warns about a spreading variant with alarm-leaning quotes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semana",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante del covid-19 llega a 21 países: ¿qué se sabe, cuáles son los riesgos y qué advierte la OMS?",
+       "title_en": "New COVID-19 Variant Reaches 21 Countries: What Is Known, What the Risks Are, and What Does the WHO Warn?",
+       "url": "https://www.semana.com/salud/articulo/nueva-variante-del-covid-19-llega-a-21-paises-que-se-sabe-cuales-son-los-riesgos-y-que-advierte-la-oms/202647",
+       "published_at": "2026-12-02T15:29:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "qué advierte la OMS"
+       ],
+       "rationale": "Reports spread of a COVID variant and WHO warnings, raising some concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "CO",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "IT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indonesia detects no cases of PJ.2.1 COVID-19 variant: Ministry",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/448175/indonesia-detects-no-cases-of-pj21-covid-19-variant-ministry",
+       "published_at": "2026-12-07T12:10:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "no cases of the COVID-19 PJ.2.1 variant have been detected"
+       ],
+       "rationale": "Plain ministry statement reporting absence of cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "No case of new Covid-19 variant 'Perijove' detected in Pakistan so far: NIH",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2049639/no-case-of-new-covid-19-variant-perijove-detected-in-pakistan-so-far-nih",
+       "published_at": "2026-12-07T10:30:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "No case of a new coronavirus variant"
+       ],
+       "rationale": "Plain statement that no cases were detected.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Nueva variante de COVID-19, ‘hija’ de ómicron: ¿Hay casos en México y cuáles son los síntomas?",
+       "title_en": "New COVID-19 variant, 'daughter' of omicron: Are there cases in Mexico and what are the symptoms? | The WHO is monitoring PJ.2.1, known as 'Perijove', a new COVID-19 variant related to",
+       "url": "https://www.elfinanciero.com.mx/salud/2026/12/05/nueva-variante-de-covid-19-hija-de-omicron-hay-casos-en-mexico-y-cuales-son-los-sintomas",
+       "published_at": "2026-12-05T23:04:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "La OMS mantiene bajo vigilancia a PJ.2.1"
+       ],
+       "rationale": "Plain reporting that WHO is monitoring a new COVID variant.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Only 1 new case of Covid-19 subvariant Perijove detected",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/nation/2026/12/13/only-1-new-case-of-covid-19-subvariant-perijove-detected",
+       "published_at": "2026-12-13T08:20:26+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Only 1 new case of Covid-19 subvariant Perijove detected"
+       ],
+       "rationale": "Reports case count and health minister's statement plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "Taiwan reports its first case of PJ.2.1 COVID-19",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868925",
+       "published_at": "2026-12-05T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Taiwan reports its first case of PJ.2.1 COVID-19"
+       ],
+       "rationale": "Plain report of a first detected case.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New COVID-19 variant Perijove is spreading in US: What to know",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6258270-new-covid-19-variant-perijove-what-to-know",
+       "published_at": "2026-12-04T17:46:15+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "but so far, it does not appear to cause more severe illness"
+       ],
+       "rationale": "Plain reporting with reassuring factual limits stated.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is PJ.2.1, or ‘Perijove’, the new Covid-19 variant? | Explained",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/what-is-pj21-or-perijove-the-new-covid-19-variant-explained/article71776645.ece",
+       "published_at": "2026-12-04T13:02:39+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "under WHO monitoring with low global risk"
+       ],
+       "rationale": "Plain reporting of a variant under monitoring with low stated risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MX",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "TW",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/dailynews/news/2026-12-15-health-department-says-new-covid-19-variant-does-not-pose-greater-risk",
+    "title": "Health Department says new Covid-19 variant does not pose greater risk",
+    "official": false
+   },
+   "items": 29,
+   "entities": [
+    "Burioni",
+    "COVID-19",
+    "Canada",
+    "Covid-19",
+    "David Kershenobich",
+    "Department of Health",
+    "Dzulkefly Ahmad",
+    "Estados Unidos",
+    "Europa",
+    "France",
+    "Health Department",
+    "Health Ministry",
+    "Hemisfério Norte",
+    "India",
+    "Indonesia",
+    "México",
+    "National Institute for Communicable Diseases",
+    "National Institutes of Health",
+    "OMS",
+    "PJ.2.1",
+    "Pakistan",
+    "Perijove",
+    "Pregliasco",
+    "Salim Abdool Karim",
+    "Salud",
+    "Santé publique France",
+    "South Africa",
+    "Stati Uniti",
+    "Taiwan",
+    "Tulio de Oliveira",
+    "U.S.",
+    "US",
+    "WHO",
+    "World Health Organisation",
+    "covid-19",
+    "ómicron"
+   ],
+   "terms": [
+    "us"
+   ],
+   "narrative": {
+    "id": "s-71b750ce4b",
+    "days": 16,
+    "first": "2026-12-02",
+    "last": "2026-12-17",
+    "outlets": 14,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.2
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.33
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 8,
+     "0": 18,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -0.26
+   }
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 21.0992,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 8,
+  "items": [
+   {
+    "id": "s-be45af777f",
+    "headline": "Ebola cases pass 13,000 and deaths reach 6,602 across five countries, as reported on 15 December 2026.",
+    "first": "2026-12-15",
+    "last": "2026-12-18",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 4,
+    "mean": -2.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "biotech",
+    "stance": {
+     "-2": 5,
+     "-1": 0,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-5cd5909623",
+    "headline": "Outlets worldwide mark World AIDS Day on 1 December with reports on HIV treatment, late diagnosis and funding cuts.",
+    "first": "2026-11-25",
+    "last": "2026-12-17",
+    "days": 23,
+    "covered": 18,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 33,
+    "countries": 21,
+    "mean": -0.31,
+    "first_mean": -0.33,
+    "last_mean": -1.0,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 7,
+     "-1": 25,
+     "0": 17,
+     "1": 18,
+     "2": 0,
+     "unclear": 13,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 9,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 23,
+      "mean": -0.27
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-71b750ce4b",
+    "headline": "The WHO is monitoring the Covid-19 variant PJ.2.1, nicknamed Perijove, which has been detected in more than a dozen countries.",
+    "first": "2026-12-02",
+    "last": "2026-12-17",
+    "days": 16,
+    "covered": 15,
+    "streak": 14,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 14,
+    "mean": -0.26,
+    "first_mean": 0.0,
+    "last_mean": -0.33,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 0,
+     "-1": 8,
+     "0": 18,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.2
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.33
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.34,
+   "technical": -0.14,
+   "political": -1.5,
+   "economic": 0.33
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-18",
+  "outlets": 17,
+  "places": {
+   "North America": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.39,
+     "technical": 0.5,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-18",
+  "at": "2026-12-19T05:43:39+00:00"
+ }
+}
