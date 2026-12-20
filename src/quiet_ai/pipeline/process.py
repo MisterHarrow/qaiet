@@ -7,7 +7,7 @@ from datetime import datetime, timedelta
 
 from quiet_ai.config import ROOT, Settings, SourcesConfig
 from quiet_ai.llm.client import LLM
-from quiet_ai.pipeline import classify, cluster, edition, embed, energy_data, food_data, gap, gpu_prices, model_prices, momentum, narratives, relevance, sentiment, summarize
+from quiet_ai.pipeline import classify, cluster, edition, embed, energy_data, food_data, gap, gpu_prices, harnesses, model_prices, momentum, narratives, relevance, sentiment, summarize
 from quiet_ai.regions import REGIONS
 from quiet_ai.store.db import Store, iso
 
@@ -157,6 +157,7 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
     food_block = food_data.block(store, settings) if desk == settings.food_data.desk else None
     prices_block = model_prices.block(store, settings) if desk == "ai" else None
     gpu_block = gpu_prices.block(store, settings) if desk == "ai" else None
+    harness_block = harnesses.block(store, settings) if desk == "ai" else None
     rising_all = edition.rising_views(store, sources, [(v.period, v.rising) for v in views.values()], now) if builders else []
     out = []
     for v in views.values():
@@ -175,6 +176,8 @@ def build_editions(store: Store, settings: Settings, sources: SourcesConfig, now
             ed["model_prices"] = prices_block
         if gpu_block:
             ed["gpu_prices"] = gpu_block
+        if harness_block:
+            ed["harnesses"] = harness_block
         days = view_days[v.period.key]
         values = sentiment.period_value(hist, days)
         latest = hist["all"][-1]["date"] if hist.get("all") else None

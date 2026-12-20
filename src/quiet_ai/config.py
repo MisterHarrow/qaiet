@@ -420,6 +420,16 @@ class ModelPricesSettings(_Model):
     arena_top: int = 10        # the "Arena top 10" section: the leaderboard's best models, one row per model
 
 
+class HarnessesSettings(_Model):
+    """The AI desk's coding-agent harnesses (pipeline/harnesses.py): the Harness Leaderboard on Hugging Face
+    (Apache-2.0), three keyless requests per publish. No model calls."""
+    enabled: bool = True
+    cells_url: str = "https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/results/cells.csv"
+    models_url: str = "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/models.json"
+    harnesses_url: str = "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json"
+    top: int = 10              # harnesses shown, by average score over the models
+
+
 class GpuMachine(_Model):
     label: str            # short, e.g. "H100"
     name: str = ""        # shown on hover, e.g. "NVIDIA H100 SXM (8 per machine)"
@@ -602,6 +612,7 @@ class Settings(_Model):
     food_data: FoodDataSettings = Field(default_factory=FoodDataSettings)
     model_prices: ModelPricesSettings = Field(default_factory=ModelPricesSettings)
     gpu_prices: GpuPricesSettings = Field(default_factory=GpuPricesSettings)
+    harnesses: HarnessesSettings = Field(default_factory=HarnessesSettings)
     desks: list[DeskSettings] = Field(default_factory=lambda: [DeskSettings(key="ai", label="AI", name="AI", builders=True)])
 
     @property

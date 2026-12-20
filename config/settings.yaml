@@ -310,6 +310,17 @@ food_data:
   points: 12
   change_weeks: 4
 
+harnesses:
+  # The AI desk's "Coding-agent harnesses" (pipeline/harnesses.py): the Harness Leaderboard on Hugging Face
+  # (harness-hub, Apache-2.0) runs the same open models in many coding-agent harnesses on Terminal-Bench 2.1 and
+  # DeepSWE. Three keyless requests per publish via qa data: the board's open results (cells.csv, rebuilt every
+  # release) and, from the Space's repository, its model and harness lists (names, makers, deprecated models).
+  enabled: true
+  cells_url: https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/results/cells.csv
+  models_url: https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/models.json
+  harnesses_url: https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json
+  top: 10                         # harnesses shown, by average score over the models (each model's efforts first)
+
 model_prices:
   # The AI desk's "Model prices" (pipeline/model_prices.py): each company's newest models with their API price per
   # million input and output tokens, from OpenRouter's model list (keyless, one request per publish; usually the

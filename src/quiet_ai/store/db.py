@@ -248,6 +248,25 @@ CREATE TABLE IF NOT EXISTS model_rankings (
     PRIMARY KEY (board, date, name)
 );
 
+-- The Harness Leaderboard (pipeline/harnesses.py): one row per harness, model and effort per release of the board.
+CREATE TABLE IF NOT EXISTS harness_board (
+    release      TEXT NOT NULL,   -- the board's release, e.g. 0.1.20
+    harness      TEXT NOT NULL,   -- the board's key, e.g. claude-code
+    model        TEXT NOT NULL,   -- Hugging Face id, e.g. zai-org/GLM-5.3-Flash
+    effort       TEXT NOT NULL,   -- low | high | max | default
+    harness_name TEXT NOT NULL,   -- Claude Code
+    vendor       TEXT,
+    model_name   TEXT NOT NULL,   -- GLM-5.3-Flash
+    score        REAL NOT NULL,   -- share of tasks solved, averaged over the benchmarks (the board's macro)
+    ci_low       REAL,
+    ci_high      REAL,
+    rank         INTEGER NOT NULL, -- among the harnesses for this model and effort; tied harnesses share a rank
+    deprecated   INTEGER NOT NULL DEFAULT 0,
+    rates        TEXT,            -- JSON {benchmark: pass rate}
+    updated_at   TEXT NOT NULL,
+    PRIMARY KEY (release, harness, model, effort)
+);
+
 -- The AI desk's GPU prices (pipeline/gpu_prices.py): per day, provider and GPU, the cheapest region's price.
 CREATE TABLE IF NOT EXISTS gpu_prices (
     day          TEXT NOT NULL,

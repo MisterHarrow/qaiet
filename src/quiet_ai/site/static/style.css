@@ -710,6 +710,15 @@ summary:hover { color: var(--ink); }
   .arena-podium { grid-template-columns: 1fr; }
   .arena-t thead th:nth-child(3), .arena-t td.co, .arena-t thead th:nth-child(5), .arena-t tbody td:nth-child(5) { display: none; }
 }
+/* Coding-agent harnesses (2026-12-20): the Arena section's layout; on phones the per-model table keeps its best harness. */
+.hb-t td:nth-child(6) { text-align: left; white-space: nowrap; }
+.hb-t thead th:nth-child(6), .hb-m thead th:nth-child(2), .hb-m thead th:nth-child(3) { text-align: left; }
+.harnesses .arena-podium .lbl { text-transform: none; }
+@media (max-width: 38rem) {
+  .hb-t thead th:nth-child(6), .hb-t tbody td:nth-child(6) { display: none; }
+  .hb-m td.co, .hb-m thead th:nth-child(3) { display: table-cell; }
+  .hb-m thead th:nth-child(5), .hb-m tbody td:nth-child(5), .hb-m thead th:nth-child(6), .hb-m tbody td:nth-child(6) { display: none; }
+}
 /* GPU rent at the bottom (2026-12-08): its statistics like the model prices', then the tabs. */
 .gpu-prices .strip-lead { margin-top: 0.3rem; }
 .gpu-prices .strip-sub { margin: 0; font-size: 0.78rem; }
