@@ -267,6 +267,22 @@ CREATE TABLE IF NOT EXISTS harness_board (
     PRIMARY KEY (release, harness, model, effort)
 );
 
+-- Apple's App Store charts (pipeline/app_charts.py): one row per day, storefront, chart and rank; a later fetch the
+-- same day replaces that day's chart.
+CREATE TABLE IF NOT EXISTS app_charts (
+    day          TEXT NOT NULL,   -- Stockholm date
+    storefront   TEXT NOT NULL,   -- cn
+    chart        TEXT NOT NULL,   -- top-free | top-paid
+    rank         INTEGER NOT NULL,
+    app_id       TEXT NOT NULL,   -- App Store ID
+    name         TEXT NOT NULL,   -- as the chart gives it, e.g. 千问 - 阿里AI助手
+    developer    TEXT,
+    released     TEXT,            -- the app's first release date
+    url          TEXT,
+    updated_at   TEXT NOT NULL,
+    PRIMARY KEY (day, storefront, chart, rank)
+);
+
 -- The AI desk's GPU prices (pipeline/gpu_prices.py): per day, provider and GPU, the cheapest region's price.
 CREATE TABLE IF NOT EXISTS gpu_prices (
     day          TEXT NOT NULL,

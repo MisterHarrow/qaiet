@@ -321,6 +321,49 @@ harnesses:
   harnesses_url: https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json
   top: 10                         # harnesses shown, by average score over the models (each model's efforts first)
 
+app_charts:
+  # The AI desk's "What China installs" (pipeline/app_charts.py; docs/china-app-layer-plan.md, step 1, 2026-12-20):
+  # Apple's App Store charts for the China storefront, from Apple's keyless marketing feed (rss.marketingtools.apple.com;
+  # 100 rows at most, free and paid only, no grossing chart). One request per chart per publish via qa data, a daily
+  # snapshot (app_charts table). No model calls: which apps are AI, and what for, is the hand-kept list below
+  # (sorting by a model would be a paid step: Benjamin's decision). An unlisted app with AI in its name shows as "not sorted yet" and the run log names it.
+  enabled: true
+  storefront: cn
+  charts: [top-free, top-paid]
+  limit: 100
+  move_days: 7
+  trend_days: 30
+  # tier native: built around AI; branded: an older app that now leads with AI in its App Store name.
+  # use: assistant, creation, office, search, health, drama, recording, companion, education, payments.
+  # ids are App Store IDs (quoted). An entry without ids is matched by names instead: the start of a chart name's
+  # first part (before " - "), for apps not seen in a chart yet; add the ID once one shows.
+  apps:
+  - {ids: ["6466733523"], en: Qwen, maker: Alibaba, use: assistant}
+  - {ids: ["6459478672"], en: Doubao, maker: ByteDance, use: assistant}
+  - {ids: ["6737597349"], en: DeepSeek, maker: DeepSeek, use: assistant}
+  - {names: [元宝, 腾讯元宝], en: Yuanbao, maker: Tencent, use: assistant}
+  - {names: [Kimi], en: Kimi, maker: Moonshot AI, use: assistant}
+  - {names: [文小言], en: Wenxiaoyan, maker: Baidu, use: assistant}
+  - {names: [智谱清言], en: ChatGLM, maker: Zhipu, use: assistant}
+  - {ids: ["6761374913"], en: WorkBuddy, maker: Tencent, use: office, note: "An AI agent for office work"}
+  - {ids: ["6743828427"], en: Afu, maker: Ant Group, use: health, note: "An AI health assistant"}
+  - {ids: ["6503676563"], en: Jimeng, maker: ByteDance, use: creation, note: "AI images and video"}
+  - {names: [可灵], en: Kling, maker: Kuaishou, use: creation, note: "AI video"}
+  - {names: [海螺], en: Hailuo, maker: MiniMax, use: creation, note: "AI video"}
+  - {names: [星野], en: Xingye, maker: MiniMax, use: companion, note: "AI characters to talk to"}
+  - {names: [猫箱], en: Maoxiang, maker: ByteDance, use: companion, note: "AI characters to talk to"}
+  - {names: [豆包爱学], en: Doubao Aixue, maker: ByteDance, use: education}
+  - {ids: ["6745890963"], en: Hongguo Manju, maker: ByteDance, use: drama, note: "Comic dramas, most of them made with AI"}
+  - {ids: ["6810959713"], en: CLIFF, maker: Netty, use: drama, note: "AI-made short dramas"}
+  - {ids: ["6822574853"], en: Xiao'er, use: recording, note: "An Apple Watch recorder with an AI agent (paid)"}
+  - {ids: ["6814210373"], en: Auday, use: recording, note: "An all-day AI recorder on Apple Watch (paid)"}
+  - {ids: ["1458072671"], en: Jianying (CapCut), maker: ByteDance, use: creation, tier: branded}
+  - {ids: ["1160172628"], en: Quark, maker: Alibaba, use: search, tier: branded}
+  - {ids: ["370139302"], en: QQ Browser, maker: Tencent, use: search, tier: branded}
+  - {ids: ["382201985"], en: Baidu, maker: Baidu, use: search, tier: branded}
+  - {ids: ["599852710"], en: WPS Office, maker: Kingsoft, use: office, tier: branded}
+  - {ids: ["333206289"], en: Alipay, maker: Ant Group, use: payments, tier: branded}
+
 model_prices:
   # The AI desk's "Model prices" (pipeline/model_prices.py): each company's newest models with their API price per
   # million input and output tokens, from OpenRouter's model list (keyless, one request per publish; usually the

@@ -710,6 +710,20 @@ summary:hover { color: var(--ink); }
   .arena-podium { grid-template-columns: 1fr; }
   .arena-t thead th:nth-child(3), .arena-t td.co, .arena-t thead th:nth-child(5), .arena-t tbody td:nth-child(5) { display: none; }
 }
+/* What China installs (2026-12-20): the Arena section's layout; apps link to their App Store page, the English gloss
+   beside the Chinese name. On phones the maker goes (arena-t) but the move stays. */
+.app-charts .arena-podium .lbl { text-transform: none; }
+.app-charts .arena-podium .sub .spark-mini { vertical-align: middle; margin-left: 0.3rem; }
+.ac-t tbody th a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.ac-t tbody th a:hover { text-decoration-color: currentColor; }
+.ac-t .en { font-size: 0.8rem; color: var(--muted); }
+.ac-t thead th:nth-child(4) { text-align: left; }
+.ac-t td.use { font: 0.8rem/1.3 var(--sans); text-align: left; white-space: normal; }
+.ac-t .tag { font: 0.66rem/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.ac-t + .section-note { margin-top: 0.5rem; }
+@media (max-width: 38rem) {
+  .ac-t thead th:nth-child(5), .ac-t tbody td:nth-child(5) { display: table-cell; }
+}
 /* Coding-agent harnesses (2026-12-20): the Arena section's layout; on phones the per-model table keeps its best harness. */
 .hb-t td:nth-child(6) { text-align: left; white-space: nowrap; }
 .hb-t thead th:nth-child(6), .hb-m thead th:nth-child(2), .hb-m thead th:nth-child(3) { text-align: left; }

@@ -20,7 +20,7 @@ from quiet_ai.llm.client import LLM
 from quiet_ai.pipeline import archive
 from quiet_ai.pipeline import sentiment as sentiment_mod
 from quiet_ai.pipeline import edition as edition_mod
-from quiet_ai.pipeline import energy_data, food_data, gpu_prices, harnesses, model_prices
+from quiet_ai.pipeline import app_charts, energy_data, food_data, gpu_prices, harnesses, model_prices
 from quiet_ai.pipeline import momentum
 from quiet_ai.pipeline import narratives as narratives_mod
 from quiet_ai.pipeline import stories as story_views
@@ -314,7 +314,8 @@ def _desk_data(store: Store, ctx: Context) -> str:
             f"food: {food_data.update(store, ctx.http, ctx.settings, ctx.now)}; "
             f"models: {model_prices.update(store, ctx.http, ctx.settings, ctx.now)}; "
             f"GPUs: {gpu_prices.update(store, ctx.http, ctx.settings, ctx.now)}; "
-            f"harnesses: {harnesses.update(store, ctx.http, ctx.settings, ctx.now)}")
+            f"harnesses: {harnesses.update(store, ctx.http, ctx.settings, ctx.now)}; "
+            f"app charts: {app_charts.update(store, ctx.http, ctx.settings, ctx.now)}")
 
 
 @app.command()

@@ -429,6 +429,52 @@
 </section>
 {% endif %}
 
+{% set ac = e.app_charts or {} %}
+{% if ac.apps %}
+{# What China installs (pipeline/app_charts.py; 2026-12-20): AI apps on Apple's App Store chart for China,
+   sorted by a hand-kept list (settings app_charts.apps). Figures, not news: never labeled, never in the index. Ink only. #}
+{% macro ac_move(a, since) %}{% if not since %}{% elif a.new %}new{% elif a.was and a.was != a.rank %}{{ "↑" if a.was > a.rank else "↓" }}{{ (a.was - a.rank)|abs }}{% else %}–{% endif %}{% endmacro %}
+{% macro ac_row(a, since) %}
+        <tr><td class="rk">{{ a.rank }}</td>
+          <th scope="row"><a href="{{ a.url }}" title="{{ a.name }}{% if a.note %} · {{ a.note }}{% endif %}">{{ a.head }}</a>{% if a.en and a.en not in a.head %} <span class="en">{{ a.en }}</span>{% endif %}</th>
+          <td class="co">{{ a.maker or "–" }}</td>
+          <td class="use">{% if a.tier == "unsorted" %}<span class="tag">not sorted yet</span>{% else %}{{ a.use_label }}{% if a.tier == "branded" %} <span class="tag" title="An older app that now leads with AI in its name">AI-branded</span>{% endif %}{% endif %}</td>
+          {% if since %}<td>{{ ac_move(a, since) }}</td>{% endif %}</tr>
+{% endmacro %}
+<section class="arena app-charts" aria-labelledby="ac-h">
+  <h2 id="ac-h">What China installs</h2>
+  <p class="section-note">AI apps among the top {{ ac.size }} {{ ac.label }} iPhone apps on Apple's App Store in China, {{ ac.day|day_label }}: {{ ac.native }} {{ "is" if ac.native == 1 else "are" }} built around AI{% if ac.branded %}, and {{ ac.branded }} older {{ "app now leads" if ac.branded == 1 else "apps now lead" }} with AI in {{ "its" if ac.branded == 1 else "their" }} name{% endif %}. The chart ranks recent downloads, not how much an app is used. Which apps count, and what they are for, is our own hand-kept list.</p>
+  <ol class="arena-podium">
+    <li><span class="lbl">Built around AI</span><span class="fig">{{ (ac.share * 100)|round(1)|replace(".0", "") }}%</span><span class="sub">{{ ac.native }} of the top {{ ac.size }}{% if ac.trend|length > 1 %} {{ ac.trend|price_spark("Share of the chart built around AI", unit="%", what="share", tip_unit="%") }}{% endif %}</span></li>
+    {% set top = ac.apps|first %}
+    <li><span class="lbl">Highest · #{{ top.rank }}</span><span class="fig">{{ top.head }}</span><span class="sub">{{ [top.en if top.en not in top.head else "", top.maker, top.use_label if top.use_label.startswith("AI") else top.use_label|lower]|select|join(" · ") }}</span></li>
+    {% if ac.uses %}{% set u = ac.uses|sort(attribute="count", reverse=True)|first %}
+    <li><span class="lbl">Most common use</span><span class="fig">{{ u.label }}</span><span class="sub">{{ u.apps|join(", ") }}</span></li>
+    {% endif %}
+  </ol>
+  <table class="mp arena-t ac-t">
+    <thead><tr><th scope="col">#</th><th scope="col">App</th><th scope="col">Maker</th><th scope="col">Use</th>{% if ac.since %}<th scope="col" title="Since {{ ac.since|day_label }}">Move</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for a in ac.apps %}{{ ac_row(a, ac.since) }}{% endfor %}
+    </tbody>
+  </table>
+  {% if ac.since %}<p class="section-note">Moves since {{ ac.since|day_label }}.{% if ac.left %} Out of the top {{ ac.size }} since then: {% for a in ac.left %}{{ a.head }}{% if a.en and a.en not in a.head %} ({{ a.en }}){% endif %}, #{{ a.was }} then{% if not loop.last %}; {% endif %}{% endfor %}.{% endif %}</p>{% endif %}
+  {% set pd = ac.second %}
+  {% if pd and pd.apps %}
+  <details class="arena-fold">
+    <summary>{{ pd.label|capitalize }} apps: {{ pd.apps|length }} AI in the top {{ pd.size }}</summary>
+    <table class="mp arena-t ac-t">
+      <thead><tr><th scope="col">#</th><th scope="col">App</th><th scope="col">Maker</th><th scope="col">Use</th></tr></thead>
+      <tbody>
+        {% for a in pd.apps %}{{ ac_row(a, None) }}{% endfor %}
+      </tbody>
+    </table>
+  </details>
+  {% endif %}
+  <p class="section-note">Data: Apple's App Store charts, China storefront, from its <a href="{{ ac.feed_url }}">marketing feed</a>, read each morning.</p>
+</section>
+{% endif %}
+
 {% set ar = (e.model_prices or {}).get("arena") or {} %}
 {% if ar.top %}
 {# The arena's best models (Benjamin, 2026-12-08): the top three always, all ten in a fold (a <details>, so it works
