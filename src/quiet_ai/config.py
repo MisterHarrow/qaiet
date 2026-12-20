@@ -427,7 +427,7 @@ class HarnessesSettings(_Model):
     cells_url: str = "https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/results/cells.csv"
     models_url: str = "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/models.json"
     harnesses_url: str = "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json"
-    top: int = 10              # harnesses shown, by average score over the models
+    top: int = 5               # harnesses shown, by average score over the models
 
 
 class GpuMachine(_Model):
