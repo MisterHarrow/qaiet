@@ -1,0 +1,4627 @@
+{
+ "generated_at": "2026-12-19T05:43:39+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "A coal mine explosion in eastern India killed 42 people with more missing, Brent crude fell nearly 5% to about $86 a barrel, and Houthis attacked a Saudi power plant.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 14,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 11,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 10,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 8,
+   "size": 3
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 7,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 7,
+   "size": 3
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 7,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 6,
+   "size": 3
+  },
+  {
+   "key": "texas",
+   "label": "Texas",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 5,
+   "size": 2
+  },
+  {
+   "key": "south korea",
+   "label": "South Korea",
+   "outlets": 5,
+   "size": 2,
+   "stories": 3
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "middle east",
+   "label": "Middle East",
+   "outlets": 4,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "stegra",
+   "label": "Stegra",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "uk",
+   "label": "UK",
+   "outlets": 4,
+   "size": 2
+  },
+  {
+   "key": "brent",
+   "label": "Brent",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-e2c2b56f94",
+   "rank": 1,
+   "momentum": 0.3109,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A methane explosion at a coal mine in eastern India has killed 42 people, with other workers still missing.",
+   "track": "technical",
+   "summary": {
+    "headline": "A methane explosion at a coal mine in eastern India has killed 42 people, with other workers still missing.",
+    "track": "technical",
+    "coverage": "Early reports from Austria and South Africa describe the blast and the first casualty counts. Later outlets in Malaysia, Pakistan and France stress the rising toll, while France 24 and India's Scroll.in widen the story to the human cost and safety record of India's coal industry.",
+    "frames": [
+     {
+      "frame": "Report the rising death toll and fading hopes for trapped workers",
+      "outlets": [
+       "Daily Maverick",
+       "IOL",
+       "Free Malaysia Today",
+       "Dawn"
+      ]
+     },
+     {
+      "frame": "Report the explosion plainly as breaking news",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Frame the blast as the human cost of India's coal expansion",
+      "outlets": [
+       "France 24"
+      ]
+     },
+     {
+      "frame": "Link the deaths to weak regulation and dangerous mines behind green energy claims",
+      "outlets": [
+       "Scroll.in"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 7,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 7,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "One dead, 50 feared trapped after coal mine explosion in eastern India",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-14-one-dead-50-feared-trapped-after-coal-mine-explosion-in-eastern-india",
+       "published_at": "2026-12-14T08:49:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "One dead, 50 feared trapped after coal mine explosion"
+       ],
+       "rationale": "Reports a deadly mine explosion with workers trapped, alarming event reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "India mine blast toll hits 42, fears grow for missing workers",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2052109/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers",
+       "published_at": "2026-12-18T07:12:46+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "death toll from a coal mine explosion in India rose",
+        "fears grow for missing workers"
+       ],
+       "rationale": "Reports a deadly mine disaster with rising toll and fears for trapped workers, conveying alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "India coal mine blast kills 42 as hopes fade for trapped workers",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/india-coal-mine-blast-kills-42-as-hopes-fade-for-trapped-workers",
+       "published_at": "2026-12-18T06:38:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "as hopes fade for trapped workers"
+       ],
+       "rationale": "Reports deaths and fading hopes for trapped miners, conveying grave concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "The human cost of India’s growing coal industry",
+       "title_en": null,
+       "url": "https://www.france24.com/en/asia-pacific/20261218-the-human-cost-of-india-s-growing-coal-industry",
+       "published_at": "2026-12-18T19:27:44+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "A tragedy at a mine that has so far led to the…"
+       ],
+       "rationale": "Highlights deadly mining conditions and harm to vulnerable workers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Coal mine explosion death toll rises to 18 as 40 miners remain missing",
+       "title_en": null,
+       "url": "https://iol.co.za/news/world/2026-12-16-coal-mine-explosion-death-toll-rises-to-18-as-40-miners-remain-missing",
+       "published_at": "2026-12-16T07:43:38+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "death toll from a methane gas explosion",
+        "extreme heat, toxic fumes, and fading hopes for survivors"
+       ],
+       "rationale": "Reports a deadly mine explosion with rising death toll and grim survival outlook, strongly alarming in wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Explosion in indischer Kohlegrube",
+       "title_en": "Explosion at Indian coal mine",
+       "url": "https://orf.at/stories/3450940",
+       "published_at": "2026-12-13T18:03:46+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Explosion in indischer Kohlegrube"
+       ],
+       "rationale": "Reports a mine explosion, a harmful event stated plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Behind India’s green energy shine, deadly coal mines and the bodies of poor workers",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097849/behind-indias-green-energy-shine-deadly-coal-mines-and-the-bodies-of-poor-workers",
+       "published_at": "2026-12-19T03:30:02+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "cleared the way for the opening of dangerous mines",
+        "disregard for the lives of the poor"
+       ],
+       "rationale": "Strongly critical of state approval of coal mines and worker safety, calling for stricter oversight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       2
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052109/india-mine-blast-toll-hits-42-fears-grow-for-missing-workers",
+    "title": "India mine blast toll hits 42, fears grow for missing workers",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "Chinakuri No. 3 underground coal mine",
+    "Chinakuri coal mine",
+    "Chinakuri mine",
+    "Coal India Ltd",
+    "India",
+    "West Bengal",
+    "coal mine"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-68a51a1679",
+   "rank": 2,
+   "momentum": 0.2581,
+   "features": {
+    "outlets": 5,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brent crude fell nearly 5% to about $86 a barrel on December 11, its lowest since August.",
+   "track": "economic",
+   "summary": {
+    "headline": "Brent crude fell nearly 5% to about $86 a barrel on December 11, its lowest since August.",
+    "track": "economic",
+    "coverage": "Most outlets, in the US, Europe, Africa, Asia and the Gulf, report the price moves plainly, citing US supply and Hormuz disruption. A few European and African outlets stress the Hormuz blockade, a coming surplus or a supply slump.",
+    "frames": [
+     {
+      "frame": "Report the oil price moves plainly with market data",
+      "outlets": [
+       "OilPrice.com",
+       "CNBC",
+       "Dagens industri",
+       "MyJoyOnline",
+       "RTÉ",
+       "TASS",
+       "La Tercera",
+       "Observador",
+       "ECO",
+       "RNZ",
+       "Bangkok Post",
+       "Antara",
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Say rising US supply offsets Hormuz disruption and Gulf exports recover",
+      "outlets": [
+       "CNA",
+       "The National",
+       "Breitbart",
+       "Nairametrics",
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Stress the Hormuz blockade, surplus forecasts and supply shortfalls behind prices",
+      "outlets": [
+       "Xataka",
+       "Het Financieele Dagblad",
+       "Libération",
+       "BusinessDay",
+       "The Straits Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 13,
+      "-1": 22,
+      "0": 33,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 3,
+   "stance": {
+    "-2": 13,
+    "-1": 22,
+    "0": 33,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 10,
+    "0": 12,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Global oil supply slump in November on Middle East shrinking output",
+       "title_en": null,
+       "url": "https://businessday.ng/energy/oilandgas/article/global-oil-supply-slump-in-november-on-middle-east-shrinking-output",
+       "published_at": "2026-12-12T13:40:30+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Global oil supply fell by 2.3 million barrels per day"
+       ],
+       "rationale": "Reports a sharp supply decline, framed around shortage risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Het Financieele Dagblad",
+       "country": "NL",
+       "kind": "news",
+       "lang": "nl",
+       "title": "Analisten: overschot op oliemarkt in 2027, Brent kan terug naar $60 per vat",
+       "title_en": "Analysts: surplus in oil market in 2027, Brent could return to $60 per barrel | Analysts expect extra supply from America and the Middle East, plus falling demand, to structurally pressure the oil price in the coming period",
+       "url": "https://fd.nl/financiele-markten/1621691/analisten-overschot-op-oliemarkt-in-2027-brent-kan-terug-naar-60-per-vat",
+       "published_at": "2026-12-08T13:13:37+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "overschot op oliemarkt in 2027",
+        "de olieprijs de komende tijd structureel onder druk zet"
+       ],
+       "rationale": "Frames an oil surplus and falling prices as pressure on the market, a bearish outlook for producers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Baisse du prix du baril malgré le maintien du blocus d’Ormuz : le paradoxe du marché du pétrole",
+       "title_en": "Oil price falls despite continued Hormuz blockade: the paradox of the oil market",
+       "url": "https://www.liberation.fr/international/baisse-du-prix-du-baril-malgre-le-maintien-du-blocus-dormuz-le-paradoxe-du-marche-du-petrole-20261209_6SAZARLLNRET5J2A4Q5FC7LGHE",
+       "published_at": "2026-12-09T05:35:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Alors que les attaques contre des navires se sont multipliées",
+        "le paradoxe du marché du pétrole"
+       ],
+       "rationale": "Describes Hormuz attacks and an oil market paradox, leaning toward concern about supply disruption.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Straits Times",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil rebounds from four-month lows on fear of more Houthi attacks",
+       "title_en": null,
+       "url": "https://www.straitstimes.com/business/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks",
+       "published_at": "2026-12-14T02:45:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil rebounds from four-month lows on fear of more Houthi attacks"
+       ],
+       "rationale": "Price movement tied to conflict fears, with a mildly worried undertone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "El petróleo puede bajar de precio y la gasolina seguir cara: Ormuz ha cambiado las reglas del mercado energético",
+       "title_en": "Oil prices may fall while gasoline stays expensive: Hormuz has changed the rules of the energy market | It is common that, when we talk about oil prices, we automatically think of the Brent barrel. This benchmark crude price, extracted from the North Sea",
+       "url": "https://www.xataka.com/energia/petroleo-puede-bajar-precio-gasolina-seguir-cara-ormuz-ha-cambiado-reglas-mercado-energetico",
+       "published_at": "2026-12-01T18:30:30+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Ormuz ha cambiado las reglas del mercado energético",
+        "la gasolina seguir cara"
+       ],
+       "rationale": "Frames fuel prices as staying high due to Hormuz disruption, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "NL",
+       1
+      ],
+      [
+       "SG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Rebounds on US Inventory Draw, Shipping Tensions",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5353255",
+       "published_at": "2026-12-16T07:26:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil Rebounds on US Inventory Draw, Shipping Tensions"
+       ],
+       "rationale": "Plain market report of price movement with no judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indonesia sets November crude price at US$95.11 per barrel",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/449939/indonesia-sets-november-crude-price-at-us9511-per-barrel",
+       "published_at": "2026-12-14T11:51:19+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "dropped by 18.88 percent in November 2026"
+       ],
+       "rationale": "Reports a monthly crude benchmark price change in factual terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bangkok Post",
+       "country": "TH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Declining risk premium hits oil",
+       "title_en": null,
+       "url": "https://www.bangkokpost.com/business/general/3372000/declining-risk-premium-hits-oil",
+       "published_at": "2026-12-13T23:21:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil futures fell to their lowest level since August last week"
+       ],
+       "rationale": "Plain market reporting of a price decline with stated causes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Drop as U.S. Production Makes Up for Strait of Hormuz Shortages",
+       "title_en": null,
+       "url": "https://www.breitbart.com/economy/2026/12/04/oil-prices-drop-as-u-s-production-makes-up-for-strait-of-hormuz-shortages",
+       "published_at": "2026-12-04T23:40:45+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Industry analysts credited surging U.S. supplies for bringing prices down"
+       ],
+       "rationale": "Plain market reporting on oil prices falling due to U.S. output.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/oil-extends-decline-rising-us-supply-offsets-middle-east-disruptions-6603811",
+       "published_at": "2026-12-04T04:43:31+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil extends decline as rising US supply offsets Middle East disruptions"
+       ],
+       "rationale": "Descriptive market report of falling oil prices.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "U.S. crude oil posts biggest monthly loss since March 2020",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+       "published_at": "2026-11-30T12:36:13+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "on track to fall about 20% in November"
+       ],
+       "rationale": "Factual price movement reported without evaluation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Oljepriset backar något – efter två dagars lyft",
+       "title_en": "Oil price eases slightly – after two days of gains",
+       "url": "https://www.di.se/live/oljepriset-backar-nagot-efter-tva-dagars-lyft",
+       "published_at": "2026-12-03T06:34:06+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Världsmarknadspriset på råolja dämpas något"
+       ],
+       "rationale": "Plain market reporting of a small price move.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Ativo do dia: Petróleo tomba mais de 6% para mínimos de agosto",
+       "title_en": "Asset of the day: Oil plunges more than 6% to August lows | The Brent North Sea asset. It is the benchmark oil for transactions in the commodity in Europe and Portugal. The contract value of the commodity is set based on the",
+       "url": "https://eco.sapo.pt/2026/12/11/ativo-do-dia-petroleo-tomba-mais-de-6-para-minimos-de-agosto",
+       "published_at": "2026-12-11T17:29:24+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Petróleo tomba mais de 6% para mínimos de agosto"
+       ],
+       "rationale": "Factual market report on an oil price drop with no evaluative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Precios del petróleo se hunden y el Brent quiebra los US$ 90",
+       "title_en": "Oil prices plunge and Brent breaks US$90 | The barrel falls almost 5% in both New York and London. Political turns in the US and Israel fuel expectations of easing with",
+       "url": "https://www.latercera.com/pulso/noticia/precios-del-petroleo-se-hunden-brent-quiebra-90-dolares",
+       "published_at": "2026-12-11T10:41:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "El barril cae casi 5% tanto en Nueva York como en Londres"
+       ],
+       "rationale": "Factual market report of a price drop tied to political developments.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions",
+       "published_at": "2026-12-04T04:27:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil prices were little changed on Friday"
+       ],
+       "rationale": "Market report on oil prices with balanced description of supply and risk.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices sink below $86 as Middle East exports surge",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/11/oil-prices-sink-below-86-as-middle-east-exports-surge",
+       "published_at": "2026-12-11T12:47:33+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil prices have fallen below $86 per barrel"
+       ],
+       "rationale": "Plain market reporting on oil price movement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Petróleo cai quase 5% com expectativa de alívio no conflito",
+       "title_en": "Oil falls almost 5% on expectations of easing in the conflict | Around 09:10 in mainland Portugal, the price of a barrel of Brent, for February delivery, was down 4.61%, at 86.02",
+       "url": "https://observador.pt/2026/12/11/expectativas-de-alivio-no-conflito-no-medio-oriente-levam-a-queda-de-quase-5-do-petroleo",
+       "published_at": "2026-12-11T11:34:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Por volta das 09h10 em Portugal continental, o preço do barril de…"
+       ],
+       "rationale": "Plain market report of a price move with no judgment on it.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
+       "published_at": "2026-11-30T06:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Crude oil prices were set for a monthly loss"
+       ],
+       "rationale": "Descriptive market report of oil price movements.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RNZ",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Falling oil prices signal relief for Christmas holiday roadie",
+       "title_en": null,
+       "url": "https://www.rnz.co.nz/news/business/3180551/falling-oil-prices-signal-relief-for-christmas-holiday-roadie",
+       "published_at": "2026-12-12T00:21:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Falling oil prices signal relief for Christmas holiday roadie"
+       ],
+       "rationale": "Factual reporting of falling oil prices with mild relief framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil extends decline",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1208/1602098-oil-extends-decline",
+       "published_at": "2026-12-08T08:43:36+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fell for a fourth straight session today"
+       ],
+       "rationale": "Plain market report on oil price movement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Brent slides below $89 per barrel on London’s ICE",
+       "title_en": null,
+       "url": "https://tass.com/economy/2232213",
+       "published_at": "2026-12-10T03:02:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Brent lost 0.84%, trading at $88.95 per barrel"
+       ],
+       "rationale": "Routine market price update reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices edge lower as rising US supply offsets Strait of Hormuz disruption",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption",
+       "published_at": "2026-12-04T07:45:50+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices edge lower as rising US supply offsets Strait of Hormuz…"
+       ],
+       "rationale": "Plain market reporting of price movement without judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       3
+      ],
+      [
+       "PT",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "ID",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "SG",
+       1
+      ],
+      [
+       "TH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices plunge as Gulf exports recover despite tanker attacks",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/oil-prices-plunge-as-gulf-exports-recover-despite-tanker-attacks-1.500780399",
+       "published_at": "2026-12-11T14:13:35+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Oil prices plunge as Gulf exports recover"
+       ],
+       "rationale": "Reports falling prices and recovering exports, a mildly positive plain tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium",
+    "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+    "official": false
+   },
+   "items": 71,
+   "entities": [
+    "Amerika",
+    "Amérique",
+    "Angola",
+    "Brent",
+    "Brent crude",
+    "China",
+    "Dangote",
+    "Djibouti",
+    "EE.UU.",
+    "Egypt",
+    "Europa",
+    "Fed",
+    "Golfe",
+    "Gulf",
+    "Hormuz",
+    "Houthi",
+    "Houthis",
+    "ICE",
+    "ICICI Bank",
+    "IEA",
+    "Indonesia",
+    "Intercontinental Exchange",
+    "International Energy Agency",
+    "Iran",
+    "Iraq",
+    "Irán",
+    "Israel",
+    "London",
+    "Londres",
+    "Mar del Norte",
+    "Midden-Oosten",
+    "Middle East",
+    "Murban",
+    "Nairametrics",
+    "Nordsjöoljan",
+    "Nueva York",
+    "OPEC",
+    "OPEC+",
+    "Oil",
+    "Ormuz",
+    "Persian Gulf",
+    "Portugal",
+    "Revolutionary Guards Navy",
+    "Saudi Arabia",
+    "Strait of Hormuz",
+    "Sverige",
+    "U.S.",
+    "US",
+    "US Federal Reserve",
+    "United States",
+    "WTI",
+    "Washington",
+    "West Texas",
+    "West Texas Intermediate",
+    "Yemeni Houthis"
+   ],
+   "terms": [
+    "brent",
+    "china",
+    "iran",
+    "middle east",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-68a51a1679",
+    "days": 19,
+    "first": "2026-11-30",
+    "last": "2026-12-18",
+    "outlets": 23,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.2
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 7,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.56
+     }
+    ],
+    "stance": {
+     "-2": 13,
+     "-1": 22,
+     "0": 33,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -0.68
+   }
+  },
+  {
+   "id": "s-d418b20535",
+   "rank": 3,
+   "momentum": 0.2564,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited outage, according to the Saudi Energy Ministry",
+   "track": "political",
+   "summary": {
+    "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited outage, according to the Saudi Energy Ministry",
+    "track": "political",
+    "coverage": "Outlets in Russia, Qatar, the UAE and Malaysia report the attack on the Jazan power plant, mostly as a plain news item with the outage and lack of casualties noted. OilPrice.com in the US instead reports the Houthi claim of attacks on two Saudi oil refineries.",
+    "frames": [
+     {
+      "frame": "Report the power plant attack and its limited outage plainly",
+      "outlets": [
+       "TASS",
+       "The National",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Place the attack within the Iran war and oil price gains",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Report the Houthi claim of strikes on two refineries",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 4,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region",
+       "published_at": "2026-12-17T03:55:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region"
+       ],
+       "rationale": "Reports an attack causing power outages, a failure with harm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran war live: Oil prices extend gains on Hormuz tanker attacks",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+       "published_at": "2026-12-17T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "sparks a limited outage with no casualties reported"
+       ],
+       "rationale": "Reports a limited power plant attack and outage plainly, with some alarm in the wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi serang stesen elektrik di Jazan, Arab Saudi",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/19/houthi-serang-stesen-elektrik-di-jazan-arab-saudi",
+       "published_at": "2026-12-19T01:14:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Serangan udara itu mengenai menyebabkan kebakaran"
+       ],
+       "rationale": "Reports an air attack causing a fire at a power station, a negative event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+       "title_en": null,
+       "url": "https://tass.com/world/2236555",
+       "published_at": "2026-12-16T22:49:31+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "no one was hurt in the incident"
+       ],
+       "rationale": "Plain ministry report of a plant attack with no injuries.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+       "published_at": "2026-12-18T21:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Houthis Claim Attacks on Two Saudi Oil Refineries"
+       ],
+       "rationale": "Reports claimed attacks on energy facilities, an alarming security event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/17/live-iran-war-saudi-arabia-jazan-attack",
+    "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "Arab Saudi",
+    "Energy Ministry",
+    "Houthi",
+    "Houthis",
+    "Jazan",
+    "Jizan",
+    "Riyadh",
+    "Saudi Arabia",
+    "al Mayad"
+   ],
+   "terms": [],
+   "narrative": {
+    "id": "s-d418b20535",
+    "days": 4,
+    "first": "2026-12-16",
+    "last": "2026-12-19",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 4,
+     "-1": 3,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -1.57
+   }
+  },
+  {
+   "id": "s-0c08e56764",
+   "rank": 4,
+   "momentum": 0.214,
+   "features": {
+    "outlets": 4,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dagens industri reports the Swedish state is close to becoming a major owner of steelmaker Stegra; a denial followed.",
+   "track": "economic",
+   "summary": {
+    "headline": "Dagens industri reports the Swedish state is close to becoming a major owner of steelmaker Stegra; a denial followed.",
+    "track": "economic",
+    "coverage": "All four outlets are Swedish. Dagens industri and Dagens Nyheter report the possible state stake, Svenska Dagbladet reports a denial, and SVT frames the rescue talk as a sign of desperation.",
+    "frames": [
+     {
+      "frame": "Report sources saying the state may become a Stegra owner",
+      "outlets": [
+       "Dagens industri",
+       "Dagens Nyheter"
+      ]
+     },
+     {
+      "frame": "Report that the state ownership claim has been denied",
+      "outlets": [
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Read the rescue talk as a sign of the company's desperation",
+      "outlets": [
+       "SVT Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 3,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
+       "title_en": "SVT's economics reporter on Stegra: \"Suggests a certain desperation\"",
+       "url": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation",
+       "published_at": "2026-12-18T18:06:46+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tyder på viss desperation",
+        "Det är bråttom men politikerna är uppenbarligen inte överens"
+       ],
+       "rationale": "Frames the troubled steelmaker and state rescue as desperate and urgent.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Källor till Di: Staten blir ny storägare i Stegra",
+       "title_en": "Sources to Di: State set to become new major owner of Stegra | The state is close to becoming a new major owner of steel company Stegra. Sources tell Di. The government is said to have secured broad support for a rescue package in which the Wallenberg family and",
+       "url": "https://www.di.se/nyheter/kallor-till-di-staten-blir-ny-storagare-i-stegra",
+       "published_at": "2026-12-18T10:13:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Staten är nära att gå in som ny storägare i stålbolaget Stegra"
+       ],
+       "rationale": "Reports a state rescue deal for a steel company descriptively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Uppgifter: Staten kan bli delägare i Stegra",
+       "title_en": "Reports: State may become co-owner of Stegra",
+       "url": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra",
+       "published_at": "2026-12-18T13:11:35+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Neutral report of a denial and a possible state ownership stake.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Staten som storägare i Stegra dementeras",
+       "title_en": "State as major owner of Stegra denied",
+       "url": "https://www.svd.se/a/dJmMdB/uppgifter-staten-pa-vag-in-som-storagare-i-stegra",
+       "published_at": "2026-12-18T10:23:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Describes environmental harm from drilling waste with strongly angry quotes.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/ledare/staten-ar-inte-raddningen-for-stegra",
+    "title": "The state is not the rescue for Stegra",
+    "official": false
+   },
+   "items": 7,
+   "entities": [
+    "Altor",
+    "C",
+    "Dagens Industri",
+    "Di",
+    "Hans Eklind",
+    "Hans Granlöf",
+    "KD",
+    "L",
+    "M",
+    "S",
+    "SD",
+    "SVT",
+    "Staten",
+    "Stegra",
+    "Ullådalen",
+    "Ullådalsstugan",
+    "Wallenberg"
+   ],
+   "terms": [
+    "stegra"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-b3d7b72c95",
+   "rank": 5,
+   "momentum": 0.2083,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "CATL sued the US Department of Defense to overturn its designation as a Chinese military company.",
+   "track": "political",
+   "summary": {
+    "headline": "CATL sued the US Department of Defense to overturn its designation as a Chinese military company.",
+    "track": "political",
+    "coverage": "Outlets in Singapore and Taiwan report the lawsuit in a mostly plain way, with CNA quoting the legal claim of arbitrariness. The Chinese outlet ITHome stresses CATL's claim that its business is civilian only.",
+    "frames": [
+     {
+      "frame": "Report the lawsuit plainly, citing the legal challenge",
+      "outlets": [
+       "CNA",
+       "DigiTimes Asia"
+      ]
+     },
+     {
+      "frame": "Stress CATL's claim of civilian-only business and its demand for revocation",
+      "outlets": [
+       "ITHome (IT之家)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Chinese battery company CATL sues US over military designation",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/east-asia/china-battery-company-catl-sues-us-military-designation-6724556",
+       "published_at": "2026-12-18T05:44:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "was arbitrary and capricious, contrary to law"
+       ],
+       "rationale": "Reports the company's legal challenge to a military designation, critical of the label.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "宁德时代起诉美国国防部：称业务仅涉及民用领域，要求撤销“中国军事企业”认定",
+       "title_en": "CATL sues US Department of Defense: says business only involves civilian sector, demands revocation of 'Chinese military company' designation | IT Home, Dec 18 news: Reuters reported today that CATL filed a lawsuit on Dec 17 local time in the US District Court for DC against the Department of Defense (War Department) challenging its listing as a 'Chinese military company' (1260H list).",
+       "url": "https://www.ithome.com/1/044/331.htm",
+       "published_at": "2026-12-18T14:26:19+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "宁德时代起诉美国国防部",
+        "要求撤销“中国军事企业”认定"
+       ],
+       "rationale": "Lawsuit over a US security designation framed as a US-China rivalry with reputational harm claimed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ],
+      [
+       "SG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "DigiTimes Asia",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "CATL sues Pentagon to overturn Chinese military designation",
+       "title_en": null,
+       "url": "https://www.digitimes.com/news/a20261218VL223/catl-military-lawsuit-business-alibaba.html",
+       "published_at": "2026-12-18T07:45:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "filed a lawsuit against the US Department of Defense"
+       ],
+       "rationale": "Plain report of a legal filing over a military designation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TW",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "DigiTimes Asia",
+    "url": "https://www.digitimes.com/news/a20261218VL223/catl-military-lawsuit-business-alibaba.html",
+    "title": "CATL sues Pentagon to overturn Chinese military designation",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "BMW",
+    "CATL",
+    "Contemporary Amperex Technology Co.",
+    "Ford",
+    "Hyundai",
+    "Mercedes-Benz",
+    "Pentagon",
+    "US",
+    "US Department of Defense",
+    "Volvo"
+   ],
+   "terms": [
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-cebb800f9b",
+   "rank": 6,
+   "momentum": 0.1944,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Swedish politicians and German business groups pressed for action on high electricity prices between 11 and 17 December 2026.",
+   "track": "political",
+   "summary": {
+    "headline": "Swedish politicians and German business groups pressed for action on high electricity prices between 11 and 17 December 2026.",
+    "track": "political",
+    "coverage": "Swedish outlets mostly report political demands for action on high power prices, with Svenska Dagbladet taking a more measured line. The German and Italian outlets widen the story to business costs and the energy transition.",
+    "frames": [
+     {
+      "frame": "Report politicians demanding action on high electricity prices",
+      "outlets": [
+       "Dagens Nyheter",
+       "SVT Nyheter"
+      ]
+     },
+     {
+      "frame": "Focus on the burden of power costs on firms and families",
+      "outlets": [
+       "Frankfurter Allgemeine",
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Argue for stable supply and a firm course on renewables",
+      "outlets": [
+       "Svenska Dagbladet",
+       "la Repubblica"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 1,
+      "0": 3,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 5,
+    "-1": 2,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 1,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Skånepolitiker pressar regeringen om elpriser",
+       "title_en": "Skåne politicians press government on electricity prices",
+       "url": "https://www.dn.se/sverige/skanepolitiker-pressar-regeringen-om-elpriser",
+       "published_at": "2026-12-11T18:51:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Skånska politiker kräver akuta åtgärder mot de höga elpriserna"
+       ],
+       "rationale": "Politicians demand urgent action against high electricity prices, alarmed tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "F.A.Z. exklusiv: Der Mittelstand fürchtet untragbare Stromkosten",
+       "title_en": "F.A.Z. exclusive: Mittelstand fears unaffordable electricity costs",
+       "url": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/netzentgeltreform-15-verbaende-warnen-vor-hoeheren-stromkosten-fuer-den-mittelstand-accg-201771440.html",
+       "published_at": "2026-12-14T05:24:47+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Der Mittelstand fürchtet untragbare Stromkosten",
+        "„Pustekuchen!“"
+       ],
+       "rationale": "Industry groups warn electricity costs are unaffordable and dismiss the claimed relief.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "V-ledarens krav inför mötet med ministern: ”Helt ohållbart”",
+       "title_en": "V leader's demands ahead of meeting with the minister: \"Completely unsustainable\"",
+       "url": "https://www.svt.se/nyheter/inrikes/v-ledarens-krav-infor-motet-med-ministern-helt-ohallbart",
+       "published_at": "2026-12-14T15:11:47+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Helt ohållbart",
+        "Situationen är fullständigt ohållbar"
+       ],
+       "rationale": "Strongly critical language calling the electricity price situation completely unsustainable while demanding government action.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ],
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "”Det finns inga gen­vägar till billigare el”",
+       "title_en": "\"There are no shortcuts to cheaper electricity\"",
+       "url": "https://www.svd.se/a/oMAjqK/det-finns-inga-genvagar-till-billigare-el-i-sodra-sverige-skriver-lars-evald-kaliff",
+       "published_at": "2026-12-15T10:15:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Södra Sverige behöver stabil elproduktion"
+       ],
+       "rationale": "Descriptive statement that stable production is needed for lower prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "la Repubblica",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "Il senso politico della transizione energetica",
+       "title_en": "The political meaning of the energy transition",
+       "url": "https://www.repubblica.it/green-and-blue/2026/12/17/news/il_senso_politico_della_transizione_energetica-425803048",
+       "published_at": "2026-12-17T11:22:51+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Una scelta definitiva sulle rinnovabili può far bene"
+       ],
+       "rationale": "Argues for a firm commitment to renewables and presents it positively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Torsten Jansson rasar över elpriserna: ”Fruktansvärt synd om familjer”",
+       "title_en": "Torsten Jansson fumes over electricity prices: \"Terribly sad for families\"",
+       "url": "https://www.di.se/nyheter/torsten-jansson-rasar-over-elpriserna-fruktansvart-synd-om-familjer",
+       "published_at": "2026-12-17T14:40:19+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports a persistent energy shock driving inflation forecasts up, a worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens Nyheter",
+    "url": "https://www.dn.se/ledare/john-hassler-sa-ett-sanningens-ord-i-aktuellt",
+    "title": "Editorial: John Hassler said a word of truth on Aktuellt",
+    "official": false
+   },
+   "items": 12,
+   "entities": [
+    "Aktuellt",
+    "Anna Jähnke",
+    "Bohlin",
+    "Carl-Oskar Bohlin",
+    "Dadgostar",
+    "ECB",
+    "Europeiska centralbanken",
+    "F.A.Z.",
+    "Italia",
+    "John Hassler",
+    "M",
+    "Mittelstand",
+    "Netzentgeltreform",
+    "Nooshi Dadgostar",
+    "Region Skåne",
+    "Skåne",
+    "Småföretagarnas riksförbund",
+    "Sten Lindgren",
+    "Sverige",
+    "Tidöpartierna",
+    "Tomas Ramberg",
+    "V",
+    "regeringen",
+    "södra Sverige"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-b12d7dd1a5",
+   "rank": 7,
+   "momentum": 0.1928,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korean President Lee Jae-myung asked U.S. President Donald Trump to cooperate on nuclear-powered submarines and nuclear energy issues.",
+   "track": "political",
+   "summary": {
+    "headline": "South Korean President Lee Jae-myung asked U.S. President Donald Trump to cooperate on nuclear-powered submarines and nuclear energy issues.",
+    "track": "political",
+    "coverage": "Both outlets are South Korean. Yonhap News Agency reports the request plainly, while The Korea Times stresses Lee's push to speed up talks.",
+    "frames": [
+     {
+      "frame": "Report Lee's request for Trump's cooperation plainly",
+      "outlets": [
+       "Yonhap News Agency"
+      ]
+     },
+     {
+      "frame": "Stress Lee's push to speed up submarine consultations",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "(URGENT) Lee calls for Trump's cooperation on nuclear-powered submarines, nuclear energy issues: Cheong Wa Dae",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261219003200315",
+       "published_at": "2026-12-19T03:21:22+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "calls for Trump's cooperation on nuclear-powered submarines"
+       ],
+       "rationale": "Plain reporting of a diplomatic call with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Lee urges Trump to speed up talks on nuclear subs",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/foreignaffairs/20261219/lee-urges-trump-to-speed-up-talks-on-nuclear-subs",
+       "published_at": "2026-12-19T04:47:03+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "asked U.S. President Donald Trump to speed up consultations"
+       ],
+       "rationale": "Reports a push to accelerate nuclear submarine and energy talks, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261219003200315",
+    "title": "(URGENT) Lee calls for Trump's cooperation on nuclear-powered submarines, nuclear energy issues: Cheong Wa Dae",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Cheong Wa Dae",
+    "Donald Trump",
+    "Lee",
+    "Lee Jae Myung",
+    "South Korea",
+    "Trump",
+    "United States",
+    "Yonhap"
+   ],
+   "terms": [
+    "south korea",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-834997e136",
+   "rank": 8,
+   "momentum": 0.1928,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korean pump prices for gasoline continued to decline, according to reports on December 19.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korean pump prices for gasoline continued to decline, according to reports on December 19.",
+    "track": "economic",
+    "coverage": "Both outlets, Yonhap News Agency and The Korea Times, are South Korean and report the decline in plain terms. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the continued fall in gasoline pump prices plainly",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gasoline prices at pump continue to decline",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/economy/20261219/gasoline-prices-at-pump-continue-to-decline",
+       "published_at": "2026-12-19T04:47:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Prices of gasoline at the pump in Korea continued to fall"
+       ],
+       "rationale": "Neutral data report on falling fuel prices.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Gasoline prices at pump continue to decline",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261219002000320",
+       "published_at": "2026-12-19T01:58:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Prices of gasoline at the pump in South Korea continu"
+       ],
+       "rationale": "Neutral wire report on gasoline prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261219002000320",
+    "title": "Gasoline prices at pump continue to decline",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Korea",
+    "Korea National Oil Corp.",
+    "South Korea",
+    "Yonhap"
+   ],
+   "terms": [
+    "south korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2710cee083",
+   "rank": 9,
+   "momentum": 0.1855,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Congress gives final approval to a bill banning Chinese vehicles from the U.S. market for at least 15 years",
+   "track": "political",
+   "summary": {
+    "headline": "Congress gives final approval to a bill banning Chinese vehicles from the U.S. market for at least 15 years",
+    "track": "political",
+    "coverage": "Both outlets, one Indian and one American, report the vote in much the same way. Each presents it as a national-competition story about Chinese vehicles and U.S. automakers.",
+    "frames": [
+     {
+      "frame": "Report the ban as a contest between Chinese and U.S. carmakers",
+      "outlets": [
+       "The Hindu",
+       "Reason"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Reason",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Congress Votes To Ban Chinese Cars for 15 Years, or Longer",
+       "title_en": null,
+       "url": "https://reason.com/2026/12/18/congress-votes-to-ban-chinese-cars-for-15-years-or-longer",
+       "published_at": "2026-12-18T20:30:12+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Congress Votes To Ban Chinese Cars for 15 Years"
+       ],
+       "rationale": "Reports a congressional vote banning Chinese cars, neutrally.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Congress votes to ban Chinese vehicles for at least 15 years, in a boon for U.S. automakers",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/technology/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-in-a-boon-for-us-automakers/article71829688.ece",
+       "published_at": "2026-12-18T05:43:59+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Congress has given final approval to a bill banning vehicles from China"
+       ],
+       "rationale": "Reports a China-related ban framed around competition with adversary countries, stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/technology/congress-votes-to-ban-chinese-vehicles-for-at-least-15-years-in-a-boon-for-us-automakers/article71829688.ece",
+    "title": "Congress votes to ban Chinese vehicles for at least 15 years, in a boon for U.S. automakers",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "BYD",
+    "China",
+    "Congress",
+    "Ford",
+    "U.S. automakers"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-374ec7589e",
+   "rank": 10,
+   "momentum": 0.1814,
+   "features": {
+    "outlets": 3,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea's finance ministry approved a second payment of $7.6 billion for a Texas power project on Friday.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korea's finance ministry approved a second payment of $7.6 billion for a Texas power project on Friday.",
+    "track": "economic",
+    "coverage": "Coverage is mostly uniform and plain, with Korean outlets and OilPrice.com reporting the approval as a funding decision. Nikkei Asia alone ties it to the upcoming Lee-Trump talks.",
+    "frames": [
+     {
+      "frame": "Report the second payment approval plainly",
+      "outlets": [
+       "The Korea Times",
+       "Yonhap News Agency",
+       "The Korea Herald",
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Link the approval to the coming Lee-Trump talks",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 8,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 8,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "S. Korea approves additional $7.6b for Texas power project",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10973933",
+       "published_at": "2026-12-18T02:55:04+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "South Korea approved a second payment of $7.6 billion Friday"
+       ],
+       "rationale": "Factual report of a payment under an investment agreement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea approves $7.6 bil. for Texas energy project",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/economy/20261218/korea-approves-76-bil-for-texas-energy-project",
+       "published_at": "2026-12-18T02:47:02+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "approved the disbursement of a second tranche"
+       ],
+       "rationale": "Factual report of a government funding approval for a gas plant project.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks"
+       ],
+       "rationale": "Plain reporting of an investment approval tied to diplomacy.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
+       "published_at": "2026-12-18T10:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "the South Korean Ministry of Finance and Economy said on Friday"
+       ],
+       "rationale": "Plain reporting of an investment approval.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "(LEAD) S. Korea approves 2nd payment of US$7.6 bln for Texas energy project",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261218006151320",
+       "published_at": "2026-12-18T02:50:56+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "South Korea's finance ministry said Friday the gover"
+       ],
+       "rationale": "Plain wire report of a government payment with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       3
+      ],
+      [
+       "JP",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/economy/20261218/korea-approves-76-bil-for-texas-energy-project",
+    "title": "Korea approves $7.6 bil. for Texas energy project",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "AI data centers",
+    "Donald Trump",
+    "Encinal",
+    "Korea",
+    "Korea-US Strategic Investment Corp.",
+    "Lee",
+    "Lee Jae Myung",
+    "Ministry of Finance and Economy",
+    "Project Star",
+    "Samsung Electronics",
+    "South Korea",
+    "Texas",
+    "Trump",
+    "United States",
+    "Washington",
+    "Yonhap"
+   ],
+   "terms": [
+    "south korea",
+    "texas",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c818ad90ab",
+   "rank": 11,
+   "momentum": 0.1806,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Tankers carrying 1.3 million barrels of Venezuelan oil turned away from China and are now bound for Malaysia and Singapore.",
+   "track": "economic",
+   "summary": {
+    "headline": "Tankers carrying 1.3 million barrels of Venezuelan oil turned away from China and are now bound for Malaysia and Singapore.",
+    "track": "economic",
+    "coverage": "Both outlets report the tankers' change of course. OilPrice.com (US) states it plainly, while El Financiero (Mexico) uses a quote suggesting the final destination is being hidden.",
+    "frames": [
+     {
+      "frame": "Report the tankers' change of course plainly, with new destinations",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Stress a claim that the cargoes' final destination is being hidden",
+      "outlets": [
+       "El Financiero"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "‘Intentan ocultar su destino final’: Buques con petróleo venezolano cambian su rumbo y ya no van a China",
+       "title_en": "\"They're trying to hide their final destination\": Tankers carrying Venezuelan oil change course and no longer head to China",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/18/intentan-ocultar-su-destino-final-buques-con-petroleo-venezolano-cambian-su-rumbo-y-ya-no-van-a-china",
+       "published_at": "2026-12-18T19:06:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tankers carrying Venezuelan oil change course and no longer head to China"
+       ],
+       "rationale": "Reports tankers rerouting away from China with a suspicious framing about hiding destinations.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MX",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
+       "published_at": "2026-12-18T11:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "are now bound for Malaysia and Singapore"
+       ],
+       "rationale": "Factual tanker-tracking report with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Bound-Tankers-Carrying-13-Million-Barrels-of-Venezuelan-Oil-Make-U-Turn.html",
+    "title": "China-Bound Tankers Carrying 1.3 Million Barrels of Venezuelan Oil Make U-Turn",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Bloomberg",
+    "China",
+    "Malaysia",
+    "Singapore",
+    "Venezuela"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-308b00c49b",
+   "rank": 12,
+   "momentum": 0.1794,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indian and Chinese refiners are delaying 2027 Gulf oil supply contracts and seeking looser terms, including escape clauses.",
+   "track": "economic",
+   "summary": {
+    "headline": "Indian and Chinese refiners are delaying 2027 Gulf oil supply contracts and seeking looser terms, including escape clauses.",
+    "track": "economic",
+    "coverage": "Both outlets report the same story on contract terms. The Economic Times in India reports it plainly, while OilPrice.com in the US ties it to this year's supply disruption during the Iran war.",
+    "frames": [
+     {
+      "frame": "Report the refiners' push for looser contract terms plainly",
+      "outlets": [
+       "The Economic Times"
+      ]
+     },
+     {
+      "frame": "Link the demand for escape clauses to this year's Iran war supply disruption",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China and India Want Escape Clauses in 2027 Gulf Oil Contracts",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/China-and-India-Want-Escape-Clauses-in-2027-Gulf-Oil-Contracts.html",
+       "published_at": "2026-12-18T13:30:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "following this year’s disruption to supplies amid the Iran war"
+       ],
+       "rationale": "Frames supply disruption and demand for escape clauses with concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indian, Chinese refiners seek to loosen terms in Gulf oil contracts",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-chinese-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/articleshow/136843824.cms",
+       "published_at": "2026-12-18T07:52:17+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "are delaying 2027 oil supply contracts"
+       ],
+       "rationale": "Descriptive report of contract negotiations after disruptions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/indian-chinese-refiners-seek-to-loosen-terms-in-gulf-oil-contracts/articleshow/136843824.cms",
+    "title": "Indian, Chinese refiners seek to loosen terms in Gulf oil contracts",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "China",
+    "Gulf",
+    "India",
+    "Iran",
+    "Middle East"
+   ],
+   "terms": [
+    "china",
+    "india",
+    "iran",
+    "middle east"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 22.1104,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 33,
+  "items": [
+   {
+    "id": "s-d418b20535",
+    "headline": "Houthis attacked a power plant in southwestern Saudi Arabia, causing a limited outage, with no casualties reported.",
+    "first": "2026-12-16",
+    "last": "2026-12-19",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 5,
+    "mean": -1.57,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 4,
+     "-1": 3,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-997dcd73d3",
+    "headline": "Europe draws down 20 bcm of gas from storage since start of heating season",
+    "first": "2026-12-14",
+    "last": "2026-12-19",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -1.11,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 4,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-68a51a1679",
+    "headline": "Brent crude fell below $90 a barrel on December 11, dropping almost 5% in a single session.",
+    "first": "2026-11-30",
+    "last": "2026-12-18",
+    "days": 19,
+    "covered": 16,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 23,
+    "countries": 17,
+    "mean": -0.68,
+    "first_mean": -0.43,
+    "last_mean": -1.56,
+    "trend": "turned more critical",
+    "desk": "energy",
+    "stance": {
+     "-2": 13,
+     "-1": 22,
+     "0": 33,
+     "1": 1,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.2
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 7,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 7,
+      "mean": -1.56
+     }
+    ]
+   },
+   {
+    "id": "s-0cecefd68b",
+    "headline": "Iran's Revolutionary Guard said a supertanker carrying over two million barrels of crude hit a naval mine in the Strait of Hormuz.",
+    "first": "2026-11-29",
+    "last": "2026-12-18",
+    "days": 20,
+    "covered": 19,
+    "streak": 18,
+    "ongoing": true,
+    "outlets": 20,
+    "countries": 15,
+    "mean": -1.77,
+    "first_mean": -1.6,
+    "last_mean": -2.0,
+    "trend": "turned more critical",
+    "desk": "energy",
+    "stance": {
+     "-2": 35,
+     "-1": 8,
+     "0": 1,
+     "1": 0,
+     "2": 0,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.6
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-4efa3d7ff8",
+    "headline": "EU countries failed to agree a position on reforming the emissions trading system at talks ending 12 December.",
+    "first": "2026-12-08",
+    "last": "2026-12-18",
+    "days": 11,
+    "covered": 9,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 16,
+    "countries": 12,
+    "mean": -0.42,
+    "first_mean": -0.8,
+    "last_mean": -0.67,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 11,
+     "0": 12,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.8
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.2
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-a0d499135a",
+    "headline": "SVT Nyheter reports Russian oil still reaches Europe despite the EU import ban, as other outlets report on gas trade.",
+    "first": "2026-12-15",
+    "last": "2026-12-18",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 5,
+    "mean": -0.27,
+    "first_mean": -0.3,
+    "last_mean": 0.0,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 4,
+     "0": 11,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.3
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-19",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "energinet",
+    "name": "Energinet",
+    "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices"
+   }
+  ],
+  "source": "Energinet",
+  "url": "https://www.energidataservice.dk/tso-electricity/DayAheadPrices",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 90.45,
+    "min": 56.38,
+    "max": 129.77,
+    "partial": false,
+    "source": "energinet",
+    "series": [
+     {
+      "date": "2026-12-13",
+      "value": 145.12
+     },
+     {
+      "date": "2026-12-14",
+      "value": 230.66
+     },
+     {
+      "date": "2026-12-15",
+      "value": 131.97
+     },
+     {
+      "date": "2026-12-16",
+      "value": 118.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.61
+     },
+     {
+      "date": "2026-12-18",
+      "value": 119.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 90.45
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 129.62,
+    "min": 77.18,
+    "max": 173.14,
+    "partial": false,
+    "source": "energinet",
+    "series": [
+     {
+      "date": "2026-12-13",
+      "value": 174.0
+     },
+     {
+      "date": "2026-12-14",
+      "value": 247.01
+     },
+     {
+      "date": "2026-12-15",
+      "value": 168.17
+     },
+     {
+      "date": "2026-12-16",
+      "value": 146.11
+     },
+     {
+      "date": "2026-12-17",
+      "value": 166.98
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.32
+     },
+     {
+      "date": "2026-12-19",
+      "value": 129.62
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 132.08,
+    "min": 95.78,
+    "max": 171.39,
+    "partial": false,
+    "source": "energinet",
+    "series": [
+     {
+      "date": "2026-12-13",
+      "value": 146.2
+     },
+     {
+      "date": "2026-12-14",
+      "value": 200.34
+     },
+     {
+      "date": "2026-12-15",
+      "value": 163.9
+     },
+     {
+      "date": "2026-12-16",
+      "value": 150.57
+     },
+     {
+      "date": "2026-12-17",
+      "value": 172.86
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.65
+     },
+     {
+      "date": "2026-12-19",
+      "value": 132.08
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.47,
+   "technical": -0.4,
+   "political": -0.43,
+   "economic": -0.43
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-19",
+  "outlets": 15,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -1.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.28,
+     "technical": null,
+     "political": 0.33,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.14,
+     "technical": null,
+     "political": 0.33,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-19",
+  "at": "2026-12-20T05:40:57+00:00"
+ }
+}

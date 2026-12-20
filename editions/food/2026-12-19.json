@@ -1,0 +1,3965 @@
+{
+ "generated_at": "2026-12-19T05:43:39+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "The US Senate passed a five-year farm bill that delays SNAP cuts and sent it to President Trump, while Chicago wheat futures fell 0.72% on larger Australian and Argentine supply.",
+ "terms": [
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "us senate",
+   "label": "US Senate",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "aida",
+   "label": "AIDA",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "congress",
+   "label": "Congress",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "ee.uu",
+   "label": "EE.UU.",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "el nino",
+   "label": "El Nino",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "eudr",
+   "label": "EUDR",
+   "outlets": 2,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-e95ae15a19",
+   "rank": 1,
+   "momentum": 0.3767,
+   "features": {
+    "outlets": 8,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "The US Senate passed a five-year farm bill that delays SNAP cuts and sends it to President Trump.",
+   "track": "political",
+   "summary": {
+    "headline": "The US Senate passed a five-year farm bill that delays SNAP cuts and sends it to President Trump.",
+    "track": "political",
+    "coverage": "US and wire-style outlets mostly report the vote plainly, while the Daily Caller and The New Republic criticize it from different angles. Al Jazeera and Undercurrent News stress benefits, and Brazil's Exame ties it to farm-sector tensions with Trump.",
+    "frames": [
+     {
+      "frame": "Report the Senate steps on the farm bill plainly",
+      "outlets": [
+       "The Hill",
+       "Farm Progress",
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Criticize the bill over farmland purchases, spending or Republican opposition",
+      "outlets": [
+       "Daily Caller",
+       "The New Republic"
+      ]
+     },
+     {
+      "frame": "Stress gains for farmers and the seafood industry",
+      "outlets": [
+       "Al Jazeera",
+       "Undercurrent News"
+      ]
+     },
+     {
+      "frame": "Link the vote to high diesel costs and Trump's farm-sector friction",
+      "outlets": [
+       "Exame"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 3,
+      "1": 4,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 8,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 3,
+    "1": 4,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 3,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Daily Caller",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Senate Passes Pork-Filled Farm Bill Allowing Foreign Adversaries To Buy Farmland",
+       "title_en": null,
+       "url": "https://dailycaller.com/2026/12/18/senate-passes-farm-bill-snap-e15-sales-foreign-adversaries",
+       "published_at": "2026-12-18T15:47:55+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Allowing Foreign Adversaries To Buy Farmland",
+        "pork-filled bill"
+       ],
+       "rationale": "Critical framing of farm bill permitting foreign adversaries to buy farmland.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Com diesel 53% mais caro, EUA votam 'Plano Safra' em meio ao desgaste de Trump com o agro",
+       "title_en": "With diesel 53% more expensive, US votes on 'Crop Plan' amid Trump's friction with agribusiness | US Senate should conclude Friday the vote on the Farm Bill, which expands protection for rural producers and opens new markets for the",
+       "url": "https://exame.com/agro/com-diesel-53-mais-caro-eua-votam-plano-safra-em-meio-ao-desgaste-de-trump-com-o-agro",
+       "published_at": "2026-12-18T06:00:48+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "With diesel 53% more expensive, US votes on 'Crop Plan' amid Trump's…"
+       ],
+       "rationale": "Frames the vote against rising diesel costs and political friction with farmers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New Republic",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nine Republican Senators Vote Against Farm Bill",
+       "title_en": null,
+       "url": "https://newrepublic.com/post/219236/senate-farm-bill-nine-republicans-vote-against",
+       "published_at": "2026-12-18T16:40:36+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "will delay President Donald Trump’s massive cuts to the Supplemental Nutrition Assistance…"
+       ],
+       "rationale": "Reports Republican dissent and SNAP cut delay, mildly critical of the cuts.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Farm bill heads to Senate in a make-or-break final week",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/tv-and-radio/farm-bill-heads-to-senate-in-a-make-or-break-final-week",
+       "published_at": "2026-12-15T13:39:55+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "disputes over SNAP, E15 and Proposition 12 keep Friday’s vote uncertain"
+       ],
+       "rationale": "Neutral account of a legislative vote and its disputes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Senado aprova adiamento de cobrança de impostos em vendas agropecuárias",
+       "title_en": "Senate approves postponing tax collection on agricultural product sales",
+       "url": "https://globorural.globo.com/economia/noticia/2026/12/senado-aprova-adiamento-de-cobranca-de-impostos-em-vendas-agropecuarias.ghtml",
+       "published_at": "2026-12-17T17:26:10+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "aprovou na quarta-feira (16/12) o projeto de lei"
+       ],
+       "rationale": "Factual report of a legislative step on agricultural taxes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Senate advances farm bill that delays SNAP cuts",
+       "title_en": null,
+       "url": "https://thehill.com/homenews/senate/6279522-senate-farm-bill-snap-cuts-e15-gasoline-ethanol",
+       "published_at": "2026-12-14T23:38:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The Senate voted overwhelmingly Monday to advance a five-year reauthorization"
+       ],
+       "rationale": "Factual report of a farm bill procedural vote.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "US farm bill passes Senate, heads to Trump for signature",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature",
+       "published_at": "2026-12-18T17:58:07+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "ends years of gridlock, securing agricultural safety nets and new opportunities"
+       ],
+       "rationale": "Upbeat framing of farm bill passage as ending gridlock with new opportunities.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Undercurrent News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "US Senate passes landmark farm bill with major wins for seafood industry",
+       "title_en": null,
+       "url": "https://www.undercurrentnews.com/2026/12/18/us-senate-passes-landmark-farm-bill-with-major-wins-for-seafood-industry",
+       "published_at": "2026-12-18T18:10:12+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "major wins for seafood industry"
+       ],
+       "rationale": "Describes farm bill as landmark wins for seafood industry.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature",
+    "title": "US farm bill passes Senate, heads to Trump for signature",
+    "official": false
+   },
+   "items": 14,
+   "entities": [
+    "Congress",
+    "Contribuição sobre Bens e Serviços",
+    "Câmara dos Deputados",
+    "Democrats",
+    "Donald Trump",
+    "E15",
+    "Farm Bill",
+    "Farm Progress America",
+    "IBS",
+    "John Barrasso",
+    "Proposition 12",
+    "SNAP",
+    "Senado",
+    "Senado dos EUA",
+    "Senate",
+    "Supplemental Nutrition Assistance Program",
+    "Trump",
+    "Truth Social",
+    "US Senate",
+    "US farmers"
+   ],
+   "terms": [
+    "congress",
+    "trump",
+    "us senate"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e8c55f5c07",
+   "rank": 2,
+   "momentum": 0.1849,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in several countries report on the effects of a strong El Niño on farms, food prices and weather in 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Outlets in several countries report on the effects of a strong El Niño on farms, food prices and weather in 2027.",
+    "track": "economic",
+    "coverage": "Outlets in Brazil, Ghana, the US and the Philippines stress the cost to farms, prices and the economy. Outlets in Argentina, Indonesia and Colombia explain the weather and climate side.",
+    "frames": [
+     {
+      "frame": "Warn of El Niño damage to crops, farms and food prices",
+      "outlets": [
+       "Exame",
+       "Semafor",
+       "MyJoyOnline",
+       "BusinessWorld"
+      ]
+     },
+     {
+      "frame": "Explain the climate pattern and what weather to expect",
+      "outlets": [
+       "CNN Indonesia",
+       "El Tiempo",
+       "La Nación"
+      ]
+     },
+     {
+      "frame": "Report research on protecting planted forests from El Niño",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 4,
+      "-1": 9,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 4,
+    "-1": 9,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Cebola mais cara e PIB mais fraco: como o El Niño vai mexer com a economia em 2027",
+       "title_en": "More expensive onions and weaker GDP: how El Niño will affect the economy in 2027",
+       "url": "https://exame.com/agro/cebola-mais-cara-e-pib-mais-fraco-como-o-el-nino-vai-mexer-com-a-economia-em-2027",
+       "published_at": "2026-12-17T11:46:33+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Cebola mais cara e PIB mais fraco"
+       ],
+       "rationale": "Warns of pricier food and weaker GDP from El Niño with projected 9.24% food inflation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Sebut El Nino Kuat Pasti Diikuti La Nina, RI Bakal Lebih Basah",
+       "title_en": "BMKG says a strong El Nino is definitely followed by La Nina, Indonesia will be wetter | BMKG reveals a strong El Niño phenomenon is followed by La Niña. Data shows this pattern recurs, with La Niña predicted after El Niño until",
+       "url": "https://www.cnnindonesia.com/teknologi/20261215104109-641-1438955/bmkg-sebut-el-nino-kuat-pasti-diikuti-la-nina-ri-bakal-lebih-basah",
+       "published_at": "2026-12-15T03:44:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Data menunjukkan pola ini berulang"
+       ],
+       "rationale": "Factual explanation of El Nino and La Nina recurrence patterns.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+       "title_en": "Research indicates measures to protect planted forests from the effects of El Niño",
+       "url": "https://globorural.globo.com/clima/noticia/2026/12/pesquisa-indica-medidas-para-proteger-florestas-plantadas-dos-efeitos-do-el-nino.ghtml",
+       "published_at": "2026-12-15T04:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Diferentemente das lavouras anuais, cujos ciclos permitem a renovação a cada safra"
+       ],
+       "rationale": "Research on protecting planted forests from El Niño, reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Jacarandás fuera de temporada: cómo influyó el Súper Niño en la floración tardía",
+       "title_en": "Jacarandas out of season: how the Super El Niño influenced late flowering | Speaking with LN+, farmer Carlos Bustazo analyzed the climatic and biological reasons behind the delayed flowering of the iconic specimens of the",
+       "url": "https://www.lanacion.com.ar/sociedad/jacarandas-fuera-de-temporada-como-influyo-el-super-nino-en-la-floracion-tardia-nid12122026",
+       "published_at": "2026-12-12T13:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "analizó las razones climáticas y biológicas detrás del retraso en la floración"
+       ],
+       "rationale": "Descriptive explanation of delayed flowering linked to climate, no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "ID",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño devastates Chile honey industry",
+       "title_en": null,
+       "url": "https://bworldonline.com/agribusiness/2026/12/13/800679/el-nino-devastates-chile-honey-industry",
+       "published_at": "2026-12-13T12:55:14+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "devastated Chilean",
+        "El Niño have devastated"
+       ],
+       "rationale": "Strong alarmed wording about industry devastation from weather.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Tiempo",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Récords de calor en Bogotá y otras ciudades: ¿qué se puede esperar del fenómeno de El Niño en 2027?",
+       "title_en": "Heat records in Bogotá and other cities: what can be expected from the El Niño phenomenon in 2027? January would be the most critical month and the effects would reach the second half. Water supply and reservoirs are the key points",
+       "url": "https://www.eltiempo.com/vida/medio-ambiente/records-de-calor-en-bogota-y-otras-ciudades-que-se-puede-esperar-del-fenomeno-de-el-nino-en-3610493",
+       "published_at": "2026-12-19T03:25:00+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Récords de calor en Bogotá",
+        "El abastecimiento de agua y los embalses son los puntos débiles"
+       ],
+       "rationale": "Warns of El Niño heat and water shortages threatening supply in the coming months.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns",
+       "published_at": "2026-12-17T19:20:20+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño threatens Ghana’s farms, water supply and food prices"
+       ],
+       "rationale": "Warns of threats to farms, water and food prices, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño takes its toll on global agriculture",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/17/2026/el-nio-takes-its-toll-on-global-agriculture",
+       "published_at": "2026-12-17T15:43:01+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño takes its toll on global agriculture"
+       ],
+       "rationale": "Reports collapse of Peru's anchoveta season and harm to farmed fish feed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "PH",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Semafor",
+    "url": "https://www.semafor.com/article/12/17/2026/el-nio-takes-its-toll-on-global-agriculture",
+    "title": "El Niño takes its toll on global agriculture",
+    "official": false
+   },
+   "items": 22,
+   "entities": [
+    "$980 million",
+    "BMKG",
+    "Bogotá",
+    "Bolsa de Cereales de Buenos Aires",
+    "Brazil",
+    "CNM",
+    "Carambeí",
+    "Carlos Bustazo",
+    "Cassiano Ribeiro",
+    "Chamber of Agribusiness",
+    "Chile",
+    "Colombia",
+    "Conab",
+    "Confederação Nacional dos Municípios",
+    "Cristalândia",
+    "Ecuador",
+    "El Nino",
+    "El Niño",
+    "Estados Unidos",
+    "Faustino Bojie Dy III",
+    "Fernanda Machiaveli",
+    "Ghana",
+    "Hedgepoint Global Markets",
+    "Indonesia",
+    "LN+",
+    "La Nina",
+    "NOAA",
+    "Paine",
+    "Pampas",
+    "Paraná",
+    "Peru",
+    "Philippines",
+    "Ricardo Wolter",
+    "Super El Niño",
+    "Teuku Faisal",
+    "Tibagi",
+    "Tocantins",
+    "anchoveta",
+    "cevada",
+    "farinha",
+    "fécula",
+    "mandioca",
+    "região Norte"
+   ],
+   "terms": [
+    "brazil",
+    "el nino",
+    "el niño"
+   ],
+   "narrative": {
+    "id": "s-e8c55f5c07",
+    "days": 8,
+    "first": "2026-12-12",
+    "last": "2026-12-19",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 4,
+     "-1": 9,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "mean": -0.89
+   }
+  },
+  {
+   "id": "s-113e836f73",
+   "rank": 3,
+   "momentum": 0.1613,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine reported that India's instant coffee exporters using imported beans face EU deforestation law origin questions.",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine reported that India's instant coffee exporters using imported beans face EU deforestation law origin questions.",
+    "track": "economic",
+    "coverage": "Two Indian outlets covered separate angles on the story. Scroll.in focuses on climate strain on tea regions, while The Hindu BusinessLine focuses on EU regulation of coffee trade.",
+    "frames": [
+     {
+      "frame": "Stress how erratic monsoon rains are straining tea-growing regions",
+      "outlets": [
+       "Scroll.in"
+      ]
+     },
+     {
+      "frame": "Focus on EU deforestation rules requiring origin proof for imported coffee beans",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India’s instant coffee runs on imported beans, but Europe will ask where they grew",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-instant-coffee-runs-on-imported-beans-but-europe-will-ask-where-they-grew/article71832110.ece",
+       "published_at": "2026-12-19T03:36:22+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Under the EU deforestation law",
+        "India’s re-export processors are not ready for that test"
+       ],
+       "rationale": "Highlights that EU deforestation rules pose a test Indian processors are unprepared for.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India’s tea-growing regions are already feeling the strain of erratic monsoon",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097748/indias-tea-growing-regions-are-already-feeling-the-strain-of-erratic-monsoon",
+       "published_at": "2026-12-18T14:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "already feeling the strain of erratic monsoon"
+       ],
+       "rationale": "Describes monsoon erratic weather straining tea regions, a worried tone about yields.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-instant-coffee-runs-on-imported-beans-but-europe-will-ask-where-they-grew/article71832110.ece",
+    "title": "India’s instant coffee runs on imported beans, but Europe will ask where they grew",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "EU",
+    "India",
+    "tea-growing regions"
+   ],
+   "terms": [
+    "eu",
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-38d410698b",
+   "rank": 4,
+   "momentum": 0.1455,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Wheat futures fell 0.72% in Chicago on December 18, with Granar citing larger supply from Australia and Argentina.",
+   "track": "economic",
+   "summary": {
+    "headline": "Wheat futures fell 0.72% in Chicago on December 18, with Granar citing larger supply from Australia and Argentina.",
+    "track": "economic",
+    "coverage": "Both outlets report falling grain and oilseed prices plainly. The French outlet covers oilseeds on CBOT and Euronext, and the Brazilian outlet covers wheat in Chicago.",
+    "frames": [
+     {
+      "frame": "Report falling oilseed and oil prices on CBOT and Euronext",
+      "outlets": [
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Report Chicago wheat falling on higher Australian and Argentine supply",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 13,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 13,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Trigo recua em Chicago com aumento da oferta na Austrália e Argentina",
+       "title_en": "Wheat retreats in Chicago as supply rises in Australia and Argentina. Wheat prices fell on the Chicago exchange this Friday (12/18), pressured by rising supply from Australia and Argentina, according to Granar. March 2027 contracts fell 0.72%.",
+       "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/trigo-recua-em-chicago-com-aumento-da-oferta-na-australia-e-argentina.ghtml",
+       "published_at": "2026-12-18T14:59:51+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Wheat prices fell on the Chicago exchange this Friday"
+       ],
+       "rationale": "Plain market price report on wheat and soy.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Marché des oléagineux du 14 décembre 2026 – Les cours des graines oléagineuses et des huiles encore en repli sur le Cbot comme sur Euronext",
+       "title_en": "Oilseed market of December 14, 2026 – oilseed and oil prices still falling on CBOT and Euronext",
+       "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-14-decembre-2026-les-cours-des-graines-oleagineuses-et-des-huiles",
+       "published_at": "2026-12-15T08:06:44+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Les cours des graines oléagineuses et des huiles encore en repli"
+       ],
+       "rationale": "Factual oilseed price report noting declines.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/marche-des-cereales-du-16-decembre-2026-les-cours-du-ble-et-du-mais-reculent-malgre-une",
+    "title": "Cereal market of December 16, 2026 – Wheat and corn prices fall despite strong international demand",
+    "official": false
+   },
+   "items": 13,
+   "entities": [
+    "Argentina",
+    "Australia",
+    "CBOT",
+    "Chicago",
+    "Euronext",
+    "Europe",
+    "France",
+    "Granar",
+    "La Dépêche",
+    "blé",
+    "blé tendre",
+    "colza",
+    "maïs",
+    "orge fourragère",
+    "soja",
+    "tournesol",
+    "États-Unis"
+   ],
+   "terms": [
+    "argentina",
+    "australia",
+    "france"
+   ],
+   "narrative": {
+    "id": "s-38d410698b",
+    "days": 4,
+    "first": "2026-12-15",
+    "last": "2026-12-18",
+    "outlets": 2,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 13,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": 0.0
+   }
+  },
+  {
+   "id": "s-937f3de1a1",
+   "rank": 5,
+   "momentum": 0.1316,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agriland reports that a query was raised over why the UK has not aligned with the EU ban on Brazilian beef.",
+   "track": "political",
+   "summary": {
+    "headline": "Agriland reports that a query was raised over why the UK has not aligned with the EU ban on Brazilian beef.",
+    "track": "political",
+    "coverage": "The four headlines cover separate events. Brazilian outlets report China's approval of more Brazilian meat plants, and Exame looks ahead to higher beef prices in 2027. Irish outlet Agriland covers UK policy on Brazilian beef imports.",
+    "frames": [
+     {
+      "frame": "Report China's approval of Brazilian meat plants plainly",
+      "outlets": [
+       "Globo Rural",
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Warn that fewer cattle and more exports will raise beef prices",
+      "outlets": [
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Question the UK delay in matching the EU ban on Brazilian beef",
+      "outlets": [
+       "Agriland"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 4,
+      "1": 2,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 4,
+    "1": 2,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Agriland",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Delay in UK alignment with EU ban on Brazilian beef queried",
+       "title_en": null,
+       "url": "https://www.agriland.ie/farming-news/delay-in-uk-alignment-with-eu-ban-on-brazilian-beef-queried",
+       "published_at": "2026-12-18T09:45:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "queried why the UK cannot close to imports of Brazilian beef straight…"
+       ],
+       "rationale": "Pushes for faster import restrictions on Brazilian beef over antibiotic concerns.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Menos bois e mais exportações: por que a carne deve ficar mais cara em 2027",
+       "title_en": "Fewer cattle and more exports: why beef should get more expensive in 2027 | With fewer animals available for slaughter and growing exports, the supply of the protein in the Brazilian market should fall",
+       "url": "https://exame.com/agro/menos-bois-e-mais-exportacoes-por-que-a-carne-deve-ficar-mais-cara-em-2027",
+       "published_at": "2026-12-17T12:13:22+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "why beef should get more expensive in 2027"
+       ],
+       "rationale": "Projects falling beef supply and rising prices, a worrying outlook.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "IE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China habilita três novas plantas de carne bovina do Brasil",
+       "title_en": "China approves three new Brazilian beef plants",
+       "url": "https://globorural.globo.com/pecuaria/boi/noticia/2026/12/china-habilita-tres-novas-plantas-de-carne-bovina-do-brasil.ghtml",
+       "published_at": "2026-12-11T14:46:23+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "O governo chinês habilitou três novas plantas"
+       ],
+       "rationale": "Neutral report of trade approval for beef plants.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes, diz ministério",
+       "title_en": "China enables seven more Brazilian establishments for meat exports, ministry says",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/11/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes-diz-ministerio.ghtml",
+       "published_at": "2026-12-11T23:47:50+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "China habilita mais sete estabelecimentos brasileiros para exportação de carnes"
+       ],
+       "rationale": "Factual report of new export access for Brazilian meat, a positive trade development stated plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Agriland",
+    "url": "https://www.agriland.ie/farming-news/delay-in-uk-alignment-with-eu-ban-on-brazilian-beef-queried",
+    "title": "Delay in UK alignment with EU ban on Brazilian beef queried",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "Alistair Carmichael",
+    "Amazônia",
+    "Brasil",
+    "Brazil",
+    "Cassiano Ribeiro",
+    "China",
+    "EU",
+    "Efra",
+    "Espírito Santo",
+    "GACC",
+    "Itaú",
+    "Japão",
+    "Masterboi",
+    "Minerva",
+    "Ministério da Agricultura e Pecuária",
+    "São Mateus",
+    "UK",
+    "Universidade"
+   ],
+   "terms": [
+    "brazil",
+    "china",
+    "eu"
+   ],
+   "narrative": {
+    "id": "s-937f3de1a1",
+    "days": 8,
+    "first": "2026-12-11",
+    "last": "2026-12-18",
+    "outlets": 4,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 4,
+     "1": 2,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.11
+   }
+  },
+  {
+   "id": "s-903d45c1df",
+   "rank": 6,
+   "momentum": 0.1207,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "BusinessDay listed six Lagos markets where buyers can purchase livestock for the December festive season.",
+   "track": "economic",
+   "summary": {
+    "headline": "BusinessDay listed six Lagos markets where buyers can purchase livestock for the December festive season.",
+    "track": "economic",
+    "coverage": "Only one outlet, BusinessDay in Nigeria, covered the story. It gave a plain consumer guide to where to buy livestock.",
+    "frames": [
+     {
+      "frame": "Offer a plain shopping guide to Lagos livestock markets",
+      "outlets": [
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "6 markets to buy livestock in Lagos for Detty December",
+       "title_en": null,
+       "url": "https://businessday.ng/bd-weekender/article/6-markets-to-buy-livestock-in-lagos-for-detty-december",
+       "published_at": "2026-12-19T05:10:49+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "6 markets to buy livestock in Lagos"
+       ],
+       "rationale": "Plain listing of markets for buying livestock ahead of the holidays, no clear judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/bd-weekender/article/6-markets-to-buy-livestock-in-lagos-for-detty-december",
+    "title": "6 markets to buy livestock in Lagos for Detty December",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Lagos"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e6dd6f7603",
+   "rank": 7,
+   "momentum": 0.1202,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Austrian poultry farmers warn about eggs imported from Ukraine that are priced at 11 cents each",
+   "track": "economic",
+   "summary": {
+    "headline": "Austrian poultry farmers warn about eggs imported from Ukraine that are priced at 11 cents each",
+    "track": "economic",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It frames the cheap Ukrainian eggs as a threat to Austrian poultry farmers.",
+    "frames": [
+     {
+      "frame": "Frame cheap Ukrainian egg imports as a threat to Austrian farmers",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Eier aus der Ukraine für 11 Cent: Österreichs Geflügelhalter schlagen Alarm",
+       "title_en": "Eggs from Ukraine for 11 cents: Austrian poultry farmers sound the alarm",
+       "url": "https://www.agrarheute.com/tier/gefluegel/eier-ukraine-fuer-11-cent-oesterreichs-gefluegelhalter-schlagen-alarm-644561",
+       "published_at": "2026-12-19T05:00:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Österreichs Geflügelhalter schlagen Alarm",
+        "Billig-Eier aus der Ukraine"
+       ],
+       "rationale": "Austrian poultry farmers sound alarm over cheap imported eggs harming their business.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/tier/gefluegel/eier-ukraine-fuer-11-cent-oesterreichs-gefluegelhalter-schlagen-alarm-644561",
+    "title": "Eggs from Ukraine for 11 cents: Austrian poultry farmers sound the alarm",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Ukraine",
+    "Österreich"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9ca731db54",
+   "rank": 8,
+   "momentum": 0.1197,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Korea Times reports on chicken and rice dishes that Koreans have long treated as medicinal winter food.",
+   "track": "economic",
+   "summary": {
+    "headline": "The Korea Times reports on chicken and rice dishes that Koreans have long treated as medicinal winter food.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It treats the dishes as traditional food that doubles as medicine.",
+    "frames": [
+     {
+      "frame": "Present medicinal chicken and rice as a traditional remedy for winter blues",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fight the winter blues with 'medicinal' chicken and rice",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261219/fight-the-winter-blues-with-medicinal-chicken-and-rice",
+       "published_at": "2026-12-19T04:47:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Koreans have long regarded food and medicine as overlapping categories"
+       ],
+       "rationale": "Descriptive piece on food traditions and medicinal dishes, neutral in tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/lifestyle/travel-food/20261219/fight-the-winter-blues-with-medicinal-chicken-and-rice",
+    "title": "Fight the winter blues with 'medicinal' chicken and rice",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ade3753044",
+   "rank": 9,
+   "momentum": 0.1179,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Wienhoff and Pichon jointly develop new slurry transport tanks for carrying slurry from storage pits to fields.",
+   "track": "technical",
+   "summary": {
+    "headline": "Wienhoff and Pichon jointly develop new slurry transport tanks for carrying slurry from storage pits to fields.",
+    "track": "technical",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It reports the product development plainly.",
+    "frames": [
+     {
+      "frame": "Report the joint tank development plainly as farm equipment news",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Gülle zum Feld fahren: Wienhoff und Pichon entwickeln zusammen neue Transportfässer",
+       "title_en": "Taking slurry to the field: Wienhoff and Pichon jointly develop new transport tanks",
+       "url": "https://www.agrarheute.com/technik/ackerbautechnik/guelle-feld-fahren-wienhoff-pichon-entwickeln-zusammen-neue-transportfaesser-644636",
+       "published_at": "2026-12-19T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Wenn die Wege zwischen Güllegrube und Acker immer länger werden"
+       ],
+       "rationale": "Plain report on a new slurry transport tank development for farms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/technik/ackerbautechnik/guelle-feld-fahren-wienhoff-pichon-entwickeln-zusammen-neue-transportfaesser-644636",
+    "title": "Taking slurry to the field: Wienhoff and Pichon jointly develop new transport tanks",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Pichon",
+    "Wienhoff"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-facb47490a",
+   "rank": 10,
+   "momentum": 0.1177,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "India's dairy industry is shifting its focus from milk volumes to high-value nutrition products, according to The Hindu BusinessLine.",
+   "track": "economic",
+   "summary": {
+    "headline": "India's dairy industry is shifting its focus from milk volumes to high-value nutrition products, according to The Hindu BusinessLine.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It frames the shift as a success story for the industry.",
+    "frames": [
+     {
+      "frame": "Present the dairy shift to nutrition products as a success story",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India’s dairy industry is moving from milk volumes to high-value nutrition products",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-dairy-industry-is-moving-from-milk-volumes-to-high-value-nutrition-products/article71832514.ece",
+       "published_at": "2026-12-19T03:54:34+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "the industry is writing a new success story"
+       ],
+       "rationale": "Presents the dairy shift to high-value nutrition products as a positive success story.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/indias-dairy-industry-is-moving-from-milk-volumes-to-high-value-nutrition-products/article71832514.ece",
+    "title": "India’s dairy industry is moving from milk volumes to high-value nutrition products",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-67652c4742",
+   "rank": 11,
+   "momentum": 0.1176,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published a piece arguing sustainability in food should be a practice, not a marketing strategy",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine published a piece arguing sustainability in food should be a practice, not a marketing strategy",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It frames sustainability as a real practice rather than a marketing tool.",
+    "frames": [
+     {
+      "frame": "Argue that sustainability should be a practice, not a marketing strategy",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Farm to fork: Sustainability should be a practice, not a marketing strategy",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/farm-to-fork-sustainability-should-be-a-practice-not-a-marketing-strategy/article71832491.ece",
+       "published_at": "2026-12-19T03:51:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Sustainability should be a practice, not a marketing strategy"
+       ],
+       "rationale": "Opinion on sustainability practices in restaurants, stated without alarm or hype.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/farm-to-fork-sustainability-should-be-a-practice-not-a-marketing-strategy/article71832491.ece",
+    "title": "Farm to fork: Sustainability should be a practice, not a marketing strategy",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-4452b0f413",
+   "rank": 12,
+   "momentum": 0.1168,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine reports that rising food prices do not always lead to higher farm incomes.",
+   "track": "economic",
+   "summary": {
+    "headline": "The Hindu BusinessLine reports that rising food prices do not always lead to higher farm incomes.",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It questions whether higher food prices reach farmers as higher income.",
+    "frames": [
+     {
+      "frame": "Question whether higher food prices raise farm incomes",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why rising food prices don’t always translate into higher farm incomes",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/why-rising-food-prices-dont-always-translate-into-higher-farm-incomes/article71832307.ece",
+       "published_at": "2026-12-19T03:30:35+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "high prices at the checkout counter will remain a poor proxy for…",
+        "post-harvest losses remain high"
+       ],
+       "rationale": "Critical view that high food prices do not benefit farmers due to weak bargaining power.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/why-rising-food-prices-dont-always-translate-into-higher-farm-incomes/article71832307.ece",
+    "title": "Why rising food prices don’t always translate into higher farm incomes",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 22.1104,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 27,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "Outlets in several countries report El Niño effects on farming, including honey, forests, crop prices and water supply.",
+    "first": "2026-12-12",
+    "last": "2026-12-19",
+    "days": 8,
+    "covered": 7,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 7,
+    "mean": -0.89,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 4,
+     "-1": 9,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-4885cb2522",
+    "headline": "Outlets in several countries published Christmas food and tree price reports, with Ireland's Christmas dinner for four up 8.6 percent.",
+    "first": "2026-12-10",
+    "last": "2026-12-18",
+    "days": 9,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 9,
+    "countries": 7,
+    "mean": -0.33,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 6,
+     "0": 4,
+     "1": 2,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-f3a9c0149b",
+    "headline": "Grain prices fell in mid-December 2026, with wheat, corn and rapeseed lower in Chicago and European markets.",
+    "first": "2026-11-25",
+    "last": "2026-12-18",
+    "days": 24,
+    "covered": 21,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -0.08,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 5,
+     "0": 47,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-11-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-11-29",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.33
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.38
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-937f3de1a1",
+    "headline": "China approves more Brazilian meat plants for export, with the Brazilian ministry announcing the new approvals.",
+    "first": "2026-12-11",
+    "last": "2026-12-18",
+    "days": 8,
+    "covered": 7,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": -0.11,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 4,
+     "1": 2,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Conab forecasts lower Brazilian soybean exports as US competition grows, while rain falls in Matopiba planting areas.",
+    "first": "2026-12-14",
+    "last": "2026-12-18",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.19,
+    "first_mean": 0.11,
+    "last_mean": 0.4,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 9,
+     "0": 13,
+     "1": 12,
+     "2": 2,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-38d410698b",
+    "headline": "Wheat futures fell 0.72% in Chicago on December 18, with Granar citing larger supply from Australia and Argentina.",
+    "first": "2026-12-15",
+    "last": "2026-12-18",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": 0.0,
+    "first_mean": 0.0,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 13,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-07",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 218.43,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 388.91,
+    "change_pct": -4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 361.93,
+    "change_pct": 2.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 311.02
+     },
+     {
+      "date": "2026-09-28",
+      "value": 321.06
+     },
+     {
+      "date": "2026-10-05",
+      "value": 326.01
+     },
+     {
+      "date": "2026-10-12",
+      "value": 327.63
+     },
+     {
+      "date": "2026-10-19",
+      "value": 341.23
+     },
+     {
+      "date": "2026-10-26",
+      "value": 342.7
+     },
+     {
+      "date": "2026-11-02",
+      "value": 352.78
+     },
+     {
+      "date": "2026-11-09",
+      "value": 353.45
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.95
+     },
+     {
+      "date": "2026-11-23",
+      "value": 365.15
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.75
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.93
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.59,
+   "technical": 0.22,
+   "political": -1.33,
+   "economic": -0.55
+  },
+  "words": "critical",
+  "days": 1,
+  "latest": "2026-12-19",
+  "outlets": 8,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-19",
+  "at": "2026-12-20T05:40:57+00:00"
+ }
+}
