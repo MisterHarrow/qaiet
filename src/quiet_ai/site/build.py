@@ -275,6 +275,7 @@ def _env() -> Environment:
     env.filters["usd"] = usd
     env.filters["usd_short"] = usd_short
     env.filters["month_label"] = month_label
+    env.filters["share"] = lambda v: "–" if v is None else f"{v * 100:.1f}%"  # 0.5923 -> 59.2%
     env.filters["pct"] = lambda v: "–" if v is None else (f"{v:+.1f}%".replace("-", "−"))
     env.filters["eur2"] = lambda v: "–" if v is None else f"{v:,.2f}".replace("-", "−").replace(",", "\u202f")
     env.filters["eur"] = lambda v: "–" if v is None else f"{v:,.0f}".replace("-", "−").replace(",", "\u202f")

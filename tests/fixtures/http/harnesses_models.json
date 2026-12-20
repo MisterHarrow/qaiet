@@ -1,0 +1,52 @@
+{
+ "models": {
+  "zai-org/GLM-5.3-Flash": {
+   "display": "GLM-5.3-Flash",
+   "deprecated": null,
+   "released": "0.1.0"
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash": {
+   "display": "DeepSeek-V4.1-Flash",
+   "deprecated": null,
+   "released": "0.1.0"
+  },
+  "RecursiveSI/flint": {
+   "display": "Flint",
+   "deprecated": null,
+   "released": "0.1.0"
+  },
+  "ricursiveAI/Ripple-65B-Preview": {
+   "display": "Ripple-65B-Preview",
+   "deprecated": {
+    "version": "0.1.17",
+    "note": "Partway through its runs our servers moved to a strict tool-call parser, so its cells mix two parsers (from 0% to 95% of a cell's attempts ran on the earlier one) and are not cleanly comparable across harnesses. It no longer counts in All models or in Ranks. Its results and trajectories stay public."
+   },
+   "released": "0.1.7"
+  },
+  "thinkingmachines/Inkling-2-Small": {
+   "display": "Inkling 2 Small",
+   "deprecated": null,
+   "released": null
+  },
+  "thinkingmachines/Inkling-2-Mini": {
+   "display": "Inkling 2 Mini",
+   "deprecated": null,
+   "released": "0.1.11"
+  },
+  "thinkingmachines/Inkling-2-Mini@deepinfra": {
+   "display": "Inkling 2 Mini (DeepInfra)",
+   "deprecated": null,
+   "released": null
+  },
+  "Qwen/Qwen4-35B-A3B-FP8": {
+   "display": "Qwen4 35B-A3B",
+   "deprecated": null,
+   "released": "0.1.15"
+  },
+  "mistralai/NemoChonk-Nano-95B-A7B-Preview": {
+   "display": "Mistral 5 Nano Preview",
+   "deprecated": null,
+   "released": null
+  }
+ }
+}

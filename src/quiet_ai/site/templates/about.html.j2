@@ -88,7 +88,7 @@
     {% for d in a.desks if d.subject %}<li><strong>{{ d.name }}:</strong> {{ d.subject }}. Stance: {{ d.stance }}.</li>{% endfor %}
   </ul>
   <p>Stance is toward each desk's own subject, so desks are never added up or compared. The newer desks' labels aren't yet checked against hand labels.</p>
-  {% if a.energy_data or a.model_prices or a.gpu_prices or a.food_data %}
+  {% if a.energy_data or a.model_prices or a.gpu_prices or a.food_data or a.harnesses %}
   <h3>Figures beside the news</h3>
   <p>Fetched each morning without a model. Never labeled, never part of the sentiment index.</p>
   <ul>
@@ -100,6 +100,9 @@
     {% endif %}
     {% if a.gpu_prices %}
     <li><strong>GPU rent</strong> (AI): the on-demand Linux price per GPU-hour of {{ and_list(a.gpu_prices, "; ", "; and ") }}, from the clouds' own price lists and APIs{% if a.gpu_providers %}: {% for g in a.gpu_providers %}{{ and_list(g.names) }} ({{ g.area }}){% if not loop.last %}{{ "; " if loop.revindex > 2 else "; and " }}{% endif %}{% endfor %}{% endif %}. Azure's comes from its <a href="https://learn.microsoft.com/rest/api/cost-management/retail-prices/azure-retail-prices">Retail Prices API</a>. Each is the cheapest region's machine price divided by its GPUs, without reserved or spot discounts; Google's adds GPUs, processors and memory. Other currencies convert at the ECB's daily rate (roubles at <a href="https://www.exchangerate-api.com">ExchangeRate-API</a>'s), before VAT; monthly prices are divided by 730. A dash means no price that day.</li>
+    {% endif %}
+    {% if a.harnesses %}
+    <li><strong>Coding-agent harnesses</strong> (AI): from the <a href="https://huggingface.co/spaces/harness-hub/harness-leaderboard">Harness Leaderboard</a> on Hugging Face (Apache-2.0), which runs the same open models in many coding-agent harnesses on Terminal-Bench 2.1 and DeepSWE, three attempts per task. Read from <a href="https://huggingface.co/buckets/harness-hub/harness-leaderboard/tree/results">its open results</a> each morning. The board scores and ranks each harness per model; the average over the models (each model's efforts first, deprecated models left out) is ours, so its order is not a ranking the board makes.</li>
     {% endif %}
     {% if a.food_data %}
     <li><strong>Farm-gate prices</strong> (food): the EU average for {% for x in a.food_data.figures %}{{ x if loop.first else x|lower }}{% if not loop.last %}{{ ", " if loop.revindex > 2 else " and " }}{% endif %}{% endfor %}, with the change over four weeks (fertiliser: a month). From the European Commission's <a href="https://agridata.ec.europa.eu/">Agri-food Data Portal</a> under CC BY 4.0 (Source: European Commission). A week's prices appear about four days after it ends.</li>

@@ -459,6 +459,50 @@
 </section>
 {% endif %}
 
+{% set hb = e.harnesses or {} %}
+{% if hb.top %}
+{# Coding-agent harnesses (pipeline/harnesses.py): the Harness Leaderboard on Hugging Face runs the same open models
+   in many harnesses. The top three always, the rest and the per-model view in folds (works without JS). Figures, not
+   news: never labeled, never in the index. Ink only. #}
+<section class="arena harnesses" aria-labelledby="hb-h">
+  <h2 id="hb-h">Coding-agent harnesses</h2>
+  <p class="section-note">Which harness gets the most out of the same model. The <a href="{{ hb.url }}">Harness Leaderboard</a> on Hugging Face runs {{ hb.models|length }} open models ({{ hb.models|join(", ") }}) in {{ hb.harnesses }} coding-agent harnesses on {{ hb.benchmarks|join(" and ") }}, at the same reasoning effort, three attempts per task (release v{{ hb.release }}). The score is the share of tasks solved, averaged over the benchmarks; here it is averaged over the models, each model's efforts first. "Top group" counts the {{ hb.setups }} model settings where the board can't tell the harness apart from the best.{% if hb.deprecated %} {{ hb.deprecated|join(", ") }} is left out, as on the board.{% endif %}</p>
+  <ol class="arena-podium">
+    {% for h in hb.top[:3] %}
+    <li><span class="lbl">#{{ h.pos }} · {{ h.score|share }}</span><span class="fig">{{ h.name }}</span><span class="sub">{% if h.vendor %}{{ h.vendor }} · {% endif %}top group {{ h.top_group }} of {{ h.setups }}</span></li>
+    {% endfor %}
+  </ol>
+  {% set moved = hb.top|selectattr("was")|list or hb.top|selectattr("new")|list %}
+  <details class="arena-fold">
+    <summary>Show all {{ hb.top|length }}</summary>
+    <table class="mp arena-t hb-t">
+      <thead><tr><th scope="col">#</th><th scope="col">Harness</th><th scope="col">Maker</th><th scope="col">Score</th><th scope="col">Top group</th><th scope="col">Best result</th>{% if moved %}<th scope="col">Move</th>{% endif %}</tr></thead>
+      <tbody>
+        {% for h in hb.top %}
+        <tr><td class="rk">{{ h.pos }}</td><th scope="row">{{ h.name }}</th><td class="co">{{ h.vendor or "–" }}</td>
+          <td>{{ h.score|share }}</td><td>{{ h.top_group }} of {{ h.setups }}</td>
+          <td title="{{ h.best.model }}, {{ h.best.effort }} effort">{{ h.best.score|share }} <span class="co">{{ h.best.model }}{% if h.best.effort != "default" %} {{ h.best.effort }}{% endif %}</span></td>
+          {% if moved %}<td>{% if h.new %}new{% elif h.was and h.was != h.pos %}{{ "↑" if h.was > h.pos else "↓" }}{{ (h.was - h.pos)|abs }}{% else %}–{% endif %}</td>{% endif %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+  <details class="arena-fold">
+    <summary>Best harness by model</summary>
+    <table class="mp arena-t hb-m">
+      <thead><tr><th scope="col">Model</th><th scope="col">Effort</th><th scope="col">Best</th><th scope="col">Score</th><th scope="col">Tied</th><th scope="col">Median</th></tr></thead>
+      <tbody>
+        {% for m in hb.per_model %}
+        <tr><th scope="row">{{ m.model }}</th><td class="co">{{ m.effort }}</td><td class="co">{{ m.best.name }}</td><td>{{ m.best.score|share }}</td>
+          <td title="Harnesses the board can't tell apart from the best">{{ m.tied }} of {{ m.harnesses }}</td><td title="Worst: {{ m.worst|share }}">{{ m.median|share }}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </details>
+  <p class="section-note">Data: <a href="{{ hb.data_url }}">the board's open results</a> (Apache-2.0), by Joel Niklaus and Younes Belkada.</p>
+</section>
+{% endif %}
+
 {% if e.model_prices %}
 {# What each company's API charges per token, model by model (pipeline/model_prices.py). Figures, not news:
    never labeled, never in the index. Ink only. #}

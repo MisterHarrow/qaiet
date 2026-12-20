@@ -158,6 +158,7 @@ def about_context(store: Store, settings: Settings, sources: SourcesConfig, acco
                          if settings.model_prices.enabled and settings.model_prices.companies else None),
         "gpu_prices": ([g.name or g.label for g in settings.gpu_prices.gpus] if settings.gpu_prices.enabled and settings.gpu_prices.gpus else None),
         "gpu_providers": _by_area(settings.gpu_prices.providers),
+        "harnesses": settings.harnesses.enabled,
         "regions": [{"name": name, "n": sum(1 for f in news if f.country in codes)} for name, codes in REGIONS],
         "us_share": _us_share(store, settings, sources, now),
         "waiting": _waiting(news, now),

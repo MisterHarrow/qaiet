@@ -653,6 +653,24 @@
   "status": 200,
   "url": "https://cloud.vk.ru/pricelist/"
  },
+ "harnesses:cells": {
+  "content_type": "text/csv",
+  "file": "harnesses_cells.txt",
+  "status": 200,
+  "url": "https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/results/cells.csv"
+ },
+ "harnesses:harnesses": {
+  "content_type": "application/json",
+  "file": "harnesses_harnesses.json",
+  "status": 200,
+  "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json"
+ },
+ "harnesses:models": {
+  "content_type": "application/json",
+  "file": "harnesses_models.json",
+  "status": 200,
+  "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/models.json"
+ },
  "hf:collections": {
   "content_type": "application/json; charset=utf-8",
   "file": "hf_collections.json",
