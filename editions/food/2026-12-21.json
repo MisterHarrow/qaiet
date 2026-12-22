@@ -1,0 +1,3226 @@
+{
+ "generated_at": "2026-12-21T05:41:30+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "China detained 60 people over diseased pigs sold to slaughterhouses, Saudi Arabia launched a Ramadan food basket drive in 26 countries, and Brazil's crop risks could lift US corn and soybean prices.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "harbin",
+   "label": "Harbin",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "saudi arabia",
+   "label": "Saudi Arabia",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "uk",
+   "label": "UK",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "abdullah al-rabeeah",
+   "label": "Abdullah Al-Rabeeah",
+   "outlets": 1,
+   "size": 1,
+   "stories": 1
+  },
+  {
+   "key": "abrafrutas",
+   "label": "Abrafrutas",
+   "outlets": 1,
+   "size": 1
+  },
+  {
+   "key": "addis ababa",
+   "label": "Addis Ababa",
+   "outlets": 1,
+   "size": 1
+  },
+  {
+   "key": "adriana reis",
+   "label": "Adriana Reis",
+   "outlets": 1,
+   "size": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-56fd747c5f",
+   "rank": 1,
+   "momentum": 0.3461,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China detains 60 people over the sale of diseased pigs to slaughterhouses",
+   "track": "political",
+   "summary": {
+    "headline": "China detains 60 people over the sale of diseased pigs to slaughterhouses",
+    "track": "political",
+    "coverage": "Both outlets report the pork scandal. ORF, from Austria, stresses the shock in China. BBC News, from Britain, reports the detentions and how sick pigs were sold at a discount.",
+    "frames": [
+     {
+      "frame": "Stress the scandal's shock to China",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Report the detentions and the sale of sick pigs",
+      "outlets": [
+       "BBC News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 3,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "BBC News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "China detains 60 people in diseased pork scandal",
+       "title_en": null,
+       "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+       "published_at": "2026-12-21T05:06:46+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Sick and dying pigs were sold to slaughterhouses at a discount"
+       ],
+       "rationale": "Reports a food safety scandal involving diseased pork entering the supply chain and arrests made.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Schweinefleischskandal erschüttert China",
+       "title_en": "Pork scandal shakes China",
+       "url": "https://orf.at/stories/3451533",
+       "published_at": "2026-12-19T19:31:33+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Schweinefleischskandal erschüttert China"
+       ],
+       "rationale": "Headline frames a pork scandal as shaking the market, signaling a supply concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BBC News",
+    "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o",
+    "title": "China detains 60 people in diseased pork scandal",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "China",
+    "Harbin"
+   ],
+   "terms": [
+    "china",
+    "harbin"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d3b335f9fa",
+   "rank": 2,
+   "momentum": 0.3122,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Saudi Arabia launches a 2027 Ramadan initiative to distribute food baskets in 26 countries.",
+   "track": "political",
+   "summary": {
+    "headline": "Saudi Arabia launches a 2027 Ramadan initiative to distribute food baskets in 26 countries.",
+    "track": "political",
+    "coverage": "Both outlets are Saudi and report the launch plainly. One stresses the $14 million cost and the 26 countries, the other the 1.33 million baskets.",
+    "frames": [
+     {
+      "frame": "Report the launch with its cost and number of countries",
+      "outlets": [
+       "Saudi Gazette"
+      ]
+     },
+     {
+      "frame": "Report the launch with the number of baskets to be distributed",
+      "outlets": [
+       "Asharq Al-Awsat (English)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Saudi Arabia Launches Initiative to Distribute 1.33 Million Ramadan Food Baskets",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5355073",
+       "published_at": "2026-12-21T05:33:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Saudi Arabia Launches Initiative to Distribute 1.33 Million Ramadan Food Baskets"
+       ],
+       "rationale": "Plain announcement of a food aid distribution, mildly positive in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Saudi Gazette",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Saudi Arabia rolls out $14 million Ramadan food basket initiative in 26 countries",
+       "title_en": null,
+       "url": "https://saudigazette.com.sa/article/667108/saudi-arabia/saudi-arabia-launches-initiative-to-distribute-ramadan-food-baskets-costing-14-million-in-26-countries",
+       "published_at": "2026-12-20T16:19:20+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "launched the 2027 Ramadan initiative to distribute food baskets in 26 countries"
+       ],
+       "rationale": "Announces a food aid program in a descriptive, mildly positive tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SA",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Saudi Gazette",
+    "url": "https://saudigazette.com.sa/article/667108/saudi-arabia/saudi-arabia-launches-initiative-to-distribute-ramadan-food-baskets-costing-14-million-in-26-countries",
+    "title": "Saudi Arabia rolls out $14 million Ramadan food basket initiative in 26 countries",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Abdullah Al-Rabeeah",
+    "KSrelief",
+    "King Salman Humanitarian Aid and Relief Center",
+    "Saudi Arabia"
+   ],
+   "terms": [
+    "abdullah al-rabeeah",
+    "saudi arabia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-60e8ae6be5",
+   "rank": 3,
+   "momentum": 0.3002,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+    "track": "economic",
+    "coverage": "The story is covered by 4 headlines, though the schema says 2 outlets. Brazilian outlets stress rainfall worries, weaker soybean exports and a tariff decision. The US outlet Farm Progress sees a possible price rally.",
+    "frames": [
+     {
+      "frame": "Warn of weather and trade pressures on Brazil's soybean sector",
+      "outlets": [
+       "Globo Rural",
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Report the palm oil tariff decision plainly",
+      "outlets": [
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Focus on Brazil's crop risks lifting US grain prices",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 10,
+      "0": 14,
+      "1": 13,
+      "2": 2,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 10,
+    "0": 14,
+    "1": 13,
+    "2": 2,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
+       "title_en": "Brazil may export less soybean with greater US competition, Conab predicts | Soybean harvest, the flagship summer crop in the Campos Gerais; Conab reduced its projections for the",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml",
+       "published_at": "2026-12-15T12:58:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Brasil pode exportar menos soja com maior concorrência dos EUA",
+        "reduziu nesta terça-feira (15) suas projeções"
+       ],
+       "rationale": "Reports reduced export projections amid competition, mildly negative in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Redução da chuva no Matopiba acende alerta na reta final do plantio de soja",
+       "title_en": "Reduced rain in Matopiba raises alarm at the end of soybean planting",
+       "url": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/reducao-da-chuva-no-matopiba-acende-alerta-na-reta-final-do-plantio-de-soja.ghtml",
+       "published_at": "2026-12-14T13:24:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Redução da chuva no Matopiba acende alerta",
+        "As condições climáticas continuam favoráveis às"
+       ],
+       "rationale": "Reports planting progress and reduced rain with a mild alert, mostly plain data.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Em meio a ajuste fiscal, governo decide se renova tarifa zero para óleo de palma importado",
+       "title_en": "Amid fiscal adjustment, government decides whether to renew zero tariff on imported palm oil",
+       "url": "https://exame.com/exame-in/em-meio-a-ajuste-fiscal-governo-decide-se-renova-tarifa-zero-para-oleo-de-palma-importado",
+       "published_at": "2026-12-15T17:37:51+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "governo decide se renova tarifa zero para óleo de palma importado"
+       ],
+       "rationale": "Reports a pending government decision on tariffs without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+       "published_at": "2026-12-16T04:48:57+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "could drive up U.S. grain prices in 2027’s first quarter"
+       ],
+       "rationale": "Forecasts higher grain prices and a rally, framed as an opportunity for markets.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+    "title": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+    "official": false
+   },
+   "items": 42,
+   "entities": [
+    "AgRural",
+    "BNDES",
+    "Bahia",
+    "Banco Central",
+    "Brasil",
+    "Brazil",
+    "CBS",
+    "CNA",
+    "Campos Gerais",
+    "Cassiano Ribeiro",
+    "Censo Agropecuário de 2017",
+    "Centro de Estudos Avançados em Economia Aplicada (Cepea)",
+    "Comex Stat",
+    "Conab",
+    "Confederação da Agricultura e Pecuária do Brasil",
+    "Conselho Internacional de Transporte Limpo",
+    "Cup of Excellence Brazil",
+    "EUA",
+    "El Niño",
+    "Eloizo Duraes",
+    "FGV Agro",
+    "Farsul",
+    "IBGE",
+    "IBS",
+    "ICCT",
+    "Ibraoliva",
+    "Imea",
+    "Instituto Brasileiro de Olivicultura",
+    "Juliana Torres",
+    "Maranhão",
+    "Mato Grosso",
+    "Mato Grosso do Sul",
+    "Matopiba",
+    "Ministério da Agricultura",
+    "Ministério da Agricultura e Pecuária",
+    "PIMAgro",
+    "Piauí",
+    "Porto de Santos",
+    "Rabobank",
+    "Reuters",
+    "Rio Grande do Sul",
+    "SAF",
+    "Scot Consultoria",
+    "Silvio Porto",
+    "South America",
+    "StoneX",
+    "Sudeste",
+    "Thiago Grimm",
+    "Tocantins",
+    "U.S.",
+    "Vietnã",
+    "agronegócio brasileiro",
+    "algodão",
+    "arroz",
+    "açúcar",
+    "etanol de milho",
+    "feijão",
+    "milho",
+    "soja",
+    "trigo"
+   ],
+   "terms": [
+    "brasil",
+    "el niño"
+   ],
+   "narrative": {
+    "id": "s-60e8ae6be5",
+    "days": 8,
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "outlets": 4,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ],
+    "stance": {
+     "-2": 1,
+     "-1": 10,
+     "0": 14,
+     "1": 13,
+     "2": 2,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": 0.12
+   }
+  },
+  {
+   "id": "s-9030d1d1ba",
+   "rank": 4,
+   "momentum": 0.2793,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Arla Protein Pudding Vanilla Cookie, recalled over possible glass fragments, was accidentally put on sale again in New Zealand.",
+   "track": "technical",
+   "summary": {
+    "headline": "Arla Protein Pudding Vanilla Cookie, recalled over possible glass fragments, was accidentally put on sale again in New Zealand.",
+    "track": "technical",
+    "coverage": "Both outlets are from New Zealand and report the same recall. RNZ stresses the repeat sale error more sharply, while 1News gives a plainer account of the product and date.",
+    "frames": [
+     {
+      "frame": "Report the recall and accidental resale plainly, with product details",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     },
+     {
+      "frame": "Stress the error of recalled pudding being released for sale again",
+      "outlets": [
+       "RNZ"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "RNZ",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Arla Protein Pudding recalled over potential glass fragments, accidentally released for sale again",
+       "title_en": null,
+       "url": "https://www.rnz.co.nz/news/business/3294689/arla-protein-pudding-recalled-over-potential-glass-fragments-accidentally-released-for-sale-again",
+       "published_at": "2026-12-20T23:45:10+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "accidentally released for sale again",
+        "potential glass fragments"
+       ],
+       "rationale": "Reports a food recall error and fresh warning to consumers about contamination.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "Puddings recalled over glass fragment fears accidentally sold again",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/21/puddings-recalled-over-glass-fragment-fears-accidentally-sold-again",
+       "published_at": "2026-12-20T23:31:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Arla Protein Pudding Vanilla Cookie (200g) with a best-before date",
+        "was sold nationwide from December 14 to 20"
+       ],
+       "rationale": "Plain reporting of a product recall and accidental resale with no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/12/21/puddings-recalled-over-glass-fragment-fears-accidentally-sold-again",
+    "title": "Puddings recalled over glass fragment fears accidentally sold again",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Arla",
+    "Arla Protein Pudding",
+    "Protein Pudding Vanilla Cookie"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-32abb95257",
+   "rank": 5,
+   "momentum": 0.2234,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indian trade bodies and outlets said the India-US trade deal protects domestic farm interests while opening export opportunities.",
+   "track": "economic",
+   "summary": {
+    "headline": "Indian trade bodies and outlets said the India-US trade deal protects domestic farm interests while opening export opportunities.",
+    "track": "economic",
+    "coverage": "Indian outlets (The Economic Times, The Hindu BusinessLine) frame the India-US deal positively, as protecting farmers and aiding exports. German agrarheute covers an India deal's tariff savings, and French Réussir looks at India's dairy exports in 2027.",
+    "frames": [
+     {
+      "frame": "Present the deal as protecting farmers while opening export gains",
+      "outlets": [
+       "The Economic Times",
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     },
+     {
+      "frame": "Focus on lower tariffs and openings for farming",
+      "outlets": [
+       "agrarheute"
+      ]
+     },
+     {
+      "frame": "Report India's smaller dairy export presence in 2027 plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 2,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 3,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "En produits laitiers, l’Inde sera moins présente à l'export sur le marché mondial en 2027",
+       "title_en": "In dairy products, India will have a smaller presence in exports on the world market in 2027",
+       "url": "https://www.reussir.fr/articles/en-produits-laitiers-linde-sera-moins-presente-sur-le-marche-mondial-en-2027",
+       "published_at": "2026-12-19T08:24:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "En produits laitiers, l’Inde sera moins présente à l'export"
+       ],
+       "rationale": "Descriptive forecast of Indian dairy export presence, no clear alarm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India-US trade deal balances domestic farm interests with export opportunities: Trade bodies",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/india-us-trade-deal-balances-domestic-farm-interests-with-export-opportunities-trade-bodies/article71818217.ece",
+       "published_at": "2026-12-15T13:29:03+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The agreement is an important development for India’s livestock and agricultural sector"
+       ],
+       "rationale": "Welcomes a trade deal as an important development for farm exports.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "India-US trade deal 'protects' farmers, sows seeds for bigger export gains",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-us-trade-deal-protects-farmers-sows-seeds-for-bigger-export-gains/articleshow/136744417.cms",
+       "published_at": "2026-12-15T03:51:24+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "India-US trade deal 'protects' farmers, sows seeds for bigger export gains"
+       ],
+       "rationale": "Presents the trade deal positively as boosting export gains and protecting farmers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Indien-Deal: 4 Mrd. Euro weniger Zölle – Chancen für die Landwirtschaft",
+       "title_en": "India deal: 4 billion euros less in tariffs, opportunities for agriculture",
+       "url": "https://www.agrarheute.com/politik/indien-deal-4-mrd-euro-weniger-zoelle-chancen-fuer-landwirtschaft-644615",
+       "published_at": "2026-12-17T12:38:41+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Chancen für die Landwirtschaft"
+       ],
+       "rationale": "Presents the trade deal as bringing tariff savings and opportunities for agriculture.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/articleshow/136893769.cms",
+    "title": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "EU",
+    "European Union",
+    "India",
+    "Indien",
+    "Modi",
+    "Trump",
+    "US",
+    "₹80 per kg"
+   ],
+   "terms": [
+    "eu",
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-914c4773d6",
+   "rank": 6,
+   "momentum": 0.219,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A review found Australia's chicken meat industry uncompetitive and secretive, with a few large producers holding significant power over growers.",
+   "track": "economic",
+   "summary": {
+    "headline": "A review found Australia's chicken meat industry uncompetitive and secretive, with a few large producers holding significant power over growers.",
+    "track": "economic",
+    "coverage": "Only one outlet, ABC News (Australia) in Australia, covered the story. It reported the review's findings plainly.",
+    "frames": [
+     {
+      "frame": "Report the review's findings on industry competition and secrecy plainly",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Review finds chicken meat industry uncompetitive and shrouded in secrecy",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-21/chicken-meat-industry-review-abares-code-of-conduct/107524424",
+       "published_at": "2026-12-21T05:16:18+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "a small number of large integrated producers wield \"significant\" power over growers"
+       ],
+       "rationale": "Descriptive reporting on a review's findings about market structure, without alarm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-21/chicken-meat-industry-review-abares-code-of-conduct/107524424",
+    "title": "Review finds chicken meat industry uncompetitive and shrouded in secrecy",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Australia"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-3f7279c073",
+   "rank": 7,
+   "momentum": 0.2177,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "French health authorities' study finds chocolate, shellfish, molluscs and offal among foods most contaminated with cadmium, a heavy metal.",
+   "track": "technical",
+   "summary": {
+    "headline": "French health authorities' study finds chocolate, shellfish, molluscs and offal among foods most contaminated with cadmium, a heavy metal.",
+    "track": "technical",
+    "coverage": "Only one outlet, franceinfo in France, covered the story. It ties the study's cadmium findings to foods eaten at Christmas dinner.",
+    "frames": [
+     {
+      "frame": "Warn that festive foods carry cadmium, citing a health authority study",
+      "outlets": [
+       "franceinfo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
+       "title_en": "Chocolate, shellfish, molluscs, offal… When cadmium turns up on the Christmas dinner table | Certain products, especially eaten during the festive season, are among the most contaminated with this heavy metal, according to a study by French health authorities. But their",
+       "url": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html",
+       "published_at": "2026-12-21T04:56:58+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "font partie des plus contaminés à ce métal lourd"
+       ],
+       "rationale": "Reports a health study on cadmium contamination in foods, with reassurance that moderate intake limits risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "franceinfo",
+    "url": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html",
+    "title": "Chocolate, shellfish, molluscs, offal… When cadmium turns up on the Christmas dinner table | Certain products, especially eaten during the festive season, are among the most contaminated with this heavy metal, according to a study by French health authorities. But their",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "France"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-0c081d623f",
+   "rank": 8,
+   "momentum": 0.2164,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dawn examines how Pakistan could turn its expanding olive plantations into a commercially viable olive oil industry",
+   "track": "economic",
+   "summary": {
+    "headline": "Dawn examines how Pakistan could turn its expanding olive plantations into a commercially viable olive oil industry",
+    "track": "economic",
+    "coverage": "Only one outlet, Dawn in Pakistan, covered the story. It frames olive oil as a growth opportunity for domestic industry.",
+    "frames": [
+     {
+      "frame": "Frame olive oil as a promising industry that Pakistan could build",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "How can Pakistan turn olive oil into an industry",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+       "published_at": "2026-12-21T04:38:11+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "turn the expanding plantation base into a commercially viable industry"
+       ],
+       "rationale": "Positive outlook on growing an olive oil industry and reducing imports.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+    "title": "How can Pakistan turn olive oil into an industry",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Pakistan"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-fde9878d6d",
+   "rank": 9,
+   "momentum": 0.2162,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farmer producer organisations received bulk orders worth ₹10.72 lakh from Mother Dairy and Zepto after a Delhi trade fair.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farmer producer organisations received bulk orders worth ₹10.72 lakh from Mother Dairy and Zepto after a Delhi trade fair.",
+    "track": "economic",
+    "coverage": "One Indian outlet, The Hindu BusinessLine, covered the story. It framed the orders as a commercial win for farmer groups.",
+    "frames": [
+     {
+      "frame": "Focus on farmer groups winning bulk buyer orders",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "FPOs bag ₹10.72-lakh bulk orders from Mother Dairy, Zepto post Delhi trade fair",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/fpos-bag-1072-lakh-bulk-orders-from-mother-dairy-zepto-post-delhi-trade-fair/article71838039.ece",
+       "published_at": "2026-12-21T04:34:51+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "bag ₹10.72-lakh bulk orders"
+       ],
+       "rationale": "Reports large bulk orders for farmer producer companies, a positive business story.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/fpos-bag-1072-lakh-bulk-orders-from-mother-dairy-zepto-post-delhi-trade-fair/article71838039.ece",
+    "title": "FPOs bag ₹10.72-lakh bulk orders from Mother Dairy, Zepto post Delhi trade fair",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Bihar",
+    "Delhi",
+    "Manigachimidas Farmer Producer Company",
+    "Mother Dairy",
+    "Zepto"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c6e30ea710",
+   "rank": 10,
+   "momentum": 0.215,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An island secured 200kg of potatoes for Christmas after its supply ship was stranded",
+   "track": "economic",
+   "summary": {
+    "headline": "An island secured 200kg of potatoes for Christmas after its supply ship was stranded",
+    "track": "economic",
+    "coverage": "Only one outlet, ABC News in Australia, covered the story. It frames the event as a food supply shortage.",
+    "frames": [
+     {
+      "frame": "Focus on a supply shortage caused by a stranded ship",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Island secures 200kg of potatoes for Christmas after supply ship stranded",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-21/king-island-secures-200kg-potato-delivery-christmas/107522804",
+       "published_at": "2026-12-21T04:18:53+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "supply ship stranded",
+        "delayed until after Christmas"
+       ],
+       "rationale": "Reports a supply disruption leaving a remote island short of groceries.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ABC News (Australia)",
+    "url": "https://www.abc.net.au/news/2026-12-21/king-island-secures-200kg-potato-delivery-christmas/107522804",
+    "title": "Island secures 200kg of potatoes for Christmas after supply ship stranded",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "King Island"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ac9dccf53d",
+   "rank": 11,
+   "momentum": 0.2137,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Réussir explains whether a tractor must pull over to let a queue of cars behind it pass, citing the road code.",
+   "track": "political",
+   "summary": {
+    "headline": "Réussir explains whether a tractor must pull over to let a queue of cars behind it pass, citing the road code.",
+    "track": "political",
+    "coverage": "Only one outlet, the French farming outlet Réussir, covered the story. It treats it as a practical question about road rules.",
+    "frames": [
+     {
+      "frame": "Explain road-code rules on tractors and queued traffic",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Circulation routière - Un tracteur est-il obligé de se garer pour laisser passer une file de voitures bloquée derrière lui ?",
+       "title_en": "Road traffic - Is a tractor obliged to pull over to let a queue of cars stuck behind it pass?",
+       "url": "https://www.reussir.fr/articles/circulation-routiere-un-tracteur-est-il-oblige-de-se-garer-pour-laisser-passer-une-file-de",
+       "published_at": "2026-12-21T04:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Selon les code de la route"
+       ],
+       "rationale": "Explains road traffic rules; no food supply content.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/circulation-routiere-un-tracteur-est-il-oblige-de-se-garer-pour-laisser-passer-une-file-de",
+    "title": "Road traffic - Is a tractor obliged to pull over to let a queue of cars stuck behind it pass?",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-939dcae95f",
+   "rank": 12,
+   "momentum": 0.2137,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Crayfish poaching is threatening fishing livelihoods and quotas on South Africa's West Coast, IOL reports.",
+   "track": "economic",
+   "summary": {
+    "headline": "Crayfish poaching is threatening fishing livelihoods and quotas on South Africa's West Coast, IOL reports.",
+    "track": "economic",
+    "coverage": "Only one outlet, IOL in South Africa, covered the story. It treats poaching as a threat to local fishing incomes and quota systems.",
+    "frames": [
+     {
+      "frame": "Warn that poaching endangers West Coast fishing livelihoods and quotas",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Crayfish poaching threatens West Coast fishing livelihoods and quotas",
+       "title_en": null,
+       "url": "https://iol.co.za/capeargus/news/2026-12-20-crayfish-poaching-threatens-west-coast-fishing-livelihoods-and-quotas",
+       "published_at": "2026-12-20T15:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Crayfish poaching threatens West Coast fishing livelihoods and quotas"
+       ],
+       "rationale": "Reports illegal fishing threat to stocks and livelihoods, critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/capeargus/news/2026-12-20-crayfish-poaching-threatens-west-coast-fishing-livelihoods-and-quotas",
+    "title": "Crayfish poaching threatens West Coast fishing livelihoods and quotas",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Langebaan",
+    "South Africa",
+    "West Coast",
+    "rock lobster"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 23.7614,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 28,
+  "items": [
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Conab forecasts lower Brazilian soybean exports as US competition grows, while rain falls in Matopiba planting areas.",
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "days": 8,
+    "covered": 8,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.12,
+    "first_mean": 0.11,
+    "last_mean": -0.67,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 10,
+     "0": 14,
+     "1": 13,
+     "2": 2,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "Outlets in several countries report on the effects of a strong El Niño on farms, food prices and weather in 2027.",
+    "first": "2026-12-12",
+    "last": "2026-12-20",
+    "days": 9,
+    "covered": 8,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 10,
+    "countries": 8,
+    "mean": -1.0,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 6,
+     "-1": 9,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-07",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 218.43,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 388.91,
+    "change_pct": -4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 361.33,
+    "change_pct": 2.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 310.12
+     },
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.16,
+   "technical": -0.38,
+   "political": -0.15,
+   "economic": 0.06
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-21",
+  "outlets": 14,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -1.07,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-21",
+  "at": "2026-12-22T05:42:21+00:00"
+ }
+}

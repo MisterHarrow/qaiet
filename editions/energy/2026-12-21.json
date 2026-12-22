@@ -1,0 +1,4747 @@
+{
+ "generated_at": "2026-12-21T05:41:30+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Iran closed government offices and schools for a day to conserve fuel amid gas shortages, its parliament approved Hamid Bovard as oil minister, and Houthis hit a Saudi power station.",
+ "terms": [
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 14,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "strait of hormuz",
+   "label": "Strait of Hormuz",
+   "outlets": 4,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 4,
+   "size": 2,
+   "stories": 4
+  },
+  {
+   "key": "hamid bovard",
+   "label": "Hamid Bovard",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "houthis",
+   "label": "Houthis",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "dubai",
+   "label": "Dubai",
+   "outlets": 2,
+   "size": 1,
+   "stories": 1
+  },
+  {
+   "key": "españa",
+   "label": "España",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "hormuz",
+   "label": "Hormuz",
+   "outlets": 2,
+   "size": 1,
+   "stories": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "irgc",
+   "label": "IRGC",
+   "outlets": 2,
+   "size": 1,
+   "stories": 2
+  },
+  {
+   "key": "kepco",
+   "label": "KEPCO",
+   "outlets": 2,
+   "size": 1,
+   "stories": 1
+  },
+  {
+   "key": "khnp",
+   "label": "KHNP",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "korea electric power",
+   "label": "Korea Electric Power Corp.",
+   "outlets": 2,
+   "size": 1,
+   "stories": 1
+  },
+  {
+   "key": "lng",
+   "label": "LNG",
+   "outlets": 2,
+   "size": 1
+  },
+  {
+   "key": "ls cable & system",
+   "label": "LS Cable & System",
+   "outlets": 2,
+   "size": 1,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-5434f3b96f",
+   "rank": 1,
+   "momentum": 0.4342,
+   "features": {
+    "outlets": 7,
+    "countries": 7,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Iran ordered government offices and schools closed for one day on Tuesday to conserve fuel amid gas shortages.",
+   "track": "economic",
+   "summary": {
+    "headline": "Iran ordered government offices and schools closed for one day on Tuesday to conserve fuel amid gas shortages.",
+    "track": "economic",
+    "coverage": "Most outlets, across the US, Europe, Asia and the Middle East, frame the closure as the result of worsening gas shortages. The Washington Examiner ties it to a US naval blockade, and NDTV India ties it to the war's economic toll.",
+    "frames": [
+     {
+      "frame": "Frame the closure as a gas shortage straining daily life",
+      "outlets": [
+       "OilPrice.com",
+       "Frankfurter Allgemeine",
+       "Free Malaysia Today",
+       "Asharq Al-Awsat (English)",
+       "NRK",
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Report the closure plainly as an energy-saving measure",
+      "outlets": [
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Link the closure to the US blockade or war pressures",
+      "outlets": [
+       "Washington Examiner",
+       "NDTV India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 9,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 7,
+   "stance": {
+    "-2": 9,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 9,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran to Shut Government on Tuesday to Conserve Fuel",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5354894",
+       "published_at": "2026-12-20T15:52:45+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iran to Shut Government on Tuesday to Conserve Fuel"
+       ],
+       "rationale": "Government shutdown to conserve fuel signals acute fuel shortage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "“역대 최강 엘니뇨에 잦아진 겨울비...2000년대 들어 여름보다 겨울에 영향 뚜렷해져”",
+       "title_en": "Iran Runs Out of Natural Gas, Closes Government Offices and Schools Nationwide on the 22nd... Winter Energy Crisis Paralyzes Daily Life",
+       "url": "https://www.chosun.com/national/transport-environment/2026/12/21/PDPXYG2GSFGUHJN2AYPWLLMGXE",
+       "published_at": "2026-12-21T02:17:51+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Winter Energy Crisis Paralyzes Daily Life"
+       ],
+       "rationale": "Headline describes natural gas running out and nationwide closures, an acute shortage crisis.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Gasmangel: Warum Irans Universitäten die Studentenwohnheime schließen",
+       "title_en": "Gas shortage: why Iran's universities are closing student dormitories",
+       "url": "https://www.faz.net/aktuell/politik/ausland/iran-schliesst-wegen-gasmangel-seine-universitaeten-201787970.html",
+       "published_at": "2026-12-18T19:11:45+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Die Gasknappheit setzt dem Land zu",
+        "Israels Angriff auf iranische Gasanlagen"
+       ],
+       "rationale": "Reports gas shortage and attacks on gas facilities causing hardship.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran to shut government on Tuesday to conserve fuel",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/iran-to-shut-government-on-tuesday-to-conserve-fuel",
+       "published_at": "2026-12-20T14:12:48+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "The country has been grappling with energy shortages in recent years"
+       ],
+       "rationale": "Emphasizes ongoing energy shortages and heating-season strain, alarmed tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "ईंधन बचाने के लिए ईरान मंगलवार को सरकारी दफ्तर बंद रखेगा: सरकारी टीवी",
+       "title_en": "Iran to keep government offices closed on Tuesday to save fuel: state TV | Iran's economic situation is worsening due to the war.",
+       "url": "https://ndtv.in/world-news/iran-to-keep-government-offices-closed-on-tuesday-to-save-fuel-state-tv-said-12491640",
+       "published_at": "2026-12-20T18:19:20+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "ईरान की आर्थिक स्थिति बिगड़ती जा रही है"
+       ],
+       "rationale": "Reports fuel conservation and worsening economy amid war, an alarmed tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NRK",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "Iran har erklært én dags stenging av offentlig sektor som følge av gassmangel",
+       "title_en": "Iran declares one-day closure of public sector due to gas shortage",
+       "url": "https://www.nrk.no/artikkel/iran-har-erklart-en-dags-stenging-av-offentlig-sektor-som-folge-av-gassmangel-1536598",
+       "published_at": "2026-12-20T17:18:02+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "som følge av gassmangel"
+       ],
+       "rationale": "Reports a public sector shutdown caused by gas shortage, an alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran's Factories Lose Power as Gas Shortages Worsen",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Factories-Lose-Power-as-Gas-Shortages-Worsen.html",
+       "published_at": "2026-12-18T17:30:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "natural gas shortages worsen",
+        "Iran is keeping universities closed and cutting electricity"
+       ],
+       "rationale": "Reports worsening gas and power shortages hitting industry, a clear supply shortage framing with alarming tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Energieengpässe: Iran schließt Behörden und Schulen",
+       "title_en": "Energy shortages: Iran closes authorities and schools",
+       "url": "https://orf.at/stories/3451599",
+       "published_at": "2026-12-20T20:12:28+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Energieengpässe: Iran schließt Behörden und Schulen"
+       ],
+       "rationale": "Headline reports energy shortages forcing closures, an alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Washington Examiner",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran orders one-day government shutdown to conserve fuel amid US blockade",
+       "title_en": null,
+       "url": "https://www.washingtonexaminer.com/news/world/4840975/iran-government-shutdown-fuel-us-blockade",
+       "published_at": "2026-12-20T21:13:42+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "as a U.S. naval blockade and natural gas shortages strain the country’s…"
+       ],
+       "rationale": "Reports an energy shortage and blockade with alarming implications for supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "NO",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/iran-to-shut-government-on-tuesday-to-conserve-fuel",
+    "title": "Iran to shut government on Tuesday to conserve fuel",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "Cabinet",
+    "Iran",
+    "Israel",
+    "National Iranian Gas Company",
+    "Teheran",
+    "U.S."
+   ],
+   "terms": [
+    "iran",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ba8620e71e",
+   "rank": 2,
+   "momentum": 0.2262,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iran's parliament approved Hamid Bovard as the country's new oil minister on December 20.",
+   "track": "political",
+   "summary": {
+    "headline": "Iran's parliament approved Hamid Bovard as the country's new oil minister on December 20.",
+    "track": "political",
+    "coverage": "Gulf News and Asharq Al-Awsat report the approval plainly. Daily Sabah and Al Jazeera place it against war, shortages, US sanctions and energy pressure.",
+    "frames": [
+     {
+      "frame": "Report the parliamentary approval plainly",
+      "outlets": [
+       "Gulf News",
+       "Asharq Al-Awsat (English)"
+      ]
+     },
+     {
+      "frame": "Set the appointment against war, shortages and sanctions pressure",
+      "outlets": [
+       "Daily Sabah",
+       "Al Jazeera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard",
+       "published_at": "2026-12-20T20:19:08+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "amid mounting US sanctions and energy pressures"
+       ],
+       "rationale": "Appointment reported against a backdrop of sanctions and pressure, mildly critical.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran’s Parliament Approves Hamid Bovard as Oil Minister",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5354801",
+       "published_at": "2026-12-20T08:58:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Iran's Parliament Approves Hamid Bovard as Oil Minister"
+       ],
+       "rationale": "Plain report of a parliamentary appointment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iranian lawmakers approve new oil minister",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/mena/iranian-lawmakers-approve-new-oil-minister-1.500790305",
+       "published_at": "2026-12-20T08:18:05+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Iranian lawmakers approve new oil minister"
+       ],
+       "rationale": "Plain report of a political appointment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Daily Sabah",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran appoints new oil minister amid war, ongoing shortages",
+       "title_en": null,
+       "url": "https://www.dailysabah.com/business/energy/iran-appoints-new-oil-minister-amid-war-ongoing-shortages",
+       "published_at": "2026-12-20T09:33:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "amid the ongoing war with the U.S.",
+        "severe gas shortages"
+       ],
+       "rationale": "Covers a new minister amid war and severe shortages, alarming tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Daily Sabah",
+    "url": "https://www.dailysabah.com/business/energy/iran-appoints-new-oil-minister-amid-war-ongoing-shortages",
+    "title": "Iran appoints new oil minister amid war, ongoing shortages",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Hamid Bovard",
+    "Iran",
+    "U.S.",
+    "US"
+   ],
+   "terms": [
+    "hamid bovard",
+    "iran",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d418b20535",
+   "rank": 3,
+   "momentum": 0.1903,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Houthis attacked Saudi energy sites, including a power plant in Jazan, causing outages, according to Saudi and Houthi statements.",
+   "track": "political",
+   "summary": {
+    "headline": "Houthis attacked Saudi energy sites, including a power plant in Jazan, causing outages, according to Saudi and Houthi statements.",
+    "track": "political",
+    "coverage": "Most outlets report the Houthi attacks on Saudi power and energy sites as an escalation, with Gulf and Saudi outlets stressing condemnation and disruption. Russian, Indian and US trade outlets report the claims and outages more plainly or place them in wider oil and war coverage.",
+    "frames": [
+     {
+      "frame": "Report the attack on the power station and its outages",
+      "outlets": [
+       "TASS",
+       "The National",
+       "Free Malaysia Today",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Stress condemnation of the Houthis and their Iran backing",
+      "outlets": [
+       "Saudi Gazette",
+       "CNBC"
+      ]
+     },
+     {
+      "frame": "Place the attacks within oil prices and wider regional conflict",
+      "outlets": [
+       "Al Jazeera",
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 4,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 7,
+    "-1": 4,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 4,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+       "published_at": "2026-12-20T13:26:34+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Iran-backed Houthis strike Jeddah gas company"
+       ],
+       "rationale": "Reports a drone strike on a gas company, framing an attack on energy infrastructure.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Saudi Gazette",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi attack on Jazan power station draws widespread condemnation",
+       "title_en": null,
+       "url": "https://saudigazette.com.sa/article/667076/saudi-arabia/houthi-attack-on-jazan-power-station-draws-widespread-condemnation",
+       "published_at": "2026-12-19T12:42:59+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Houthi attack on Jazan power station draws widespread condemnation",
+        "continued Houthi attacks against Saudi Arabia"
+       ],
+       "rationale": "Attack on power infrastructure condemned widely, strongly alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region",
+       "published_at": "2026-12-17T03:55:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region"
+       ],
+       "rationale": "Reports an attack causing power outages, a failure with harm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran war live: Oil prices extend gains on Hormuz tanker attacks",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+       "published_at": "2026-12-17T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "sparks a limited outage with no casualties reported"
+       ],
+       "rationale": "Reports a limited power plant attack and outage plainly, with some alarm in the wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi serang stesen elektrik di Jazan, Arab Saudi",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/19/houthi-serang-stesen-elektrik-di-jazan-arab-saudi",
+       "published_at": "2026-12-19T01:14:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Serangan udara itu mengenai menyebabkan kebakaran"
+       ],
+       "rationale": "Reports an air attack causing a fire at a power station, a negative event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+       "title_en": null,
+       "url": "https://tass.com/world/2236555",
+       "published_at": "2026-12-16T22:49:31+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "no one was hurt in the incident"
+       ],
+       "rationale": "Plain ministry report of a plant attack with no injuries.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "सऊदी अरब के तीन बिजलीघरों पर हमले का हूतियों ने किया दावा, कई इलाकों में बिजली गुल",
+       "title_en": "Houthis claim attacks on three power plants in Saudi Arabia, power cut in several areas",
+       "url": "https://ndtv.in/world-news/houthis-claim-responsibility-for-attacks-on-three-power-plants-in-saudi-arabia-power-outages-reported-in-several-areas-12488411",
+       "published_at": "2026-12-19T16:58:19+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "सऊदी में कई जगहों पर बिजली सप्लाई बाधित होने की रिपोर्ट है"
+       ],
+       "rationale": "Reports attacks on power plants and outages across several areas, an alarming supply disruption.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+       "published_at": "2026-12-18T21:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Houthis Claim Attacks on Two Saudi Oil Refineries"
+       ],
+       "rationale": "Reports claimed attacks on energy facilities, an alarming security event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region",
+    "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
+    "official": false
+   },
+   "items": 13,
+   "entities": [
+    "Arab Saudi",
+    "Bahrain",
+    "Energy Ministry",
+    "GASCO",
+    "Houthi",
+    "Houthis",
+    "Jazan",
+    "Jedda",
+    "Jeddah",
+    "Jizan",
+    "Jordan",
+    "Khazeen",
+    "Kuwait",
+    "Muslim World League",
+    "Riyadh",
+    "Saudi Arabia",
+    "Saudi-led coalition",
+    "al Mayad"
+   ],
+   "terms": [
+    "houthis"
+   ],
+   "narrative": {
+    "id": "s-d418b20535",
+    "days": 5,
+    "first": "2026-12-16",
+    "last": "2026-12-20",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     }
+    ],
+    "stance": {
+     "-2": 7,
+     "-1": 4,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -1.64
+   }
+  },
+  {
+   "id": "s-b880ac3e58",
+   "rank": 4,
+   "momentum": 0.1649,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "LS Cable & System plans a rare-earth magnet plant in Virginia, with a site secured for the project.",
+   "track": "economic",
+   "summary": {
+    "headline": "LS Cable & System plans a rare-earth magnet plant in Virginia, with a site secured for the project.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the plant plainly. Each ties it to a rare-earth supply chain outside China.",
+    "frames": [
+     {
+      "frame": "Present the plant as a step toward a rare-earth supply chain outside China",
+      "outlets": [
+       "The Korea Herald",
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "LS Cable & System to build rare-earth magnet plant in Virginia",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10976059",
+       "published_at": "2026-12-21T05:19:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "advancing its plans to establish a supply chain independent of China"
+       ],
+       "rationale": "Reports a site purchase for a magnet and copper plant, with a mildly positive tone about building independent supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "LS Cable secures Virginia site for rare earth magnet and copper plant",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261221/ls-cable-secures-virginia-site-for-rare-earth-magnet-and-copper-plant",
+       "published_at": "2026-12-21T05:32:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "accelerating its push to build a rare earth supply chain outside China"
+       ],
+       "rationale": "Frames the plant as part of a competition over supply chains against China, with a positive tone on the buildout.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261221/ls-cable-secures-virginia-site-for-rare-earth-magnet-and-copper-plant",
+    "title": "LS Cable secures Virginia site for rare earth magnet and copper plant",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "China",
+    "LS Cable & System",
+    "Virginia",
+    "Washington"
+   ],
+   "terms": [
+    "china",
+    "ls cable & system"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-54cb8a4569",
+   "rank": 5,
+   "momentum": 0.1624,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Rubio said the Strait of Hormuz is 80% restored, while TASS cited the IRGC reporting two tankers hit mines.",
+   "track": "political",
+   "summary": {
+    "headline": "Rubio said the Strait of Hormuz is 80% restored, while TASS cited the IRGC reporting two tankers hit mines.",
+    "track": "political",
+    "coverage": "Outlets split on whether the strait is under control or still dangerous. Al Jazeera questions who controls it, Economic Times and Gulf News report recovery, and SVT and TASS stress mine danger. Coverage comes from Qatar, India, Sweden, Russia and the UAE.",
+    "frames": [
+     {
+      "frame": "Stress mine danger and attacks on shipping in the strait",
+      "outlets": [
+       "SVT Nyheter",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Report restored oil exports and a US-credited recovery",
+      "outlets": [
+       "The Economic Times",
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Question who controls the strait",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 5,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 5,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "”De har lagt ut mycket sjöminor här i Hormuzsundet”",
+       "title_en": "\"They have laid many sea mines here in the Strait of Hormuz\"",
+       "url": "https://www.svt.se/nyheter/utrikes/de-har-lagt-ut-mycket-sjominor-har-i-hormuzsundet",
+       "published_at": "2026-12-17T19:25:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "De har lagt ut mycket sjöminor här i Hormuzsundet",
+        "Nu hoppas den iranska befolkningen på att kriget ska ta slut."
+       ],
+       "rationale": "Conflict reporting on blockade and mines in Hormuz with alarming tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Two oil tankers strike mines in Strait of Hormuz — IRGC",
+       "title_en": null,
+       "url": "https://tass.com/world/2238529",
+       "published_at": "2026-12-20T17:49:07+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "both vessels are on fire"
+       ],
+       "rationale": "Reports tankers struck by mines in Hormuz with fire, a strongly alarming event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Who’s in control of the Strait of Hormuz?",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz",
+       "published_at": "2026-12-15T21:36:53+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Both Iran and the US say they are in charge of the…"
+       ],
+       "rationale": "Describes a contested control dispute without taking a side, with implied tension.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Has the oil industry cracked the Hormuz chokepoint?",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
+       "published_at": "2026-12-17T08:08:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Gulf producers have restored crude exports to near pre-war levels"
+       ],
+       "rationale": "Descriptive reporting on oil export flows through Hormuz without strong judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rubio says Strait of Hormuz '80% restored', credits Trump and US military",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/mena/rubio-says-strait-of-hormuz-80-restored-credits-trump-and-us-military-1.500789084",
+       "published_at": "2026-12-20T22:09:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Strait of Hormuz '80% restored'"
+       ],
+       "rationale": "Official claim of recovery in shipping, positive framing with a note of ongoing attacks.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Economic Times",
+    "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-us-war-has-the-oil-industry-cracked-the-hormuz-chokepoint-iran-oil-attacks-global-crude-supply/articleshow/136813906.cms",
+    "title": "Has the oil industry cracked the Hormuz chokepoint?",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "AFP",
+    "Gulf producers",
+    "Hormuz",
+    "Hormuzsundet",
+    "IRGC",
+    "Iran",
+    "Israel",
+    "Rubio",
+    "Strait of Hormuz",
+    "Trump",
+    "US",
+    "USA"
+   ],
+   "terms": [
+    "hormuz",
+    "iran",
+    "irgc",
+    "strait of hormuz",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-54cb8a4569",
+    "days": 6,
+    "first": "2026-12-15",
+    "last": "2026-12-20",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.89
+   }
+  },
+  {
+   "id": "s-441a00e353",
+   "rank": 6,
+   "momentum": 0.149,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea Electric Power Corp. said it will keep electricity rates unchanged in the first quarter of 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Korea Electric Power Corp. said it will keep electricity rates unchanged in the first quarter of 2027.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the decision in the same plain way. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the rate freeze plainly, noting rising costs",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975507",
+       "published_at": "2026-12-21T00:14:59+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "will keep electricity rates unchanged in the first quarter of 2027"
+       ],
+       "rationale": "Plain report that electricity rates stay frozen despite rising fuel costs.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261221001200320",
+       "published_at": "2026-12-21T00:02:49+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "SEOUL, Dec. 21 (Yonhap) -- State-run Korea Electric Power Corp. (KEPCO) said…"
+       ],
+       "rationale": "Wire-style factual report on electricity rates with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261221001200320",
+    "title": "KEPCO to keep electricity rates frozen for Q1 despite rising costs",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "KEPCO",
+    "Korea Electric Power Corp.",
+    "Seoul",
+    "Yonhap"
+   ],
+   "terms": [
+    "kepco",
+    "korea electric power"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-0cecefd68b",
+   "rank": 7,
+   "momentum": 0.1358,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Iran's Revolutionary Guard said a supertanker carrying over two million barrels of crude hit a naval mine in the Strait of Hormuz.",
+   "track": "political",
+   "summary": {
+    "headline": "Iran's Revolutionary Guard said a supertanker carrying over two million barrels of crude hit a naval mine in the Strait of Hormuz.",
+    "track": "political",
+    "coverage": "The story says 2 outlets in 2 countries, but 18 headlines are listed. Most outlets relay Iranian claims of tankers hit by mines or explosions. Some, such as Al Jazeera and The Economic Times, widen the frame to the Iran-US war and oil flows, and Bloomberg focuses on Qatari LNG exports.",
+    "frames": [
+     {
+      "frame": "Report Iranian claims of tankers hitting mines or burning in Hormuz",
+      "outlets": [
+       "The Korea Herald",
+       "CNBC",
+       "Asharq Al-Awsat (English)",
+       "The National",
+       "OilPrice.com",
+       "Free Malaysia Today",
+       "Deutsche Welle",
+       "ORF",
+       "Gulf News",
+       "Observador",
+       "La Tercera",
+       "Dawn",
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Place the attacks within the wider Iran-US war and regional strain",
+      "outlets": [
+       "Al Jazeera",
+       "SVT Nyheter",
+       "TASS",
+       "The Economic Times"
+      ]
+     },
+     {
+      "frame": "Focus on effects on oil and gas shipping and exports",
+      "outlets": [
+       "Bloomberg",
+       "El Financiero"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 32,
+      "-1": 8,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 8,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 36,
+    "-1": 8,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 8,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 14,
+    "-1": 4,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Says Three Tankers Hit Naval Mines Near Strait of Hormuz",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5347654",
+       "published_at": "2026-12-01T09:41:09+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Three Tankers Hit Naval Mines Near Strait of Hormuz"
+       ],
+       "rationale": "Plain report of mine strikes on tankers, an alarming event stated flatly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war",
+       "published_at": "2026-12-04T05:22:45+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US…"
+       ],
+       "rationale": "Conflict-driven reporting on attacks disrupting oil flow, alarmed tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Qatari LNG Tanker Attack Threatens Recovery in Exports",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+       "published_at": "2026-12-08T02:40:54+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "caught fire in the Strait of Hormuz after being struck",
+        "could threaten a revival of shipments to Europe and Asia"
+       ],
+       "rationale": "Reports an attack on an LNG tanker and supply threats, strongly alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+       "published_at": "2026-11-30T02:34:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "struck a naval mine in the Strait of Hormuz"
+       ],
+       "rationale": "Reports a mine strike and sub-prewar shipping amid a conflict, a harmful event described plainly but with alarming content.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Supertanker with 2m-barrel oil explodes in Hormuz",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2050884/supertanker-with-2m-barrel-oil-explodes-in-hormuz",
+       "published_at": "2026-12-13T02:45:31+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "struck a sea mine, exploded and caught fire overnight"
+       ],
+       "rationale": "Reports a violent tanker explosion in a strategic strait, alarming in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Iran: Tre oljetankrar i Hormuz brinner",
+       "title_en": "Iran: Three oil tankers burning in Hormuz",
+       "url": "https://www.di.se/live/iran-tre-oljetankrar-i-hormuz-brinner",
+       "published_at": "2026-12-14T07:27:50+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Tre oljetankrar står i brand i Hormuzsundet"
+       ],
+       "rationale": "Reports three tankers on fire in a strategic strait, a serious disruption event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+       "title_en": null,
+       "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-05T22:20:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "struck by explosions",
+        "the number is massively reduced from before the war"
+       ],
+       "rationale": "Covers tanker explosions and reduced shipping amid war, alarming tone on supply disruption.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran says 5 tankers catch fire in Strait of Hormuz",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/06/iran-says-5-tankers-catch-fire-in-strait-of-hormuz",
+       "published_at": "2026-12-05T22:11:13+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The Revolutionary Guards said the tankers were struck"
+       ],
+       "rationale": "Reports tanker strikes in the strait with a conflict framing and alarming stakes.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "Superpetrolero se incendia tras impactar mina naval en estrecho de Ormuz: Irán acusa tránsito sin autorización",
+       "title_en": "Supertanker catches fire after hitting naval mine in Strait of Hormuz: Iran accuses it of transit without authorization | The oil tanker was carrying more than two million barrels of crude oil. Iran's Revolutionary Guard Navy said \"the vessel suffered 'serious damage' in the engine room and was",
+       "url": "https://www.latercera.com/mundo/noticia/superpetrolero-se-incendia-tras-impactar-mina-naval-en-estrecho-de-ormuz-iran-acusa-transito-sin-autorizacion",
+       "published_at": "2026-12-12T16:37:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Superpetrolero se incendia tras impactar mina naval",
+        "sufrió 'daños graves' en la sala de máquinas"
+       ],
+       "rationale": "Reports a tanker fire from a mine strike with serious damage, strongly alarming.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Quatro petroleiros atingidos por minas no estreito de Ormuz",
+       "title_en": "Four oil tankers hit by mines in the Strait of Hormuz | Trump has repeatedly stated that Iran's nuclear program was practically destroyed by Israeli and American attacks on several strategic facilities during the so-called war of",
+       "url": "https://observador.pt/2026/12/07/irao-reporta-quatro-petroleiros-em-chamas-apos-atingirem-minas",
+       "published_at": "2026-12-07T21:43:10+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Quatro petroleiros atingidos por minas no estreito de Ormuz"
+       ],
+       "rationale": "Reports tankers hit by mines in a strategic strait amid conflict, with alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Iran: Fünf Tanker brennen in Straße von Hormus",
+       "title_en": "Iran: Five tankers burning in Strait of Hormuz",
+       "url": "https://orf.at/stories/3450230",
+       "published_at": "2026-12-06T06:42:34+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Fünf Tanker brennen in Straße von Hormus"
+       ],
+       "rationale": "Reports a dramatic attack on tankers, a severe energy supply risk, stated with alarming wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Iran: Tankrar träffade av minor i Hormuz",
+       "title_en": "Iran: Tankers exploded in Hormuz | Four oil tankers have hit naval mines and exploded while trying to make their way through",
+       "url": "https://www.svd.se/a/53nj51/iran-tankrar-exploderade-i-hormuz",
+       "published_at": "2026-12-18T01:04:41+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Tankrar exploderade i Hormuz",
+        "träffat sjöminor och exploderat"
+       ],
+       "rationale": "Reports tanker explosions from mines in a strait critical to oil supply, alarming tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Middle East latest: Iran's IRGC says three oil tankers hit naval mines off Oman",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/mena/2026/12/01/live-iran-war-oman-tankers",
+       "published_at": "2026-12-01T11:38:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "three oil tankers hit naval mines off Oman"
+       ],
+       "rationale": "Reports tanker strikes by mines plainly, but the event itself is alarming harm to shipping.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "PT",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Guerra en Irán obliga a ‘flota fantasma’ a transportar petróleo legal por el estrecho de Ormuz",
+       "title_en": "War in Iran forces 'ghost fleet' to transport legal oil through the Strait of Hormuz",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/08/guerra-en-iran-obliga-a-flota-fantasma-a-transportar-petroleo-legal-por-el-estrecho-de-ormuz",
+       "published_at": "2026-12-09T04:15:10+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "La guerra en Irán elevó los costos de cruzar el estrecho de…"
+       ],
+       "rationale": "Frames war-driven shipping cost increases through Hormuz critically.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Economic Times",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran can’t stop the oil without all-out war it doesn’t want",
+       "title_en": null,
+       "url": "https://economictimes.indiatimes.com/industry/energy/oil-gas/iran-cant-stop-the-oil-without-all-out-war-it-doesnt-want-strait-of-hormuz-blockade-globak-oil-supplies-us-war-latest/articleshow/136612939.cms",
+       "published_at": "2026-12-10T06:09:43+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Iran’s attempts to choke the Strait of Hormuz have failed",
+        "Iran faces a difficult choice"
+       ],
+       "rationale": "Geopolitical analysis of oil disruption attempts with a critical view of Iran's position.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Middle East conflict: Iran supreme leader yet to approve nuclear talks as two tankers report incidents in Strait of Hormuz",
+       "title_en": null,
+       "url": "https://gulfnews.com/uae/middle-east-conflict-iran-supreme-leader-yet-to-approve-nuclear-talks-as-two-tankers-report-incidents-in-strait-of-hormuz-1.500773622",
+       "published_at": "2026-12-07T02:51:31+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "two tankers report incidents in Strait of Hormuz"
+       ],
+       "rationale": "Reports a stalled nuclear talks and tanker incidents amid Middle East conflict, a critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MX",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tehran to work out rules of safe navigation in Hormuz Strait — Iranian politician",
+       "title_en": null,
+       "url": "https://tass.com/world/2229379",
+       "published_at": "2026-12-04T06:49:13+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The Strait of Hormuz is part of Iran"
+       ],
+       "rationale": "Geopolitical claim over a strait, stated without alarm or promotion.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran reports explosions on tankers in the Strait of Hormuz",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10953046",
+       "published_at": "2026-11-29T11:35:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Two tankers passing the Strait ​of Hormuz struck mines"
+       ],
+       "rationale": "Reports explosions on tankers in a critical shipping strait, signalling danger to supply.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran Claims Three More Tankers Hit Mines in Hormuz",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Tankers-Hit-Mines-in-Hormuz.html",
+       "published_at": "2026-12-04T15:12:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "three oil tankers struck naval mines",
+        "causing explosions and fires"
+       ],
+       "rationale": "Reports tanker attacks and fires in Hormuz, a strongly alarming account of supply risk.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Irankriget: ”Dödläget kan leda till eskalering”",
+       "title_en": "Iran war: 'The deadlock may lead to escalation' | The Iran war continues to hit the Gulf countries hard. While military tensions in the Strait of Hormuz increase, Iran's neighbours are trying to get moving",
+       "url": "https://www.svt.se/nyheter/utrikes/irankriget-dodlaget-kan-leda-till-eskalering",
+       "published_at": "2026-12-08T15:09:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Irankriget fortsätter att slå hårt mot Gulfländerna",
+        "kan leda till eskalering"
+       ],
+       "rationale": "Describes war hitting Gulf states hard and warns of escalation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+    "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+    "official": false
+   },
+   "items": 55,
+   "entities": [
+    "Al Ghanam",
+    "Asia",
+    "Bloomberg",
+    "Centcom",
+    "Chevron",
+    "Donald Trump",
+    "EUA",
+    "Estados Unidos",
+    "Estrecho de Ormuz",
+    "Europe",
+    "Exxonmobil",
+    "FT",
+    "Fujairah",
+    "Guardia Revolucionaria",
+    "Gulf",
+    "Gulfländerna",
+    "Hormuz",
+    "Hormuzsundet",
+    "IRGC",
+    "Irak",
+    "Iran",
+    "Iran Navy",
+    "Iran's Revolutionary Guards",
+    "Iranian Navy",
+    "Irna",
+    "Irán",
+    "Irão",
+    "Islamic Revolutionary Guard Corps",
+    "Islamic Revolutionary Guard Corps Navy",
+    "Israel",
+    "Khasab",
+    "Middle East",
+    "Mohammad Ali Amani",
+    "Musandam Peninsula",
+    "Oman",
+    "Ormuz",
+    "Persian Gulf",
+    "Qatar",
+    "Revolutionary Guard",
+    "Revolutionary Guards",
+    "Strait of Hormuz",
+    "Straße von Hormus",
+    "Teerão",
+    "Tehran",
+    "U.S.",
+    "UAE",
+    "UKMTO",
+    "US",
+    "US Central Command",
+    "United Arab Emirates",
+    "United States",
+    "Vance",
+    "flota fantasma",
+    "revolutionsgardet"
+   ],
+   "terms": [
+    "hormuz",
+    "iran",
+    "irgc",
+    "strait of hormuz",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-0cecefd68b",
+    "days": 22,
+    "first": "2026-11-29",
+    "last": "2026-12-20",
+    "outlets": 20,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.6
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 36,
+     "-1": 8,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "mean": -1.74
+   }
+  },
+  {
+   "id": "s-4c8109ada0",
+   "rank": 8,
+   "momentum": 0.129,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Swedish politicians received a flood of emails from citizens in a campaign about the electricity tax",
+   "track": "political",
+   "summary": {
+    "headline": "Swedish politicians received a flood of emails from citizens in a campaign about the electricity tax",
+    "track": "political",
+    "coverage": "Both outlets are Swedish and report the story the same way. They present it as a campaign against high electricity charges aimed at politicians.",
+    "frames": [
+     {
+      "frame": "Report an email campaign against high electricity charges aimed at politicians",
+      "outlets": [
+       "Svenska Dagbladet",
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Politiker mejlbombas om elskatten",
+       "title_en": "Politicians flooded with emails about the electricity tax",
+       "url": "https://www.di.se/nyheter/politiker-mejlbombas-om-elskatten",
+       "published_at": "2026-12-20T16:47:24+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "En kampanj mot de höga elavgifterna"
+       ],
+       "rationale": "A campaign against high electricity taxes pressuring politicians, critical of the tax burden.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Politiker ”mejlbombas” om elskatten",
+       "title_en": "Politicians get \"mail-bombed\" about the electricity tax",
+       "url": "https://www.svd.se/a/0v4XWo/politiker-mejlbombas-om-elskatten",
+       "published_at": "2026-12-20T16:31:34+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "En kampanj mot de höga elavgifterna"
+       ],
+       "rationale": "Campaign against high electricity taxes flooding politicians, critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/nyheter/politiker-mejlbombas-om-elskatten",
+    "title": "Politicians flooded with emails about the electricity tax",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Sverige"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8480a4ab3c",
+   "rank": 9,
+   "momentum": 0.1189,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dubai reaches its 2030 clean energy target four years early, with clean energy at 25.8% of its mix.",
+   "track": "economic",
+   "summary": {
+    "headline": "Dubai reaches its 2030 clean energy target four years early, with clean energy at 25.8% of its mix.",
+    "track": "economic",
+    "coverage": "Both outlets are in the UAE and report the milestone in the same positive, factual way. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report Dubai beating its 2030 clean energy target years ahead of schedule",
+      "outlets": [
+       "The National",
+       "Gulf News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dubai clean energy share hits 25.8%, beats 2030 target",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/energy/dubai-clean-energy-share-hits-258-beats-2030-target-1.500790253",
+       "published_at": "2026-12-20T12:33:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Dubai surpasses its 2030 clean energy targets four years ahead of schedule"
+       ],
+       "rationale": "Reports meeting a clean energy target early, with a mildly positive tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dubai reaches 2030 clean energy target four years early",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/uae/2026/12/20/dubai-reaches-2030-clean-energy-target-four-years-early",
+       "published_at": "2026-12-20T09:32:32+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Dubai reaches 2030 clean energy target four years early"
+       ],
+       "rationale": "Reports an early hit on a clean energy target, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/business/energy/dubai-clean-energy-share-hits-258-beats-2030-target-1.500790253",
+    "title": "Dubai clean energy share hits 25.8%, beats 2030 target",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Dubai"
+   ],
+   "terms": [
+    "dubai"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-eab84d42d0",
+   "rank": 10,
+   "momentum": 0.1164,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Vietnam's Kim Long plans a new battery plant using BYD technology, Nikkei Asia reports.",
+   "track": "economic",
+   "summary": {
+    "headline": "Vietnam's Kim Long plans a new battery plant using BYD technology, Nikkei Asia reports.",
+    "track": "economic",
+    "coverage": "Only Nikkei Asia, a Japanese outlet, covered the story. It reported the plant plainly.",
+    "frames": [
+     {
+      "frame": "Report the battery plant and BYD technology tie plainly",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Vietnam's Kim Long taps BYD technology in new battery plant"
+       ],
+       "rationale": "Plain announcement of a battery plant using BYD technology, no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/vietnam-s-kim-long-taps-byd-technology-in-new-battery-plant",
+    "title": "Vietnam's Kim Long taps BYD technology in new battery plant",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "BYD",
+    "Kim Long",
+    "Vietnam"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6c532dfe8d",
+   "rank": 11,
+   "momentum": 0.1163,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Mubadala Energy made a final investment decision on a gas project in Indonesia.",
+   "track": "economic",
+   "summary": {
+    "headline": "Mubadala Energy made a final investment decision on a gas project in Indonesia.",
+    "track": "economic",
+    "coverage": "Only one outlet, The National in the UAE, covered the story. It reported the decision plainly.",
+    "frames": [
+     {
+      "frame": "Report the investment decision plainly",
+      "outlets": [
+       "The National"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mubadala Energy makes final investment decision on Indonesian gas project",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/21/mubadala-energy-makes-final-investment-decision-on-indonesian-gas-project",
+       "published_at": "2026-12-21T05:31:51+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Mubadala Energy makes final investment decision on Indonesian gas project"
+       ],
+       "rationale": "Plain reporting of an investment decision with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/21/mubadala-energy-makes-final-investment-decision-on-indonesian-gas-project",
+    "title": "Mubadala Energy makes final investment decision on Indonesian gas project",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Indonesia",
+    "Mubadala Energy"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e8be855ad8",
+   "rank": 12,
+   "momentum": 0.1162,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dagens industri reports that Stegra's biggest risk begins once its factory is finished",
+   "track": "economic",
+   "summary": {
+    "headline": "Dagens industri reports that Stegra's biggest risk begins once its factory is finished",
+    "track": "economic",
+    "coverage": "Only one outlet, the Swedish business paper Dagens industri, covered the story. It takes a critical view and says one risk gets too little attention.",
+    "frames": [
+     {
+      "frame": "Warn that a risk to Stegra after completion gets too little attention",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Stegras största risk börjar när fabriken är klar",
+       "title_en": "Stegra's biggest risk begins when the factory is finished",
+       "url": "https://www.di.se/debatt/stegras-storsta-risk-borjar-nar-fabriken-ar-klar",
+       "published_at": "2026-12-21T05:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "en risk får för lite plats"
+       ],
+       "rationale": "Opinion piece flagging a risk that gets too little attention, a critical but measured tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/debatt/stegras-storsta-risk-borjar-nar-fabriken-ar-klar",
+    "title": "Stegra's biggest risk begins when the factory is finished",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Lomitor Management AB",
+    "Stegra",
+    "Torsten Blomberg"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 23.7614,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 34,
+  "items": [
+   {
+    "id": "s-0cecefd68b",
+    "headline": "Iran's Revolutionary Guard said a supertanker carrying over two million barrels of crude hit a naval mine in the Strait of Hormuz.",
+    "first": "2026-11-29",
+    "last": "2026-12-20",
+    "days": 22,
+    "covered": 20,
+    "streak": 18,
+    "ongoing": true,
+    "outlets": 20,
+    "countries": 15,
+    "mean": -1.74,
+    "first_mean": -1.6,
+    "last_mean": -2.0,
+    "trend": "turned more critical",
+    "desk": "energy",
+    "stance": {
+     "-2": 36,
+     "-1": 8,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 8,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.6
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-66cca27a7f",
+    "headline": "Chinese solar and electrification developments drew coverage from outlets in the US, Spain, Hong Kong, China, Russia and Britain",
+    "first": "2026-12-12",
+    "last": "2026-12-20",
+    "days": 9,
+    "covered": 8,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 11,
+    "countries": 10,
+    "mean": 0.53,
+    "first_mean": 0.67,
+    "last_mean": 0.6,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 4,
+     "1": 8,
+     "2": 1,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-d418b20535",
+    "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited power outage, according to the Saudi Energy Ministry.",
+    "first": "2026-12-16",
+    "last": "2026-12-20",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 7,
+    "mean": -1.64,
+    "first_mean": -1.67,
+    "last_mean": -1.67,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 7,
+     "-1": 4,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     }
+    ]
+   },
+   {
+    "id": "s-2669443a52",
+    "headline": "Nigeria's upstream regulator said it expects higher oil output and locally led investment, as reported on 15 December.",
+    "first": "2026-11-30",
+    "last": "2026-12-20",
+    "days": 21,
+    "covered": 14,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 5,
+    "mean": 0.21,
+    "first_mean": 0.25,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 9,
+     "1": 11,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-54cb8a4569",
+    "headline": "Outlets report on control and shipping conditions in the Strait of Hormuz, where Iran and the US both claim authority",
+    "first": "2026-12-15",
+    "last": "2026-12-20",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 5,
+    "mean": -0.89,
+    "first_mean": -1.0,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     }
+    ]
+   },
+   {
+    "id": "s-997dcd73d3",
+    "headline": "Europe draws down 20 bcm of gas from storage since start of heating season",
+    "first": "2026-12-14",
+    "last": "2026-12-20",
+    "days": 7,
+    "covered": 6,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -1.1,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 5,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-21",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 89.27,
+    "min": 67.13,
+    "max": 111.61,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 62.56
+     },
+     {
+      "date": "2026-12-16",
+      "value": 69.91
+     },
+     {
+      "date": "2026-12-17",
+      "value": 142.19
+     },
+     {
+      "date": "2026-12-18",
+      "value": 50.58
+     },
+     {
+      "date": "2026-12-19",
+      "value": 36.23
+     },
+     {
+      "date": "2026-12-20",
+      "value": 89.16
+     },
+     {
+      "date": "2026-12-21",
+      "value": 89.27
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 93.86,
+    "min": 73.65,
+    "max": 114.99,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 71.49
+     },
+     {
+      "date": "2026-12-16",
+      "value": 78.82
+     },
+     {
+      "date": "2026-12-17",
+      "value": 153.29
+     },
+     {
+      "date": "2026-12-18",
+      "value": 57.08
+     },
+     {
+      "date": "2026-12-19",
+      "value": 39.55
+     },
+     {
+      "date": "2026-12-20",
+      "value": 102.0
+     },
+     {
+      "date": "2026-12-21",
+      "value": 93.86
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 151.11,
+    "min": 115.71,
+    "max": 185.7,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 131.97
+     },
+     {
+      "date": "2026-12-16",
+      "value": 118.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.61
+     },
+     {
+      "date": "2026-12-18",
+      "value": 119.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 90.45
+     },
+     {
+      "date": "2026-12-20",
+      "value": 144.56
+     },
+     {
+      "date": "2026-12-21",
+      "value": 151.11
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 192.86,
+    "min": 144.11,
+    "max": 227.31,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 168.17
+     },
+     {
+      "date": "2026-12-16",
+      "value": 146.11
+     },
+     {
+      "date": "2026-12-17",
+      "value": 166.98
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.32
+     },
+     {
+      "date": "2026-12-19",
+      "value": 129.62
+     },
+     {
+      "date": "2026-12-20",
+      "value": 177.47
+     },
+     {
+      "date": "2026-12-21",
+      "value": 192.86
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 95.89,
+    "min": 72.82,
+    "max": 111.57,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 86.28
+     },
+     {
+      "date": "2026-12-16",
+      "value": 79.04
+     },
+     {
+      "date": "2026-12-17",
+      "value": 156.88
+     },
+     {
+      "date": "2026-12-18",
+      "value": 64.55
+     },
+     {
+      "date": "2026-12-19",
+      "value": 38.5
+     },
+     {
+      "date": "2026-12-20",
+      "value": 100.69
+     },
+     {
+      "date": "2026-12-21",
+      "value": 95.89
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 197.83,
+    "min": 152.96,
+    "max": 233.2,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 163.9
+     },
+     {
+      "date": "2026-12-16",
+      "value": 150.57
+     },
+     {
+      "date": "2026-12-17",
+      "value": 172.86
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.65
+     },
+     {
+      "date": "2026-12-19",
+      "value": 132.08
+     },
+     {
+      "date": "2026-12-20",
+      "value": 182.05
+     },
+     {
+      "date": "2026-12-21",
+      "value": 197.83
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 179.19,
+    "min": 106.93,
+    "max": 225.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 170.32
+     },
+     {
+      "date": "2026-12-16",
+      "value": 158.32
+     },
+     {
+      "date": "2026-12-17",
+      "value": 175.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 163.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 58.32
+     },
+     {
+      "date": "2026-12-20",
+      "value": 93.49
+     },
+     {
+      "date": "2026-12-21",
+      "value": 179.19
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 177.98,
+    "min": 106.38,
+    "max": 235.6,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 229.29
+     },
+     {
+      "date": "2026-12-16",
+      "value": 159.62
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.04
+     },
+     {
+      "date": "2026-12-18",
+      "value": 180.17
+     },
+     {
+      "date": "2026-12-19",
+      "value": 148.66
+     },
+     {
+      "date": "2026-12-20",
+      "value": 146.28
+     },
+     {
+      "date": "2026-12-21",
+      "value": 177.98
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 145.78,
+    "min": 106.93,
+    "max": 170.69,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-15",
+      "value": 207.69
+     },
+     {
+      "date": "2026-12-16",
+      "value": 198.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 198.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 173.67
+     },
+     {
+      "date": "2026-12-19",
+      "value": 46.11
+     },
+     {
+      "date": "2026-12-20",
+      "value": 27.27
+     },
+     {
+      "date": "2026-12-21",
+      "value": 145.78
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.21,
+   "technical": 0.36,
+   "political": -0.38,
+   "economic": -0.23
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-21",
+  "outlets": 23,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -1.25,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.4,
+     "technical": 1.17,
+     "political": null,
+     "economic": 0.15
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": -0.5,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.45,
+     "technical": null,
+     "political": null,
+     "economic": 0.19
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-21",
+  "at": "2026-12-22T05:42:21+00:00"
+ }
+}
