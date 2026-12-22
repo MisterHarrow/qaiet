@@ -1,6 +1,6 @@
 # China's AI application layer: plan
 
-Drafted 2026-12-20 for Benjamin to approve step by step. **Step 1 is built** (2026-12-20, on Benjamin's go-ahead): the "What China installs" section on the AI page, after Rising, sorted by the hand list only. Decisions 1 (Apple's terms) and 2 (a model sorting new apps) in section 5 are still open.
+Drafted 2026-12-20 for Benjamin to approve step by step. **Step 1 is built** (2026-12-20, on Benjamin's go-ahead): the "What China installs" section on the AI page, after Rising, sorted by the hand list only. Decisions 1 (Apple's terms) and 2 (a model sorting new apps) in section 5 are still open. Updated 2026-12-22: steps 2 and 3 now cover other countries on Apple and Google Play via AppBrain (sources checked that day); monthly-user rankings were looked at and skipped (section 4).
 
 ## Summary
 
@@ -8,8 +8,9 @@ Drafted 2026-12-20 for Benjamin to approve step by step. **Step 1 is built** (20
 - **What this adds:**
   1. **The App Store chart in China:** which AI apps people install, sorted by use case, with daily rank moves. A figure strip, like the GPU and model prices: no model calls, never labeled.
   2. **Juejin (掘金):** the hot lists of China's largest developer community, "AI" and "AI coding". These are builder posts like V2EX's: what people build, run and pay for.
-  3. **More builder feeds that are RSS already**, so only config changes: linux.do's daily top and more V2EX nodes (each one Benjamin's call; see step 4).
-- **Cost:** the chart is free (one or two keyless requests per publish, no model calls). Juejin and the extra feeds add Chinese headlines to the relevance, translation and label calls Haiku already makes for V2EX. That is a small, unmeasured cost, measured in step 3 before anything goes live.
+  3. **The same charts elsewhere:** Apple in other countries and by category, and Google Play in 31 countries through AppBrain's public ranking pages, so China reads against the rest of the world.
+  4. **More builder feeds that are RSS already**, so only config changes: linux.do's daily top and more V2EX nodes (each one Benjamin's call; see step 5).
+- **Cost:** the chart is free (one or two keyless requests per publish, no model calls). Juejin and the extra feeds add Chinese headlines to the relevance, translation and label calls Haiku already makes for V2EX. That is a small, unmeasured cost, measured in step 4 before anything goes live.
 - **What doesn't work:** Gitee, GitCode, Xiaohongshu, Zhihu, Bilibili, Jike and the Coze store are closed to us (section 4). Most Chinese builders publish on GitHub and ModelScope, which we already read.
 
 ## 1. Sources, checked (2026-12-20)
@@ -19,6 +20,9 @@ Checked with the generic user agent (`settings.http.user_agent`), robots.txt fir
 | Source | Endpoint | What it gives | robots.txt | Notes |
 |---|---|---|---|---|
 | App Store charts, China | `GET https://rss.marketingtools.apple.com/api/v2/cn/apps/top-free/100/apps.json` (also `top-paid`) | Rank, app ID, name, developer, release date, App Store URL. 100 rows at most | Allowed (no rules) | Keyless JSON. `genres` is empty and 200 rows fail, so 100 is the ceiling. There is no grossing chart in v2. The old iTunes feed (`itunes.apple.com/cn/rss/…`, which had grossing) is disallowed (`/*/rss/*`) |
+| App Store charts, other countries | The same feed with another storefront (`us`, `jp`, `kr`, `in`, `br` …) | As above | Allowed | Checked 2026-12-22: all 20 storefronts tried answer (US, GB, DE, FR, JP, KR, IN, BR, ID, NG, ZA, RU, TR, SA, AE, MX, VN, TW, HK, SG, EG) |
+| App Store charts by category | `GET https://apps.apple.com/<cc>/iphone/charts/<genre>` (also `ipad`, `mac`) | Top free and top paid in one category, e.g. `6007` Productivity, `6008` Photo & Video, `6017` Education; app IDs and names in the page's serialized data | Allowed (disallows only `/api/*`, `/v1/*`, search); the charts are in Apple's own sitemaps | HTML, no key. China's Productivity chart (2026-12-21) holds 千问, 豆包, DeepSeek, 元宝, Kimi and 小豆, which the overall top 100 partly misses |
+| Google Play charts (AppBrain) | `GET https://www.appbrain.com/stats/google-play-rankings/<chart>/<category>/<cc>` | Google Play's top free, paid, grossing and new free, overall (`application`) or per category; 100 apps per page, 500 deep (`/2` …). Package names and titles in plain HTML | Allowed (disallows search, accounts and `/app_details/`) | 31 countries (us, gb, de, fr, jp, kr, in, br, id, mx, tr, sa, ru, ir, …), no mainland China (Play isn't there). Refreshed daily (`updated_time` 06:36 UTC on 2026-12-21). Its terms page sits behind a Cloudflare check, so unread; AppBrain sells ranking data in a paid tier |
 | Juejin hot list | `GET https://api.juejin.cn/content_api/v1/content/article_rank?category_id=<id>&type=hot` | 20 posts per category: title, `content_id` (URL `https://juejin.cn/post/<id>`), views, likes, saves, comments, `hot_rank`, author | `api.juejin.cn/robots.txt` is a 404 (RFC 9309: no restrictions). `juejin.cn` disallows only `/search`, editors and settings | Keyless JSON. Categories from `tag_api/v1/query_category_briefs`: `6809637773935378440` 人工智能 (AI), `7717586684593831946` AI 编程 (AI coding). No summary (`brief` is empty), so title only |
 | linux.do | `https://linux.do/top.rss?period=daily`, `/latest.rss` | Discourse RSS: the day's top threads | `User-agent: *` allows `/`. `Content-Signal: search=yes,ai-train=no,use=reference`. It also blocks named AI crawlers (ClaudeBot, CCBot, Bytespider …) | JSON (`/top.json`) answers 403 with a Cloudflare check: RSS only, never the JSON |
 | V2EX nodes | `https://www.v2ex.com/feed/<node>.xml` | Node RSS | Allowed | Nodes that exist: `claude` (1,454 topics), `openai` (5,404), `cursor` (488), `localllm` (413), `gemini` (326), `deepseek` (153). `chatgpt`, `ai` and `llm` don't exist. `/api/topics/hot.json` (site-wide hot, keyless) also works |
@@ -81,12 +85,13 @@ This is application-layer talk rather than model news.
 ## 3. Steps
 
 1. **App chart, China** (no cost): fetcher, table, block, section, About page, fixtures and tests. Then `qa build` and checks in light and dark mode, at desktop width and at 380px. Benjamin approves the use-case list (about 25 apps to start) and the section's place on the page.
-2. **Storefronts to compare** (no cost, Benjamin decides): the same chart for `us` (and perhaps `jp`, `kr`), shown as one column per country, so China's pattern (AI drama, health, office agents) reads against another market. One request per storefront per publish.
-3. **Juejin:** fetcher, source entry, Rising entry and fixtures. Before it goes live, measure what it adds: one `--record` collect plus counting new items a day, so Benjamin sees the Haiku cost (relevance and translation) per day before saying yes.
-4. **linux.do and V2EX nodes** (Benjamin decides, one by one):
+2. **Apple elsewhere** (no cost, Benjamin decides which countries): top free for a set of storefronts (for example `us`, `jp`, `kr`, `in`, `br`, `de`, `id`, `sa`), plus the Productivity and Photo & Video charts in China and a few others. About 15–30 requests per publish. The page adds a country grid: the AI share per country, the apps that chart in many countries, and their makers. `app_charts.storefronts` becomes a list; the table already has a `storefront` column. In India, Indonesia and much of Africa few people use iPhones, and the page says so.
+3. **Google Play via AppBrain** (no cost; Benjamin decides after reading AppBrain's terms, decision 4): a fetcher for AppBrain's ranking pages (`top_free` and `top_new_free`, overall and Productivity, in the countries of step 2 that AppBrain covers), one request per chart and country per publish, in the same `app_charts` table with a `store` column (`apple`, `play`). Play apps are matched by package name, so the hand list gains `packages:` beside `ids:`. "Top new free" is where new AI apps show first. The credit names AppBrain and Google Play. If the terms rule it out, ask AppBrain.
+4. **Juejin:** fetcher, source entry, Rising entry and fixtures. Before it goes live, measure what it adds: one `--record` collect plus counting new items a day, so Benjamin sees the Haiku cost (relevance and translation) per day before saying yes.
+5. **linux.do and V2EX nodes** (Benjamin decides, one by one):
    - **linux.do:** allowed for generic clients, but it says AI crawlers aren't welcome. Our agent isn't on its list, but the site is read for an AI-labeled digest.
    - **Both:** noisy (proxy nodes and account sharing on linux.do, subscription chatter on V2EX).
-5. **Later, probe only:** the Cyberspace Administration of China's batches of registered generative-AI services (生成式人工智能服务已备案信息). That would be the official list of deployed services, by company and use. robots.txt on `www.cac.gov.cn` allows the announcements; I haven't checked whether the 2026 batches exist or what format their attachments use.
+6. **Later, probe only:** the Cyberspace Administration of China's batches of registered generative-AI services (生成式人工智能服务已备案信息). That would be the official list of deployed services, by company and use. robots.txt on `www.cac.gov.cn` allows the announcements; I haven't checked whether the 2026 batches exist or what format their attachments use.
 
 ## 4. Not chosen
 
@@ -102,12 +107,18 @@ This is application-layer talk rather than model news.
 | 36Kr, 机器之心 | No feed (bot check or HTML); see `global-coverage-plan.md` |
 | AICPB (AI产品榜) | Monthly AI-app rankings by active users, but `/api` is disallowed and the rankings are its product; licence unknown |
 | iTunes legacy RSS (grossing) | Disallowed (`/*/rss/*`) |
-| Android stores (Huawei, Xiaomi, 应用宝) | Not probed. China has no single Android chart, and each store would be its own scraper |
+| Android stores, mainland China | Probed 2026-12-22. Huawei AppGallery: robots.txt allows only the home and Featured pages; its data API answers 403 "InterfaceCode Verification failed" (signed requests). 应用宝: HTTP 567 (anti-bot). Xiaomi: allowed, but its web chart is frozen (no Doubao, DeepSeek or Qwen in its top 100). OPPO, vivo, Meizu, 360, Baidu, Coolapk: no web chart, or one loaded through disallowed paths. Their charts live in the phone apps |
+| Qimai (七麦), Diandian, Chandashi, ASO100 | Commercial app-data services. Qimai's robots.txt allows everything, but its API answers "Access Error" without its request signature |
+| Google Play directly | Charts load through `/_/…batchexecute`, which robots.txt disallows (`Disallow: /_`); the chart pages hold no app list without it. Paid APIs (SerpApi, Apify) exist. AppBrain (step 3) is the free route |
+| AppFigures, Sensor Tower, AppMagic | AppFigures' top-apps pages answer 403; Sensor Tower and AppMagic load their charts with JavaScript from APIs |
+| Monthly-user rankings (QuestMobile, AIGCRank) | Skipped (Benjamin, 2026-12-22). QuestMobile's free figures come twice a year through the press; AIGCRank's app ranking is monthly but has nothing after July 2026. No feed, so hand-entered and months old |
+| Open-source chart archives | Checked 2026-12-22: `guillaume-rygn/store-data`, `e-hai/Appstore_Top_30`, `hacisimsek/chartlog` and others. All started in late 2026, run by one person and unlicensed (chartlog's code is MIT); the complete ones read Apple's old RSS, the Lookup API and Play's `batchexecute`, all disallowed for us. Nothing to adopt |
 
 ## 5. For Benjamin to decide
 
 1. **Apple's terms:** the chart feed is Apple's marketing tool. We show rank, name, developer and a link to the App Store, with no icons. Is that use acceptable to you, or should we ask Apple?
 2. **Sorting apps:** hand list only, or Haiku sorting each new app once (under a cent a month; a paid step)?
-3. **Storefronts to compare** (step 2).
-4. **Juejin:** go live after step 3's cost measurement?
-5. **linux.do** and which **V2EX nodes**.
+3. **Countries and categories** for Apple (step 2).
+4. **AppBrain** (step 3): read its terms (behind a Cloudflare check, so I couldn't) or ask AppBrain, then yes or no.
+5. **Juejin:** go live after step 4's cost measurement?
+6. **linux.do** and which **V2EX nodes**.
