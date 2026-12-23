@@ -319,7 +319,7 @@ harnesses:
   cells_url: https://huggingface.co/buckets/harness-hub/harness-leaderboard/resolve/results/cells.csv
   models_url: https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/models.json
   harnesses_url: https://huggingface.co/spaces/harness-hub/harness-leaderboard/resolve/main/hlb/data/harnesses.json
-  top: 10                         # harnesses shown, by average score over the models (each model's efforts first)
+  top: 5                          # harnesses shown, by average score over the models (each model's efforts first)
 
 app_charts:
   # The AI desk's "What China installs" (pipeline/app_charts.py; docs/china-app-layer-plan.md, steps 1 and 2,

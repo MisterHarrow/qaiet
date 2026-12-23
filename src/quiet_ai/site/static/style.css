@@ -693,27 +693,43 @@ summary:hover { color: var(--ink); }
 .rising-views:has(.rising-view:target) .rising-view.is-default:not(:target) { display: none; }
 .rising-view > .section-note { margin-top: 0.9rem; }
 .rising-view > .muted { margin: 1rem 0 0; font-size: 0.9rem; }
-/* Arena top 10 (2026-12-08): the top three as figures, all ten in a fold. */
-.arena-podium { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem 1.6rem; max-width: 64rem; }
-.arena-podium li { display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.45rem; border-top: 1px solid var(--rule); min-width: 0; }
-.arena-podium .lbl { font: 0.68rem/1.3 var(--mono); letter-spacing: 0.06em; color: var(--muted); }
-.arena-podium .fig { font: 500 1.1rem/1.25 var(--serif); overflow-wrap: anywhere; }
-.arena-podium .sub { font: 0.78rem/1.3 var(--sans); color: var(--muted); }
-.arena-fold { margin-top: 0.9rem; }
+/* Arena top 10 and coding-agent harnesses side by side (2026-12-20): each ranking in full as a table, a one-line
+   source under the heading, what it measures in a fold. They stack narrower than 64rem. */
+.boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; margin-top: 3.2rem; align-items: start; }
+.boards > .arena { margin-top: 0; }
+@media (max-width: 64rem) { .boards { grid-template-columns: 1fr; } .boards > .arena + .arena { margin-top: 3.2rem; } }
+.board-src { margin: 0.3rem 0 0; font: 0.72rem/1.4 var(--mono); letter-spacing: 0.02em; color: var(--muted); }
+.board-src a { color: inherit; }
+.board-src span { white-space: nowrap; }
+.model-prices .board-src + .arena-fold { margin-top: 0.4rem; }
+.mp.rank-t { max-width: 46rem; margin: 0.9rem 0 0; }
+.mp.rank-t td.rk { text-align: left; padding: 0.45rem 0.6rem 0.45rem 0; width: 1.6rem; color: var(--muted); }
+.mp.rank-t thead th:nth-child(2), .mp.rank-t tbody th { text-align: left; }
+.mp.rank-t tbody th { font: 500 0.98rem/1.3 var(--serif); overflow-wrap: anywhere; }
+.mp.rank-t tbody th .co { margin-left: 0.3rem; font: 0.76rem/1.3 var(--sans); color: var(--muted); white-space: nowrap; }
+.mp.rank-t td.mv { color: var(--muted); }
+.arena-fold { margin-top: 0.7rem; }
+.arena-fold > .section-note { margin: 0.3rem 0 0.4rem; max-width: 46rem; }
 .arena-t { max-width: 52rem; margin: 0.5rem 0 0; }
-.arena-t td.rk { text-align: left; padding-left: 0; width: 2.5rem; }
-.arena-t thead th:first-child { text-align: left; }
-.arena-t thead th:nth-child(2), .arena-t thead th:nth-child(3), .arena-t tbody th { text-align: left; }
-.arena-t thead th:nth-child(2) { padding-left: 0; }
+.arena-t thead th:first-child, .arena-t tbody th { text-align: left; }
 .arena-t td.co { font: 0.8rem/1.3 var(--sans); color: var(--muted); text-align: left; white-space: normal; }
+.hb-m thead th:nth-child(2), .hb-m thead th:nth-child(3) { text-align: left; }
 @media (max-width: 38rem) {
-  .arena-podium { grid-template-columns: 1fr; }
-  .arena-t thead th:nth-child(3), .arena-t td.co, .arena-t thead th:nth-child(5), .arena-t tbody td:nth-child(5) { display: none; }
+  .mp.rank-t .rk-price { display: none; }
+  .mp.rank-t tbody th .co { display: block; margin-left: 0; }
+  .hb-m thead th:nth-child(2), .hb-m tbody td:nth-child(2), .hb-m thead th:nth-child(5), .hb-m tbody td:nth-child(5), .hb-m thead th:nth-child(6), .hb-m tbody td:nth-child(6) { display: none; }
 }
 /* What China installs (2026-12-20): the Arena section's layout; apps link to their App Store page, the English gloss
    beside the Chinese name. On phones the maker goes (arena-t) but the move stays. */
-.app-charts .arena-podium .lbl { text-transform: none; }
+.app-charts .arena-podium { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem 1.6rem; max-width: 64rem; }
+.app-charts .arena-podium li { display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.45rem; border-top: 1px solid var(--rule); min-width: 0; }
+.app-charts .arena-podium .lbl { font: 0.68rem/1.3 var(--mono); letter-spacing: 0.06em; color: var(--muted); }
+.app-charts .arena-podium .fig { font: 500 1.1rem/1.25 var(--serif); overflow-wrap: anywhere; }
+.app-charts .arena-podium .sub { font: 0.78rem/1.3 var(--sans); color: var(--muted); }
 .app-charts .arena-podium .sub .spark-mini { vertical-align: middle; margin-left: 0.3rem; }
+.ac-t td.rk { text-align: left; padding-left: 0; width: 2.5rem; }
+.ac-t thead th:nth-child(2), .ac-t thead th:nth-child(3) { text-align: left; }
+.ac-t thead th:nth-child(2) { padding-left: 0; }
 .ac-t tbody th a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
 .ac-t tbody th a:hover { text-decoration-color: currentColor; }
 .ac-t .en { font-size: 0.8rem; color: var(--muted); }
@@ -742,16 +758,9 @@ summary:hover { color: var(--ink); }
 .ac-k { max-width: 40rem; }
 .ac-k td.co { white-space: normal; }
 @media (max-width: 38rem) {
-  .ac-t thead th:nth-child(5), .ac-t tbody td:nth-child(5) { display: table-cell; }
+  .app-charts .arena-podium { grid-template-columns: 1fr; }
+  .ac-t:not(.ac-c):not(.ac-m):not(.ac-g):not(.ac-k) thead th:nth-child(3), .ac-t:not(.ac-c):not(.ac-m):not(.ac-g):not(.ac-k) td.co { display: none; }
 }
-/* Coding-agent harnesses (2026-12-20): the Arena section's layout; on phones the per-model table keeps its best harness. */
-.hb-t td:nth-child(6) { text-align: left; white-space: nowrap; }
-.hb-t thead th:nth-child(6), .hb-m thead th:nth-child(2), .hb-m thead th:nth-child(3) { text-align: left; }
-.harnesses .arena-podium .lbl { text-transform: none; }
-@media (max-width: 38rem) {
-  .hb-t thead th:nth-child(6), .hb-t tbody td:nth-child(6) { display: none; }
-  .hb-m td.co, .hb-m thead th:nth-child(3) { display: table-cell; }
-  .hb-m thead th:nth-child(5), .hb-m tbody td:nth-child(5), .hb-m thead th:nth-child(6), .hb-m tbody td:nth-child(6) { display: none; }
 }
 /* GPU rent at the bottom (2026-12-08): its statistics like the model prices', then the tabs. */
 .gpu-prices .strip-lead { margin-top: 0.3rem; }

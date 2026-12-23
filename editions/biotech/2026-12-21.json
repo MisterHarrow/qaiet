@@ -1,0 +1,2989 @@
+{
+ "generated_at": "2026-12-21T05:41:30+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "WHO reported three MERS cases in China, including its first death since 2015, while the FDA approved a trial giving cancer patients a bleach solution and a New York hospital fired a doctor.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "oms",
+   "label": "OMS",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 4,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "who",
+   "label": "WHO",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "congress",
+   "label": "Congress",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "mers",
+   "label": "MERS",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "south korea",
+   "label": "South Korea",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "california",
+   "label": "California",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "chine",
+   "label": "Chine",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "cj olive young",
+   "label": "CJ Olive Young",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "daraxonrasib",
+   "label": "daraxonrasib",
+   "outlets": 2,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-32feb77321",
+   "rank": 1,
+   "momentum": 0.3324,
+   "features": {
+    "outlets": 6,
+    "countries": 5,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "WHO reports three MERS coronavirus cases in China, one fatal, the first there since 2015",
+   "track": "technical",
+   "summary": {
+    "headline": "WHO reports three MERS coronavirus cases in China, one fatal, the first there since 2015",
+    "track": "technical",
+    "coverage": "Most outlets across Europe, South America and Asia report the WHO figures plainly. Free Malaysia Today and Rzeczpospolita, in the first reports, stress the return of MERS after 11 years and the death.",
+    "frames": [
+     {
+      "frame": "Report the WHO case count and the death plainly",
+      "outlets": [
+       "Exame",
+       "Libération",
+       "franceinfo",
+       "ORF",
+       "Infobae",
+       "NDTV India"
+      ]
+     },
+     {
+      "frame": "Stress MERS returning to China after years, with a death",
+      "outlets": [
+       "Free Malaysia Today",
+       "Rzeczpospolita"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 6,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 6,
+   "countries": 5,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 6,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 6,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "China reports first MERS cases since 2015, with 1 death",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death",
+       "published_at": "2026-12-18T12:29:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "were confirmed to have Middle East respiratory syndrome"
+       ],
+       "rationale": "Reports confirmed MERS cases and a death plainly, with a worried undertone from the outbreak news.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Wirus MERS wrócił do Chin po 11 latach. Jedna osoba zmarła",
+       "title_en": "MERS virus returns to China after 11 years. One person dies",
+       "url": "https://www.rp.pl/choroby/art45658771-wirus-mers-wrocil-do-chin-po-11-latach-jedna-osoba-zmarla",
+       "published_at": "2026-12-18T13:13:59+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "jedna osoba zmarła"
+       ],
+       "rationale": "Reports confirmed MERS cases and one death in neutral news wording with concern implied.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "OMS confirma três casos de coronavírus MERS na China; um paciente morreu",
+       "title_en": "WHO confirms three MERS coronavirus cases in China; one patient died | According to the organization, 367 contacts were identified, but no secondary cases were recorded among those who completed the quarantine period",
+       "url": "https://exame.com/mundo/oms-confirma-tres-casos-de-coronavirus-mers-na-china-um-paciente-morreu",
+       "published_at": "2026-12-20T17:09:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "According to the organization, 367 contacts were identified"
+       ],
+       "rationale": "Plain reporting of WHO-confirmed MERS cases and contact tracing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+       "title_en": "Three MERS coronavirus cases, one fatal, detected in China according to WHO | According to Beijing, none of the three infected people traveled outside the city of Urumqi, in the northeast of the country, in the 14 days preceding the appearance of...",
+       "url": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html",
+       "published_at": "2026-12-20T20:05:13+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Selon Pékin, aucune des trois personnes infectées"
+       ],
+       "rationale": "Plain factual reporting on MERS cases detected in China.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "La OMS informó que China registró tres casos de coronavirus MERS: una de las personas infectadas murió",
+       "title_en": "WHO reported that China recorded three MERS coronavirus cases, one of whom died | The international body received notification on December 18 and noted the affected people had not left the locality in the two weeks before symptoms nor had links",
+       "url": "https://www.infobae.com/america/mundo/2026/12/20/la-oms-informo-que-china-registro-tres-casos-de-coronavirus-mers-una-de-las-personas-infectadas-murio",
+       "published_at": "2026-12-20T20:54:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "recibió la notificación el 18 de diciembre"
+       ],
+       "rationale": "Plain reporting of WHO notification of MERS cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l’OMS",
+       "title_en": "Three cases of MERS coronavirus, one fatal, detected in China, according to WHO",
+       "url": "https://www.liberation.fr/societe/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-loms-20261220_4ATT7POMJBDSNBEYYTKERFNGEQ",
+       "published_at": "2026-12-20T19:04:25+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon…"
+       ],
+       "rationale": "Plain factual reporting of MERS cases detected in China.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "11 साल बाद चीन में MERS वायरस की वापसी, 3 तीन लोगों में संक्रमण की पुष्टि, एक महिला की मौत",
+       "title_en": "After 11 years, MERS virus returns in China, infection confirmed in three people, one woman dies | China has confirmed three MERS cases",
+       "url": "https://ndtv.in/health/china-has-confirmed-three-mers-cases-and-one-death-12492046",
+       "published_at": "2026-12-21T03:00:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China has confirmed three MERS case"
+       ],
+       "rationale": "Plain reporting of confirmed infections and a death without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "WHO meldet drei Infektionen mit MERS-CoV in China",
+       "title_en": "WHO reports three infections with MERS-CoV in China",
+       "url": "https://orf.at/stories/3451598",
+       "published_at": "2026-12-20T20:10:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "WHO meldet drei Infektionen mit MERS-CoV in China"
+       ],
+       "rationale": "Plain factual report of three MERS infections.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       2
+      ],
+      [
+       "AR",
+       1
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Free Malaysia Today",
+    "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death",
+    "title": "China reports first MERS cases since 2015, with 1 death",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "Arabie saoudite",
+    "China",
+    "Chine",
+    "Chiny",
+    "MERS",
+    "MERS-CoV",
+    "Middle East respiratory syndrome",
+    "OMS",
+    "Pékin",
+    "Reuters",
+    "Urumqi",
+    "WHO"
+   ],
+   "terms": [
+    "china",
+    "chine",
+    "mers",
+    "oms",
+    "who"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-bb654fe450",
+   "rank": 2,
+   "momentum": 0.2316,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "The FDA approved a clinical trial in which a Chinese national would give cancer patients a bleach solution.",
+   "track": "political",
+   "summary": {
+    "headline": "The FDA approved a clinical trial in which a Chinese national would give cancer patients a bleach solution.",
+    "track": "political",
+    "coverage": "The Guardian (UK) quotes a critic calling the trial insane. Telex (Hungary) reports the approval and describes the chlorine dioxide solution as unproven and considered dangerous.",
+    "frames": [
+     {
+      "frame": "Quote criticism of the approval as alarming",
+      "outlets": [
+       "The Guardian"
+      ]
+     },
+     {
+      "frame": "Report the approval and stress the solution is unproven and dangerous",
+      "outlets": [
+       "Telex"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Guardian",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+       "title_en": null,
+       "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+       "published_at": "2026-12-20T12:00:10+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "This is insane"
+       ],
+       "rationale": "Headline quotes outrage at approving bleach injections, a strongly critical frame.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Az FDA engedélyezte, hogy fehérítős oldattal kísérletezzenek daganatos betegeken",
+       "title_en": "FDA allows experiments with bleach solution on cancer patients",
+       "url": "https://telex.hu/techtud/2026/12/20/fda-hipo-klor-dioxid-rak-engedely-kinai-feltalalo",
+       "published_at": "2026-12-20T15:50:14+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "bizonyítatlannak és veszélyesnek tartott klór-dioxid-oldatot"
+       ],
+       "rationale": "The item stresses the treatment is unproven and dangerous, framing the trial critically.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "HU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+    "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "FDA",
+    "Xuewu Liu",
+    "chlorine dioxide",
+    "klór-dioxid"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c57e1b0cff",
+   "rank": 3,
+   "momentum": 0.1968,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A New York City hospital fired a doctor over allegations that pregnant patients were prescribed drugs without proper consent.",
+   "track": "political",
+   "summary": {
+    "headline": "A New York City hospital fired a doctor over allegations that pregnant patients were prescribed drugs without proper consent.",
+    "track": "political",
+    "coverage": "Both outlets, one in New Zealand and one in the UAE, report the firing in strongly critical terms. Neither adds a different angle.",
+    "frames": [
+     {
+      "frame": "Frame the firing as a response to patients' lack of informed consent",
+      "outlets": [
+       "1News (TVNZ)",
+       "Gulf News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "New York City hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/americas/new-york-city-hospital-fires-doctor-after-dozens-of-pregnant-patients-were-prescribed-drugs-without-consent-1.500790882",
+       "published_at": "2026-12-21T04:13:25+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "fires doctor after dozens of pregnant patients were prescribed drugs without consent"
+       ],
+       "rationale": "Reports a serious patient-consent scandal with a critical framing of the doctor's conduct.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "New York hospital fires doctor over treatment of pregnant patients",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/21/new-york-hospital-fires-doctor-over-treatment-of-pregnant-patients",
+       "published_at": "2026-12-21T04:00:30+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "he was \"horrified\" by the allegations of prescribing medication without properly informing…"
+       ],
+       "rationale": "Quotes the mayor's alarm over prescribing without informing patients, strongly critical.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/12/21/new-york-hospital-fires-doctor-over-treatment-of-pregnant-patients",
+    "title": "New York hospital fires doctor over treatment of pregnant patients",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "New York City",
+    "New York City hospital",
+    "Zohran Mamdani"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-be45af777f",
+   "rank": 4,
+   "momentum": 0.189,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "WHO chief Tedros visited an eastern Congo town hit by Ebola and armed attacks on December 20.",
+   "track": "political",
+   "summary": {
+    "headline": "WHO chief Tedros visited an eastern Congo town hit by Ebola and armed attacks on December 20.",
+    "track": "political",
+    "coverage": "Early outlets in Nigeria, Switzerland, Ghana and Turkey stress death tolls and the half-fatality rate. Later outlets, including Al Jazeera and Asia-based outlets, focus on conflict hindering the response and the WHO chief's visit.",
+    "frames": [
+     {
+      "frame": "Stress rising case counts and the high death rate",
+      "outlets": [
+       "Premium Times",
+       "Neue Zürcher Zeitung",
+       "MyJoyOnline",
+       "Anadolu Agency",
+       "SRF"
+      ]
+     },
+     {
+      "frame": "Focus on the WHO chief's visit to a town hit by Ebola and attacks",
+      "outlets": [
+       "Asharq Al-Awsat (English)",
+       "Free Malaysia Today",
+       "The Korea Herald"
+      ]
+     },
+     {
+      "frame": "Show conflict and displacement as obstacles to ending the outbreak",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Describe panic as Ebola nears a large city",
+      "outlets": [
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 2,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 7,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 2,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
+       "published_at": "2026-12-17T23:03:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola has killed more than half of those infected"
+       ],
+       "rationale": "Reports case and death counts plainly, though the outbreak itself is grim.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "In Congo, Ebola inches close to a mega city sparking panic and desperation",
+       "title_en": null,
+       "url": "https://businessday.ng/africa/article/in-congo-ebola-inches-close-to-a-mega-city-sparking-panic-and-desperation",
+       "published_at": "2026-12-17T20:03:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "sparking panic and desperation",
+        "Ebola has marched across"
+       ],
+       "rationale": "Alarming framing of an Ebola outbreak approaching a city.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fatality rate in Congo’s Ebola outbreak reaches 50%",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/fatality-rate-in-congos-ebola-outbreak-reaches-50",
+       "published_at": "2026-12-16T05:02:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Half of all confirmed Ebola patients",
+        "have died"
+       ],
+       "rationale": "Reports a rising Ebola fatality rate, presented as alarming outbreak data.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "DIE NEUESTEN ENTWICKLUNGEN - Ebola-Ausbruch in Zentralafrika: Die Hälfte aller bestätigten Patienten in Kongo ist verstorben",
+       "title_en": "THE LATEST DEVELOPMENTS - Ebola outbreak in Central Africa: Half of all confirmed patients in Congo have died | The World Health Organization (WHO) has declared a health emergency. Infection numbers continue to rise. The most important answers on the",
+       "url": "https://www.nzz.ch/wissenschaft/ebola-ausbruch-in-zentralafrika-mehr-als-300-ebola-tote-in-kongo-erster-fall-in-frankreich-nachgewiesen-ld.10007509",
+       "published_at": "2026-12-15T15:34:29+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Die Hälfte aller bestätigten Patienten in Kongo ist verstorben",
+        "steigen weiterhin an"
+       ],
+       "rationale": "Alarmed coverage of a deadly Ebola outbreak with rising infections.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/932638-ebola-cases-surpass-13000-deaths-hit-6602-across-five-countries.html",
+       "published_at": "2026-12-15T14:04:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries"
+       ],
+       "rationale": "Reports a major outbreak with rising toll, alarming in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Sieben Monate nach Ausbruch – Fast 7000 Ebola-Tote in Kongo-Kinshasa",
+       "title_en": "Seven months after outbreak: nearly 7,000 Ebola dead in Congo-Kinshasa",
+       "url": "https://www.srf.ch/news/international/sieben-monate-nach-ausbruch-fast-7000-ebola-tote-in-kongo-kinshasa",
+       "published_at": "2026-12-18T20:08:45+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tausende Menschen sind seit Beginn des Ausbruchs",
+        "Ein Ende ist nicht in Sicht."
+       ],
+       "rationale": "Reports a deadly outbreak with an alarmed tone about no end in sight.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       2
+      ],
+      [
+       "NG",
+       2
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO Chief Visits DR Congo Town Stricken by Ebola and Attacks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5354835",
+       "published_at": "2026-12-20T11:48:49+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Town Stricken by Ebola and Attacks"
+       ],
+       "rationale": "Reports the WHO visit to an outbreak zone with a worrying setting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO chief visits DR Congo town stricken by Ebola and attacks",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/who-chief-visits-dr-congo-town-stricken-by-ebola-and-attacks",
+       "published_at": "2026-12-20T11:56:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "a hotspot of the virus that has killed 6,800 people"
+       ],
+       "rationale": "Factual outbreak report whose death toll conveys concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO's chief arrives in eastern Congo",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975074",
+       "published_at": "2026-12-20T04:48:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Congo’s Ebola outbreak is under control in areas spared by violence"
+       ],
+       "rationale": "Reports the WHO chief's remarks on outbreak status plainly without judging.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+       "published_at": "2026-12-18T15:33:47+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Attacks on health centres and displacement hinder efforts",
+        "has killed more than 6,600 people"
+       ],
+       "rationale": "Reports conflict hindering Ebola response with a worried but factual tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "QA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
+    "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+    "official": false
+   },
+   "items": 12,
+   "entities": [
+    "Africa CDC",
+    "Bunia",
+    "Cantine",
+    "Congo",
+    "DR Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo",
+    "EU",
+    "Ebola",
+    "Kongo",
+    "Kongo-Kinshasa",
+    "Mabalako",
+    "North Kivu",
+    "Tedros",
+    "Tedros Adhanom Ghebreyesus",
+    "WHO",
+    "World Health Organization"
+   ],
+   "terms": [
+    "who"
+   ],
+   "narrative": {
+    "id": "s-be45af777f",
+    "days": 7,
+    "first": "2026-12-15",
+    "last": "2026-12-21",
+    "outlets": 10,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ],
+    "stance": {
+     "-2": 7,
+     "-1": 2,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -1.45
+   }
+  },
+  {
+   "id": "s-490d61bc7a",
+   "rank": 5,
+   "momentum": 0.1767,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "ABL Bio will receive a $6 million milestone payment from Compass for a biliary tract cancer drug trial.",
+   "track": "economic",
+   "summary": {
+    "headline": "ABL Bio will receive a $6 million milestone payment from Compass for a biliary tract cancer drug trial.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the milestone payment plainly. Chosun Ilbo links it to the trial's completion, while Korea Biomedical Review names Compass as the payer.",
+    "frames": [
+     {
+      "frame": "Report the milestone payment plainly, with trial completion as the trigger",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Report the milestone payment plainly, naming Compass as the payer",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "ABL Bio to receive $6 mil. milestone from Compass for biliary cancer drug trial",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34260",
+       "published_at": "2026-12-21T13:01:04+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "ABL Bio said Monday it will receive a $6 million milestone payment"
+       ],
+       "rationale": "Factual report of a milestone payment between companies.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "ABLバイオ、胆道がん新薬の臨床完了で約80億ウォン受領へ",
+       "title_en": "ABL Bio to receive about 8 billion won as biliary tract cancer new drug completes clinical trials",
+       "url": "https://www.chosun.com/jp/economy-jp/2026/12/21/67PGV4Z4CBHLXNPSGW6DTTY4PE",
+       "published_at": "2026-12-21T02:47:17+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plain announcement of a milestone payment tied to trial completion.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34260",
+    "title": "ABL Bio to receive $6 mil. milestone from Compass for biliary cancer drug trial",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "ABL Bio",
+    "ABLバイオ",
+    "Compass Therapeutics",
+    "tovecimig",
+    "コンパス・セラピューティクス",
+    "トベシミグ",
+    "에이비엘바이오",
+    "컴퍼스 테라퓨틱스",
+    "토베시미그"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8607dbbc42",
+   "rank": 6,
+   "momentum": 0.1763,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "CJ Olive Young opened its third retail outlet in the United States.",
+   "track": "economic",
+   "summary": {
+    "headline": "CJ Olive Young opened its third retail outlet in the United States.",
+    "track": "economic",
+    "coverage": "Both outlets, Yonhap News Agency and The Korea Herald, are South Korean and report the opening plainly. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the store opening plainly as a company expansion",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "CJ Olive Young opens 3rd US outlet",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975992",
+       "published_at": "2026-12-21T04:32:05+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "CJ Olive Young Corp., South Korea's leading health and beauty retailer, said…"
+       ],
+       "rationale": "Plain factual announcement of a store opening.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "CJ Olive Young opens 3rd U.S. outlet",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261221003500320",
+       "published_at": "2026-12-21T02:45:13+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "CJ Olive Young opens 3rd U.S. outlet"
+       ],
+       "rationale": "Plain report of a store opening.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10975992",
+    "title": "CJ Olive Young opens 3rd US outlet",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "CJ Olive Young",
+    "California",
+    "Irvine",
+    "South Korea",
+    "U.S."
+   ],
+   "terms": [
+    "california",
+    "cj olive young",
+    "south korea",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e6dcca89c9",
+   "rank": 7,
+   "momentum": 0.1703,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "Senator Rick Scott placed a hold on a health package and urged adding his prescription drug bill.",
+   "track": "political",
+   "summary": {
+    "headline": "Senator Rick Scott placed a hold on a health package and urged adding his prescription drug bill.",
+    "track": "political",
+    "coverage": "Only The Hill, a US outlet, covered the story, and it reported the hold plainly.",
+    "frames": [
+     {
+      "frame": "Report the hold and Scott's drug bill demand plainly",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rick Scott places hold on health package, urges inclusion of his prescription drug bill",
+       "title_en": null,
+       "url": "https://thehill.com/homenews/senate/6292742-senate-stalls-healthcare-package",
+       "published_at": "2026-12-19T18:43:28+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Rick Scott places hold on health package"
+       ],
+       "rationale": "Plain reporting on a Senate legislative dispute over a health package.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act",
+    "title": "Senate passes bipartisan healthcare package",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Bill Cassidy",
+    "Congress",
+    "Mike Crapo",
+    "President Trump",
+    "Rick Scott",
+    "Senate"
+   ],
+   "terms": [
+    "congress",
+    "trump"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-8466266407",
+   "rank": 8,
+   "momentum": 0.1274,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Japan's state-funded body seeks civil rehabilitation of biotech firm Chitose",
+   "track": "economic",
+   "summary": {
+    "headline": "Japan's state-funded body seeks civil rehabilitation of biotech firm Chitose",
+    "track": "economic",
+    "coverage": "Only Nikkei Asia in Japan covered the story, and it reported the filing plainly.",
+    "frames": [
+     {
+      "frame": "Report the rehabilitation request plainly",
+      "outlets": [
+       "Nikkei Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose"
+       ],
+       "rationale": "Plain reporting of a corporate legal step with no evaluative wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/biotechnology/japan-state-funded-body-seeks-civil-rehabilitation-of-biotech-firm-chitose2",
+    "title": "Japan state-funded body seeks civil rehabilitation of biotech firm Chitose",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Chitose",
+    "Japan"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-4afb94d441",
+   "rank": 9,
+   "momentum": 0.1274,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korea Biomedical Review reports that heart attack mortality in Korea is falling while the number of cases is rising",
+   "track": "technical",
+   "summary": {
+    "headline": "Korea Biomedical Review reports that heart attack mortality in Korea is falling while the number of cases is rising",
+    "track": "technical",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It reports the trend plainly, so the coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the mixed heart attack trend plainly as a paradox",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea’s heart attack paradox: Mortality rates fall, but cases rise",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34263",
+       "published_at": "2026-12-21T14:23:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Korea’s heart attack paradox: Mortality rates fall, but cases rise"
+       ],
+       "rationale": "Descriptive analysis of cardiovascular statistics with balanced reporting of both trends.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34263",
+    "title": "Korea’s heart attack paradox: Mortality rates fall, but cases rise",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Korea"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-881c450620",
+   "rank": 10,
+   "momentum": 0.127,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Eliezer Hernandez signed a minor league contract with the Atlanta Braves, per Chosun Ilbo's report.",
+   "track": "economic",
+   "summary": {
+    "headline": "Eliezer Hernandez signed a minor league contract with the Atlanta Braves, per Chosun Ilbo's report.",
+    "track": "economic",
+    "coverage": "Only one outlet, South Korea's Chosun Ilbo, covered the story. It frames a baseball player's repeated release and re-signing as a roster maneuver, which is not a biotech or health tech topic.",
+    "frames": [
+     {
+      "frame": "Frame the repeated release and re-signing as a roster trick victimizing the player",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "대충격! LG 가을야구 영웅, 美서 로스터 꼼수의 희생양 전락. '방출→재계약→방출→재계약' 무한 반복",
+       "title_en": "Big shock! LG's postseason hero becomes a scapegoat of roster tricks in the US: endless cycle of release, re-signing, release, re-signing",
+       "url": "https://www.chosun.com/sports/world-baseball/2026/12/21/MU3WIMBXMJSGEZRWMIZDKOLFGE",
+       "published_at": "2026-12-21T05:24:07+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "엘리에이저 에르난데스가 애틀란타 브레이브스와 마이너리그 계약을 체결했다"
+       ],
+       "rationale": "Sports contract news unrelated to biotechnology or health; plain reporting.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/sports/world-baseball/2026/12/21/MU3WIMBXMJSGEZRWMIZDKOLFGE",
+    "title": "Big shock! LG's postseason hero becomes a scapegoat of roster tricks in the US: endless cycle of release, re-signing, release, re-signing",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "LG 트윈스",
+    "메이저리그 트레이드루머스",
+    "애틀란타 브레이브스",
+    "엘리에이저 에르난데스"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-9c87823597",
+   "rank": 11,
+   "momentum": 0.1269,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Camurus' FDA review is delayed, according to Swedish outlet Dagens industri.",
+   "track": "political",
+   "summary": {
+    "headline": "Camurus' FDA review is delayed, according to Swedish outlet Dagens industri.",
+    "track": "political",
+    "coverage": "Only one outlet, Sweden's Dagens industri, covered the story. It reported the delay plainly.",
+    "frames": [
+     {
+      "frame": "Report the FDA review delay plainly",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Camurus FDA-granskning försenas",
+       "title_en": "Camurus FDA review delayed",
+       "url": "https://www.di.se/live/camurus-fda-granskning-forsenas",
+       "published_at": "2026-12-21T05:21:48+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Camurus FDA-granskning försenas",
+        "FDA utfärdat ett så kallat complete response letter"
+       ],
+       "rationale": "Factual report of an FDA regulatory setback with no judgment on the drug or company.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/live/camurus-fda-granskning-forsenas",
+    "title": "Camurus FDA review delayed",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "CAM2029",
+    "Camurus",
+    "FDA",
+    "akromegali"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c47ac0a9de",
+   "rank": 12,
+   "momentum": 0.1261,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dagens Nyheter reports that a record number of children are receiving obesity drugs, according to its headline.",
+   "track": "technical",
+   "summary": {
+    "headline": "Dagens Nyheter reports that a record number of children are receiving obesity drugs, according to its headline.",
+    "track": "technical",
+    "coverage": "Only one outlet, Dagens Nyheter in Sweden, covered the story, so the coverage is uniform. It reports the record figure and raises some concern.",
+    "frames": [
+     {
+      "frame": "Report the record number of children on obesity drugs with a note of concern",
+      "outlets": [
+       "Dagens Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Rekordmånga barn får obesitasläkemedel",
+       "title_en": "Record number of children receive obesity drugs",
+       "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel",
+       "published_at": "2026-12-21T05:00:15+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Rekordmånga barn får obesitasläkemedel",
+        "allt fler barn får läkemedlen"
+       ],
+       "rationale": "Reports rising pediatric use of obesity drugs with a concerned undertone about growing use and patients paying themselves.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens Nyheter",
+    "url": "https://www.dn.se/sverige/rekordmanga-barn-far-obesitaslakemedel",
+    "title": "Record number of children receive obesity drugs",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Sverige",
+    "obesitasläkemedel"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 23.7614,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 11,
+  "items": [
+   {
+    "id": "s-be45af777f",
+    "headline": "Ebola outbreak in Congo and neighbouring countries has passed 13,000 cases and about 6,600 deaths, according to reports.",
+    "first": "2026-12-15",
+    "last": "2026-12-21",
+    "days": 7,
+    "covered": 6,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 10,
+    "countries": 8,
+    "mean": -1.45,
+    "first_mean": -1.33,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "biotech",
+    "stance": {
+     "-2": 7,
+     "-1": 2,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": -0.25,
+   "technical": 0.33,
+   "political": -0.44,
+   "economic": -0.49
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-21",
+  "outlets": 19,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.2,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.03,
+     "technical": 0.0,
+     "political": 0.0,
+     "economic": -0.08
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.03,
+     "technical": 0.0,
+     "political": null,
+     "economic": -0.1
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-21",
+  "at": "2026-12-22T05:42:21+00:00"
+ }
+}

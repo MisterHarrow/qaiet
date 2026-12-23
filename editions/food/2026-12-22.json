@@ -1,0 +1,3433 @@
+{
+ "generated_at": "2026-12-22T05:42:21+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "UN agencies project famine in three areas of South Sudan and urge action, while maple syrup producers and buyers agreed in principle on a 15.1% price increase.",
+ "terms": [
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "south sudan",
+   "label": "South Sudan",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "un",
+   "label": "UN",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 3,
+   "size": 3
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "ecuador",
+   "label": "Ecuador",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "euronext",
+   "label": "Euronext",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "europa",
+   "label": "Europa",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "iowa",
+   "label": "Iowa",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-39d6097c6a",
+   "rank": 1,
+   "momentum": 0.3,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "UN agencies project famine in three areas of South Sudan and call for urgent action to prevent it",
+   "track": "political",
+   "summary": {
+    "headline": "UN agencies project famine in three areas of South Sudan and call for urgent action to prevent it",
+    "track": "political",
+    "coverage": "All three outlets, from Italy, Germany and Qatar, report the famine warning. FAO states the projection and the call for action, while Deutsche Welle and Al Jazeera stress the threat of hunger and shortage.",
+    "frames": [
+     {
+      "frame": "Stress the threat of famine and worsening hunger",
+      "outlets": [
+       "Deutsche Welle",
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Report the famine projection and call for action plainly",
+      "outlets": [
+       "FAO"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Famine threatens South Sudan as millions face worsening hunger",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger",
+       "published_at": "2026-12-21T21:41:29+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Famine threatens South Sudan as millions face worsening hunger",
+        "famine could hit parts of South Sudan by March 2027"
+       ],
+       "rationale": "Strong alarm about famine and worsening hunger.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+       "title_en": null,
+       "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-21T20:46:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "famine could strike parts of South Sudan",
+        "deepened the country’s hunger crisis"
+       ],
+       "rationale": "Warns of famine and deepening hunger, a strongly alarmed food-shortage framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "FAO",
+       "country": "IT",
+       "kind": "news",
+       "lang": "en",
+       "title": "Famine projected in three areas of South Sudan as UN agencies call for urgent action",
+       "title_en": null,
+       "url": "https://www.fao.org/newsroom/detail/famine-projected-in-three-areas-of-south-sudan-as-un-agencies-call-for-urgent-action/en",
+       "published_at": "2026-12-21T12:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Famine projected in three areas of South Sudan"
+       ],
+       "rationale": "Famine projection and call for urgent action signal severe food crisis.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Deutsche Welle",
+    "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+    "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "South Sudan",
+    "UN"
+   ],
+   "terms": [
+    "south sudan",
+    "un"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e8c55f5c07",
+   "rank": 2,
+   "momentum": 0.2684,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+   "track": "economic",
+   "summary": {
+    "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+    "track": "economic",
+    "coverage": "Outlets in the US, Brazil, Norway and Austria stress shortages, food prices and market disruption. Local and regional outlets in Argentina, Chile, Indonesia, Ghana and Colombia report on local weather and farm effects, and Globo Rural covers forests.",
+    "frames": [
+     {
+      "frame": "Warn of shortages, higher prices and global market disruption",
+      "outlets": [
+       "The New York Times",
+       "Exame",
+       "NRK",
+       "ORF",
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Describe local farm, water and climate effects of El Niño",
+      "outlets": [
+       "MyJoyOnline",
+       "BusinessWorld",
+       "La Nación",
+       "El Tiempo"
+      ]
+     },
+     {
+      "frame": "Explain forecasts and research on El Niño patterns and protection",
+      "outlets": [
+       "CNN Indonesia",
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 10,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 7,
+    "-1": 10,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Cebola mais cara e PIB mais fraco: como o El Niño vai mexer com a economia em 2027",
+       "title_en": "More expensive onions and weaker GDP: how El Niño will affect the economy in 2027",
+       "url": "https://exame.com/agro/cebola-mais-cara-e-pib-mais-fraco-como-o-el-nino-vai-mexer-com-a-economia-em-2027",
+       "published_at": "2026-12-17T11:46:33+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Cebola mais cara e PIB mais fraco"
+       ],
+       "rationale": "Warns of pricier food and weaker GDP from El Niño with projected 9.24% food inflation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NRK",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "49 millionar kan snart stå utan mat",
+       "title_en": "49 million people could soon go without food",
+       "url": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
+       "published_at": "2026-12-20T22:01:40+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "49 millionar kan snart stå utan mat",
+        "Det kan i verste fall koste liv."
+       ],
+       "rationale": "Warns of imminent hunger for 49 million people from El Niño crop failure.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+       "published_at": "2026-12-19T13:00:05+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "A Record El Niño Is Here, and It’s Disrupting Global Markets"
+       ],
+       "rationale": "Record climate event disrupting markets signals serious food supply stress.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Schwerwiegende Folgen von „El Nino“",
+       "title_en": "Serious consequences of \"El Niño\"",
+       "url": "https://science.orf.at/stories/3238760",
+       "published_at": "2026-12-21T13:23:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Der stärkste „El Nino“ seit Beginn der Aufzeichnungen",
+        "tödlichen Überschwemmungen in Ecuador oder Dürren in Pazifikstaaten"
+       ],
+       "rationale": "Reports record El Niño and deadly floods and droughts in strong alarming terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "NO",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Sebut El Nino Kuat Pasti Diikuti La Nina, RI Bakal Lebih Basah",
+       "title_en": "BMKG says a strong El Nino is definitely followed by La Nina, Indonesia will be wetter | BMKG reveals a strong El Niño phenomenon is followed by La Niña. Data shows this pattern recurs, with La Niña predicted after El Niño until",
+       "url": "https://www.cnnindonesia.com/teknologi/20261215104109-641-1438955/bmkg-sebut-el-nino-kuat-pasti-diikuti-la-nina-ri-bakal-lebih-basah",
+       "published_at": "2026-12-15T03:44:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Data menunjukkan pola ini berulang"
+       ],
+       "rationale": "Factual explanation of El Nino and La Nina recurrence patterns.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+       "title_en": "Research indicates measures to protect planted forests from the effects of El Niño",
+       "url": "https://globorural.globo.com/clima/noticia/2026/12/pesquisa-indica-medidas-para-proteger-florestas-plantadas-dos-efeitos-do-el-nino.ghtml",
+       "published_at": "2026-12-15T04:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Diferentemente das lavouras anuais, cujos ciclos permitem a renovação a cada safra"
+       ],
+       "rationale": "Research on protecting planted forests from El Niño, reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Jacarandás fuera de temporada: cómo influyó el Súper Niño en la floración tardía",
+       "title_en": "Jacarandas out of season: how the Super El Niño influenced late flowering | Speaking with LN+, farmer Carlos Bustazo analyzed the climatic and biological reasons behind the delayed flowering of the iconic specimens of the",
+       "url": "https://www.lanacion.com.ar/sociedad/jacarandas-fuera-de-temporada-como-influyo-el-super-nino-en-la-floracion-tardia-nid12122026",
+       "published_at": "2026-12-12T13:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "analizó las razones climáticas y biológicas detrás del retraso en la floración"
+       ],
+       "rationale": "Descriptive explanation of delayed flowering linked to climate, no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "ID",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño devastates Chile honey industry",
+       "title_en": null,
+       "url": "https://bworldonline.com/agribusiness/2026/12/13/800679/el-nino-devastates-chile-honey-industry",
+       "published_at": "2026-12-13T12:55:14+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "devastated Chilean",
+        "El Niño have devastated"
+       ],
+       "rationale": "Strong alarmed wording about industry devastation from weather.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Tiempo",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Récords de calor en Bogotá y otras ciudades: ¿qué se puede esperar del fenómeno de El Niño en 2027?",
+       "title_en": "Heat records in Bogotá and other cities: what can be expected from the El Niño phenomenon in 2027? January would be the most critical month and the effects would reach the second half. Water supply and reservoirs are the key points",
+       "url": "https://www.eltiempo.com/vida/medio-ambiente/records-de-calor-en-bogota-y-otras-ciudades-que-se-puede-esperar-del-fenomeno-de-el-nino-en-3610493",
+       "published_at": "2026-12-19T03:25:00+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Récords de calor en Bogotá",
+        "El abastecimiento de agua y los embalses son los puntos débiles"
+       ],
+       "rationale": "Warns of El Niño heat and water shortages threatening supply in the coming months.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns",
+       "published_at": "2026-12-17T19:20:20+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño threatens Ghana’s farms, water supply and food prices"
+       ],
+       "rationale": "Warns of threats to farms, water and food prices, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño takes its toll on global agriculture",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/17/2026/el-nio-takes-its-toll-on-global-agriculture",
+       "published_at": "2026-12-17T15:43:01+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño takes its toll on global agriculture"
+       ],
+       "rationale": "Reports collapse of Peru's anchoveta season and harm to farmed fish feed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "PH",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+    "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+    "official": false
+   },
+   "items": 26,
+   "entities": [
+    "$980 million",
+    "BMKG",
+    "Bogotá",
+    "Bolsa de Cereales de Buenos Aires",
+    "Brazil",
+    "CNM",
+    "Carambeí",
+    "Carlos Bustazo",
+    "Cassiano Ribeiro",
+    "Chamber of Agribusiness",
+    "Chile",
+    "Colombia",
+    "Conab",
+    "Confederação Nacional dos Municípios",
+    "Cristalândia",
+    "Ecuador",
+    "El Nino",
+    "El Niño",
+    "Embrapa",
+    "Estados Unidos",
+    "Faustino Bojie Dy III",
+    "Fernanda Machiaveli",
+    "Fiji",
+    "Ghana",
+    "Hedgepoint Global Markets",
+    "Indonesia",
+    "Karibia",
+    "LN+",
+    "La Nina",
+    "Malawi",
+    "NOAA",
+    "Paine",
+    "Pampas",
+    "Paraná",
+    "Peru",
+    "Philippines",
+    "Ricardo Wolter",
+    "Semiárido",
+    "Super El Niño",
+    "Teuku Faisal",
+    "Tibagi",
+    "Tocantins",
+    "anchoveta",
+    "cevada",
+    "farinha",
+    "fécula",
+    "mandioca",
+    "região Norte"
+   ],
+   "terms": [
+    "ecuador",
+    "el niño"
+   ],
+   "narrative": {
+    "id": "s-e8c55f5c07",
+    "days": 11,
+    "first": "2026-12-12",
+    "last": "2026-12-22",
+    "outlets": 11,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 7,
+     "-1": 10,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "mean": -1.05
+   }
+  },
+  {
+   "id": "s-8139fb6301",
+   "rank": 3,
+   "momentum": 0.2494,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in Brazil and South Korea report on shifting holiday drink and gift choices toward non-alcoholic and wellness products.",
+   "track": "economic",
+   "summary": {
+    "headline": "Outlets in Brazil and South Korea report on shifting holiday drink and gift choices toward non-alcoholic and wellness products.",
+    "track": "economic",
+    "coverage": "Two outlets in two countries cover separate angles. Brazil's Globo Rural gives a consumer guide to alcohol-free sparkling wines, while South Korea's ZDNet Korea reports on US holiday shopping shifting toward protein drinks and vitamins.",
+    "frames": [
+     {
+      "frame": "Offer a consumer guide to alcohol-free sparkling wines for the holidays",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Report US holiday spending shifting from alcohol to protein drinks and vitamins",
+      "outlets": [
+       "ZDNet Korea"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "술 대신 단백질 음료, 선물은 비타민…美 크리스마스 분위기 달라졌다",
+       "title_en": "Protein drinks instead of alcohol, vitamins as gifts: US Christmas mood changes | ZDNet Korea",
+       "url": "https://zdnet.co.kr/view?no=20261222090348",
+       "published_at": "2026-12-22T00:10:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "전체 판매량은 소폭 감소했다",
+        "외신은 고물가와 건강을 중시하는 소비 트렌드가 맞물리면서"
+       ],
+       "rationale": "Reports sales changes and consumer trends in a descriptive way, with mild decline noted.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Vai brindar sem álcool? Veja 12 opções de espumantes para o Natal e Ano-Novo",
+       "title_en": "Going alcohol-free for toasts? See 12 sparkling wine options for Christmas and New Year",
+       "url": "https://globorural.globo.com/agricultura/noticia/2026/12/vai-brindar-sem-alcool-veja-12-opcoes-de-espumantes-para-o-natal-e-ano-novo.ghtml",
+       "published_at": "2026-12-21T09:00:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "O mercado brasileiro ainda está em desenvolvimento"
+       ],
+       "rationale": "Neutral consumer guide on alcohol-free sparkling wine market.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/agricultura/noticia/2026/12/vai-brindar-sem-alcool-veja-12-opcoes-de-espumantes-para-o-natal-e-ano-novo.ghtml",
+    "title": "Going alcohol-free for toasts? See 12 sparkling wine options for Christmas and New Year",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brasil",
+    "닐슨IQ",
+    "로이터통신",
+    "미국",
+    "지디넷코리아"
+   ],
+   "terms": [
+    "brasil"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-eddc9e4a4e",
+   "rank": 4,
+   "momentum": 0.2298,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Maple syrup producers and buyers reach an agreement in principle that includes a 15.1% price increase",
+   "track": "economic",
+   "summary": {
+    "headline": "Maple syrup producers and buyers reach an agreement in principle that includes a 15.1% price increase",
+    "track": "economic",
+    "coverage": "Two outlets in two countries covered different events. Radio-Canada reports a maple syrup deal, while Globo Rural reports a cocoa price move in New York.",
+    "frames": [
+     {
+      "frame": "Report a maple syrup deal that raises prices 15.1%",
+      "outlets": [
+       "Radio-Canada"
+      ]
+     },
+     {
+      "frame": "Focus on cocoa rising on El Niño and supply worries",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Cacau sobe 2% em Nova York com El Niño e oferta no radar",
+       "title_en": "Cocoa rises 2% in New York with El Niño and supply in focus",
+       "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/cacau-sobe-2percent-em-nova-york-com-el-nino-e-oferta-no-radar.ghtml",
+       "published_at": "2026-12-21T19:56:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "O receio com o clima para a produção de cacau"
+       ],
+       "rationale": "Reports cocoa price moves tied to El Niño and supply, descriptively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Radio-Canada",
+       "country": "CA",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Entente de principe entre producteurs et acheteurs de sirop",
+       "title_en": "Agreement in principle between maple syrup producers and buyers",
+       "url": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2561227/entente-principe-entre-producteurs-et-acheteurs-sirop-erable",
+       "published_at": "2026-12-21T13:07:49+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "prévoit une augmentation de 15,1% du prix",
+        "une hausse d'environ 52 cents la livre"
+       ],
+       "rationale": "Reports a price increase for maple syrup producers, a positive gain for farmers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Radio-Canada",
+    "url": "https://ici.radio-canada.ca/ohdio/premiere/emissions/info-reveil/segments/rattrapage/2561227/entente-principe-entre-producteurs-et-acheteurs-sirop-erable",
+    "title": "Agreement in principle between maple syrup producers and buyers",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Barchart",
+    "Conseil de l'industrie de l'érable",
+    "El Niño",
+    "Nova York",
+    "Producteurs et productrices acéricoles du Québec"
+   ],
+   "terms": [
+    "el niño"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e2905ed717",
+   "rank": 5,
+   "momentum": 0.2172,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korean producer prices fell in November on cheaper agricultural and chemical products, the first drop in four months.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korean producer prices fell in November on cheaper agricultural and chemical products, the first drop in four months.",
+    "track": "economic",
+    "coverage": "Coverage is uniform. Both South Korean outlets report the price drop plainly, with the same headline.",
+    "frames": [
+     {
+      "frame": "Report the producer price drop plainly, citing cheaper farm and chemical goods",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/economy/20261222/producer-prices-drop-in-nov-on-cheaper-agricultural-chemical-products",
+       "published_at": "2026-12-21T22:47:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Producer prices fell for the first time in four months"
+       ],
+       "rationale": "Plain factual report of falling producer prices.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261221006300320",
+       "published_at": "2026-12-21T21:00:07+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Producer prices fell for the first time in four month"
+       ],
+       "rationale": "Plain reporting of a producer price decline.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Yonhap News Agency",
+    "url": "https://en.yna.co.kr/view/AEN20261221006300320",
+    "title": "Producer prices drop in Nov. on cheaper agricultural, chemical products",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Bank of Korea",
+    "Korea",
+    "Yonhap"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-61f3ae86f2",
+   "rank": 6,
+   "momentum": 0.2045,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Soybean prices on the CBOT and rapeseed prices on Euronext rose in the oilseeds market of December 18.",
+   "track": "economic",
+   "summary": {
+    "headline": "Soybean prices on the CBOT and rapeseed prices on Euronext rose in the oilseeds market of December 18.",
+    "track": "economic",
+    "coverage": "Both outlets report rising crop prices. Réussir in France reports oilseed prices plainly, while agrarheute in Germany ties higher European grain prices for 2027 to an export boom.",
+    "frames": [
+     {
+      "frame": "Report oilseed price gains plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     },
+     {
+      "frame": "Link rising grain prices to strong exports",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Marché des oléagineux du 18 décembre 2026 – Les cours du soja sur le CBOT et du colza sur Euronext plutôt en hausse",
+       "title_en": "Oilseeds market of December 18, 2026 – Soybean prices on the CBOT and rapeseed on Euronext rather higher",
+       "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-18-decembre-2026-les-cours-du-soja-sur-le-cbot-et-du-colza-sur",
+       "published_at": "2026-12-21T09:01:11+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Les cours du soja sur le CBOT et du colza sur Euronext…"
+       ],
+       "rationale": "Daily oilseed price report is plain market reporting.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Getreidepreise steigen - wegen Exportboom: Die Getreidepreise für 2027 in Europa",
+       "title_en": "Grain prices rise due to export boom: Grain prices for 2027 in Europe",
+       "url": "https://www.agrarheute.com/markt/marktfruechte/getreidepreise-steigen-wegen-exportboom-getreidepreise-fuer-2027-europa-644664",
+       "published_at": "2026-12-21T10:21:11+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Getreidepreise steigen - wegen Exportboom",
+        "gestützt durch eine dynamische weltweite Nachfrage"
+       ],
+       "rationale": "Rising grain prices driven by strong export demand are framed as a market boom.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/marche-des-cereales-du-18-decembre-2026-les-cours-des-cereales-entre-hausse-et-baisse-sur",
+    "title": "Grain market of December 18, 2026 – Grain prices rise and fall on the CBOT, while the upward trend is stronger on Euronext",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "CBOT",
+    "Euronext",
+    "Europa",
+    "Europe",
+    "La Dépêche",
+    "colza",
+    "soja"
+   ],
+   "terms": [
+    "euronext",
+    "europa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-ade6ed4c04",
+   "rank": 7,
+   "momentum": 0.1737,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "President Prabowo Subianto received a report from the food affairs minister on the Mini RAS protein self-sufficiency plan.",
+   "track": "political",
+   "summary": {
+    "headline": "President Prabowo Subianto received a report from the food affairs minister on the Mini RAS protein self-sufficiency plan.",
+    "track": "political",
+    "coverage": "Only one outlet, Antara in Indonesia, covered the story. It reported the briefing plainly.",
+    "frames": [
+     {
+      "frame": "Report the presidential briefing plainly",
+      "outlets": [
+       "Antara"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Prabowo receives report on Mini RAS protein self-sufficiency plan",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/451010/prabowo-receives-report-on-mini-ras-protein-self-sufficiency-plan",
+       "published_at": "2026-12-22T05:18:43+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "President Prabowo Subianto received a report from Coordinating Minister for Food Affairs"
+       ],
+       "rationale": "Plain reporting on a government report about protein self-sufficiency plans.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Antara",
+    "url": "https://en.antaranews.com/news/451010/prabowo-receives-report-on-mini-ras-protein-self-sufficiency-plan",
+    "title": "Prabowo receives report on Mini RAS protein self-sufficiency plan",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Mini RAS",
+    "Prabowo Subianto",
+    "Zulkifli Hasan"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-fd7e74f50e",
+   "rank": 8,
+   "momentum": 0.1719,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dongwon F&B released a new video highlighting the global rise of Korean laver as a food export",
+   "track": "economic",
+   "summary": {
+    "headline": "Dongwon F&B released a new video highlighting the global rise of Korean laver as a food export",
+    "track": "economic",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It presents the laver trade in a positive light as a growing export.",
+    "frames": [
+     {
+      "frame": "Present Korean laver as a booming, successful food export",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dongwon F&B spotlights global rise of Korean laver in new video",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261222/dongwon-fb-spotlights-global-rise-of-korean-laver-in-new-video",
+       "published_at": "2026-12-22T04:47:02+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "grown into one of the country's major food exports"
+       ],
+       "rationale": "Highlights Korean laver's growth as a major export success.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261222/dongwon-fb-spotlights-global-rise-of-korean-laver-in-new-video",
+    "title": "Dongwon F&B spotlights global rise of Korean laver in new video",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Dongwon F&B",
+    "Korea",
+    "Seo Kyoung-duk",
+    "Sungshin Women's University"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-f0d448aa4b",
+   "rank": 9,
+   "momentum": 0.1712,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indonesia plans to form a task force to secure Chinese market access for five fruits",
+   "track": "economic",
+   "summary": {
+    "headline": "Indonesia plans to form a task force to secure Chinese market access for five fruits",
+    "track": "economic",
+    "coverage": "Only Antara in Indonesia covered the story, and it reported the plan plainly.",
+    "frames": [
+     {
+      "frame": "Report the task force plan plainly",
+      "outlets": [
+       "Antara"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "RI to form task force securing China market access for five fruits",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/451004/ri-to-form-task-force-securing-china-market-access-for-five-fruits",
+       "published_at": "2026-12-22T04:33:50+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "plans to establish a task force to follow up on talks"
+       ],
+       "rationale": "Factual report of a planned task force on trade market access.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Antara",
+    "url": "https://en.antaranews.com/news/451004/ri-to-form-task-force-securing-china-market-access-for-five-fruits",
+    "title": "RI to form task force securing China market access for five fruits",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Barantin",
+    "China",
+    "Indonesia"
+   ],
+   "terms": [
+    "china"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9e22c95332",
+   "rank": 10,
+   "momentum": 0.1693,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Réussir reports that sensor-based automation in combine harvesters now eases driving and improves harvest performance.",
+   "track": "technical",
+   "summary": {
+    "headline": "Réussir reports that sensor-based automation in combine harvesters now eases driving and improves harvest performance.",
+    "track": "technical",
+    "coverage": "Only one outlet, the French farm outlet Réussir, covered the story. It reports the automation features plainly and in a practical way.",
+    "frames": [
+     {
+      "frame": "Report combine automation as a plain practical aid for drivers",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Moissonneuses-batteuses - Les automatismes facilitent la conduite et optimisent les performances de récolte",
+       "title_en": "Combine harvesters: automation features ease driving and optimize harvest performance",
+       "url": "https://www.reussir.fr/articles/moissonneuses-batteuses-les-automatismes-facilitent-la-conduite-et-optimisent-les",
+       "published_at": "2026-12-22T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Les chauffeurs de moissonneuses-batteuses peuvent désormais compter sur les nombreux capteurs"
+       ],
+       "rationale": "Plain description of combine harvester automation features.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/moissonneuses-batteuses-les-automatismes-facilitent-la-conduite-et-optimisent-les",
+    "title": "Combine harvesters: automation features ease driving and optimize harvest performance",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "moissonneuses-batteuses"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-501fa74e2a",
+   "rank": 11,
+   "momentum": 0.1688,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "ICRA projects tractor wholesale volume growth of 1-4% in FY27, down from 23% in FY26",
+   "track": "economic",
+   "summary": {
+    "headline": "ICRA projects tractor wholesale volume growth of 1-4% in FY27, down from 23% in FY26",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It reported the ICRA forecast plainly.",
+    "frames": [
+     {
+      "frame": "Report the ICRA tractor volume forecast plainly",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tractor wholesale volume growth to moderate to 1-4% in FY27 from 23% in FY26: ICRA",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/tractor-wholesale-volume-growth-to-moderate-to-1-4-in-fy27-from-23-in-fy26-icra/article71843739.ece",
+       "published_at": "2026-12-22T03:50:30+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Tractor wholesale volumes declined 5.4% y-o-y in November 2026"
+       ],
+       "rationale": "Factual reporting of tractor sales figures and forecast.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/tractor-wholesale-volume-growth-to-moderate-to-1-4-in-fy27-from-23-in-fy26-icra/article71843739.ece",
+    "title": "Tractor wholesale volume growth to moderate to 1-4% in FY27 from 23% in FY26: ICRA",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "ICRA"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c5fe019d9e",
+   "rank": 12,
+   "momentum": 0.1686,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Chinese manufacturer YTO is launching five tractors of up to 95 horsepower in Europe",
+   "track": "economic",
+   "summary": {
+    "headline": "Chinese manufacturer YTO is launching five tractors of up to 95 horsepower in Europe",
+    "track": "economic",
+    "coverage": "Only one outlet, the German trade outlet agrarheute, covered the story. It presents YTO as the next Chinese maker to enter Europe after Zoomlion and Lovol.",
+    "frames": [
+     {
+      "frame": "Present YTO as another Chinese maker entering the European tractor market",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Nächster China-Hersteller drängt nach Europa: YTO bringt fünf Traktoren bis 95 PS",
+       "title_en": "Next Chinese manufacturer pushes into Europe: YTO brings five tractors up to 95 hp",
+       "url": "https://www.agrarheute.com/technik/traktoren/naechster-china-hersteller-draengt-europa-yto-bringt-fuenf-traktoren-95-ps-644580",
+       "published_at": "2026-12-22T03:46:57+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Nach Zoomlion und Lovol drängt auch YTO nach Europa"
+       ],
+       "rationale": "Frames Chinese tractor makers' push into Europe as a competitive market entry.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/technik/traktoren/naechster-china-hersteller-draengt-europa-yto-bringt-fuenf-traktoren-95-ps-644580",
+    "title": "Next Chinese manufacturer pushes into Europe: YTO brings five tractors up to 95 hp",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "China",
+    "Europa",
+    "Lovol",
+    "YTO",
+    "Zoomlion"
+   ],
+   "terms": [
+    "china",
+    "europa"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 24.8878,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 28,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "Outlets in several countries report on the effects of a strong El Niño on farms, food prices and weather in 2027.",
+    "first": "2026-12-12",
+    "last": "2026-12-22",
+    "days": 11,
+    "covered": 10,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 11,
+    "countries": 9,
+    "mean": -1.05,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 7,
+     "-1": 10,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "days": 8,
+    "covered": 8,
+    "streak": 8,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.15,
+    "first_mean": 0.11,
+    "last_mean": -0.67,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 10,
+     "0": 14,
+     "1": 14,
+     "2": 2,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-07",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 218.43,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 388.91,
+    "change_pct": -4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 361.33,
+    "change_pct": 2.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 310.12
+     },
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.23,
+   "technical": -0.14,
+   "political": -0.4,
+   "economic": -0.25
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-22",
+  "outlets": 14,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.83,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.59,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.17,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.17,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-22",
+  "at": "2026-12-23T05:44:15+00:00"
+ }
+}

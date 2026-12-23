@@ -1,0 +1,4672 @@
+{
+ "generated_at": "2026-12-20T05:40:57+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Politicians in six Swedish regions demanded government action on high electricity prices in the south, while Nigeria's national grid collapsed, causing a nationwide blackout with supply falling to 35MW.",
+ "terms": [
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 6,
+   "size": 4
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 5,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 3,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "sweden",
+   "label": "Sweden",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "södra sverige",
+   "label": "södra Sverige",
+   "outlets": 3,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "hormuz",
+   "label": "Hormuz",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "jazan",
+   "label": "Jazan",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "mit",
+   "label": "MIT",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "nmdpra",
+   "label": "NMDPRA",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "nnpc",
+   "label": "NNPC",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "saudi arabia",
+   "label": "Saudi Arabia",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "thailand",
+   "label": "Thailand",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "a.s.ganesh",
+   "label": "A.S.Ganesh",
+   "outlets": 1,
+   "size": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-c14ceb8911",
+   "rank": 1,
+   "momentum": 0.2905,
+   "features": {
+    "outlets": 5,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Politicians in six Swedish regions demanded government action on high electricity prices in southern Sweden on 8 December.",
+   "track": "political",
+   "summary": {
+    "headline": "Politicians in six Swedish regions demanded government action on high electricity prices in southern Sweden on 8 December.",
+    "track": "political",
+    "coverage": "Most outlets are Swedish and frame the price spike as a shortage and a hardship for households and firms. pv magazine from Germany looks at batteries as a fix, and Breakit looks at a business offer.",
+    "frames": [
+     {
+      "frame": "Frame soaring electricity prices as a crisis hitting households and businesses",
+      "outlets": [
+       "Ny Teknik",
+       "Dagens Nyheter",
+       "Svenska Dagbladet",
+       "E24",
+       "SVT Nyheter"
+      ]
+     },
+     {
+      "frame": "Present battery storage as a way to curb price spikes",
+      "outlets": [
+       "pv magazine (global)"
+      ]
+     },
+     {
+      "frame": "Question the adequacy of state support and the policy behind prices",
+      "outlets": [
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Report a business pledge to cut electricity prices",
+      "outlets": [
+       "Breakit"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 26,
+      "-1": 17,
+      "0": 8,
+      "1": 2,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 4,
+   "stance": {
+    "-2": 27,
+    "-1": 23,
+    "0": 12,
+    "1": 4,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 7,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Peter Alestig: Dubbel fossilchock slår mot Sverige – här är orsaken",
+       "title_en": "Peter Alestig: Double fossil shock hits Sweden – here is the cause",
+       "url": "https://www.dn.se/ekonomi/peter-alestig-dubbel-fossilchock-slar-mot-sverige-har-ar-orsaken",
+       "published_at": "2026-12-02T10:53:17+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nu höjs priset på bensin och diesel med tre kronor",
+        "Detta är den fossila chock som experterna varnat för"
+       ],
+       "rationale": "Warns of fuel and electricity price shocks with alarmed wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "E24",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "Strømprisen dobbelt så høy som i fjor",
+       "title_en": "Electricity price twice as high as last year",
+       "url": "https://e24.no/energi-og-klima/i/WmO3bQ/stroemprisen-dobbelt-saa-hoey-som-i-fjor",
+       "published_at": "2026-12-04T12:37:09+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Strømprisen dobbelt så høy som i fjor"
+       ],
+       "rationale": "Electricity prices doubling signals a price shock for consumers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Ny Teknik",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Elpriset skenade i södra Sverige – nära historiskt rekord",
+       "title_en": "Electricity prices soared in southern Sweden – near historic record",
+       "url": "https://www.nyteknik.se/energi/elpriset-skenade-i-soedra-sverige-naera-historiskt-rekord/4518366",
+       "published_at": "2026-12-01T11:10:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Elpriset skenade i södra Sverige",
+        "nära historiskt rekord"
+       ],
+       "rationale": "Price spike near record framed as alarming shortage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Tyska elpriser skenar – påverkar Sverige",
+       "title_en": "German electricity prices soar – affecting Sweden | German electricity prices are soaring in the coming days during windless weather. Individual peaks of over 10",
+       "url": "https://www.svd.se/a/KLyj9E/tyska-elpriser-skenar-smittar-sydsverige",
+       "published_at": "2026-12-02T13:26:12+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tyska elpriser skenar de närmaste dagarna i vindstilla väder"
+       ],
+       "rationale": "Reports soaring power prices in windless weather with alarming wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Politiker i sex regioner kräver åtgärder mot skenande elpriser",
+       "title_en": "Politicians in six regions demand action against runaway electricity prices | Electricity prices are soaring in southern Sweden and both households and businesses are hit hard by the high costs. Now politicians in six regions demand action from the government. – The government must understand that it is a",
+       "url": "https://www.svt.se/nyheter/lokalt/skane/politiker-i-sex-regioner-kraver-atgarder-mot-skenande-elpriser",
+       "published_at": "2026-12-08T16:28:30+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Elpriserna rusar i Sydsverige",
+        "både hushåll och företag drabbas hårt"
+       ],
+       "rationale": "Describes soaring electricity prices hurting households and businesses, demanding action.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       4
+      ],
+      [
+       "NO",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ECO",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Preços da luz e gás sobem cerca de 2% no mercado regulado em 2027",
+       "title_en": "Electricity and gas prices rise about 2% in the regulated market in 2027",
+       "url": "https://eco.sapo.pt/2026/12/15/afinal-precos-da-luz-no-mercado-regulado-sobem-19-em-2027",
+       "published_at": "2026-12-15T21:06:36+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "O regulador propõe um aumento dos preços, em média, de 1,9%"
+       ],
+       "rationale": "Reports rising regulated electricity and gas prices, implying higher bills.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Teure Elektrizität: Warum der Strompreis steigt",
+       "title_en": "Expensive electricity: why the power price is rising",
+       "url": "https://www.faz.net/aktuell/finanzen/strompreise-steigen-wegen-des-irankriegs-so-sparen-sie-bis-zu-330-euro-201781516.html",
+       "published_at": "2026-12-19T20:00:09+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Strom ist schon wieder teuer",
+        "Das hat mit dem Irankrieg zu tun"
+       ],
+       "rationale": "Worried tone that electricity is expensive again due to the Iran war, though it notes switching providers can save money.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Preço da luz trepa 1,9% em janeiro. Gás natural também sobe",
+       "title_en": "Electricity price rises 1.9% in January. Natural gas also rises",
+       "url": "https://observador.pt/2026/12/15/precos-da-eletricidade-aumentam-19-em-janeiro",
+       "published_at": "2026-12-15T21:04:18+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Preço da luz trepa 1,9% em janeiro"
+       ],
+       "rationale": "Reports a price increase for electricity and gas, mildly negative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Za brak podwyżek cen prądu zapłacą spółki. Szacują koszty na 1,2 mld zł",
+       "title_en": "Companies to pay for lack of electricity price increases, estimated at PLN 1.2 billion",
+       "url": "https://energia.rp.pl/ceny-energii/art45657111-za-brak-podwyzek-cen-pradu-zaplaca-spolki-szacuja-koszty-na-1-2-mld-zl",
+       "published_at": "2026-12-18T10:35:59+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Za brak podwyżek cen prądu zapłacą spółki"
+       ],
+       "rationale": "Reports companies bearing costs of frozen electricity prices, with a critical undertone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       2
+      ],
+      [
+       "DE",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "国家能源局：11 月全社会用电量 8720 亿千瓦时，同比增长 4.3%",
+       "title_en": "National Energy Administration: total societal electricity consumption in November at 872 billion kWh, up 4.3% year on year",
+       "url": "https://www.ithome.com/1/044/517.htm",
+       "published_at": "2026-12-19T07:33:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "全社会用电量达到 8720 亿千瓦时，同比增长 4.3%"
+       ],
+       "rationale": "Plain statistical reporting of electricity consumption growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
+       "published_at": "2026-12-05T09:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "2 GW of four-hour battery storage could have reduced",
+        "highlighting the role of short-duration storage"
+       ],
+       "rationale": "Analysis presents a modeled benefit of batteries with measured claims.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Breakit",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Jonas Birgersson vill sänka ditt elpris med 20 procent",
+       "title_en": "Jonas Birgersson wants to lower your electricity price by 20 percent",
+       "url": "https://www.breakit.se/artikel/48276/jonas-birgersson-vill-sanka-ditt-elpris-med-20-procent",
+       "published_at": "2026-12-11T08:48:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Promotes a plan to lower electricity prices, a hopeful pitch.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Elstödet: För lite och försent",
+       "title_en": "Electricity support: Too little and too late",
+       "url": "https://www.di.se/debatt/elstodet-for-lite-och-forsent",
+       "published_at": "2026-12-07T08:40:11+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Elpriserna och klyvningen av landet är svensk politik",
+        "För lite och försent"
+       ],
+       "rationale": "Op-ed criticizing electricity support as insufficient and late, framed around price politics.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes",
+    "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+    "official": false
+   },
+   "items": 70,
+   "entities": [
+    "Berlin",
+    "Björn Palm",
+    "Bohlin",
+    "Busch",
+    "Carl-Johan Sonesson",
+    "Carl-Oskar Bohlin",
+    "Dan Jørgensen",
+    "Danmark",
+    "ERSE",
+    "EU",
+    "Ekot",
+    "Energimarknadsinspektionen",
+    "Energimyndigheten",
+    "Entidade Reguladora dos Serviços Energéticos",
+    "Fraunhofer ISE",
+    "Germany",
+    "Grupa Tauron",
+    "Helen Forslind",
+    "Irankrieg",
+    "Italien",
+    "Jan-Olof Jacke",
+    "Johan Eklund",
+    "Jonas Birgersson",
+    "Kim Teleman",
+    "Luleå",
+    "Malmö",
+    "Mats Nilsson",
+    "Mellanöstern",
+    "Mia Bodin",
+    "National Energy Administration",
+    "Nooshi Dadgostar",
+    "Nord Pool",
+    "Norge",
+    "Norra Öland",
+    "Ny Teknik",
+    "Per Tryding",
+    "Peter Alestig",
+    "Poland",
+    "Polska",
+    "Polska Grupa Energetyczna",
+    "Portugal",
+    "SE4",
+    "SVT",
+    "Sandra Mastio",
+    "Skåne",
+    "Socialdemokraterna",
+    "Stockholm",
+    "Svenska kraftnät",
+    "Svenskt Näringsliv",
+    "Sverige",
+    "Sveriges Allmännytta",
+    "Sweden",
+    "Sydsvenska Handelskammaren",
+    "Sydsverige",
+    "Södra Sverige",
+    "Sør-Norge",
+    "Tomas Stephanson",
+    "Tor Ganslandt",
+    "Tyskland",
+    "URE",
+    "V",
+    "Villaägarnas Riksförbund",
+    "Vänsterpartiet",
+    "elnäten",
+    "elstödet",
+    "fastighetsbranschen",
+    "norr",
+    "norra och södra Sverige",
+    "southern Sweden",
+    "staten",
+    "svenska kärnkraften",
+    "sydligaste Sverige",
+    "söder",
+    "södra Sverige",
+    "Öland"
+   ],
+   "terms": [
+    "eu",
+    "germany",
+    "sweden",
+    "södra sverige"
+   ],
+   "narrative": {
+    "id": "s-c14ceb8911",
+    "days": 19,
+    "first": "2026-12-01",
+    "last": "2026-12-19",
+    "outlets": 13,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.8
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.2
+     }
+    ],
+    "stance": {
+     "-2": 27,
+     "-1": 23,
+     "0": 12,
+     "1": 4,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "mean": -1.11
+   }
+  },
+  {
+   "id": "s-640845a87d",
+   "rank": 2,
+   "momentum": 0.2497,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nigeria's national electricity grid collapsed, causing a nationwide blackout, with outlets reporting a second collapse within 24 hours.",
+   "track": "technical",
+   "summary": {
+    "headline": "Nigeria's national electricity grid collapsed, causing a nationwide blackout, with outlets reporting a second collapse within 24 hours.",
+    "track": "technical",
+    "coverage": "All seven outlets report the grid collapse and blackout as news. Nigerian outlets stress the fall in supply and repeated failure, while Ghanaian, Qatari and French outlets describe a nationwide outage.",
+    "frames": [
+     {
+      "frame": "Report the collapse and the drop in power generation",
+      "outlets": [
+       "BusinessDay",
+       "Nairametrics",
+       "Premium Times",
+       "Techeconomy"
+      ]
+     },
+     {
+      "frame": "Describe a nationwide blackout after the grid failed",
+      "outlets": [
+       "MyJoyOnline",
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Stress the country being plunged into darkness again",
+      "outlets": [
+       "France 24"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 6,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 6,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 5,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s grid supply plunges to 35MW after partial collapse",
+       "title_en": null,
+       "url": "https://businessday.ng/energy/article/nigerias-grid-supply-plunges-to-35mw-after-partial-collapse",
+       "published_at": "2026-12-16T13:35:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "grid supply plunges to 35MW after partial collapse"
+       ],
+       "rationale": "Reports a major grid failure with alarming wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria faces widespread electricity outage",
+       "title_en": null,
+       "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage",
+       "published_at": "2026-12-19T21:17:44+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nigeria plunged again into darkness",
+        "second national grid collapse in just 48 hours"
+       ],
+       "rationale": "Alarmed reporting of a second national grid collapse in 48 hours leaving much of Nigeria in darkness.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria hit by nationwide blackout after power grid collapse",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse",
+       "published_at": "2026-12-17T07:54:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "nationwide blackout after the country's national electricity grid collapsed"
+       ],
+       "rationale": "Reports a grid collapse plainly, but the event itself is alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours",
+       "published_at": "2026-12-17T16:50:34+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
+        "Ageing infrastructure and under investment are causing recurring blackouts"
+       ],
+       "rationale": "Reports repeated nationwide grid collapses and blackouts, a strongly alarming tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s National grid collapses",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/16/nigerias-national-grid-collapses",
+       "published_at": "2026-12-16T17:17:04+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Nigeria’s electricity supply suffered another major disruption",
+        "zero electricity allocation to all 11 distribution companies"
+       ],
+       "rationale": "Reports a grid collapse with zero supply allocated, an alarming outage framed as a shortage.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s National Grid Collapses, Triggering Nationwide Blackout",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/business/business-news/932985-nigerias-national-grid-collapses-triggering-nationwide-blackout.html",
+       "published_at": "2026-12-16T17:41:54+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Grid Collapses",
+        "Nationwide Blackout"
+       ],
+       "rationale": "Reports a nationwide blackout from grid collapse, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Techeconomy",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s National Grid Collapses Again as Power Generation Drops to Zero",
+       "title_en": null,
+       "url": "https://techeconomy.ng/nigeria-national-grid-collapse-december-16-2026",
+       "published_at": "2026-12-16T17:48:22+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Grid Collapses Again",
+        "zero output"
+       ],
+       "rationale": "Reports repeated grid collapse and zero generation, strongly alarmed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       3
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nairametrics",
+    "url": "https://nairametrics.com/2026/12/16/nigerias-national-grid-collapses",
+    "title": "Nigeria’s National grid collapses",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "Ehi Braimah",
+    "NISO",
+    "Nairametrics",
+    "National Grid",
+    "National grid",
+    "Niger",
+    "Nigeria",
+    "Okpai",
+    "Premium Times",
+    "Premium Times Nigeria",
+    "Sudan",
+    "Ughelli",
+    "distribution companies"
+   ],
+   "terms": [
+    "nigeria"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2669443a52",
+   "rank": 3,
+   "momentum": 0.2315,
+   "features": {
+    "outlets": 3,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Nigeria's upstream regulator said it expects higher oil output and locally led investment, as reported on 15 December.",
+   "track": "economic",
+   "summary": {
+    "headline": "Nigeria's upstream regulator said it expects higher oil output and locally led investment, as reported on 15 December.",
+    "track": "economic",
+    "coverage": "Nigerian outlets mostly frame the story around oil output, revenue and prosperity, with one focused on spills and sabotage. Outlets in the US, Russia and Saudi Arabia report OPEC and sales figures plainly.",
+    "frames": [
+     {
+      "frame": "Present Nigerian oil output and pipeline plans as routes to economic gain",
+      "outlets": [
+       "BusinessDay",
+       "Techeconomy",
+       "MyJoyOnline"
+      ]
+     },
+     {
+      "frame": "Report production, sales and quota figures plainly",
+      "outlets": [
+       "OilPrice.com",
+       "TASS",
+       "Saudi Gazette",
+       "Premium Times"
+      ]
+     },
+     {
+      "frame": "Stress sabotage as the main cause of oil spills",
+      "outlets": [
+       "Nairametrics"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 2,
+      "0": 9,
+      "1": 10,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 1,
+   "stance": {
+    "-2": 2,
+    "-1": 2,
+    "0": 9,
+    "1": 10,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sabotage accounts for 49.6% of Nigeria’s 357 oil spills in 2025 – NUPRC",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/06/sabotage-accounts-for-49-6-of-nigerias-357-oil-spills-in-2025-nuprc",
+       "published_at": "2026-12-06T09:37:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Sabotage accounted for 177 of the 357 oil spill"
+       ],
+       "rationale": "Reports many oil spills, mostly from sabotage, a harmful environmental trend.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
+       "published_at": "2026-12-11T15:30:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Nigeria raised its crude oil and condensate sales in October"
+       ],
+       "rationale": "Plain statistical reporting on Nigerian oil sales and production levels.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Why Nigeria sustained OPEC quota for seven months – NUPENG",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/news/more-news/932788-why-nigeria-sustained-opec-quota-for-seven-months-nupeng.html",
+       "published_at": "2026-12-16T04:35:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria’s crude oil and condensate production rose by 1.72 per cent"
+       ],
+       "rationale": "Factual production figures reported without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Saudi Gazette",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Saudi oil supplies rise to 9.534 million barrels per day in November: OPEC",
+       "title_en": null,
+       "url": "https://saudigazette.com.sa/article/666951/saudi-arabia/saudi-oil-supplies-rise-to-9534-million-barrels-per-day-in-november-opec",
+       "published_at": "2026-12-14T14:29:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "amid renewed regional tensions and disruptions to energy infrastructure"
+       ],
+       "rationale": "Descriptive OPEC data report on Saudi supply levels with contextual mention of tensions.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Seven OPEC+ countries increased oil production by 120,000 bpd in November",
+       "title_en": null,
+       "url": "https://tass.com/economy/2234709",
+       "published_at": "2026-12-14T14:08:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "the seven countries were to keep oil production at the last-year level"
+       ],
+       "rationale": "Factual report of an OPEC+ production increase under an agreement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s Revenue Drive: Why the Nigeria–Morocco pipeline must not lose momentum",
+       "title_en": null,
+       "url": "https://businessday.ng/life/article/nigerias-revenue-drive-why-the-nigeria-morocco-pipeline-must-not-lose-momentum",
+       "published_at": "2026-11-30T13:44:27+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "the Nigeria–Morocco pipeline must not lose momentum"
+       ],
+       "rationale": "Argues the pipeline project should keep advancing, a positive buildout push.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria expects increases in oil output and investment, led by locals, regulator says",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/nigeria-expects-increases-in-oil-output-and-investment-led-by-locals-regulator-says",
+       "published_at": "2026-12-15T04:44:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria expects base ​oil production to rise"
+       ],
+       "rationale": "Reports an expected production increase and investment improvement in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Techeconomy",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Nigeria’s Sustained Oil Output Signals Path to Economic Prosperity - Dania",
+       "title_en": null,
+       "url": "https://techeconomy.ng/nigerias-sustained-oil-output-signals-path-to-economic-prosperity-dania",
+       "published_at": "2026-12-04T08:35:37+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Nigeria’s Sustained Oil Output Signals Path to Economic Prosperity"
+       ],
+       "rationale": "Headline presents oil output as a positive economic signal, mildly upbeat.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ],
+      [
+       "GH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Nairametrics",
+    "url": "https://nairametrics.com/2026/12/13/nigerias-crude-oil-production-hits-1-52mbpd-in-november-meets-opec-quota-for-seventh-month",
+    "title": "Nigeria’s crude oil production hits 1.52mbpd in November, meets OPEC quota for seventh month",
+    "official": false
+   },
+   "items": 24,
+   "entities": [
+    "AKK pipeline",
+    "Abuja",
+    "All-Progressives Congress",
+    "Bola Ahmed Tinubu",
+    "Bonny Light",
+    "Dangote Refinery",
+    "Dania",
+    "Edo",
+    "Lagos",
+    "Morocco",
+    "NMDPRA",
+    "NNPC",
+    "NUPENG",
+    "NUPRC",
+    "Nairametrics",
+    "Nairametrics Research",
+    "Nigeria",
+    "Nigerian Senate",
+    "Northern Nigeria",
+    "OPEC",
+    "OPEC+",
+    "Pipeline Infrastructure Protection Limited (PINL)",
+    "Port Harcourt Refinery",
+    "Premium Times Nigeria",
+    "Russia",
+    "Saudi Arabia",
+    "Vision",
+    "Warri Refinery"
+   ],
+   "terms": [
+    "nigeria",
+    "nmdpra",
+    "nnpc",
+    "saudi arabia"
+   ],
+   "narrative": {
+    "id": "s-2669443a52",
+    "days": 21,
+    "first": "2026-11-30",
+    "last": "2026-12-20",
+    "outlets": 8,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 9,
+     "1": 10,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": 0.17
+   }
+  },
+  {
+   "id": "s-fcade49b79",
+   "rank": 4,
+   "momentum": 0.1938,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A survey found 72.4 percent of Korean consumers name Tesla as the first electric car brand they think of.",
+   "track": "economic",
+   "summary": {
+    "headline": "A survey found 72.4 percent of Korean consumers name Tesla as the first electric car brand they think of.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the survey result plainly. They share the same framing, with Tesla as the leading EV brand in consumers' minds.",
+    "frames": [
+     {
+      "frame": "Report the survey result on Tesla's brand recognition plainly",
+      "outlets": [
+       "Chosun Ilbo",
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "국내 소비자 10명 중 7명 “전기차는 테슬라”",
+       "title_en": "7 in 10 domestic consumers say \"electric car means Tesla\"",
+       "url": "https://www.chosun.com/economy/industry-company/2026/12/20/GNSTOMTEMIZDINZZGY3GINJRGY",
+       "published_at": "2026-12-20T00:46:27+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "72.4%가 처음 생각나는 전기차 브랜드로 테슬라를 지목했다"
+       ],
+       "rationale": "Survey results reported descriptively about brand recall.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "For 7 in 10 Koreans, EVs mean Tesla",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975085",
+       "published_at": "2026-12-20T05:00:51+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Tesla has become synonymous with electric vehicles"
+       ],
+       "rationale": "Survey result reported descriptively about brand perception in the EV market.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10975085",
+    "title": "For 7 in 10 Koreans, EVs mean Tesla",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Hyundai Motor",
+    "Ioniq",
+    "Korea",
+    "Tesla",
+    "기아",
+    "오픈서베이",
+    "테슬라",
+    "현대차"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d418b20535",
+   "rank": 5,
+   "momentum": 0.1735,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited power outage, according to the Saudi Energy Ministry.",
+   "track": "political",
+   "summary": {
+    "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited power outage, according to the Saudi Energy Ministry.",
+    "track": "political",
+    "coverage": "Most outlets report the attack on the Jazan power station and the resulting outage plainly. Gulf outlets such as The National and Saudi Gazette stress condemnation and disruption, while OilPrice.com and NDTV India stress the Houthi claims of several targets.",
+    "frames": [
+     {
+      "frame": "Report the Jazan attack and its power disruption plainly",
+      "outlets": [
+       "TASS",
+       "Al Jazeera",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Stress disruption to supply and regional condemnation of the Houthi attack",
+      "outlets": [
+       "The National",
+       "Saudi Gazette"
+      ]
+     },
+     {
+      "frame": "Focus on Houthi claims of hitting several Saudi energy sites",
+      "outlets": [
+       "OilPrice.com",
+       "NDTV India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 5,
+      "-1": 3,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 5,
+    "-1": 3,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 3,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Saudi Gazette",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi attack on Jazan power station draws widespread condemnation",
+       "title_en": null,
+       "url": "https://saudigazette.com.sa/article/667076/saudi-arabia/houthi-attack-on-jazan-power-station-draws-widespread-condemnation",
+       "published_at": "2026-12-19T12:42:59+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Houthi attack on Jazan power station draws widespread condemnation",
+        "continued Houthi attacks against Saudi Arabia"
+       ],
+       "rationale": "Attack on power infrastructure condemned widely, strongly alarmed framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/houthi-attack-disrupts-power-supplies-in-saudi-arabias-jazan-region",
+       "published_at": "2026-12-17T03:55:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Houthi attack disrupts power supplies in Saudi Arabia’s Jazan region"
+       ],
+       "rationale": "Reports an attack causing power outages, a failure with harm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iran war live: Oil prices extend gains on Hormuz tanker attacks",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage",
+       "published_at": "2026-12-17T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "sparks a limited outage with no casualties reported"
+       ],
+       "rationale": "Reports a limited power plant attack and outage plainly, with some alarm in the wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthi serang stesen elektrik di Jazan, Arab Saudi",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/bahasa/dunia/2026/12/19/houthi-serang-stesen-elektrik-di-jazan-arab-saudi",
+       "published_at": "2026-12-19T01:14:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Serangan udara itu mengenai menyebabkan kebakaran"
+       ],
+       "rationale": "Reports an air attack causing a fire at a power station, a negative event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis attack power plant in southwestern Saudi Arabia — Energy Ministry",
+       "title_en": null,
+       "url": "https://tass.com/world/2236555",
+       "published_at": "2026-12-16T22:49:31+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "no one was hurt in the incident"
+       ],
+       "rationale": "Plain ministry report of a plant attack with no injuries.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "सऊदी अरब के तीन बिजलीघरों पर हमले का हूतियों ने किया दावा, कई इलाकों में बिजली गुल",
+       "title_en": "Houthis claim attacks on three power plants in Saudi Arabia, power cut in several areas",
+       "url": "https://ndtv.in/world-news/houthis-claim-responsibility-for-attacks-on-three-power-plants-in-saudi-arabia-power-outages-reported-in-several-areas-12488411",
+       "published_at": "2026-12-19T16:58:19+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "सऊदी में कई जगहों पर बिजली सप्लाई बाधित होने की रिपोर्ट है"
+       ],
+       "rationale": "Reports attacks on power plants and outages across several areas, an alarming supply disruption.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Two-Saudi-Oil-Refineries.html",
+       "published_at": "2026-12-18T21:30:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Houthis Claim Attacks on Two Saudi Oil Refineries"
+       ],
+       "rationale": "Reports claimed attacks on energy facilities, an alarming security event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/17/live-iran-war-saudi-arabia-jazan-attack",
+    "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+    "official": false
+   },
+   "items": 10,
+   "entities": [
+    "Arab Saudi",
+    "Bahrain",
+    "Energy Ministry",
+    "Houthi",
+    "Houthis",
+    "Jazan",
+    "Jizan",
+    "Jordan",
+    "Kuwait",
+    "Muslim World League",
+    "Riyadh",
+    "Saudi Arabia",
+    "al Mayad"
+   ],
+   "terms": [
+    "jazan",
+    "saudi arabia"
+   ],
+   "narrative": {
+    "id": "s-d418b20535",
+    "days": 4,
+    "first": "2026-12-16",
+    "last": "2026-12-19",
+    "outlets": 7,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     }
+    ],
+    "stance": {
+     "-2": 5,
+     "-1": 3,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": -1.62
+   }
+  },
+  {
+   "id": "s-76c21db76d",
+   "rank": 6,
+   "momentum": 0.1637,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Swedish outlets report that electricity prices may have peaked in November, with the worst of this winter possibly past.",
+   "track": "economic",
+   "summary": {
+    "headline": "Swedish outlets report that electricity prices may have peaked in November, with the worst of this winter possibly past.",
+    "track": "economic",
+    "coverage": "Both outlets are Swedish and cover the story in much the same way. Dagens Nyheter leans a little more hopeful, while SVT Nyheter quotes an electricity expert.",
+    "frames": [
+     {
+      "frame": "Say the worst electricity prices may be over",
+      "outlets": [
+       "Dagens Nyheter"
+      ]
+     },
+     {
+      "frame": "Relay an expert view that November was the price peak",
+      "outlets": [
+       "SVT Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Elexperten: Tuffaste månaden kan vara bakom oss",
+       "title_en": "Electricity expert: The toughest month may be behind us",
+       "url": "https://www.svt.se/nyheter/ekonomi/elexperten-tuffaste-manaden-kan-vara-bakom-oss",
+       "published_at": "2026-12-19T20:14:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Elpriserna kan ha nått sin topp för denna vinter i november"
+       ],
+       "rationale": "Balanced market commentary noting electricity prices may have peaked and are easing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Värsta elpriset kan vara bakom oss",
+       "title_en": "The worst electricity prices may be behind us",
+       "url": "https://www.dn.se/ekonomi/varsta-elpriset-kan-vara-bakom-oss",
+       "published_at": "2026-12-19T09:59:59+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Värsta elpriset kan vara bakom oss"
+       ],
+       "rationale": "Reports falling electricity prices with a hopeful but factual tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "SVT Nyheter",
+    "url": "https://www.svt.se/nyheter/ekonomi/elexperten-tuffaste-manaden-kan-vara-bakom-oss",
+    "title": "Electricity expert: The toughest month may be behind us",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "SVT",
+    "Sweden",
+    "södra Sverige"
+   ],
+   "terms": [
+    "sweden",
+    "södra sverige"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-27d9b92e40",
+   "rank": 7,
+   "momentum": 0.1384,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "ExxonMobil and its partners approved a $14 billion liquefied natural gas plant project in Papua New Guinea.",
+   "track": "economic",
+   "summary": {
+    "headline": "ExxonMobil and its partners approved a $14 billion liquefied natural gas plant project in Papua New Guinea.",
+    "track": "economic",
+    "coverage": "Coverage is mostly plain and neutral across US, Japanese and Korean outlets. US outlets stress Asian buyers and supply growth, while Chosun Ilbo focuses on the Korean contractor's win.",
+    "frames": [
+     {
+      "frame": "Report the investment decision plainly, with Asian demand as context",
+      "outlets": [
+       "Bloomberg",
+       "CNBC",
+       "Nikkei Asia"
+      ]
+     },
+     {
+      "frame": "Focus on a Korean builder winning the plant contract",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 4,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "현대건설, 파푸아뉴기니 2조원 규모 LNG 플랜트 수주",
+       "title_en": "Hyundai E&C wins 2 trillion won LNG plant project in Papua New Guinea",
+       "url": "https://www.chosun.com/economy/real_estate/2026/12/20/L6DZY6KRSJB4HNQFO6ZL5N7NGA",
+       "published_at": "2026-12-20T02:35:31+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "현대건설, 파푸아뉴기니 2조원 규모 LNG 플랜트 수주"
+       ],
+       "rationale": "Plain reporting of a contract award.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "CNBC",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+       "title_en": null,
+       "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+       "published_at": "2026-12-17T08:01:06+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Papua New Guinea aims to nearly double LNG output"
+       ],
+       "rationale": "Factual description of a large investment and output target.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nikkei Asia",
+       "country": "JP",
+       "kind": "news",
+       "lang": "en",
+       "title": "Energy giants greenlight $14bn Papua New Guinea LNG project",
+       "title_en": null,
+       "url": "https://asia.nikkei.com/business/energy/energy-giants-greenlight-14bn-papua-new-guinea-lng-project",
+       "published_at": null,
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Energy giants greenlight $14bn Papua New Guinea LNG project"
+       ],
+       "rationale": "Plain reporting of an investment decision with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "JP",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Exxon and Partners Greenlight $14 Billion Papua LNG Plant",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-17/exxon-jv-greenlights-14-billion-lng-plant-in-papua-new-guinea",
+       "published_at": "2026-12-17T01:55:41+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "clearing the way to expand supplies for Asian buyers eager to diversify"
+       ],
+       "rationale": "Frames the LNG project as expanding supply for buyers seeking alternatives.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-17/exxon-jv-greenlights-14-billion-lng-plant-in-papua-new-guinea",
+    "title": "Exxon and Partners Greenlight $14 Billion Papua LNG Plant",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Asia",
+    "ExxonMobil",
+    "Middle East",
+    "Papua New Guinea",
+    "엘크-앤텔롭 가스전",
+    "파푸아뉴기니",
+    "현대건설"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5686d7f699",
+   "rank": 8,
+   "momentum": 0.1373,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A Skywell electric car caught fire while charging in a closed car park, damaging 20 vehicles",
+   "track": "technical",
+   "summary": {
+    "headline": "A Skywell electric car caught fire while charging in a closed car park, damaging 20 vehicles",
+    "track": "technical",
+    "coverage": "Only one outlet, ShiftDelete.Net in Turkey, covered the story. It reports the fire as a safety problem and notes Skywell Turkey's service offer for ET5 owners.",
+    "frames": [
+     {
+      "frame": "Report the charging fire as a vehicle safety problem",
+      "outlets": [
+       "ShiftDelete.Net"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "ShiftDelete.Net",
+       "country": "TR",
+       "kind": "news",
+       "lang": "tr",
+       "title": "Şarjdaki Skywell patladı, 20 araç zarar gördü",
+       "title_en": "Skywell exploded while charging, 20 vehicles damaged | A fire that broke out overnight in a closed car park was extinguished in about 3 hours. Skywell Turkey is inviting ET5 owners to free service for battery, software and coolant checks...",
+       "url": "https://shiftdelete.net/aksaray-sarjdaki-skywell-elektrikli-otomobil-patladi",
+       "published_at": "2026-12-20T04:45:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Şarjdaki Skywell patladı, 20 araç zarar gördü"
+       ],
+       "rationale": "Charging-related battery fire damaging vehicles is reported as a negative incident.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ShiftDelete.Net",
+    "url": "https://shiftdelete.net/aksaray-sarjdaki-skywell-elektrikli-otomobil-patladi",
+    "title": "Skywell exploded while charging, 20 vehicles damaged | A fire that broke out overnight in a closed car park was extinguished in about 3 hours. Skywell Turkey is inviting ET5 owners to free service for battery, software and coolant checks...",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "ET5",
+    "Skywell",
+    "Skywell Türkiye"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8d591f9c4a",
+   "rank": 9,
+   "momentum": 0.1366,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A gold mining company plans to power a new off-grid mine with 86 percent renewable energy",
+   "track": "economic",
+   "summary": {
+    "headline": "A gold mining company plans to power a new off-grid mine with 86 percent renewable energy",
+    "track": "economic",
+    "coverage": "Only one outlet, RenewEconomy in Australia, covered the story. It presents the plan as a low-cost, reliable power choice.",
+    "frames": [
+     {
+      "frame": "Present the renewable plan as a low-cost, reliable power choice",
+      "outlets": [
+       "RenewEconomy"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "RenewEconomy",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "“Low cost and reliable:” Gold company aims for 86 pct renewables to power new off-grid mine",
+       "title_en": null,
+       "url": "https://reneweconomy.com.au/low-cost-and-reliable-gold-company-aims-for-86-pct-renewables-to-power-new-off-grid-mine",
+       "published_at": "2026-12-20T04:29:22+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Low cost and reliable:"
+       ],
+       "rationale": "Describes a hybrid renewable off-grid mine plan with a positive quote, though limited detail.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RenewEconomy",
+    "url": "https://reneweconomy.com.au/low-cost-and-reliable-gold-company-aims-for-86-pct-renewables-to-power-new-off-grid-mine",
+    "title": "“Low cost and reliable:” Gold company aims for 86 pct renewables to power new off-grid mine",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Australia"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-05826dc62d",
+   "rank": 10,
+   "momentum": 0.1366,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Scientists say two Swiss nuclear reactors could stay in operation for 80 years while safety is ensured.",
+   "track": "technical",
+   "summary": {
+    "headline": "Scientists say two Swiss nuclear reactors could stay in operation for 80 years while safety is ensured.",
+    "track": "technical",
+    "coverage": "Only one outlet, Neue Zürcher Zeitung in Switzerland, covered the story. It reports the scientists' safety assessment plainly.",
+    "frames": [
+     {
+      "frame": "Report scientists' view that aging reactors can stay safe",
+      "outlets": [
+       "Neue Zürcher Zeitung"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Zwei Kernreaktoren in der Schweiz könnten 80 Jahre in Betrieb bleiben. Die Sicherheit lasse sich trotz der Alterung gewährleisten, sagen Wissenschafter",
+       "title_en": "Two nuclear reactors in Switzerland could remain in operation for 80 years. Scientists say safety can be ensured despite aging | For reactors that are getting on in years, many components must gradually be replaced. The central pressure vessel, however, cannot be replaced, so it must be checked especially carefully...",
+       "url": "https://www.nzz.ch/wissenschaft/zwei-kernreaktoren-in-der-schweiz-koennten-80-jahre-in-betrieb-bleiben-die-sicherheit-lasse-sich-trotz-der-alterung-gewaehrleisten-sagen-wissenschafter-ld.10092912",
+       "published_at": "2026-12-20T04:30:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Die Sicherheit lasse sich trotz der Alterung gewährleisten"
+       ],
+       "rationale": "Scientists' safety assessment of aging reactors reported plainly with stated limits.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Neue Zürcher Zeitung",
+    "url": "https://www.nzz.ch/wissenschaft/zwei-kernreaktoren-in-der-schweiz-koennten-80-jahre-in-betrieb-bleiben-die-sicherheit-lasse-sich-trotz-der-alterung-gewaehrleisten-sagen-wissenschafter-ld.10092912",
+    "title": "Two nuclear reactors in Switzerland could remain in operation for 80 years. Scientists say safety can be ensured despite aging | For reactors that are getting on in years, many components must gradually be replaced. The central pressure vessel, however, cannot be replaced, so it must be checked especially carefully...",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Kernreaktoren",
+    "Schweiz"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-02c63a3c81",
+   "rank": 11,
+   "momentum": 0.1366,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "An axe manufacturer in Norrköping received an electricity bill of 197,000 amid high power prices, SVT Nyheter reports.",
+   "track": "economic",
+   "summary": {
+    "headline": "An axe manufacturer in Norrköping received an electricity bill of 197,000 amid high power prices, SVT Nyheter reports.",
+    "track": "economic",
+    "coverage": "Only SVT Nyheter in Sweden covered the story. It frames high electricity prices as a heavy cost pressure on a local manufacturer.",
+    "frames": [
+     {
+      "frame": "Frame high power prices as a heavy cost burden on industry",
+      "outlets": [
+       "SVT Nyheter"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Höga elpriser drabbar yxtillverkning i Norrköping – faktura på 197 000",
+       "title_en": "High electricity prices hit axe manufacturing in Norrköping – bill of 197,000",
+       "url": "https://www.svt.se/nyheter/lokalt/ost/hoga-elpriser-drabbar-yxtillverkningen-i-norrkoping",
+       "published_at": "2026-12-20T04:30:08+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Höga elpriser sätter hård press på företag"
+       ],
+       "rationale": "High electricity prices are presented as putting heavy pressure on manufacturers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "SVT Nyheter",
+    "url": "https://www.svt.se/nyheter/lokalt/ost/hoga-elpriser-drabbar-yxtillverkningen-i-norrkoping",
+    "title": "High electricity prices hit axe manufacturing in Norrköping – bill of 197,000",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Hults bruk",
+    "Norrköping"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-52c10d0a4f",
+   "rank": 12,
+   "momentum": 0.1362,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Daewoo E&C won a 3.2 trillion won contract for an LNG project in Papua New Guinea.",
+   "track": "economic",
+   "summary": {
+    "headline": "Daewoo E&C won a 3.2 trillion won contract for an LNG project in Papua New Guinea.",
+    "track": "economic",
+    "coverage": "All four outlets are South Korean and report the contract as a business deal. Chosun Ilbo presents it as a win for the company, while Yonhap, The Korea Times and The Korea Herald report it plainly.",
+    "frames": [
+     {
+      "frame": "Report the contract award plainly, with its value",
+      "outlets": [
+       "Yonhap News Agency",
+       "The Korea Times",
+       "The Korea Herald"
+      ]
+     },
+     {
+      "frame": "Present the contract as a big win for the builder",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 3,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 3,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoo E&C secures W3.2tr LNG plant order in Papua New Guinea",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975066",
+       "published_at": "2026-12-20T04:19:51+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Daewoo Engineering & Construction has secured a 3.22 trillion won"
+       ],
+       "rationale": "Factual report of a large contract win with no evaluative tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoo E&C clinches $2.4 bil. LNG deal in Papua New Guinea",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/business/companies/20261218/daewoo-ec-clinches-24-bil-lng-deal-in-papua-new-guinea",
+       "published_at": "2026-12-18T06:42:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "inked a 3.21 trillion won ($2.4 billion) deal"
+       ],
+       "rationale": "Neutral report of a signed LNG construction deal.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Yonhap News Agency",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoo E&C clinches 3.2 tln won LNG deal in Papua New Guinea",
+       "title_en": null,
+       "url": "https://en.yna.co.kr/view/AEN20261218007800320",
+       "published_at": "2026-12-18T05:37:59+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "clinches 3.2 tln won LNG deal"
+       ],
+       "rationale": "Neutral report of a construction contract award for an LNG project.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       3
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "대우건설, 3.2조원 규모 파푸아뉴기니 LNG 프로젝트 수주",
+       "title_en": "Daewoo E&C wins 3.2 trillion won Papua New Guinea LNG project contract",
+       "url": "https://www.chosun.com/economy/real_estate/2026/12/18/GY3DIZBWHEYDAY3GMI2WKNJXGY",
+       "published_at": "2026-12-18T04:24:48+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "대우건설, 3.2조원 규모 파푸아뉴기니 LNG 프로젝트 수주"
+       ],
+       "rationale": "Reports a large construction contract win, framed as business growth.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261218/daewoo-ec-clinches-24-bil-lng-deal-in-papua-new-guinea",
+    "title": "Daewoo E&C clinches $2.4 bil. LNG deal in Papua New Guinea",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Daewoo E&C",
+    "Daewoo Engineering and Construction",
+    "ExxonMobil",
+    "Papua New Guinea",
+    "Yonhap",
+    "대우건설",
+    "엑슨모빌",
+    "파푸아뉴기니"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 22.8865,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 33,
+  "items": [
+   {
+    "id": "s-2669443a52",
+    "headline": "Seven OPEC+ countries raised oil production by 120,000 barrels per day in November, according to reports on December 14.",
+    "first": "2026-11-30",
+    "last": "2026-12-20",
+    "days": 21,
+    "covered": 14,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 5,
+    "mean": 0.17,
+    "first_mean": 0.25,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 9,
+     "1": 10,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-c14ceb8911",
+    "headline": "Politicians in six Swedish regions demanded government action on high electricity prices in southern Sweden on 8 December.",
+    "first": "2026-12-01",
+    "last": "2026-12-19",
+    "days": 19,
+    "covered": 19,
+    "streak": 19,
+    "ongoing": true,
+    "outlets": 13,
+    "countries": 6,
+    "mean": -1.11,
+    "first_mean": -2.0,
+    "last_mean": 0.2,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 27,
+     "-1": 23,
+     "0": 12,
+     "1": 4,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-01",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.75
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.2
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -0.8
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.2
+     }
+    ]
+   },
+   {
+    "id": "s-66cca27a7f",
+    "headline": "Chinese solar and electrification developments drew coverage from outlets in the US, Spain, Hong Kong, China, Russia and Britain",
+    "first": "2026-12-12",
+    "last": "2026-12-19",
+    "days": 8,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 11,
+    "countries": 10,
+    "mean": 0.57,
+    "first_mean": 0.67,
+    "last_mean": 0.6,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 3,
+     "1": 8,
+     "2": 1,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-2fea72e849",
+    "headline": "UK minister Burnham says Russia was almost certainly behind a June cyberattack on the British energy sector",
+    "first": "2026-12-14",
+    "last": "2026-12-19",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 8,
+    "mean": -1.78,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 7,
+     "-1": 2,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-d418b20535",
+    "headline": "Houthis attacked a power plant in Saudi Arabia's Jazan region, causing a limited outage, according to the Saudi Energy Ministry",
+    "first": "2026-12-16",
+    "last": "2026-12-19",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 7,
+    "countries": 7,
+    "mean": -1.62,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 5,
+     "-1": 3,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     }
+    ]
+   },
+   {
+    "id": "s-997dcd73d3",
+    "headline": "Europe draws down 20 bcm of gas from storage since start of heating season",
+    "first": "2026-12-14",
+    "last": "2026-12-19",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -1.11,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 4,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-20",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 89.16,
+    "min": 65.69,
+    "max": 114.06,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 199.45
+     },
+     {
+      "date": "2026-12-15",
+      "value": 62.56
+     },
+     {
+      "date": "2026-12-16",
+      "value": 69.91
+     },
+     {
+      "date": "2026-12-17",
+      "value": 142.19
+     },
+     {
+      "date": "2026-12-18",
+      "value": 50.58
+     },
+     {
+      "date": "2026-12-19",
+      "value": 36.23
+     },
+     {
+      "date": "2026-12-20",
+      "value": 89.16
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 102.0,
+    "min": 75.31,
+    "max": 126.68,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 209.94
+     },
+     {
+      "date": "2026-12-15",
+      "value": 71.49
+     },
+     {
+      "date": "2026-12-16",
+      "value": 78.82
+     },
+     {
+      "date": "2026-12-17",
+      "value": 153.29
+     },
+     {
+      "date": "2026-12-18",
+      "value": 57.08
+     },
+     {
+      "date": "2026-12-19",
+      "value": 39.55
+     },
+     {
+      "date": "2026-12-20",
+      "value": 102.0
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 144.56,
+    "min": 122.41,
+    "max": 172.54,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 230.66
+     },
+     {
+      "date": "2026-12-15",
+      "value": 131.97
+     },
+     {
+      "date": "2026-12-16",
+      "value": 118.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.61
+     },
+     {
+      "date": "2026-12-18",
+      "value": 119.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 90.45
+     },
+     {
+      "date": "2026-12-20",
+      "value": 144.56
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 177.47,
+    "min": 144.99,
+    "max": 218.51,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 247.01
+     },
+     {
+      "date": "2026-12-15",
+      "value": 168.17
+     },
+     {
+      "date": "2026-12-16",
+      "value": 146.11
+     },
+     {
+      "date": "2026-12-17",
+      "value": 166.98
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.32
+     },
+     {
+      "date": "2026-12-19",
+      "value": 129.62
+     },
+     {
+      "date": "2026-12-20",
+      "value": 177.47
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 100.69,
+    "min": 77.1,
+    "max": 123.7,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 224.64
+     },
+     {
+      "date": "2026-12-15",
+      "value": 86.28
+     },
+     {
+      "date": "2026-12-16",
+      "value": 79.04
+     },
+     {
+      "date": "2026-12-17",
+      "value": 156.88
+     },
+     {
+      "date": "2026-12-18",
+      "value": 64.55
+     },
+     {
+      "date": "2026-12-19",
+      "value": 38.5
+     },
+     {
+      "date": "2026-12-20",
+      "value": 100.69
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 182.05,
+    "min": 151.22,
+    "max": 228.83,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 200.34
+     },
+     {
+      "date": "2026-12-15",
+      "value": 163.9
+     },
+     {
+      "date": "2026-12-16",
+      "value": 150.57
+     },
+     {
+      "date": "2026-12-17",
+      "value": 172.86
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.65
+     },
+     {
+      "date": "2026-12-19",
+      "value": 132.08
+     },
+     {
+      "date": "2026-12-20",
+      "value": 182.05
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 93.49,
+    "min": 12.06,
+    "max": 218.29,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 190.79
+     },
+     {
+      "date": "2026-12-15",
+      "value": 170.32
+     },
+     {
+      "date": "2026-12-16",
+      "value": 158.32
+     },
+     {
+      "date": "2026-12-17",
+      "value": 175.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 163.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 58.32
+     },
+     {
+      "date": "2026-12-20",
+      "value": 93.49
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 146.28,
+    "min": 54.58,
+    "max": 228.53,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 366.33
+     },
+     {
+      "date": "2026-12-15",
+      "value": 229.29
+     },
+     {
+      "date": "2026-12-16",
+      "value": 159.62
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.04
+     },
+     {
+      "date": "2026-12-18",
+      "value": 180.17
+     },
+     {
+      "date": "2026-12-19",
+      "value": 148.66
+     },
+     {
+      "date": "2026-12-20",
+      "value": 146.28
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 27.27,
+    "min": 0.0,
+    "max": 115.53,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-14",
+      "value": 214.96
+     },
+     {
+      "date": "2026-12-15",
+      "value": 207.69
+     },
+     {
+      "date": "2026-12-16",
+      "value": 198.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 198.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 173.67
+     },
+     {
+      "date": "2026-12-19",
+      "value": 46.11
+     },
+     {
+      "date": "2026-12-20",
+      "value": 27.27
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.31,
+   "technical": -0.47,
+   "political": -0.4,
+   "economic": -0.3
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-20",
+  "outlets": 13,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-20",
+  "at": "2026-12-21T05:41:30+00:00"
+ }
+}

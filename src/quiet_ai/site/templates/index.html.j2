@@ -548,63 +548,53 @@
 {% endif %}
 
 {% set ar = (e.model_prices or {}).get("arena") or {} %}
+{% set hb = e.harnesses or {} %}
+{% if ar.top or hb.top %}
+{# The two leaderboards side by side (Benjamin, 2026-12-20): the rankings first, each in full; what a section
+   measures and how it is read sit in folds (<details>, so they work without JS), the rest in hover titles. Narrower
+   than 64rem they stack. Figures, not news: never labeled, never in the index. Ink only. #}
+<div class="boards">
 {% if ar.top %}
-{# The arena's best models (Benjamin, 2026-12-08): the top three always, all ten in a fold (a <details>, so it works
-   without JS). From the same LMArena board as the model prices' ranks; a model's settings count once. #}
-<section class="arena" aria-labelledby="arena-h">
+{# The arena's best models (Benjamin, 2026-12-08), from the same LMArena board as the model prices' ranks; a model's
+   settings count once. #}
+{% set moved = ar.top|selectattr("was")|list or ar.top|selectattr("new")|list %}
+<section class="arena board" aria-labelledby="arena-h">
   <h2 id="arena-h">Arena top {{ ar.top|length }}</h2>
-  <p class="section-note">The best models on <a href="{{ ar.url }}">LMArena's text leaderboard</a>{% if ar.style_control %} (with style control, its default view){% endif %} of {{ ar.date|day_label }}, the latest it has published, where people compare two answers without knowing which model wrote them and vote. A model's settings ("High", "Max") count once, at its best rank; the price is OpenRouter's, $ per million tokens in / out.</p>
-  <ol class="arena-podium">
-    {% for m in ar.top[:3] %}
-    <li><span class="lbl">#{{ m.rank }}</span><span class="fig">{{ m.name }}</span><span class="sub">{{ m.company }}{% if m.rating %} · rating {{ m.rating }}{% endif %}</span></li>
-    {% endfor %}
-  </ol>
-  {% set moved = ar.top|selectattr("was")|list or ar.top|selectattr("new")|list %}
+  <p class="board-src"><a href="{{ ar.url }}">LMArena</a> text{% if ar.style_control %}, style control{% endif %} · {{ ar.date|day_label }}</p>
+  <table class="mp rank-t">
+    <thead><tr><th scope="col">#</th><th scope="col">Model</th><th scope="col">Rating</th><th scope="col" class="rk-price">$ in / out</th>{% if moved %}<th scope="col">Move</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for m in ar.top %}
+      <tr title="{{ m.arena_name }}{% if m.votes %} · {{ m.votes|thousands }} votes{% endif %}"><td class="rk">{{ m.rank }}</td><th scope="row">{{ m.name }} <span class="co">{{ m.company }}</span></th>
+        <td>{{ m.rating or "–" }}</td>
+        <td class="rk-price">{% if m.input is not none %}{{ m.input|usd }} / {{ m.output|usd }}{% else %}<span title="Not on OpenRouter's list">–</span>{% endif %}</td>
+        {% if moved %}<td class="mv">{% if m.new %}new{% elif m.was and m.was != m.rank %}{{ "↑" if m.was > m.rank else "↓" }}{{ (m.was - m.rank)|abs }}{% else %}–{% endif %}</td>{% endif %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
   <details class="arena-fold">
-    <summary>Show all {{ ar.top|length }}</summary>
-    <table class="mp arena-t">
-      <thead><tr><th scope="col">Rank</th><th scope="col">Model</th><th scope="col">Company</th><th scope="col">Rating</th><th scope="col">Votes</th><th scope="col">In / out</th>{% if moved %}<th scope="col">Move</th>{% endif %}</tr></thead>
-      <tbody>
-        {% for m in ar.top %}
-        <tr><td class="rk">{{ m.rank }}</td><th scope="row"{% if m.arena_name != m.name %} title="{{ m.arena_name }}"{% endif %}>{{ m.name }}</th><td class="co">{{ m.company }}</td>
-          <td>{{ m.rating or "–" }}</td><td>{{ m.votes|thousands if m.votes else "–" }}</td>
-          <td>{% if m.input is not none %}{{ m.input|usd }} / {{ m.output|usd }}{% else %}<span class="was" title="Not on OpenRouter's list">–</span>{% endif %}</td>
-          {% if moved %}<td>{% if m.new %}new{% elif m.was and m.was != m.rank %}{{ "↑" if m.was > m.rank else "↓" }}{{ (m.was - m.rank)|abs }}{% else %}–{% endif %}</td>{% endif %}</tr>
-        {% endfor %}
-      </tbody>
-    </table>
+    <summary>How it's ranked</summary>
+    <p class="section-note">The best models on <a href="{{ ar.url }}">LMArena's text leaderboard</a>{% if ar.style_control %} (with style control, its default view){% endif %} of {{ ar.date|day_label }}, the latest it has published, where people compare two answers without knowing which model wrote them and vote. A model's settings ("High", "Max") count once, at its best rank; hover a row for the arena's own name and the votes. The price is OpenRouter's, $ per million tokens in / out.</p>
   </details>
 </section>
 {% endif %}
-
-{% set hb = e.harnesses or {} %}
 {% if hb.top %}
 {# Coding-agent harnesses (pipeline/harnesses.py): the Harness Leaderboard on Hugging Face runs the same open models
-   in many harnesses. The top three always, the rest and the per-model view in folds (works without JS). Figures, not
-   news: never labeled, never in the index. Ink only. #}
-<section class="arena harnesses" aria-labelledby="hb-h">
+   in many harnesses. #}
+{% set moved = hb.top|selectattr("was")|list or hb.top|selectattr("new")|list %}
+<section class="arena board harnesses" aria-labelledby="hb-h">
   <h2 id="hb-h">Coding-agent harnesses</h2>
-  <p class="section-note">Which harness gets the most out of the same model. The <a href="{{ hb.url }}">Harness Leaderboard</a> on Hugging Face runs {{ hb.models|length }} open models ({{ hb.models|join(", ") }}) in {{ hb.harnesses }} coding-agent harnesses on {{ hb.benchmarks|join(" and ") }}, at the same reasoning effort, three attempts per task (release v{{ hb.release }}). The score is the share of tasks solved, averaged over the benchmarks; here it is averaged over the models, each model's efforts first. "Top group" counts the {{ hb.setups }} model settings where the board can't tell the harness apart from the best.{% if hb.deprecated %} {{ hb.deprecated|join(", ") }} is left out, as on the board.{% endif %}</p>
-  <ol class="arena-podium">
-    {% for h in hb.top[:3] %}
-    <li><span class="lbl">#{{ h.pos }} · {{ h.score|share }}</span><span class="fig">{{ h.name }}</span><span class="sub">{% if h.vendor %}{{ h.vendor }} · {% endif %}top group {{ h.top_group }} of {{ h.setups }}</span></li>
-    {% endfor %}
-  </ol>
-  {% set moved = hb.top|selectattr("was")|list or hb.top|selectattr("new")|list %}
-  <details class="arena-fold">
-    <summary>Show all {{ hb.top|length }}</summary>
-    <table class="mp arena-t hb-t">
-      <thead><tr><th scope="col">#</th><th scope="col">Harness</th><th scope="col">Maker</th><th scope="col">Score</th><th scope="col">Top group</th><th scope="col">Best result</th>{% if moved %}<th scope="col">Move</th>{% endif %}</tr></thead>
-      <tbody>
-        {% for h in hb.top %}
-        <tr><td class="rk">{{ h.pos }}</td><th scope="row">{{ h.name }}</th><td class="co">{{ h.vendor or "–" }}</td>
-          <td>{{ h.score|share }}</td><td>{{ h.top_group }} of {{ h.setups }}</td>
-          <td title="{{ h.best.model }}, {{ h.best.effort }} effort">{{ h.best.score|share }} <span class="co">{{ h.best.model }}{% if h.best.effort != "default" %} {{ h.best.effort }}{% endif %}</span></td>
-          {% if moved %}<td>{% if h.new %}new{% elif h.was and h.was != h.pos %}{{ "↑" if h.was > h.pos else "↓" }}{{ (h.was - h.pos)|abs }}{% else %}–{% endif %}</td>{% endif %}</tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </details>
+  <p class="board-src"><a href="{{ hb.url }}">Harness Leaderboard</a>, release v{{ hb.release }} · <span><a href="{{ hb.data_url }}">data</a> Apache-2.0</span></p>
+  <table class="mp rank-t">
+    <thead><tr><th scope="col">#</th><th scope="col">Harness</th><th scope="col">Score</th><th scope="col" title="Model settings where the board can't tell the harness apart from the best">Top group</th>{% if moved %}<th scope="col">Move</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for h in hb.top %}
+      <tr title="Best: {{ h.best.score|share }}, {{ h.best.model }}{% if h.best.effort != "default" %} {{ h.best.effort }} effort{% endif %}"><td class="rk">{{ h.pos }}</td><th scope="row">{{ h.name }}{% if h.vendor %} <span class="co">{{ h.vendor }}</span>{% endif %}</th>
+        <td>{{ h.score|share }}</td><td>{{ h.top_group }} of {{ h.setups }}</td>
+        {% if moved %}<td class="mv">{% if h.new %}new{% elif h.was and h.was != h.pos %}{{ "↑" if h.was > h.pos else "↓" }}{{ (h.was - h.pos)|abs }}{% else %}–{% endif %}</td>{% endif %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
   <details class="arena-fold">
     <summary>Best harness by model</summary>
     <table class="mp arena-t hb-m">
@@ -617,8 +607,13 @@
       </tbody>
     </table>
   </details>
-  <p class="section-note">Data: <a href="{{ hb.data_url }}">the board's open results</a> (Apache-2.0), by Joel Niklaus and Younes Belkada.</p>
+  <details class="arena-fold">
+    <summary>How it's ranked</summary>
+    <p class="section-note">Which harness gets the most out of the same model. The <a href="{{ hb.url }}">Harness Leaderboard</a> on Hugging Face runs {{ hb.models|length }} open models ({{ hb.models|join(", ") }}) in {{ hb.harnesses }} coding-agent harnesses on {{ hb.benchmarks|join(" and ") }}, at the same reasoning effort, three attempts per task (release v{{ hb.release }}). The score is the share of tasks solved, averaged over the benchmarks; here it is averaged over the models, each model's efforts first. "Top group" counts the {{ hb.setups }} model settings where the board can't tell the harness apart from the best; hover a row for its best result.{% if hb.deprecated %} {{ hb.deprecated|join(", ") }} is left out, as on the board.{% endif %} Data: <a href="{{ hb.data_url }}">the board's open results</a> (Apache-2.0), by Joel Niklaus and Younes Belkada.</p>
+  </details>
 </section>
+{% endif %}
+</div>
 {% endif %}
 
 {% if e.model_prices %}
@@ -627,7 +622,11 @@
 {% set mp = e.model_prices %}
 <section class="model-prices" aria-labelledby="mp-h">
   <h2 id="mp-h">Model prices</h2>
-  <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a>{% if mp.arena.style_control %} (with style control){% endif %} of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
+  <p class="board-src"><a href="{{ mp.url }}">OpenRouter</a> · {{ mp.day|day_label }} · $ per million tokens</p>
+  <details class="arena-fold">
+    <summary>How to read it</summary>
+    <p class="section-note">What each company's API charges, in US dollars per million tokens: input (what you send) and output (what the model writes). The newest models of each company on {{ mp.day|day_label }}, from <a href="{{ mp.url }}">OpenRouter's list</a>, usually the provider's own list price.{% if mp.since %} A price that moved since {{ mp.since|day_label }} shows what it was.{% endif %}{% if mp.arena %} Arena is the model's rank among {{ mp.arena.models }} on <a href="{{ mp.arena.url }}">LMArena's text leaderboard</a>{% if mp.arena.style_control %} (with style control){% endif %} of {{ mp.arena.date|day_label }}, where people compare two answers and vote (1 is best; – when it isn't ranked).{% endif %}</p>
+  </details>
   {% set st = mp.stats or {} %}
   {% if st.market %}
   {# Statistics over every priced model of the listed companies, not only the newest shown below. #}

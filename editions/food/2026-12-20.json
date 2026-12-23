@@ -1,0 +1,2985 @@
+{
+ "generated_at": "2026-12-20T05:40:57+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Eliseu Alves, a founder and former president of Brazil's Embrapa, died at 95, while Sindh cut its sugarcane price to Rs425 per 40kg, ending a standoff between growers and mills.",
+ "terms": [
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 4,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "outlets": 3,
+   "size": 4
+  },
+  {
+   "key": "asia",
+   "label": "Asia",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "embrapa",
+   "label": "Embrapa",
+   "outlets": 2,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "ministerio de agricultura",
+   "label": "Ministerio de Agricultura",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "soja",
+   "label": "soja",
+   "outlets": 2,
+   "size": 3
+  },
+  {
+   "key": "101 east",
+   "label": "101 East",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "abruzzo",
+   "label": "Abruzzo",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "african continental",
+   "label": "African Continental",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agriculture and horticulture development board",
+   "label": "Agriculture and Horticulture Development Board",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agro esporte clube",
+   "label": "Agro Esporte Clube",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "alvorada 01",
+   "label": "Alvorada 01",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "andi amran sulaiman",
+   "label": "Andi Amran Sulaiman",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "ann harkin",
+   "label": "Ann Harkin",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "auriva-élevage",
+   "label": "Auriva-Élevage",
+   "outlets": 1,
+   "size": 2,
+   "stories": 1
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-d2644edf74",
+   "rank": 1,
+   "momentum": 0.3324,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Eliseu Alves, former president and a founder of the Brazilian agricultural research agency Embrapa, died at 95 on Saturday.",
+   "track": "technical",
+   "summary": {
+    "headline": "Eliseu Alves, former president and a founder of the Brazilian agricultural research agency Embrapa, died at 95 on Saturday.",
+    "track": "technical",
+    "coverage": "Both outlets are Brazilian and cover the death in a similar way. One reports it as a plain obituary, and the other adds a short profile of his career.",
+    "frames": [
+     {
+      "frame": "Report the death plainly as a news item",
+      "outlets": [
+       "Globo Rural"
+      ]
+     },
+     {
+      "frame": "Profile who he was as a researcher and founder",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Pesquisador e um dos fundadores da Embrapa: quem foi Eliseu Alves",
+       "title_en": "Researcher and one of the founders of Embrapa: who was Eliseu Alves",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/pesquisador-e-um-dos-fundadores-da-embrapa-quem-foi-eliseu-alves.ghtml",
+       "published_at": "2026-12-20T03:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "aos 95 anos, o economista agrícola Eliseu Alves"
+       ],
+       "rationale": "Plain obituary reporting on an agricultural researcher.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Morre aos 95 anos Eliseu Alves, ex-presidente e fundador da Embrapa",
+       "title_en": "Eliseu Alves, former president and founder of Embrapa, dies at 95",
+       "url": "https://globorural.globo.com/agricultura/noticia/2026/12/morre-eliseu-ales-ex-presidente-e-fundador-da-embrapa.ghtml",
+       "published_at": "2026-12-20T00:45:30+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Morreu neste sábado (19/12), aos 95 anos",
+        "A causa da morte não foi divulgada."
+       ],
+       "rationale": "Plain obituary reporting of a former Embrapa head with no evaluative framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "g1 (Globo)",
+    "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/20/pesquisador-e-um-dos-fundadores-da-embrapa-quem-foi-eliseu-alves.ghtml",
+    "title": "Researcher and one of the founders of Embrapa: who was Eliseu Alves",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brasília",
+    "Codevasf",
+    "Eliseu Alves",
+    "Embrapa"
+   ],
+   "terms": [
+    "embrapa"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-40c42f2131",
+   "rank": 2,
+   "momentum": 0.256,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea's farm produce distribution costs made up 47.8 percent of consumer prices last year, according to Chosun Ilbo.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korea's farm produce distribution costs made up 47.8 percent of consumer prices last year, according to Chosun Ilbo.",
+    "track": "economic",
+    "coverage": "Two outlets covered separate events. Brazil's Globo Rural reported growth in private agribusiness securities, and South Korea's Chosun Ilbo reported the distribution share of farm produce prices, both in plain news terms.",
+    "frames": [
+     {
+      "frame": "Report the distribution cost share of farm produce prices plainly",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Focus on private agribusiness securities reaching a new total",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "지난해 농산물값 1000원 중 유통비가 478원 차지",
+       "title_en": "Distribution costs account for 478 won of every 1,000 won in farm produce prices last year",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/20/GIYTCMTCGI3WGZJSGFQTIN3BMI",
+       "published_at": "2026-12-20T05:20:18+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "지난해 농산물 유통비용 비중이 소비자가격의 47.8%로 집계됐다"
+       ],
+       "rationale": "Plain statistical reporting on distribution cost share of produce prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Títulos privados do agro somam R$ 1,46 trilhão em novembro",
+       "title_en": "Private agribusiness securities total R$ 1.46 trillion in November",
+       "url": "https://globorural.globo.com/credito-e-investimento/noticia/2026/12/titulos-privados-do-agro-somam-r-146-trilhao-em-novembro.ghtml",
+       "published_at": "2026-12-16T23:56:57+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "O valor acumulado dos diversos instrumentos de financiamento privado do agronegócio chegou…",
+        "Um ano antes, o valor acumulado era de R$ 1,37 trilhão."
+       ],
+       "rationale": "Reports growth in agribusiness financing, a positive trend.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/20/GIYTCMTCGI3WGZJSGFQTIN3BMI",
+    "title": "Distribution costs account for 478 won of every 1,000 won in farm produce prices last year",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Cepea",
+    "IPPA",
+    "Ministério da Agricultura",
+    "agronegócio",
+    "농림축산식품부",
+    "한국농수산식품유통공사(aT)"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f4fa4e9103",
+   "rank": 3,
+   "momentum": 0.2544,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "IOL reports that illicit alcohol is costing South Africa 6,000 jobs",
+   "track": "economic",
+   "summary": {
+    "headline": "IOL reports that illicit alcohol is costing South Africa 6,000 jobs",
+    "track": "economic",
+    "coverage": "Only one outlet, IOL in South Africa, covered the story. It frames illicit alcohol as a job-loss problem.",
+    "frames": [
+     {
+      "frame": "Frame illicit alcohol as a cost to jobs and the economy",
+      "outlets": [
+       "IOL"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "IOL",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Bootleg booze is costing South Africa 6,000 jobs",
+       "title_en": null,
+       "url": "https://iol.co.za/business/jobs/2026-12-20-bootleg-booze-is-costing-south-africa-6000-jobs",
+       "published_at": "2026-12-20T05:00:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Bootleg booze is costing South Africa 6,000 jobs"
+       ],
+       "rationale": "Frames illicit alcohol sales as costing jobs, a harm to industry and employment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "IOL",
+    "url": "https://iol.co.za/business/jobs/2026-12-20-bootleg-booze-is-costing-south-africa-6000-jobs",
+    "title": "Bootleg booze is costing South Africa 6,000 jobs",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Econometrix",
+    "South Africa"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f2607e43a3",
+   "rank": 4,
+   "momentum": 0.2544,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Infobae published nutritionists' advice on how much weight people can gain over Christmas and New Year and how to avoid excess.",
+   "track": "economic",
+   "summary": {
+    "headline": "Infobae published nutritionists' advice on how much weight people can gain over Christmas and New Year and how to avoid excess.",
+    "track": "economic",
+    "coverage": "Only one outlet, Infobae in Argentina, covered the story. It treats it as practical advice from nutritionists on holiday eating.",
+    "frames": [
+     {
+      "frame": "Offer nutritionists' practical tips for avoiding holiday overeating",
+      "outlets": [
+       "Infobae"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "¿Cuántos kilos se pueden subir en Navidad y Año Nuevo? Consejos de nutricionistas para evitar excesos",
+       "title_en": "How many kilos can you gain over Christmas and New Year? Nutritionists' tips to avoid overindulging",
+       "url": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos",
+       "published_at": "2026-12-20T05:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "Consejos de nutricionistas para evitar excesos"
+       ],
+       "rationale": "Consumer health advice about holiday weight gain, not about the food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Infobae",
+    "url": "https://www.infobae.com/salud/2026/12/20/cuantos-kilos-se-pueden-subir-en-navidad-y-ano-nuevo-consejos-de-nutricionistas-para-evitar-excesos",
+    "title": "How many kilos can you gain over Christmas and New Year? Nutritionists' tips to avoid overindulging",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c70645e3ae",
+   "rank": 5,
+   "momentum": 0.2523,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Hatta Winter festival continues to feature Emirati culinary talent through dining experiences, Gulf News reports",
+   "track": "economic",
+   "summary": {
+    "headline": "Hatta Winter festival continues to feature Emirati culinary talent through dining experiences, Gulf News reports",
+    "track": "economic",
+    "coverage": "Only Gulf News, a UAE outlet, covered the story. It reports the festival and its food offer in plain, positive terms.",
+    "frames": [
+     {
+      "frame": "Report the festival as a showcase for Emirati chefs and dining",
+      "outlets": [
+       "Gulf News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Hatta Winter festival continues to spotlight Emirati culinary talent through distinctive dining experiences",
+       "title_en": null,
+       "url": "https://gulfnews.com/uae/hatta-winter-festival-continues-to-spotlight-emirati-culinary-talent-through-distinctive-dining-experiences-1.500790006",
+       "published_at": "2026-12-20T04:34:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "hatta winter festival continues to spotlight Emirati culinary talent"
+       ],
+       "rationale": "Event promotion for a dining festival, not about food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Gulf News",
+    "url": "https://gulfnews.com/uae/hatta-winter-festival-continues-to-spotlight-emirati-culinary-talent-through-distinctive-dining-experiences-1.500790006",
+    "title": "Hatta Winter festival continues to spotlight Emirati culinary talent through distinctive dining experiences",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Hatta"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-aef095be53",
+   "rank": 6,
+   "momentum": 0.2521,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A 'zero' prosecco was recalled after bottles were found to contain 11.5% alcohol.",
+   "track": "economic",
+   "summary": {
+    "headline": "A 'zero' prosecco was recalled after bottles were found to contain 11.5% alcohol.",
+    "track": "economic",
+    "coverage": "Only one outlet, 1News (TVNZ) in New Zealand, covered the story. It reported the recall plainly.",
+    "frames": [
+     {
+      "frame": "Report the recall plainly",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "'Zero' prosecco recalled after bottles found to contain 11.5% alcohol",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/20/zero-prosecco-recalled-after-bottles-found-to-contain-115-alcohol",
+       "published_at": "2026-12-20T04:32:19+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "'Zero' prosecco recalled after bottles found to contain 11.5% alcohol"
+       ],
+       "rationale": "Factual report of a product recall for mislabelling.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/12/20/zero-prosecco-recalled-after-bottles-found-to-contain-115-alcohol",
+    "title": "'Zero' prosecco recalled after bottles found to contain 11.5% alcohol",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Food Standards Australia and New Zealand"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6b03c596d2",
+   "rank": 7,
+   "momentum": 0.2519,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Neue Zürcher Zeitung reports the grey partridge has been extinct in Switzerland since 2019, as intensive farming took its toll.",
+   "track": "technical",
+   "summary": {
+    "headline": "Neue Zürcher Zeitung reports the grey partridge has been extinct in Switzerland since 2019, as intensive farming took its toll.",
+    "track": "technical",
+    "coverage": "Only one outlet, the Swiss paper Neue Zürcher Zeitung, covered the story. It ties the bird's loss to more intensive farming.",
+    "frames": [
+     {
+      "frame": "Blame ever more intensive agriculture for the partridge's disappearance in Switzerland",
+      "outlets": [
+       "Neue Zürcher Zeitung"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Tarnung, viele Eier und rasante Kindheit: Das Rebhuhn steckt in einer Strategiekrise",
+       "title_en": "Camouflage, many eggs and a rapid childhood: The partridge is in a strategic crisis | Extinct in Switzerland since 2019. The unremarkable bird has fallen victim to ever more intensive agriculture. The column \"Wild and...",
+       "url": "https://www.nzz.ch/wissenschaft/tarnung-viele-eier-und-rasante-kindheit-das-rebhuhn-steckt-in-einer-strategiekrise-ld.10092978",
+       "published_at": "2026-12-20T04:30:00+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Zum Verhängnis geworden ist dem unscheinbaren Vogel eine immer intensivere Landwirtschaft"
+       ],
+       "rationale": "Blames intensive agriculture for the partridge's extinction in alarmed terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Neue Zürcher Zeitung",
+    "url": "https://www.nzz.ch/wissenschaft/tarnung-viele-eier-und-rasante-kindheit-das-rebhuhn-steckt-in-einer-strategiekrise-ld.10092978",
+    "title": "Camouflage, many eggs and a rapid childhood: The partridge is in a strategic crisis | Extinct in Switzerland since 2019. The unremarkable bird has fallen victim to ever more intensive agriculture. The column \"Wild and...",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Schweiz"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8bc0da4513",
+   "rank": 8,
+   "momentum": 0.2496,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine reports on how automation is changing fertiliser manufacturing in India.",
+   "track": "technical",
+   "summary": {
+    "headline": "The Hindu BusinessLine reports on how automation is changing fertiliser manufacturing in India.",
+    "track": "technical",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It treats automation as a change in how fertiliser is made.",
+    "frames": [
+     {
+      "frame": "Describe automation as reshaping fertiliser manufacturing in India",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "How automation is redefining the future of fertiliser manufacturing in India",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/how-automation-is-redefining-the-future-of-fertiliser-manufacturing-in-india/article71834298.ece",
+       "published_at": "2026-12-20T04:00:50+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "How automation is redefining the future of fertiliser manufacturing in India"
+       ],
+       "rationale": "Neutral description of automation in fertiliser production.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/how-automation-is-redefining-the-future-of-fertiliser-manufacturing-in-india/article71834298.ece",
+    "title": "How automation is redefining the future of fertiliser manufacturing in India",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-e3792eacea",
+   "rank": 9,
+   "momentum": 0.2495,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "La Réunion's beef cattle sector sets out to become more self-sufficient, according to French outlet Réussir",
+   "track": "economic",
+   "summary": {
+    "headline": "La Réunion's beef cattle sector sets out to become more self-sufficient, according to French outlet Réussir",
+    "track": "economic",
+    "coverage": "Only one outlet, Réussir in France, covered the story. It reports the sector's aim plainly.",
+    "frames": [
+     {
+      "frame": "Report the sector's self-sufficiency aim plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "À La Réunion, la filière bovins viande vise plus d’autonomie",
+       "title_en": "On La Réunion, the beef cattle sector aims for more self-sufficiency",
+       "url": "https://www.reussir.fr/articles/la-reunion-la-filiere-bovins-viande-vise-plus-dautonomie",
+       "published_at": "2026-12-20T04:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "la filière bovins viande vise plus d’autonomie"
+       ],
+       "rationale": "Descriptive report on the beef sector's goals and land use.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/la-reunion-la-filiere-bovins-viande-vise-plus-dautonomie",
+    "title": "On La Réunion, the beef cattle sector aims for more self-sufficiency",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Hauts",
+    "La Réunion"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-571c631835",
+   "rank": 10,
+   "momentum": 0.2495,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Fifty-one cattle farmers on Réunion Island have joined an embryo transplantation program, Réussir reports.",
+   "track": "technical",
+   "summary": {
+    "headline": "Fifty-one cattle farmers on Réunion Island have joined an embryo transplantation program, Réussir reports.",
+    "track": "technical",
+    "coverage": "Only one outlet, the French farming outlet Réussir, covered the story. It reports the program's uptake plainly.",
+    "frames": [
+     {
+      "frame": "Report farmer uptake of the embryo transplant program plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Ile de la Réunion : 51 éleveurs bovins ont déjà rejoint le programme de transplantation embryonnaire",
+       "title_en": "Réunion Island: 51 cattle farmers have already joined the embryo transplant program",
+       "url": "https://www.reussir.fr/articles/ile-de-la-reunion-51-eleveurs-bovins-ont-deja-rejoint-le-programme-de-transplantation",
+       "published_at": "2026-12-20T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "51 éleveurs bovins ont déjà rejoint le programme"
+       ],
+       "rationale": "Plainly reports participation in an embryo transfer program without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/ile-de-la-reunion-51-eleveurs-bovins-ont-deja-rejoint-le-programme-de-transplantation",
+    "title": "Réunion Island: 51 cattle farmers have already joined the embryo transplant program",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Auriva-Élevage",
+    "La Réunion",
+    "Sica Révia",
+    "Synetics export"
+   ],
+   "terms": [
+    "auriva-élevage"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-76b4815416",
+   "rank": 11,
+   "momentum": 0.2485,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sindh government cuts sugarcane price to Rs425 per 40kg, ending standoff between growers and mill owners",
+   "track": "economic",
+   "summary": {
+    "headline": "Sindh government cuts sugarcane price to Rs425 per 40kg, ending standoff between growers and mill owners",
+    "track": "economic",
+    "coverage": "Only Dawn in Pakistan covered the story. It reports the end of the standoff plainly.",
+    "frames": [
+     {
+      "frame": "Report the end of the standoff and the price cut plainly",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2052412/standoff-ends-after-sindh-govt-cuts-cane-price-to-rs425-per-40kg",
+       "published_at": "2026-12-20T03:47:28+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "sugarcane growers and mill owners had agreed on a uniform minimum price"
+       ],
+       "rationale": "Reports an agreed cane price settlement ending a standoff, plainly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2052412/standoff-ends-after-sindh-govt-cuts-cane-price-to-rs425-per-40kg",
+    "title": "Standoff ends after Sindh govt cuts cane price to Rs425 per 40kg",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Sindh",
+    "Syed Murad Ali Shah"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-91a825f736",
+   "rank": 12,
+   "momentum": 0.2483,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Hindu BusinessLine published a piece on technology's role in Indian farming, from crop planning to market access.",
+   "track": "technical",
+   "summary": {
+    "headline": "The Hindu BusinessLine published a piece on technology's role in Indian farming, from crop planning to market access.",
+    "track": "technical",
+    "coverage": "One Indian outlet, The Hindu BusinessLine, covered the story. It frames technology as a driver of progress for farmers.",
+    "frames": [
+     {
+      "frame": "Present technology as improving Indian farming from planning to market access",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "From crop planning to market access: How technology is reshaping Indian agriculture",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/from-crop-planning-to-market-access-how-technology-is-reshaping-indian-agriculture/article71834186.ece",
+       "published_at": "2026-12-20T03:44:46+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "India has made considerable progress in helping farmers grow more"
+       ],
+       "rationale": "Upbeat framing of technology's progress for Indian farmers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/from-crop-planning-to-market-access-how-technology-is-reshaping-indian-agriculture/article71834186.ece",
+    "title": "From crop planning to market access: How technology is reshaping Indian agriculture",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 22.8865,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 28,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "Outlets in several countries report on the effects of a strong El Niño on farms, food prices and weather in 2027.",
+    "first": "2026-12-12",
+    "last": "2026-12-19",
+    "days": 8,
+    "covered": 7,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 9,
+    "countries": 7,
+    "mean": -0.95,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 5,
+     "-1": 9,
+     "0": 4,
+     "1": 1,
+     "2": 0,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-8964589837",
+    "headline": "Dutch pig farmers' incomes fell in 2026 amid high costs, low prices and Chinese import duties on pork",
+    "first": "2026-12-11",
+    "last": "2026-12-19",
+    "days": 9,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -0.89,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 5,
+     "0": 1,
+     "1": 1,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Conab forecasts lower Brazilian soybean exports as US competition grows, while rain falls in Matopiba planting areas.",
+    "first": "2026-12-14",
+    "last": "2026-12-19",
+    "days": 6,
+    "covered": 6,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.13,
+    "first_mean": 0.11,
+    "last_mean": -0.67,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 9,
+     "0": 14,
+     "1": 12,
+     "2": 2,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-03dccfc5bb",
+    "headline": "Cattle prices stable after decline, but negotiations are slower",
+    "first": "2026-12-16",
+    "last": "2026-12-19",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": -0.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 2,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-07",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 218.43,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 388.91,
+    "change_pct": -4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 361.33,
+    "change_pct": 2.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 310.12
+     },
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.18,
+   "technical": -0.12,
+   "political": -0.4,
+   "economic": 0.09
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-20",
+  "outlets": 15,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Europe": {
+    "values": {
+     "all": -0.64,
+     "technical": -0.78,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.4,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-20",
+  "at": "2026-12-21T05:41:30+00:00"
+ }
+}
