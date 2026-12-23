@@ -430,6 +430,48 @@ class HarnessesSettings(_Model):
     top: int = 5               # harnesses shown, by average score over the models
 
 
+class ChartApp(_Model):
+    """One app on the hand-kept list of AI apps (app_charts.apps): matched by App Store ID, or else by the start of
+    its name's first part (for apps not yet seen in a chart, whose ID we don't have)."""
+    ids: list[str] = Field(default_factory=list)
+    names: list[str] = Field(default_factory=list)
+    en: str = ""            # an English gloss, e.g. "Qwen"
+    maker: str = ""         # the company behind it, e.g. "Alibaba"; shown only from here (a chart's developer may be a person)
+    use: str = ""           # a key of app_charts.USES
+    tier: str = "native"    # native: built around AI | branded: an older app that now leads with AI in its name
+    note: str = ""          # shown on hover, e.g. why it counts
+
+
+class ChartGenre(_Model):
+    id: str          # Apple's genre ID, e.g. "6007"
+    name: str        # e.g. "Productivity"
+
+
+class AppChartsSettings(_Model):
+    """The AI desk's "What China installs" (pipeline/app_charts.py): Apple's App Store charts for China and the
+    countries it is compared with, from Apple's keyless marketing feed, plus category charts from apps.apple.com's
+    chart pages; one request per chart per publish, a daily snapshot. The hand list sorts apps; Haiku sorts the rest
+    once each, in the daily publish only (`sort`; Benjamin, 2026-12-22)."""
+    enabled: bool = True
+    url: str = "https://rss.marketingtools.apple.com/api/v2/{storefront}/apps/{chart}/{limit}/apps.json"
+    storefront: str = "cn"
+    charts: list[str] = Field(default_factory=lambda: ["top-free", "top-paid"])  # the main storefront's charts; the first is the section's main chart
+    compare: list[str] = Field(default_factory=list)  # other storefronts: their first chart only, for the country table
+    # Category charts (Apple's web chart pages: top free and top paid in one category, the first 25 named and the
+    # App Store IDs of ranks 26-200), for these storefronts.
+    genre_url: str = "https://apps.apple.com/{storefront}/iphone/charts/{genre}"
+    genres: list[ChartGenre] = Field(default_factory=list)
+    genre_storefronts: list[str] = Field(default_factory=list)
+    limit: int = 100          # the feed's most
+    move_days: int = 7        # rank moves against the snapshot this many days before
+    trend_days: int = 30      # the AI-native share's sparkline
+    many: int = 3             # "In many countries": apps on at least this many of the storefronts' main charts
+    sort: bool = True         # Haiku sorts named chart apps the hand list doesn't know, once each (qa run only)
+    sort_prompt: str = "app_sort_v1"
+    sort_batch: int = 50
+    apps: list[ChartApp] = Field(default_factory=list)
+
+
 class GpuMachine(_Model):
     label: str            # short, e.g. "H100"
     name: str = ""        # shown on hover, e.g. "NVIDIA H100 SXM (8 per machine)"
@@ -613,6 +655,7 @@ class Settings(_Model):
     model_prices: ModelPricesSettings = Field(default_factory=ModelPricesSettings)
     gpu_prices: GpuPricesSettings = Field(default_factory=GpuPricesSettings)
     harnesses: HarnessesSettings = Field(default_factory=HarnessesSettings)
+    app_charts: AppChartsSettings = Field(default_factory=AppChartsSettings)
     desks: list[DeskSettings] = Field(default_factory=lambda: [DeskSettings(key="ai", label="AI", name="AI", builders=True)])
 
     @property

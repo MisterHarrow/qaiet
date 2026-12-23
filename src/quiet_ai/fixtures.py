@@ -60,6 +60,30 @@ def sanitize_sitemap(body: bytes, keep: int = 40) -> bytes:
     return head + b"\n".join(newest) + b"\n</urlset>\n"
 
 
+_APPLE_DATA = re.compile(rb'(<script[^>]*id="serialized-server-data"[^>]*>)(.*?)(</script>)', re.S)
+
+
+def sanitize_apple_charts(body: bytes, named: int = 10, rest: int = 40) -> bytes:
+    """An App Store category chart page (pipeline/app_charts.py): only the chart segments' data the parser reads, the
+    first `named` apps (ID, name, developer) and the next `rest` IDs of each chart."""
+    m = _APPLE_DATA.search(body)
+    data = json.loads(m.group(2))
+    pages = []
+    for page in data.get("data") or []:
+        segs = []
+        for seg in (page.get("data") or {}).get("segments") or []:
+            items = [i for sh in seg.get("shelves") or [] for i in sh.get("items") or []][:named]
+            segs.append({"chart": seg.get("chart"),
+                         "shelves": [{"items": [{k: i.get(k) for k in ("adamId", "title", "developerName", "ordinal")}
+                                                for i in items]}],
+                         "nextPage": {"highestOrdinal": (seg.get("nextPage") or {}).get("highestOrdinal"),
+                                      "remainingContent": [{"id": r.get("id"), "type": r.get("type")}
+                                                           for r in ((seg.get("nextPage") or {}).get("remainingContent") or [])[:rest]]}})
+        pages.append({"data": {"segments": segs}})
+    return (b"<html><body>\n" + m.group(1) + json.dumps({"data": pages}, ensure_ascii=False).encode("utf-8")
+            + m.group(3) + b"\n</body></html>\n")
+
+
 def sanitize_html(body: bytes) -> bytes:
     """Keep only the title and the metadata tags fetchers read; drop the article."""
     parts = _TITLE.findall(body)[:1] + _HEAD_META.findall(body)
@@ -111,6 +135,8 @@ def sanitize(body: bytes, content_type: str, max_items: int = MAX_ITEMS) -> byte
     if "xml" in ct or "rss" in ct or "atom" in ct or stripped[:5] == b"<?xml" or b"<rss" in body[:500]:
         return sanitize_feed(body, max_items)
     if "html" in ct:
+        if b'id="serialized-server-data"' in body and b"TopChartSegment" in body:
+            return sanitize_apple_charts(body)
         return sanitize_html(body)
     return body
 

@@ -20,7 +20,7 @@ from quiet_ai.llm.client import LLM
 from quiet_ai.pipeline import archive
 from quiet_ai.pipeline import sentiment as sentiment_mod
 from quiet_ai.pipeline import edition as edition_mod
-from quiet_ai.pipeline import energy_data, food_data, gpu_prices, harnesses, model_prices
+from quiet_ai.pipeline import app_charts, energy_data, food_data, gpu_prices, harnesses, model_prices
 from quiet_ai.pipeline import momentum
 from quiet_ai.pipeline import narratives as narratives_mod
 from quiet_ai.pipeline import stories as story_views
@@ -257,6 +257,12 @@ def run(
     now = _now()
     run_id = store.start_run("run", False, now)
     llm = None if no_llm else LLM(settings.llm, store, run_id)
+    if llm is not None and llm.available:
+        # Haiku sorts the chart apps the hand list doesn't know (once each); the daily publish only, never qa data.
+        try:
+            console.print(f"[dim]app sorting: {app_charts.sort_new(store, settings, llm)}[/]")
+        except Exception as e:  # must not stop the publish
+            console.print(f"[yellow]app sorting failed: {type(e).__name__}: {e}[/]")
     cl = run_cluster(store, settings, sources, now, llm, default_embedder(settings))
     console.print(f"[dim]stories: {cl.cluster.placed} items placed, {cl.cluster.new_stories} new stories; "
                   f"{cl.relevance.pending} items undecided[/]")
@@ -314,7 +320,8 @@ def _desk_data(store: Store, ctx: Context) -> str:
             f"food: {food_data.update(store, ctx.http, ctx.settings, ctx.now)}; "
             f"models: {model_prices.update(store, ctx.http, ctx.settings, ctx.now)}; "
             f"GPUs: {gpu_prices.update(store, ctx.http, ctx.settings, ctx.now)}; "
-            f"harnesses: {harnesses.update(store, ctx.http, ctx.settings, ctx.now)}")
+            f"harnesses: {harnesses.update(store, ctx.http, ctx.settings, ctx.now)}; "
+            f"app charts: {app_charts.update(store, ctx.http, ctx.settings, ctx.now)}")
 
 
 @app.command()

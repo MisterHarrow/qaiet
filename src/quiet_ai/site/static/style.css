@@ -719,6 +719,49 @@ summary:hover { color: var(--ink); }
   .mp.rank-t tbody th .co { display: block; margin-left: 0; }
   .hb-m thead th:nth-child(2), .hb-m tbody td:nth-child(2), .hb-m thead th:nth-child(5), .hb-m tbody td:nth-child(5), .hb-m thead th:nth-child(6), .hb-m tbody td:nth-child(6) { display: none; }
 }
+/* What China installs (2026-12-20): the Arena section's layout; apps link to their App Store page, the English gloss
+   beside the Chinese name. On phones the maker goes (arena-t) but the move stays. */
+.app-charts .arena-podium { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem 1.6rem; max-width: 64rem; }
+.app-charts .arena-podium li { display: flex; flex-direction: column; gap: 0.15rem; padding-top: 0.45rem; border-top: 1px solid var(--rule); min-width: 0; }
+.app-charts .arena-podium .lbl { font: 0.68rem/1.3 var(--mono); letter-spacing: 0.06em; color: var(--muted); }
+.app-charts .arena-podium .fig { font: 500 1.1rem/1.25 var(--serif); overflow-wrap: anywhere; }
+.app-charts .arena-podium .sub { font: 0.78rem/1.3 var(--sans); color: var(--muted); }
+.app-charts .arena-podium .sub .spark-mini { vertical-align: middle; margin-left: 0.3rem; }
+.ac-t td.rk { text-align: left; padding-left: 0; width: 2.5rem; }
+.ac-t thead th:nth-child(2), .ac-t thead th:nth-child(3) { text-align: left; }
+.ac-t thead th:nth-child(2) { padding-left: 0; }
+.ac-t tbody th a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.ac-t tbody th a:hover { text-decoration-color: currentColor; }
+.ac-t .en { font-size: 0.8rem; color: var(--muted); }
+.ac-t thead th:nth-child(4) { text-align: left; }
+.ac-t td.use { font: 0.8rem/1.3 var(--sans); text-align: left; white-space: normal; }
+.ac-t .tag { font: 0.66rem/1.3 var(--mono); letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.ac-t + .section-note, .gpu-wrap + .section-note { margin-top: 0.5rem; }
+/* The comparison (2026-12-22): countries down, or apps down with a rank per country across; wide tables scroll in
+   their own box (.gpu-wrap) on phones. A move is a small mono note beside the rank. */
+.ac-sub { margin-top: 1.6rem; }
+.ac-c, .ac-m, .ac-g { max-width: 52rem; }
+.ac-c thead th, .ac-m thead th:nth-child(-n+2), .ac-g thead th:nth-child(-n+3), .ac-k thead th:nth-child(-n+2) { text-align: left; }
+.ac-c td.top { font: 0.82rem/1.3 var(--sans); text-align: left; white-space: normal; }
+.ac-c td.top a, .ac-t td.top a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 0.2em; }
+.ac-m abbr, .ac-g abbr { text-decoration: none; }
+.ac-m thead th:nth-child(n+3), .ac-g thead th:nth-child(n+4), .ac-k thead th:nth-child(n+3) { text-align: right; }
+.ac-m td, .ac-g td { min-width: 2.2rem; }
+.ac-t .bym, .arena-podium .bym { color: var(--muted); font-family: var(--mono); margin-left: 0.1em; cursor: help; }
+.ac-t .mv { display: block; font-size: 0.66rem; color: var(--faint); }
+.ac-t .none { color: var(--faint); }
+.ac-m td.co, .ac-g td.co, .ac-k td.co { font: 0.8rem/1.3 var(--sans); color: var(--muted); text-align: left; }
+.ac-m td.co, .ac-g td.co { white-space: nowrap; }
+@media (max-width: 38rem) {
+  .ac-m thead th:nth-child(2), .ac-m td.co, .ac-g thead th:nth-child(2), .ac-g td.co { display: none; }
+}
+.ac-k { max-width: 40rem; }
+.ac-k td.co { white-space: normal; }
+@media (max-width: 38rem) {
+  .app-charts .arena-podium { grid-template-columns: 1fr; }
+  .ac-t:not(.ac-c):not(.ac-m):not(.ac-g):not(.ac-k) thead th:nth-child(3), .ac-t:not(.ac-c):not(.ac-m):not(.ac-g):not(.ac-k) td.co { display: none; }
+}
+}
 /* GPU rent at the bottom (2026-12-08): its statistics like the model prices', then the tabs. */
 .gpu-prices .strip-lead { margin-top: 0.3rem; }
 .gpu-prices .strip-sub { margin: 0; font-size: 0.78rem; }
