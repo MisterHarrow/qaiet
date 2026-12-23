@@ -1,0 +1,4641 @@
+{
+ "generated_at": "2026-12-22T05:42:21+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "European gas prices fell to their lowest in nearly four months on mild weather, Saudi Arabia overtook Russia as China's top oil supplier in November, and Sweden proposed pausing its electricity tax indexation.",
+ "terms": [
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 8,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 7,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 5,
+   "size": 3
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 5,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "middle east",
+   "label": "Middle East",
+   "outlets": 5,
+   "size": 3
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 4,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "portugal",
+   "label": "Portugal",
+   "outlets": 4,
+   "size": 3
+  },
+  {
+   "key": "regeringen",
+   "label": "Regeringen",
+   "outlets": 4,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "colombia",
+   "label": "Colombia",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "nmdpra",
+   "label": "NMDPRA",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 3,
+   "size": 2,
+   "stories": 3
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-997dcd73d3",
+   "rank": 1,
+   "momentum": 0.3054,
+   "features": {
+    "outlets": 4,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "European gas prices fell to their lowest level in nearly four months on mild weather, reports said on December 21.",
+   "track": "economic",
+   "summary": {
+    "headline": "European gas prices fell to their lowest level in nearly four months on mild weather, reports said on December 21.",
+    "track": "economic",
+    "coverage": "Outlets in the US and Sweden report the price fall plainly, tying it to mild weather and US LNG. TASS (Russia) and Telex (Hungary) stress storage draw-down and the cost of late refilling.",
+    "frames": [
+     {
+      "frame": "Report the gas price drop plainly, citing mild weather and LNG",
+      "outlets": [
+       "OilPrice.com",
+       "Dagens industri",
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Stress storage withdrawals and shortage risk in Europe",
+      "outlets": [
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Blame delayed storage refilling for higher prices and costly supply security",
+      "outlets": [
+       "Telex"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 3,
+      "-1": 6,
+      "0": 6,
+      "1": 1,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 3,
+   "stance": {
+    "-2": 3,
+    "-1": 6,
+    "0": 6,
+    "1": 1,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 1,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Telex",
+       "country": "HU",
+       "kind": "news",
+       "lang": "hu",
+       "title": "Milliárdokba került Európának, hogy halogatták a gáztárolók feltöltését",
+       "title_en": "Billions cost Europe because gas storage refilling was delayed | In summer many waited, in autumn everyone wanted to buy. The result: higher prices, more expensive supply security and EU regulation that even Brussels already",
+       "url": "https://telex.hu/g7/kozelet/2026/12/19/europa-gaztarolo-halogatas-foldgaz-lng-arak",
+       "published_at": "2026-12-19T03:50:03+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "magasabb árak, drágább ellátásbiztonság",
+        "Billions cost Europe because gas storage refilling was delayed"
+       ],
+       "rationale": "Frames delayed gas storage refilling as causing higher prices and costlier supply security.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "HU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Europe withdraws 37% of gas volumes injected into UGS facilities in summer",
+       "title_en": null,
+       "url": "https://tass.com/economy/2234449",
+       "published_at": "2026-12-14T08:07:38+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "reached a record 19 bln cubic meters"
+       ],
+       "rationale": "Highlights record gas withdrawals, implying supply tightening and concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Gaspriserna de lägsta på nära fyra månader",
+       "title_en": "Gas prices at lowest in nearly four months",
+       "url": "https://www.di.se/live/gaspriserna-de-lagsta-pa-nara-fyra-manader",
+       "published_at": "2026-12-21T15:47:15+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "De europeiska gaspriserna faller till den lägsta nivån på nästan fyra månader"
+       ],
+       "rationale": "Plain market price report.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Mild Weather and U.S. LNG Send European Gas Prices Tumbling",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Natural-Gas/Mild-Weather-and-US-LNG-Send-European-Gas-Prices-Tumbling.html",
+       "published_at": "2026-12-15T18:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "European natural gas prices tumbled below 70 euros per megawatt-hour"
+       ],
+       "rationale": "Plain market report of falling gas prices with neutral wording.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "European gas prices drop to four-month low on mild weather",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/21/2026/european-gas-prices-drop-to-four-month-low-on-mild-weather",
+       "published_at": "2026-12-21T22:37:48+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "European gas prices fell to their lowest level in four months"
+       ],
+       "rationale": "Reports falling gas prices, a positive development for buyers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html",
+    "title": "Europe's Gas Price Drops Below €70 for First Time Since September",
+    "official": false
+   },
+   "items": 17,
+   "entities": [
+    "Amsterdam",
+    "Asia",
+    "Baltics",
+    "Brüsszel",
+    "Dutch Title Transfer Facility",
+    "Dutch front-month futures",
+    "EU",
+    "El Niño",
+    "Europe",
+    "European",
+    "European Union",
+    "Európa",
+    "Financial Times",
+    "France",
+    "GECF",
+    "Gazprom",
+    "Germany",
+    "Kamchatka",
+    "Kuril Islands",
+    "LNG",
+    "Netherlands",
+    "TTF",
+    "UGS",
+    "US"
+   ],
+   "terms": [
+    "el niño",
+    "eu",
+    "europe",
+    "germany",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-997dcd73d3",
+    "days": 8,
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 3,
+     "-1": 6,
+     "0": 6,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.69
+   }
+  },
+  {
+   "id": "s-a5d5b09943",
+   "rank": 2,
+   "momentum": 0.2771,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Saudi Arabia overtook Russia as China's top oil supplier in November, according to OilPrice.com.",
+   "track": "economic",
+   "summary": {
+    "headline": "Saudi Arabia overtook Russia as China's top oil supplier in November, according to OilPrice.com.",
+    "track": "economic",
+    "coverage": "Three outlets in three countries report different events on Russia, China and energy. Russia's TASS stresses partnership, Poland's Rzeczpospolita covers a new Arctic gas field, and US-based OilPrice.com reports oil supply rankings.",
+    "frames": [
+     {
+      "frame": "Present Russia-China gas projects as a deepening energy partnership",
+      "outlets": [
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Highlight new Arctic gas output and note China is not mentioned",
+      "outlets": [
+       "Rzeczpospolita"
+      ]
+     },
+     {
+      "frame": "Report the shift in China's oil suppliers plainly",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 6,
+      "1": 2,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 6,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+       "published_at": "2026-12-21T23:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Saudi Arabia Overtakes Russia as China's Top Oil Supplier"
+       ],
+       "rationale": "Descriptive report on crude import shifts.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Ruszyło wydobycie z nowego złoża gazu w rosyjskiej Arktyce. Ani słowa o Chinach",
+       "title_en": "Extraction has started at a new gas field in Russia's Arctic. Not a word about China",
+       "url": "https://energia.rp.pl/gaz/art45671281-ruszylo-wydobycie-z-nowego-zloza-gazu-w-rosyjskiej-arktyce-ani-slowa-o-chinach",
+       "published_at": "2026-12-21T20:07:48+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "pod wieczną zmarzliną jest tam co najmniej dwa biliony metrów sześciennych gazu"
+       ],
+       "rationale": "Emphasizes huge gas reserves in a promotional way.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+       "title_en": null,
+       "url": "https://tass.com/economy/2238257",
+       "published_at": "2026-12-19T07:27:10+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Russia, China developing new natural gas projects"
+       ],
+       "rationale": "Frames gas cooperation positively as a bilateral partnership, leaning toward rivalry-free boosterism.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PL",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2238435",
+    "title": "Russian oil supplies to China rise by 17.5% in January-November",
+    "official": false
+   },
+   "items": 8,
+   "entities": [
+    "China",
+    "Chiny",
+    "Energy Strategy through 2050",
+    "Gazprom",
+    "Igor Morgulov",
+    "Iran",
+    "Kharasavey field",
+    "Novak",
+    "Półwysep Jamalski",
+    "Rosja",
+    "Russia",
+    "Saudi Arabia"
+   ],
+   "terms": [
+    "china",
+    "iran",
+    "russia"
+   ],
+   "narrative": {
+    "id": "s-a5d5b09943",
+    "days": 4,
+    "first": "2026-12-19",
+    "last": "2026-12-22",
+    "outlets": 3,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 6,
+     "1": 2,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "mean": 0.25
+   }
+  },
+  {
+   "id": "s-66cca27a7f",
+   "rank": 3,
+   "momentum": 0.2387,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets in several countries reported on China's clean energy buildout, including solar, storage, offshore wind and hydro projects, in the week to 19 December.",
+   "track": "economic",
+   "summary": {
+    "headline": "Outlets in several countries reported on China's clean energy buildout, including solar, storage, offshore wind and hydro projects, in the week to 19 December.",
+    "track": "economic",
+    "coverage": "Most outlets cover individual Chinese energy projects and technologies plainly, with trade press such as pv magazine and ABC News reporting on specific projects. Chinese and state-linked outlets like ITHome and ZDNet Korea (carrying CGTN) stress China's leadership, while Western outlets such as OilPrice.com and Xataka frame China as setting the pace of the transition.",
+    "frames": [
+     {
+      "frame": "Report specific Chinese energy projects and technologies as practical progress",
+      "outlets": [
+       "South China Morning Post",
+       "pv magazine Latinoamérica",
+       "pv magazine (global)",
+       "ABC News (Australia)",
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Present China as leading and shaping the global energy transition",
+      "outlets": [
+       "OilPrice.com",
+       "Xataka",
+       "World Nuclear News"
+      ]
+     },
+     {
+      "frame": "Promote China's green power and energy vision as a national strength",
+      "outlets": [
+       "ITHome (IT之家)",
+       "ZDNet Korea"
+      ]
+     },
+     {
+      "frame": "Report China's call for shared responsibility to protect energy infrastructure",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 3,
+      "1": 8,
+      "2": 1,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 4,
+    "1": 10,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 5,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "High in the Himalayas, China's next mega hydro facility takes shape",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860",
+       "published_at": "2026-12-17T18:43:53+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Using new satellite images, drone footage and expert interviews"
+       ],
+       "rationale": "Descriptive investigative reporting on a hydro project using multiple sources.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China avança em projeto de estação científica no mar a 2 mil metros de profundidade",
+       "title_en": "China advances project for a scientific station at sea 2,000 meters deep",
+       "url": "https://exame.com/mundo/china-avanca-em-projeto-de-estacao-cientifica-no-mar-a-2-mil-metros-de-profundidade",
+       "published_at": "2026-12-19T08:00:25+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China avança em projeto de estação científica no mar"
+       ],
+       "rationale": "Reports progress on a scientific station and energy reserves in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "China says entire global community responsible for protecting energy infrastructure",
+       "title_en": null,
+       "url": "https://tass.com/world/2236087",
+       "published_at": "2026-12-16T10:25:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "all parties should strengthen cooperation"
+       ],
+       "rationale": "Plain statement by a foreign ministry spokesman calling for cooperation on energy infrastructure security.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "不到 24 小时马斯克接连为中国绿电发声，称新增电力绝大部分来自太阳能",
+       "title_en": "Within 24 hours, Musk repeatedly speaks up for China's green power, saying most new electricity comes from solar",
+       "url": "https://www.ithome.com/1/042/957.htm",
+       "published_at": "2026-12-16T09:04:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "新增电力绝大部分来自太阳能"
+       ],
+       "rationale": "Reports Musk's remarks and data on solar growth in China, mostly factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China and Europe Lead a Global Push for Electrification",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+       "published_at": "2026-12-12T20:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China, Europe, and several other countries left with plans for greater electrification"
+       ],
+       "rationale": "Presents electrification plans from China and Europe positively as a global push.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sodium-ion battery storage enters China’s data center market",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market",
+       "published_at": "2026-12-18T13:22:54+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Benan Energy has deployed a 4.5 MW/9.44 MWh system"
+       ],
+       "rationale": "Reports a deployment with specifics, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine Latinoamérica",
+       "country": "DE",
+       "kind": "news",
+       "lang": "es",
+       "title": "China Huaneng completa un proyecto de demostración de energía eólica y solar marina «resistente a los tifones»",
+       "title_en": "China Huaneng completes a 'typhoon-resistant' offshore wind and solar power demonstration project",
+       "url": "https://www.pv-magazine-latam.com/2026/12/17/china-huaneng-completa-un-proyecto-de-demostracion-de-energia-eolica-y-solar-marina-resistente-a-los-tifones",
+       "published_at": "2026-12-17T12:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "completa un proyecto de demostración",
+        "resistente a los tifones"
+       ],
+       "rationale": "Reports a completed demonstration project with mildly positive framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "country": "HK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China powers ahead on next-generation solar panels",
+       "title_en": null,
+       "url": "https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels",
+       "published_at": "2026-12-14T06:29:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "cleared the last major hurdle to commercialising"
+       ],
+       "rationale": "Reports a research milestone plainly, with mildly positive progress wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "World Nuclear News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+       "title_en": null,
+       "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+       "published_at": "2026-12-16T15:45:53+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "the two countries' perspectives are converging on the value of nuclear energy"
+       ],
+       "rationale": "Commentary noting converging views on nuclear's value, a mildly positive but largely descriptive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ],
+      [
+       "CN",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "HK",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "CGTN, 중국이 G20에서 제시한 에너지 풍요를 함께 누리는 세계 비전 조명",
+       "title_en": "CGTN highlights China's vision of a world sharing energy abundance, presented at the G20",
+       "url": "https://zdnet.co.kr/view?no=20261217141012",
+       "published_at": "2026-12-17T05:10:12+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "CGTN, 중국이 G20에서 제시한 에너지 풍요를 함께 누리는 세계 비전"
+       ],
+       "rationale": "Promotional sponsored-style content promoting China's energy vision and clean energy leadership.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Occidente quería liderar la transición energética. China ha terminado fabricándola",
+       "title_en": "The West wanted to lead the energy transition. China ended up manufacturing it",
+       "url": "https://www.xataka.com/energia/occidente-queria-liderar-transicion-energetica-china-ha-terminado-fabricandola",
+       "published_at": "2026-12-13T13:31:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "China ha estado levantando un potentísimo parque de energía renovable"
+       ],
+       "rationale": "Frames China's renewable buildout as a rival's achievement the West failed to match, with admiring tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance",
+    "title": "How a 350 MW solar farm in China powered its own maintenance",
+    "official": false
+   },
+   "items": 18,
+   "entities": [
+    "ABC News",
+    "Antoine Herzog",
+    "Benan Energy",
+    "CGTN",
+    "CHN Energy",
+    "COOEC",
+    "COP31",
+    "China",
+    "China Automotive Power Battery Industry Innovation Alliance",
+    "China Huaneng",
+    "China National Nuclear Corporation",
+    "Chinese Foreign Ministry",
+    "EDF",
+    "Ember",
+    "Europe",
+    "France",
+    "G20",
+    "Guo Jiakun",
+    "He Fang",
+    "Himalayas",
+    "IT Home",
+    "Indonesia",
+    "Jesse Peltan",
+    "Musk",
+    "North Field Production Sustainability",
+    "Occidente",
+    "Offshore Oil Engineering Company",
+    "Ofgem",
+    "POWERCHINA",
+    "Puxi",
+    "Qatar",
+    "South China Sea",
+    "Sungrow",
+    "U.K.",
+    "United Nations",
+    "lithium iron phosphate",
+    "pv magazine",
+    "中国",
+    "中国光伏行业协会",
+    "嘉源新能科技",
+    "国家能源局",
+    "王宏志"
+   ],
+   "terms": [
+    "china",
+    "europe"
+   ],
+   "narrative": {
+    "id": "s-66cca27a7f",
+    "days": 11,
+    "first": "2026-12-12",
+    "last": "2026-12-22",
+    "outlets": 11,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 4,
+     "1": 10,
+     "2": 1,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": 0.59
+   }
+  },
+  {
+   "id": "s-0d9192341d",
+   "rank": 4,
+   "momentum": 0.2231,
+   "features": {
+    "outlets": 4,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Swedish government proposes pausing the indexation of the electricity tax from 1 February, at an estimated cost of 150 million kronor.",
+   "track": "political",
+   "summary": {
+    "headline": "Swedish government proposes pausing the indexation of the electricity tax from 1 February, at an estimated cost of 150 million kronor.",
+    "track": "political",
+    "coverage": "All four Swedish outlets report the proposal in a neutral news tone. Two stress the household saving, while the other two report the proposal and its cost.",
+    "frames": [
+     {
+      "frame": "Report the proposed pause and its budget cost plainly",
+      "outlets": [
+       "Svenska Dagbladet",
+       "SVT Nyheter"
+      ]
+     },
+     {
+      "frame": "Focus on how much households would save",
+      "outlets": [
+       "Dagens industri",
+       "Ny Teknik"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Klart: Då slopas indexeringen av elskatten",
+       "title_en": "Done: indexation of the electricity tax will be scrapped",
+       "url": "https://www.di.se/live/klart-da-slopas-indexeringen-av-elskatten",
+       "published_at": "2026-12-21T13:56:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "För en normalstor villa blir besparingen drygt 40 kronor under 2027."
+       ],
+       "rationale": "Neutral statement of estimated savings for a typical house.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Ny Teknik",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Vill slopa uppräkningen av elskatten – så mycket sparar hushållen",
+       "title_en": "Want to scrap the electricity tax indexation – this is how much households save",
+       "url": "https://www.nyteknik.se/energi/vill-slopa-uppraekningen-av-elskatten-sa-mycket-sparar-hushallen/4524809",
+       "published_at": "2026-12-21T14:20:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Ett vanligt hushåll beräknas spara 44 kronor."
+       ],
+       "rationale": "Descriptive report of projected household savings from scrapping indexation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Uppräkningen av elskatten pausas från februari",
+       "title_en": "Electricity tax indexation paused from February",
+       "url": "https://www.svd.se/a/JnEM2P/indexeringen-pa-elskatt-slopas-1-februari",
+       "published_at": "2026-12-21T13:24:30+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Regeringen vill pausa indexeringen av elskatten från den 1 februari nästa år."
+       ],
+       "rationale": "Factual description of a paused electricity tax indexation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Regeringen vill pausa indexeringen på elskatt",
+       "title_en": "Government wants to pause indexation of the electricity tax",
+       "url": "https://www.svt.se/nyheter/inrikes/indexeringen-pa-elskatt-slopas-1-februari",
+       "published_at": "2026-12-21T13:26:33+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Förslaget läggs i en extra ändringsbudget och beräknas kosta 150 miljoner kronor…"
+       ],
+       "rationale": "Neutral reporting of a budget proposal and its cost.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       4
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/live/klart-da-slopas-indexeringen-av-elskatten",
+    "title": "Done: indexation of the electricity tax will be scrapped",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Regeringen"
+   ],
+   "terms": [
+    "regeringen"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-085a5b4995",
+   "rank": 5,
+   "momentum": 0.2126,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Rosatom's chief and the IAEA director general held talks in Kaliningrad on the Zaporizhzhia nuclear plant, and Russia reported an agreement.",
+   "track": "political",
+   "summary": {
+    "headline": "Rosatom's chief and the IAEA director general held talks in Kaliningrad on the Zaporizhzhia nuclear plant, and Russia reported an agreement.",
+    "track": "political",
+    "coverage": "Both outlets report the talks plainly. TASS, from Russia, stresses the start of the meeting and its agenda, while Observador, from Portugal, leads with Russia's claim of an agreement.",
+    "frames": [
+     {
+      "frame": "Report the start of the talks and their Zaporizhzhia agenda",
+      "outlets": [
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Relay Russia's claim of an agreement with the IAEA",
+      "outlets": [
+       "Observador"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 1,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Rosatom CEO, IAEA chief begin talks in Russia’s Kaliningrad",
+       "title_en": null,
+       "url": "https://tass.com/politics/2238651",
+       "published_at": "2026-12-21T08:10:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "The sides are set to discuss the situation around the Zaporozhye Nuclear…"
+       ],
+       "rationale": "Plain announcement of talks on nuclear plant safety.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Zaporijia. Rússia diz ter acordo com AIEA",
+       "title_en": "Zaporizhzhia. Russia says it has agreement with IAEA",
+       "url": "https://observador.pt/programas/a-guerra-traduzida/zaporijia-russia-diz-ter-acordo-com-aiea",
+       "published_at": "2026-12-21T20:56:55+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "As autoridades russas falam num consenso alcançado com a Agência Internacional"
+       ],
+       "rationale": "Reports a claimed consensus on nuclear plant safety neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PT",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/politics/2238851",
+    "title": "Russia, IAEA look forward to continued fruitful cooperation — Rosatom CEO",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "AIEA",
+    "Alexey Likhachev",
+    "IAEA",
+    "Kaliningrad",
+    "Moscovo",
+    "Rosatom",
+    "Russia",
+    "Rússia",
+    "Zaporijia",
+    "Zaporozhye Nuclear Power Plant",
+    "Zaporíjia"
+   ],
+   "terms": [
+    "russia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-4002863e77",
+   "rank": 6,
+   "momentum": 0.2111,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "South Korea will start regional industrial electricity rates on April 1 next year, cutting some rates by up to 17.4 won per kWh.",
+   "track": "economic",
+   "summary": {
+    "headline": "South Korea will start regional industrial electricity rates on April 1 next year, cutting some rates by up to 17.4 won per kWh.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the same April start date. Chosun Ilbo stresses higher prices farther from power plants, while ZDNet Korea stresses the rate cut.",
+    "frames": [
+     {
+      "frame": "Stress higher bills for industrial users far from power plants",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Report the rate cut and start date plainly",
+      "outlets": [
+       "ZDNet Korea"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "발전소에서 멀수록 전기료 높아지는 산업용 지역요금제 내년 4월 시행",
+       "title_en": "Industrial Regional Rate System Raising Electricity Prices the Farther From Power Plants Takes Effect Next April",
+       "url": "https://www.chosun.com/economy/economy_general/2026/12/22/GI2TSYZSGIYGEYJYHFRDSN3GMU",
+       "published_at": "2026-12-22T03:14:05+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "발전소에서 멀수록 전기료 높아지는",
+        "한국전력공사의 재무 부담이 커질 수 있다"
+       ],
+       "rationale": "Highlights higher bills for distant regions and financial strain on KEPCO.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "산업용 지역전기요금 1kWh당 최대 17.4원 인하…새해 4월 1일 시행",
+       "title_en": "Regional Industrial Electricity Rates Cut by Up to 17.4 Won per kWh, Taking Effect April 1 Next Year",
+       "url": "https://zdnet.co.kr/view?no=20261222112920",
+       "published_at": "2026-12-22T03:24:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "산업용 지역요금제 추진계획"
+       ],
+       "rationale": "Descriptive announcement of a regional industrial electricity rate policy.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/economy/economy_general/2026/12/22/GI2TSYZSGIYGEYJYHFRDSN3GMU",
+    "title": "Industrial Regional Rate System Raising Electricity Prices the Farther From Power Plants Takes Effect Next April",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "金成煥",
+    "韓国電力公社",
+    "기후에너지환경부",
+    "김성환",
+    "석탄발전폐지지역",
+    "수도권",
+    "한국전력공사"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-a0510bb3fa",
+   "rank": 7,
+   "momentum": 0.21,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "EU member states fail to agree on 'Made in Europe' rules and car CO2 emissions, pausing negotiations",
+   "track": "political",
+   "summary": {
+    "headline": "EU member states fail to agree on 'Made in Europe' rules and car CO2 emissions, pausing negotiations",
+    "track": "political",
+    "coverage": "Both outlets report the same stalled EU talks. The Swedish outlet Dagens industri reports the pause plainly, while the French outlet Libération stresses the failure to agree on cars.",
+    "frames": [
+     {
+      "frame": "Report the pause in the talks plainly",
+      "outlets": [
+       "Dagens industri"
+      ]
+     },
+     {
+      "frame": "Frame the talks as a failure of the 27 to agree",
+      "outlets": [
+       "Libération"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Made in Europe à géométrie variable et émission de CO2 : les 27 échouent à trouver un accord sur l’automobile",
+       "title_en": "Variable-geometry 'Made in Europe' and CO2 emissions: the 27 fail to reach agreement on the automotive sector",
+       "url": "https://www.liberation.fr/economie/transports/made-in-europe-a-geometrie-variable-et-emission-de-co2-les-27-echouent-a-trouver-un-accord-sur-lautomobile-20261221_QJWKY2IQ3NDXVBEZA77KXSMOUE",
+       "published_at": "2026-12-21T20:39:57+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "les 27 échouent à trouver un accord sur l’automobile"
+       ],
+       "rationale": "Reports a failed EU deal on autos with a mildly critical tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "EU pausar ”Made in Europe”-förhandlingar",
+       "title_en": "EU pauses \"Made in Europe\" negotiations",
+       "url": "https://www.di.se/live/eu-pausar-made-in-europe-forhandlingar",
+       "published_at": "2026-12-21T12:00:43+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "EU pausar förhandlingarna om den så kallade"
+       ],
+       "rationale": "Plain report that negotiations are paused.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/live/eu-pausar-made-in-europe-forhandlingar",
+    "title": "EU pauses \"Made in Europe\" negotiations",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Chine",
+    "EU",
+    "Made in Europe",
+    "Union européenne"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c06a4921b1",
+   "rank": 8,
+   "momentum": 0.1995,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "New York Governor Kathy Hochul vetoed legislation that would have allowed plug-in solar systems, citing fire and electrical safety concerns.",
+   "track": "political",
+   "summary": {
+    "headline": "New York Governor Kathy Hochul vetoed legislation that would have allowed plug-in solar systems, citing fire and electrical safety concerns.",
+    "track": "political",
+    "coverage": "Both outlets, one German and one American, report the veto in a similar way. They stress the safety reasons or the blocked bill.",
+    "frames": [
+     {
+      "frame": "Report the veto with the governor's safety concerns as the reason",
+      "outlets": [
+       "pv magazine (global)"
+      ]
+     },
+     {
+      "frame": "Present the veto as a last-minute block of the bill",
+      "outlets": [
+       "Canary Media"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Canary Media",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New York plug-in solar bill blocked by last-minute veto",
+       "title_en": null,
+       "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+       "published_at": "2026-12-21T18:00:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "New York’s Democratic Gov. Kathy Hochul vetoed legislation"
+       ],
+       "rationale": "Reports a veto blocking a clean energy measure, mildly critical.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "New York governor vetoes plug-in solar legislation",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/21/new-york-governor-vetoes-plug-in-solar-legislation",
+       "published_at": "2026-12-21T16:22:02+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "citing fire and electrical safety concerns"
+       ],
+       "rationale": "Governor's veto framed around safety concerns, leaning toward restriction.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/21/new-york-governor-vetoes-plug-in-solar-legislation",
+    "title": "New York governor vetoes plug-in solar legislation",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Kathy Hochul",
+    "New York"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6397df0cef",
+   "rank": 9,
+   "momentum": 0.1976,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "SK On and Hyundai Glovis agreed to build a battery transport and supply chain system in the United States",
+   "track": "economic",
+   "summary": {
+    "headline": "SK On and Hyundai Glovis agreed to build a battery transport and supply chain system in the United States",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the same partnership. ZDNet Korea stresses a positive, growth-minded tone, while Chosun Ilbo reports it in neutral terms.",
+    "frames": [
+     {
+      "frame": "Present the partnership as a positive step for US battery business",
+      "outlets": [
+       "ZDNet Korea"
+      ]
+     },
+     {
+      "frame": "Report the supply chain partnership plainly",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "현대글로비스-SK온, 북미 배터리 공급망 구축 ‘맞손’",
+       "title_en": "Hyundai Glovis and SK On join hands to build North American battery supply chain",
+       "url": "https://www.chosun.com/economy/industry-company/2026/12/22/MRQTCNTCHA4DSMJTMMYDAMBSGA",
+       "published_at": "2026-12-21T23:59:10+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "현대글로비스가 SK온과 함께 북미 지역 배터리 공급망을 구축한다"
+       ],
+       "rationale": "Plain report of a supply chain MOU.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "SK온, 현대글로비스와 협력…美 배터리 운송 체계 구축",
+       "title_en": "SK On partners with Hyundai Glovis to build US battery transport system | ZDNet Korea",
+       "url": "https://zdnet.co.kr/view?no=20261222084702",
+       "published_at": "2026-12-21T23:57:07+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "SK온이 현대글로비스와 손잡고 미국 배터리 사업을 위한 운송 체계를 구축한다"
+       ],
+       "rationale": "Corporate partnership to expand US battery supply chain, framed positively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Chosun Ilbo",
+    "url": "https://www.chosun.com/jp/economy-jp/2026/12/22/AMZRERBDEZEZVP6YR2P5KWUWMA",
+    "title": "Hyundai Glovis and SK On to build North American battery supply chain in partnership",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "SKオン",
+    "SK온",
+    "北米",
+    "現代グロービス",
+    "미국",
+    "북미",
+    "현대글로비스"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-a67edd5c1b",
+   "rank": 10,
+   "momentum": 0.1864,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The Trump administration's Energy Department ordered a Minnesota coal plant to stay online instead of retiring.",
+   "track": "political",
+   "summary": {
+    "headline": "The Trump administration's Energy Department ordered a Minnesota coal plant to stay online instead of retiring.",
+    "track": "political",
+    "coverage": "Both outlets are American and report the same federal order. Canary Media frames it critically as a hold on the state's clean energy transition, while the Daily Caller frames it as a positive step to keep power available this winter.",
+    "frames": [
+     {
+      "frame": "Criticize the order as blocking a clean energy transition",
+      "outlets": [
+       "Canary Media"
+      ]
+     },
+     {
+      "frame": "Praise the order as a lifeline for winter electricity supply",
+      "outlets": [
+       "Daily Caller"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Canary Media",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+       "title_en": null,
+       "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+       "published_at": "2026-12-21T20:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "the Trump administration has ordered it to stay online"
+       ],
+       "rationale": "Reports a federal order reversing a coal plant shutdown, implicitly critical of the clean transition plan.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Daily Caller",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump’s Energy Department Throws Coal Plants A Lifeline To Keep Americans Warm This Winter",
+       "title_en": null,
+       "url": "https://dailycaller.com/2026/12/21/coal-plants-christmas-emergency-orders-chris-wright-sherco-craig-schahfer-culley",
+       "published_at": "2026-12-21T20:56:24+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ensuring coal plants are available to operate during periods of high electricity…"
+       ],
+       "rationale": "Government support for coal plants is presented positively as preventing blackouts.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Daily Caller",
+    "url": "https://dailycaller.com/2026/12/21/coal-plants-christmas-emergency-orders-chris-wright-sherco-craig-schahfer-culley",
+    "title": "Trump’s Energy Department Throws Coal Plants A Lifeline To Keep Americans Warm This Winter",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Americans",
+    "Energy Department",
+    "Minnesota",
+    "Trump",
+    "Trump administration",
+    "Xcel Energy",
+    "coal plants"
+   ],
+   "terms": [
+    "trump"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-0c08e56764",
+   "rank": 11,
+   "momentum": 0.1799,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dagens industri reported that the Swedish state may become a major owner of steel company Stegra in a rescue package.",
+   "track": "economic",
+   "summary": {
+    "headline": "Dagens industri reported that the Swedish state may become a major owner of steel company Stegra in a rescue package.",
+    "track": "economic",
+    "coverage": "The header says 2 outlets, but five headlines are listed, four from Swedish outlets and one from Finland. Swedish outlets report the possible state stake, one notes a denial, and SVT and Helsingin Sanomat stress the company's financial distress.",
+    "frames": [
+     {
+      "frame": "Report the possible state ownership stake plainly, with one noting a denial",
+      "outlets": [
+       "Dagens industri",
+       "Svenska Dagbladet",
+       "Dagens Nyheter"
+      ]
+     },
+     {
+      "frame": "Stress Stegra's financial distress and the risk of a costly rescue",
+      "outlets": [
+       "SVT Nyheter",
+       "Helsingin Sanomat"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 3,
+      "0": 4,
+      "1": 0,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 3,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Helsingin Sanomat",
+       "country": "FI",
+       "kind": "news",
+       "lang": "fi",
+       "title": "Vihreä siirtymä | DI: Ruotsin valtio voi joutua käyttämään miljardeja teräsjätin pelastamiseen",
+       "title_en": "Green transition | DI: Swedish state may have to spend billions to rescue steel giant | The green steel project Stegra is teetering on the brink of bankruptcy for the second time in under a year. The previous financing package, led by the Wallenberg industrial family, was put together last",
+       "url": "https://www.hs.fi/visio/art-2000012489654.html",
+       "published_at": "2026-12-21T12:39:00+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Stegra keikkuu konkurssin partaalla",
+        "Ruotsin valtio voi joutua käyttämään miljardeja"
+       ],
+       "rationale": "Green steel project teetering on bankruptcy with possible billions in state rescue signals serious alarm.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SVT Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "SVT:s ekonomireporter om Stegra: ”Tyder på viss desperation”",
+       "title_en": "SVT's economics reporter on Stegra: \"Suggests a certain desperation\"",
+       "url": "https://www.svt.se/nyheter/inrikes/svts-ekonomireporter-om-stegra-tyder-pa-viss-desperation",
+       "published_at": "2026-12-18T18:06:46+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tyder på viss desperation",
+        "Det är bråttom men politikerna är uppenbarligen inte överens"
+       ],
+       "rationale": "Frames the troubled steelmaker and state rescue as desperate and urgent.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FI",
+       1
+      ],
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Källor till Di: Staten blir ny storägare i Stegra",
+       "title_en": "Sources to Di: State set to become new major owner of Stegra | The state is close to becoming a new major owner of steel company Stegra. Sources tell Di. The government is said to have secured broad support for a rescue package in which the Wallenberg family and",
+       "url": "https://www.di.se/nyheter/kallor-till-di-staten-blir-ny-storagare-i-stegra",
+       "published_at": "2026-12-18T10:13:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Staten är nära att gå in som ny storägare i stålbolaget Stegra"
+       ],
+       "rationale": "Reports a state rescue deal for a steel company descriptively.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Uppgifter: Staten kan bli delägare i Stegra",
+       "title_en": "Reports: State may become co-owner of Stegra",
+       "url": "https://www.dn.se/ekonomi/uppgifter-staten-kan-bli-delagare-i-stegra",
+       "published_at": "2026-12-18T13:11:35+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Neutral report of a denial and a possible state ownership stake.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Staten som storägare i Stegra dementeras",
+       "title_en": "State as major owner of Stegra denied",
+       "url": "https://www.svd.se/a/dJmMdB/uppgifter-staten-pa-vag-in-som-storagare-i-stegra",
+       "published_at": "2026-12-18T10:23:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Describes environmental harm from drilling waste with strongly angry quotes.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dagens industri",
+    "url": "https://www.di.se/ledare/staten-ar-inte-raddningen-for-stegra",
+    "title": "The state is not the rescue for Stegra",
+    "official": false
+   },
+   "items": 13,
+   "entities": [
+    "Altor",
+    "C",
+    "Centerpartiet",
+    "Christian Kopfer",
+    "Dagens Industri",
+    "Di",
+    "Elisabeth Thand Ringqvist",
+    "Hans Eklind",
+    "Hans Granlöf",
+    "KD",
+    "L",
+    "M",
+    "Magnus Henrekson",
+    "P1 Morgon",
+    "Ruotsi",
+    "S",
+    "SD",
+    "SVT",
+    "Staten",
+    "Stegra",
+    "Ulf Kristersson",
+    "Ullådalen",
+    "Ullådalsstugan",
+    "Wallenberg",
+    "regeringen"
+   ],
+   "terms": [
+    "regeringen"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-2fea72e849",
+   "rank": 12,
+   "momentum": 0.1786,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "UK Technology Secretary Burnham says Russia was almost certainly behind a June cyberattack on Britain's energy sector.",
+   "track": "political",
+   "summary": {
+    "headline": "UK Technology Secretary Burnham says Russia was almost certainly behind a June cyberattack on Britain's energy sector.",
+    "track": "political",
+    "coverage": "Most outlets, in Sweden, France, Saudi Arabia, Taiwan, Germany and the US, report the UK accusation of a Russian cyberattack on energy. Others in Russia, Mexico and Switzerland cover separate energy strikes and sabotage in the Russia-Ukraine war.",
+    "frames": [
+     {
+      "frame": "Report the UK accusation of a Russian energy cyberattack as a state-to-state dispute",
+      "outlets": [
+       "Dagens industri",
+       "France 24",
+       "Asharq Al-Awsat (English)",
+       "Taipei Times"
+      ]
+     },
+     {
+      "frame": "Focus on the UK response through new sanctions and tougher rules",
+      "outlets": [
+       "pv magazine (global)",
+       "OilPrice.com"
+      ]
+     },
+     {
+      "frame": "Cover separate Russia-Ukraine strikes on energy and industrial sites",
+      "outlets": [
+       "TASS",
+       "El Financiero"
+      ]
+     },
+     {
+      "frame": "Ask whether Russia sabotaged an explosives factory in Serbia",
+      "outlets": [
+       "SRF"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 8,
+      "-1": 2,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 8,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 2,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "UK ‘Almost Certain’ Russia Behind Energy Cyberattack in June, Burnham Says",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5352436",
+       "published_at": "2026-12-14T08:39:03+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "UK ‘Almost Certain’ Russia Behind Energy Cyberattack"
+       ],
+       "rationale": "Headline presents a state cyberattack on energy as near-certain hostile action.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Burnham: Ryssland bakom energiattack i juni",
+       "title_en": "Burnham: Russia behind energy attack in June",
+       "url": "https://www.di.se/nyheter/burnham-ryssland-bakom-energiattack-i-juni",
+       "published_at": "2026-12-14T08:01:57+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Ryssland ligger ”nästan helt säkert” bakom en cyberattack"
+       ],
+       "rationale": "Attributes a cyberattack on a power plant to Russia, alarming wording on hostile state action.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "UK accuses Russia of cyberattack on British energy sector, Kremlin says allegations 'groundless'",
+       "title_en": null,
+       "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector",
+       "published_at": "2026-12-14T08:05:14+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Russian aggression doesn’t stop at Ukraine’s borders"
+       ],
+       "rationale": "Accusation of a Russian cyberattack on energy infrastructure framed as hostile aggression.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tougher cybersecurity rules for UK energy infrastructure following alleged Russian attack",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/15/tougher-cybersecurity-rules-for-uk-energy-infrastructure-following-alleged-russian-attack",
+       "published_at": "2026-12-15T09:54:23+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Tougher cybersecurity rules for UK energy infrastructure",
+        "following alleged Russian attack"
+       ],
+       "rationale": "Reports new tougher rules in response to an alleged Russian cyberattack, framed around threat.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "UK accuses Russia of cyberattack on energy sector",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/front/archives/2026/12/15/2003869480",
+       "published_at": "2026-12-15T00:00:00+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "UK accuses Russia of cyberattack on energy sector"
+       ],
+       "rationale": "Reports an accusation of a Russian cyberattack on energy, framed as hostile state action.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Defense industrial, energy sites in Kiev, Kharkov: targets of overnight Russian strike",
+       "title_en": null,
+       "url": "https://tass.com/politics/2235949",
+       "published_at": "2026-12-16T07:47:12+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "targets of overnight Russian strike"
+       ],
+       "rationale": "Reports a strike on energy and defense sites, a harmful event described alarmingly.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "SE",
+       1
+      ],
+      [
+       "TW",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Ucrania lleva la guerra al sector energético ruso: Ataca una de las mayores refinerías del Kremlin",
+       "title_en": "Ukraine takes the war to Russia's energy sector: it attacks one of the Kremlin's largest refineries | Ukraine said Saturday that Ukrainian forces attacked the Ilski refinery in the Krasnodar region, one of the largest in the south of",
+       "url": "https://www.elfinanciero.com.mx/mundo/2026/12/19/ucrania-lleva-la-guerra-al-sector-energetico-ruso-ataca-una-de-las-mayores-refinerias-del-kremlin",
+       "published_at": "2026-12-19T16:42:10+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ucrania lleva la guerra al sector energético ruso"
+       ],
+       "rationale": "Frames an attack on Russian energy infrastructure as part of a war, with a worrying tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
+       "published_at": "2026-12-15T17:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "cyberattack that targeted the UK's energy sector"
+       ],
+       "rationale": "Reports sanctions over a cyberattack on the energy sector, critical of Russia.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MX",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Zerstörte Sprengstofffabrik – Steckt Russland hinter Explosion in Serbien?",
+       "title_en": "Destroyed explosives factory – Is Russia behind the explosion in Serbia? | US intelligence suspects Russian sabotage behind the explosions. SRF foreign editor Janis Fahrländer classifies",
+       "url": "https://www.srf.ch/news/international/zerstoerte-sprengstofffabrik-steckt-russland-hinter-explosion-in-serbien",
+       "published_at": "2026-12-21T06:14:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "US-Geheimdienste vermuten russische Sabotage hinter den Explosionen."
+       ],
+       "rationale": "Reports suspected sabotage behind explosions at an explosives factory, a critical security story with no judgment on energy.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
+    "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
+    "official": false
+   },
+   "items": 11,
+   "entities": [
+    "Andy Burnham",
+    "Combined Heat and Power Plant 2",
+    "Energy regulator",
+    "FRANCE 24",
+    "FSB",
+    "FSB Centre 16",
+    "Gulliver Cragg",
+    "Ilski",
+    "Janis Fahrländer",
+    "Kharkov",
+    "Kiev",
+    "Krasnodar",
+    "Kremlin",
+    "Kyiv",
+    "NIS2",
+    "Poland",
+    "Rusia",
+    "Russia",
+    "Russland",
+    "Ryssland",
+    "SRF",
+    "Serbien",
+    "Storbritannien",
+    "UK",
+    "Ucrania",
+    "Ukraine"
+   ],
+   "terms": [
+    "russia"
+   ],
+   "narrative": {
+    "id": "s-2fea72e849",
+    "days": 8,
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "outlets": 9,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     }
+    ],
+    "stance": {
+     "-2": 8,
+     "-1": 2,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -1.8
+   }
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 24.8878,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 34,
+  "items": [
+   {
+    "id": "s-66cca27a7f",
+    "headline": "Chinese solar and electrification developments drew coverage from outlets in the US, Spain, Hong Kong, China, Russia and Britain",
+    "first": "2026-12-12",
+    "last": "2026-12-22",
+    "days": 11,
+    "covered": 10,
+    "streak": 7,
+    "ongoing": true,
+    "outlets": 11,
+    "countries": 10,
+    "mean": 0.59,
+    "first_mean": 0.67,
+    "last_mean": 0.6,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 4,
+     "1": 10,
+     "2": 1,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-a5d5b09943",
+    "headline": "Saudi Arabia overtook Russia as China's top oil supplier in November, according to OilPrice.com.",
+    "first": "2026-12-19",
+    "last": "2026-12-22",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": 0.25,
+    "first_mean": 0.0,
+    "last_mean": 0.33,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 6,
+     "1": 2,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.33
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-2fea72e849",
+    "headline": "UK minister Burnham says Russia was almost certainly behind a June cyberattack on the British energy sector",
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "days": 8,
+    "covered": 6,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 9,
+    "countries": 9,
+    "mean": -1.8,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 8,
+     "-1": 2,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-2669443a52",
+    "headline": "Nigeria's upstream regulator said it expects higher oil output and locally led investment, as reported on 15 December.",
+    "first": "2026-11-30",
+    "last": "2026-12-21",
+    "days": 22,
+    "covered": 15,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 5,
+    "mean": 0.24,
+    "first_mean": 0.25,
+    "last_mean": 0.0,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 9,
+     "1": 12,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-11-30",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-01",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-02",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-03",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-04",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-05",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-06",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-07",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-08",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-09",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-10",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-11",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-12",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     }
+    ]
+   },
+   {
+    "id": "s-997dcd73d3",
+    "headline": "European gas prices fell to their lowest level in nearly four months on mild weather, reports said on December 21.",
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "days": 8,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 4,
+    "mean": -0.69,
+    "first_mean": -1.33,
+    "last_mean": 0.0,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 6,
+     "0": 6,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-858892b711",
+    "headline": "Solar yearbook 2026: Chile consolidates storage as the engine of its energy transition",
+    "first": "2026-12-14",
+    "last": "2026-12-21",
+    "days": 8,
+    "covered": 7,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 2,
+    "mean": 0.57,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 3,
+     "1": 8,
+     "2": 1,
+     "unclear": 4,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-22",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 102.74,
+    "min": 47.1,
+    "max": 163.91,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 69.91
+     },
+     {
+      "date": "2026-12-17",
+      "value": 142.19
+     },
+     {
+      "date": "2026-12-18",
+      "value": 50.58
+     },
+     {
+      "date": "2026-12-19",
+      "value": 36.23
+     },
+     {
+      "date": "2026-12-20",
+      "value": 89.16
+     },
+     {
+      "date": "2026-12-21",
+      "value": 89.27
+     },
+     {
+      "date": "2026-12-22",
+      "value": 102.74
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 112.97,
+    "min": 52.62,
+    "max": 166.03,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 78.82
+     },
+     {
+      "date": "2026-12-17",
+      "value": 153.29
+     },
+     {
+      "date": "2026-12-18",
+      "value": 57.08
+     },
+     {
+      "date": "2026-12-19",
+      "value": 39.55
+     },
+     {
+      "date": "2026-12-20",
+      "value": 102.0
+     },
+     {
+      "date": "2026-12-21",
+      "value": 93.86
+     },
+     {
+      "date": "2026-12-22",
+      "value": 112.97
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 150.36,
+    "min": 109.62,
+    "max": 199.25,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 118.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.61
+     },
+     {
+      "date": "2026-12-18",
+      "value": 119.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 90.45
+     },
+     {
+      "date": "2026-12-20",
+      "value": 144.56
+     },
+     {
+      "date": "2026-12-21",
+      "value": 151.11
+     },
+     {
+      "date": "2026-12-22",
+      "value": 150.36
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 178.46,
+    "min": 143.28,
+    "max": 217.53,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 146.11
+     },
+     {
+      "date": "2026-12-17",
+      "value": 166.98
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.32
+     },
+     {
+      "date": "2026-12-19",
+      "value": 129.62
+     },
+     {
+      "date": "2026-12-20",
+      "value": 177.47
+     },
+     {
+      "date": "2026-12-21",
+      "value": 192.86
+     },
+     {
+      "date": "2026-12-22",
+      "value": 178.46
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 114.82,
+    "min": 48.7,
+    "max": 164.08,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 79.04
+     },
+     {
+      "date": "2026-12-17",
+      "value": 156.88
+     },
+     {
+      "date": "2026-12-18",
+      "value": 64.55
+     },
+     {
+      "date": "2026-12-19",
+      "value": 38.5
+     },
+     {
+      "date": "2026-12-20",
+      "value": 100.69
+     },
+     {
+      "date": "2026-12-21",
+      "value": 95.89
+     },
+     {
+      "date": "2026-12-22",
+      "value": 114.82
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 181.09,
+    "min": 143.32,
+    "max": 220.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 150.57
+     },
+     {
+      "date": "2026-12-17",
+      "value": 172.86
+     },
+     {
+      "date": "2026-12-18",
+      "value": 161.65
+     },
+     {
+      "date": "2026-12-19",
+      "value": 132.08
+     },
+     {
+      "date": "2026-12-20",
+      "value": 182.05
+     },
+     {
+      "date": "2026-12-21",
+      "value": 197.83
+     },
+     {
+      "date": "2026-12-22",
+      "value": 181.09
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 171.0,
+    "min": 105.32,
+    "max": 220.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 158.32
+     },
+     {
+      "date": "2026-12-17",
+      "value": 175.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 163.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 58.32
+     },
+     {
+      "date": "2026-12-20",
+      "value": 93.49
+     },
+     {
+      "date": "2026-12-21",
+      "value": 179.19
+     },
+     {
+      "date": "2026-12-22",
+      "value": 171.0
+     }
+    ]
+   },
+   {
+    "code": "PL",
+    "label": "Poland",
+    "mean": 179.69,
+    "min": 116.05,
+    "max": 220.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 159.62
+     },
+     {
+      "date": "2026-12-17",
+      "value": 162.04
+     },
+     {
+      "date": "2026-12-18",
+      "value": 180.17
+     },
+     {
+      "date": "2026-12-19",
+      "value": 148.66
+     },
+     {
+      "date": "2026-12-20",
+      "value": 146.28
+     },
+     {
+      "date": "2026-12-21",
+      "value": 177.98
+     },
+     {
+      "date": "2026-12-22",
+      "value": 179.69
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 116.95,
+    "min": 57.57,
+    "max": 190.66,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-16",
+      "value": 198.37
+     },
+     {
+      "date": "2026-12-17",
+      "value": 198.7
+     },
+     {
+      "date": "2026-12-18",
+      "value": 173.67
+     },
+     {
+      "date": "2026-12-19",
+      "value": 46.11
+     },
+     {
+      "date": "2026-12-20",
+      "value": 27.27
+     },
+     {
+      "date": "2026-12-21",
+      "value": 145.78
+     },
+     {
+      "date": "2026-12-22",
+      "value": 116.95
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": 0.05,
+   "technical": 0.12,
+   "political": -0.01,
+   "economic": -0.14
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-22",
+  "outlets": 18,
+  "places": {
+   "North America": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": -0.25,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.25,
+     "technical": null,
+     "political": null,
+     "economic": 0.33
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.1,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-22",
+  "at": "2026-12-23T05:44:15+00:00"
+ }
+}
