@@ -432,22 +432,24 @@
 {% set ac = e.app_charts or {} %}
 {% if ac.apps %}
 {# What China installs (pipeline/app_charts.py; 2026-12-20): AI apps on Apple's App Store chart for China,
-   sorted by a hand-kept list (settings app_charts.apps). Figures, not news: never labeled, never in the index. Ink only. #}
+   sorted by a hand-kept list (settings app_charts.apps), the rest by Haiku once each (marked °; 2026-12-22).
+   Figures, not news: never labeled, never in the index. Ink only. #}
+{% macro ac_by(a) %}{% if a.by == "model" %}<span class="bym" title="Sorted by a model (Haiku), not checked by hand yet">°</span>{% endif %}{% endmacro %}
 {% macro ac_move(a, since) %}{% if not since %}{% elif a.new %}new{% elif a.was and a.was != a.rank %}{{ "↑" if a.was > a.rank else "↓" }}{{ (a.was - a.rank)|abs }}{% else %}–{% endif %}{% endmacro %}
 {% macro ac_row(a, since) %}
         <tr><td class="rk">{{ a.rank }}</td>
-          <th scope="row"><a href="{{ a.url }}" title="{{ a.name }}{% if a.note %} · {{ a.note }}{% endif %}">{{ a.head }}</a>{% if a.en and a.en not in a.head %} <span class="en">{{ a.en }}</span>{% endif %}</th>
+          <th scope="row"><a href="{{ a.url }}" title="{{ a.name }}{% if a.note %} · {{ a.note }}{% endif %}">{{ a.head }}</a>{{ ac_by(a) }}{% if a.en and a.en not in a.head %} <span class="en">{{ a.en }}</span>{% endif %}</th>
           <td class="co">{{ a.maker or "–" }}</td>
           <td class="use">{% if a.tier == "unsorted" %}<span class="tag">not sorted yet</span>{% else %}{{ a.use_label }}{% if a.tier == "branded" %} <span class="tag" title="An older app that now leads with AI in its name">AI-branded</span>{% endif %}{% endif %}</td>
           {% if since %}<td>{{ ac_move(a, since) }}</td>{% endif %}</tr>
 {% endmacro %}
 <section class="arena app-charts" aria-labelledby="ac-h">
   <h2 id="ac-h">What China installs</h2>
-  <p class="section-note">AI apps among the top {{ ac.size }} {{ ac.label }} iPhone apps on Apple's App Store in China, {{ ac.day|day_label }}: {{ ac.native }} {{ "is" if ac.native == 1 else "are" }} built around AI{% if ac.branded %}, and {{ ac.branded }} older {{ "app now leads" if ac.branded == 1 else "apps now lead" }} with AI in {{ "its" if ac.branded == 1 else "their" }} name{% endif %}. The chart ranks recent downloads, not how much an app is used. Which apps count, and what they are for, is our own hand-kept list.</p>
+  <p class="section-note">AI apps among the top {{ ac.size }} {{ ac.label }} iPhone apps on Apple's App Store in China, {{ ac.day|day_label }}: {{ ac.native }} {{ "is" if ac.native == 1 else "are" }} built around AI{% if ac.branded %}, and {{ ac.branded }} older {{ "app now leads" if ac.branded == 1 else "apps now lead" }} with AI in {{ "its" if ac.branded == 1 else "their" }} name{% endif %}. The chart ranks recent downloads, not how much an app is used. Which apps count, and what they are for, is our own hand-kept list; apps not on it are sorted by a model, marked °.</p>
   <ol class="arena-podium">
     <li><span class="lbl">Built around AI</span><span class="fig">{{ (ac.share * 100)|round(1)|replace(".0", "") }}%</span><span class="sub">{{ ac.native }} of the top {{ ac.size }}{% if ac.trend|length > 1 %} {{ ac.trend|price_spark("Share of the chart built around AI", unit="%", what="share", tip_unit="%") }}{% endif %}</span></li>
     {% set top = ac.apps|first %}
-    <li><span class="lbl">Highest · #{{ top.rank }}</span><span class="fig">{{ top.head }}</span><span class="sub">{{ [top.en if top.en not in top.head else "", top.maker, top.use_label if top.use_label.startswith("AI") else top.use_label|lower]|select|join(" · ") }}</span></li>
+    <li><span class="lbl">Highest · #{{ top.rank }}</span><span class="fig">{{ top.head }}{{ ac_by(top) }}</span><span class="sub">{{ [top.en if top.en not in top.head else "", top.maker, top.use_label if top.use_label.startswith("AI") else top.use_label|lower]|select|join(" · ") }}</span></li>
     {% if ac.uses %}{% set u = ac.uses|sort(attribute="count", reverse=True)|first %}
     <li><span class="lbl">Most common use</span><span class="fig">{{ u.label }}</span><span class="sub">{{ u.apps|join(", ") }}</span></li>
     {% endif %}
@@ -471,7 +473,77 @@
     </table>
   </details>
   {% endif %}
-  <p class="section-note">Data: Apple's App Store charts, China storefront, from its <a href="{{ ac.feed_url }}">marketing feed</a>, read each morning.</p>
+  {% if ac.countries %}
+  {# Step 2 (2026-12-22): the top free chart in other countries, the apps on many of them, their makers, and two
+     category charts. Ranks in ink; a move is a small note, never a color. #}
+  {% macro ac_pct(x) %}{{ (x * 100)|round(1)|replace(".0", "") }}%{% endmacro %}
+  {% macro ac_cell(r, since) %}{% if r %}{{ r.rank }}{% if since %}{% if r.new %}<span class="mv">new</span>{% elif r.was and r.was != r.rank %}<span class="mv">{{ "↑" if r.was > r.rank else "↓" }}{{ (r.was - r.rank)|abs }}</span>{% endif %}{% endif %}{% else %}<span class="none">–</span>{% endif %}{% endmacro %}
+  {% set others = ac.countries|length - 1 %}
+  {% set moved = ac.countries|selectattr("since")|list %}
+  <h3 class="eyebrow ac-sub" id="ac-world">Against {{ others }} other countries</h3>
+  <p class="section-note">The top {{ ac.size }} free iPhone apps in each country, {{ ac.day|day_label }}. In India, Indonesia, Brazil and much of the world most phones run Android, so there the App Store chart shows iPhone owners only.</p>
+  <div class="gpu-wrap">
+  <table class="mp ac-t ac-c">
+    <thead><tr><th scope="col">Country</th><th scope="col" title="Share of the top {{ ac.size }} built around AI">Built around AI</th><th scope="col" title="Older apps that now lead with AI in their name">AI-branded</th><th scope="col">Highest AI app</th>{% if moved %}<th scope="col" title="AI apps that entered the top {{ ac.size }} since the snapshot a move counts from">New</th>{% endif %}</tr></thead>
+    <tbody>
+      {% for c in ac.countries %}
+      <tr><th scope="row">{{ c.name }}</th>
+        <td>{{ ac_pct(c.share) if c.share is not none else "–" }}</td>
+        <td>{{ c.branded }}</td>
+        <td class="top">{% if c.top %}<a href="{{ c.top.url }}" title="{{ c.top.name }}{% if c.top.maker %} · {{ c.top.maker }}{% endif %}">{{ c.top.en or c.top.head }}</a>{{ ac_by(c.top) }} #{{ c.top.rank }}{% else %}–{% endif %}</td>
+        {% if moved %}<td class="top"{% if c.since %} title="Since {{ c.since|day_label }}"{% endif %}>{% if c.new %}{% for a in c.new %}{{ a.en or a.head }}{% if not loop.last %}, {% endif %}{% endfor %}{% else %}–{% endif %}</td>{% endif %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% if ac.many %}
+  <p class="section-note">On {{ ac.many_min }} or more of these {{ ac.countries|length }} charts, by rank:</p>
+  <div class="gpu-wrap">
+  <table class="mp ac-t ac-m">
+    <thead><tr><th scope="col">App</th><th scope="col">Maker</th>{% for c in ac.countries %}<th scope="col"><abbr title="{{ c.name }}">{{ c.code|upper }}</abbr></th>{% endfor %}</tr></thead>
+    <tbody>
+      {% for e in ac.many %}
+      <tr><th scope="row"><a href="{{ e.url }}" title="{{ e.name }}{% if e.note %} · {{ e.note }}{% endif %}">{{ e.label }}</a>{{ ac_by(e) }}{% if e.tier == "branded" %} <span class="tag" title="An older app that now leads with AI in its name">AI-branded</span>{% endif %}</th>
+        <td class="co">{{ e.maker or "–" }}</td>
+        {% for c in ac.countries %}<td>{{ ac_cell(e.ranks.get(c.code), c.since) }}</td>{% endfor %}</tr>
+      {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  {% endif %}
+  {% if ac.makers %}
+  <details class="arena-fold">
+    <summary>Who makes them: {{ ac.makers|length }} companies</summary>
+    <table class="mp ac-t ac-k">
+      <thead><tr><th scope="col">Maker</th><th scope="col">Apps</th><th scope="col" title="Countries where one of its AI apps is in the top {{ ac.size }}">Countries</th><th scope="col" title="All its AI apps' places on the {{ ac.countries|length }} charts">Places</th></tr></thead>
+      <tbody>
+        {% for m in ac.makers %}<tr><th scope="row">{{ m.maker }}</th><td class="co">{{ m.apps|join(", ") }}</td><td>{{ m.countries }}</td><td>{{ m.places }}</td></tr>{% endfor %}
+      </tbody>
+    </table>
+    <p class="section-note">Only apps with a known maker; an app by a person shows no maker.</p>
+  </details>
+  {% endif %}
+  {% for g in ac.genres %}
+  <details class="arena-fold">
+    <summary>{{ g.name }}: {{ g.apps|length }} AI apps in the top {{ g.sizes.values()|max }} free, {{ g.places|map("upper")|join(" and ") }}</summary>
+    <div class="gpu-wrap">
+    <table class="mp ac-t ac-g">
+      <thead><tr><th scope="col">App</th><th scope="col">Maker</th><th scope="col">Use</th>{% for p in g.places %}<th scope="col"><abbr title="{{ ac.places.get(p, p|upper) }}">{{ p|upper }}</abbr></th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for e in g.apps %}
+        <tr><th scope="row"><a href="{{ e.url }}" title="{{ e.name }}{% if e.note %} · {{ e.note }}{% endif %}">{{ e.label }}</a>{{ ac_by(e) }}</th>
+          <td class="co">{{ e.maker or "–" }}</td>
+          <td class="use">{% if e.tier == "unsorted" %}<span class="tag">not sorted yet</span>{% else %}{{ e.use_label }}{% if e.tier == "branded" %} <span class="tag" title="An older app that now leads with AI in its name">AI-branded</span>{% endif %}{% endif %}</td>
+          {% for p in g.places %}<td>{{ ac_cell(e.ranks.get(p), None) }}</td>{% endfor %}</tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    <p class="section-note">Apple's {{ g.name }} chart, {{ g.day|day_label }}. Apple names the top 25; below that it gives only App Store IDs, so only apps we know from our list or another chart are found.</p>
+  </details>
+  {% endfor %}
+  {% endif %}
+  <p class="section-note">Data: Apple's App Store charts{% if ac.countries %} in {{ ac.countries|length }} countries{% else %}, China storefront{% endif %}, from its <a href="{{ ac.feed_url }}">marketing feed</a>{% if ac.genres %} and its <a href="https://apps.apple.com/{{ ac.storefront }}/iphone/charts">chart pages</a>{% endif %}, read each morning.</p>
 </section>
 {% endif %}
 

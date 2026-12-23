@@ -257,6 +257,12 @@ def run(
     now = _now()
     run_id = store.start_run("run", False, now)
     llm = None if no_llm else LLM(settings.llm, store, run_id)
+    if llm is not None and llm.available:
+        # Haiku sorts the chart apps the hand list doesn't know (once each); the daily publish only, never qa data.
+        try:
+            console.print(f"[dim]app sorting: {app_charts.sort_new(store, settings, llm)}[/]")
+        except Exception as e:  # must not stop the publish
+            console.print(f"[yellow]app sorting failed: {type(e).__name__}: {e}[/]")
     cl = run_cluster(store, settings, sources, now, llm, default_embedder(settings))
     console.print(f"[dim]stories: {cl.cluster.placed} items placed, {cl.cluster.new_stories} new stories; "
                   f"{cl.relevance.pending} items undecided[/]")

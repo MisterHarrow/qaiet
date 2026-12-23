@@ -1,6 +1,6 @@
 # China's AI application layer: plan
 
-Drafted 2026-12-20 for Benjamin to approve step by step. **Step 1 is built** (2026-12-20, on Benjamin's go-ahead): the "What China installs" section on the AI page, after Rising, sorted by the hand list only. Decisions 1 (Apple's terms) and 2 (a model sorting new apps) in section 5 are still open. Updated 2026-12-22: steps 2 and 3 now cover other countries on Apple and Google Play via AppBrain (sources checked that day); monthly-user rankings were looked at and skipped (section 4).
+Drafted 2026-12-20 for Benjamin to approve step by step. **Step 1 is built** (2026-12-20, on Benjamin's go-ahead): the "What China installs" section on the AI page, after Rising, sorted by the hand list only. Decision 1 (Apple's terms) is settled: allowed (Benjamin, 2026-12-22). Decision 2 is settled too: Haiku sorts every named chart app the hand list doesn't know, once each, in the daily publish only (Benjamin, 2026-12-22: "Turn it on", after the estimate of about $0.04–0.10 once, for roughly 900 named apps, then $0.10–0.15 a month). **Step 2 is built** (2026-12-22, Benjamin: "build step 2 with the countries you suggested"): the top free chart in us, jp, kr, in, br, de, id and sa beside China, and the Productivity and Photo & Video charts in China and the US (those two storefronts were my pick; decision 3 can change them). Updated 2026-12-22: steps 2 and 3 now cover other countries on Apple and Google Play via AppBrain (sources checked that day); monthly-user rankings were looked at and skipped (section 4).
 
 ## Summary
 
@@ -55,7 +55,7 @@ This is application-layer talk rather than model news.
 - **Store:** an `app_charts` table: date, storefront, chart, rank, app ID, name, developer, release date. One row per app per day, so moves need no extra source. As with `gpu_prices`, only the daily publish stores, so trends start once two days exist.
 - **Which apps count as AI, and for what:** a hand-kept list, `app_charts.apps`. Keyed by App Store ID, each entry has a `use` (assistant, creation, office, search, health, education, companion, AI drama …) and a `tier` (`native` or `branded`).
   - Unlisted apps whose name matches an AI keyword (the `relevance.py` lists plus 智能体 and 大模型) count as "AI in the name, not yet sorted". The run log names them so the list can grow.
-  - No model call. Having Haiku sort each new app once would cost well under a cent a month, but it's a paid step: Benjamin decides (section 5).
+  - Haiku sorts each named app the hand list doesn't know, once (`app_charts.sort_new`, prompt `app_sort_v1`; decided 2026-12-22, section 5). The hand list wins; the page marks the model's sorting with °.
 - **Block (`block()`):**
   - Today's AI apps in the top 100, by rank, with their use and their move over 7 days.
   - New entrants this week.
@@ -116,8 +116,8 @@ This is application-layer talk rather than model news.
 
 ## 5. For Benjamin to decide
 
-1. **Apple's terms:** the chart feed is Apple's marketing tool. We show rank, name, developer and a link to the App Store, with no icons. Is that use acceptable to you, or should we ask Apple?
-2. **Sorting apps:** hand list only, or Haiku sorting each new app once (under a cent a month; a paid step)?
+1. **Apple's terms:** decided (Benjamin, 2026-12-22): "allowed". We show rank, name, developer and a link to the App Store, with no icons, from the marketing feed and the chart pages.
+2. **Sorting apps:** decided (Benjamin, 2026-12-22): "Turn it on". Haiku sorts each new app once, in the daily publish; estimated about $0.04–0.10 the first time and $0.10–0.15 a month, within the $30 LLM cap.
 3. **Countries and categories** for Apple (step 2).
 4. **AppBrain** (step 3): read its terms (behind a Cloudflare check, so I couldn't) or ask AppBrain, then yes or no.
 5. **Juejin:** go live after step 4's cost measurement?

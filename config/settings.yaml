@@ -322,33 +322,53 @@ harnesses:
   top: 10                         # harnesses shown, by average score over the models (each model's efforts first)
 
 app_charts:
-  # The AI desk's "What China installs" (pipeline/app_charts.py; docs/china-app-layer-plan.md, step 1, 2026-12-20):
-  # Apple's App Store charts for the China storefront, from Apple's keyless marketing feed (rss.marketingtools.apple.com;
-  # 100 rows at most, free and paid only, no grossing chart). One request per chart per publish via qa data, a daily
-  # snapshot (app_charts table). No model calls: which apps are AI, and what for, is the hand-kept list below
-  # (sorting by a model would be a paid step: Benjamin's decision). An unlisted app with AI in its name shows as "not sorted yet" and the run log names it.
+  # The AI desk's "What China installs" (pipeline/app_charts.py; docs/china-app-layer-plan.md, steps 1 and 2,
+  # 2026-12-20 and 2026-12-22): Apple's App Store charts for the China storefront, from Apple's keyless marketing feed
+  # (rss.marketingtools.apple.com; 100 rows at most, free and paid only, no grossing chart), compared with the top free
+  # chart in eight other countries (Benjamin, 2026-12-22: the countries the plan suggested), and the Productivity and
+  # Photo & Video charts in China and the US from apps.apple.com's chart pages (top 25 named, IDs to rank 200).
+  # One request per chart per publish via qa data (14 in all), a daily snapshot (app_charts table). Which apps are AI,
+  # and what for: the hand-kept list below first; every other app with a name on a chart is sorted once by Haiku
+  # (`sort`, Benjamin, 2026-12-22: "Turn it on"; in the daily publish only, never qa data or a deploy; about 900 apps
+  # the first time, then the day's new ones; answers kept in llm_cache by App Store ID and prompt version). The page
+  # marks the model's sorting. Without an answer, an app with AI in its name shows as "not sorted yet".
   enabled: true
   storefront: cn
   charts: [top-free, top-paid]
+  compare: [us, jp, kr, in, br, de, id, sa]
+  genres:
+    - {id: "6007", name: Productivity}
+    - {id: "6008", name: Photo & Video}
+  genre_storefronts: [cn, us]
   limit: 100
   move_days: 7
   trend_days: 30
-  # tier native: built around AI; branded: an older app that now leads with AI in its App Store name.
-  # use: assistant, creation, office, search, health, drama, recording, companion, education, payments.
-  # ids are App Store IDs (quoted). An entry without ids is matched by names instead: the start of a chart name's
-  # first part (before " - "), for apps not seen in a chart yet; add the ID once one shows.
+  many: 3
+  sort: true
+  sort_prompt: app_sort_v1   # src/quiet_ai/llm/prompts/; a new version sorts every app again (costs money)
+  sort_batch: 50
+  # tier native: built around AI; branded: an older app that now leads with AI in its App Store name (in at least one
+  # country: names differ by storefront, IDs don't).
+  # use: assistant, office, creation, drama, companion, health, education, recording, search, coding, music,
+  # payments, other.
+  # ids are App Store IDs (quoted), the same in every country. An entry without ids is matched by names instead: the
+  # start of a chart name's first part (before " - "), for apps not seen in a chart yet; add the ID once one shows.
   apps:
+  # China (checked 2026-12-20 and 2026-12-22)
   - {ids: ["6466733523"], en: Qwen, maker: Alibaba, use: assistant}
   - {ids: ["6459478672"], en: Doubao, maker: ByteDance, use: assistant}
+  - {ids: ["6815582077"], en: Xiaodou, maker: ByteDance, use: assistant, note: "Doubao's personal assistant that runs errands"}
   - {ids: ["6737597349"], en: DeepSeek, maker: DeepSeek, use: assistant}
-  - {names: [元宝, 腾讯元宝], en: Yuanbao, maker: Tencent, use: assistant}
-  - {names: [Kimi], en: Kimi, maker: Moonshot AI, use: assistant}
+  - {ids: ["6480446430"], en: Yuanbao, maker: Tencent, use: assistant}
+  - {ids: ["6474233312"], en: Kimi, maker: Moonshot AI, use: assistant}
   - {names: [文小言], en: Wenxiaoyan, maker: Baidu, use: assistant}
   - {names: [智谱清言], en: ChatGLM, maker: Zhipu, use: assistant}
   - {ids: ["6761374913"], en: WorkBuddy, maker: Tencent, use: office, note: "An AI agent for office work"}
+  - {ids: ["6737188438"], en: ima, maker: Tencent, use: office, note: "An AI knowledge base"}
   - {ids: ["6743828427"], en: Afu, maker: Ant Group, use: health, note: "An AI health assistant"}
   - {ids: ["6503676563"], en: Jimeng, maker: ByteDance, use: creation, note: "AI images and video"}
-  - {names: [可灵], en: Kling, maker: Kuaishou, use: creation, note: "AI video"}
+  - {ids: ["6670396916"], en: Kling, maker: Kuaishou, use: creation, note: "AI images and video"}
+  - {ids: ["6751240418"], en: Doka, use: creation, note: "A camera app with AI framing"}
   - {names: [海螺], en: Hailuo, maker: MiniMax, use: creation, note: "AI video"}
   - {names: [星野], en: Xingye, maker: MiniMax, use: companion, note: "AI characters to talk to"}
   - {names: [猫箱], en: Maoxiang, maker: ByteDance, use: companion, note: "AI characters to talk to"}
@@ -358,11 +378,48 @@ app_charts:
   - {ids: ["6822574853"], en: Xiao'er, use: recording, note: "An Apple Watch recorder with an AI agent (paid)"}
   - {ids: ["6814210373"], en: Auday, use: recording, note: "An all-day AI recorder on Apple Watch (paid)"}
   - {ids: ["1458072671"], en: Jianying (CapCut), maker: ByteDance, use: creation, tier: branded}
+  - {ids: ["1195860596"], en: Kuaiying, maker: Kuaishou, use: creation, tier: branded}
   - {ids: ["1160172628"], en: Quark, maker: Alibaba, use: search, tier: branded}
   - {ids: ["370139302"], en: QQ Browser, maker: Tencent, use: search, tier: branded}
   - {ids: ["382201985"], en: Baidu, maker: Baidu, use: search, tier: branded}
   - {ids: ["599852710"], en: WPS Office, maker: Kingsoft, use: office, tier: branded}
+  - {ids: ["1401729613"], en: Feishu, maker: ByteDance, use: office, tier: branded, note: "Workplace suite, now \"an AI work platform\""}
+  - {ids: ["1664361663"], en: Xunyin, use: other, note: "Searches the photo library with AI, offline"}
+  - {ids: ["897003024"], en: NetEase Mail Master, maker: NetEase, use: office, tier: branded}
   - {ids: ["333206289"], en: Alipay, maker: Ant Group, use: payments, tier: branded}
+  # Elsewhere (checked 2026-12-22 on the top free charts of us, jp, kr, in, br, de, id, sa and the US categories)
+  - {ids: ["6448311069"], en: ChatGPT, maker: OpenAI, use: assistant}
+  - {ids: ["6473753684"], en: Claude, maker: Anthropic, use: assistant}
+  - {ids: ["6803276000"], en: Claude Duet, maker: Anthropic, use: office, note: "Proactive AI for work"}
+  - {ids: ["6477489729"], en: Gemini, maker: Google, use: assistant}
+  - {ids: ["6825611661"], en: Antigravity, maker: Google, use: coding, note: "Building software with agents"}
+  - {ids: ["6760173601"], en: Muse, maker: Meta, use: assistant, note: "Meta's personal AI agent"}
+  - {ids: ["1558240027"], en: Meta AI, maker: Meta, use: assistant, note: "Formerly the app for Meta's glasses"}
+  - {ids: ["6670324846"], en: Grok, maker: xAI, use: assistant}
+  - {ids: ["6794501026"], en: Grok Bot, maker: xAI, use: office, note: "AI agents for tasks"}
+  - {ids: ["541164041"], en: Copilot, maker: Microsoft, use: assistant, note: "Formerly the Bing app"}
+  - {ids: ["1668000334"], en: Perplexity, maker: Perplexity, use: search}
+  - {ids: ["6740909540"], en: Manus, maker: Manus, use: office, note: "A general AI agent"}
+  - {ids: ["6795790129"], en: Pickle, maker: Pickle Company, use: assistant, note: "A personal AI agent (Korea)"}
+  - {ids: ["6838129845"], en: Bird, maker: NAVER, use: search, note: "NAVER's AI app for search, content and shopping"}
+  - {ids: ["1615345993"], en: A. (adot), maker: SK Telecom, use: assistant}
+  - {ids: ["6782837151"], en: Seekee, use: search, note: "AI search"}
+  - {ids: ["6480136315"], en: Suno, maker: Suno, use: music, note: "AI songs"}
+  - {ids: ["1018368216"], en: Cantina, maker: Cantina, use: companion, note: "AI video and characters"}
+  - {ids: ["6758667154"], en: VibeShort, use: drama, note: "AI short dramas"}
+  - {ids: ["6618119931"], en: FaceAlly, use: creation, note: "AI baby and age photos"}
+  - {ids: ["6759212077"], en: Gudocam, use: creation, note: "An AI guide to framing photos"}
+  - {ids: ["6447939054"], en: Supernova, use: education, note: "AI spoken English"}
+  - {ids: ["6514312894"], en: FlickReels, use: drama, tier: branded}
+  - {ids: ["897446215"], en: Canva, maker: Canva, use: creation, tier: branded}
+  - {ids: ["587366035"], en: Picsart, maker: Picsart, use: creation, tier: branded}
+  - {ids: ["416048305"], en: Meitu, maker: Meitu, use: creation, tier: branded}
+  - {ids: ["1644042837"], en: Hypic, maker: ByteDance, use: creation, tier: branded}
+  - {ids: ["997362197"], en: InShot, maker: InShot, use: creation, tier: branded}
+  - {ids: ["1484296272"], en: Knowunity, maker: Knowunity, use: education, tier: branded}
+  - {ids: ["1254341709"], en: GO, maker: GO Inc., use: other, tier: branded, note: "Taxis (Japan)"}
+  - {ids: ["1509453185"], en: TeraBox, use: other, tier: branded, note: "Cloud storage"}
+  - {ids: ["6768542034"], en: Compass AI+, use: other, tier: branded, note: "A compass"}
 
 model_prices:
   # The AI desk's "Model prices" (pipeline/model_prices.py): each company's newest models with their API price per
