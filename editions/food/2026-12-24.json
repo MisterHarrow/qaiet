@@ -1,0 +1,3442 @@
+{
+ "generated_at": "2026-12-24T05:43:00+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "President Trump signed a nearly $1.4 trillion farm bill extending farm programs through 2031, while the US weighed import quotas and tariffs of up to 30% on Australian and New Zealand lamb.",
+ "terms": [
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 9,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 6,
+   "size": 4
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 6,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "chile",
+   "label": "Chile",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "france",
+   "label": "France",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "indonesia",
+   "label": "Indonesia",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "soja",
+   "label": "soja",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "african swine fever",
+   "label": "African swine fever",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "ayodeji sotinrin",
+   "label": "Ayodeji Sotinrin",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "bank of agriculture",
+   "label": "Bank of Agriculture",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "bmi",
+   "label": "BMI",
+   "outlets": 2,
+   "size": 2
+  },
+  {
+   "key": "brazil",
+   "label": "Brazil",
+   "outlets": 2,
+   "size": 2,
+   "stories": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-aef5198a41",
+   "rank": 1,
+   "momentum": 0.4331,
+   "features": {
+    "outlets": 4,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "President Trump signed a farm bill of nearly $1.4 trillion into law, extending farm programs through 2031.",
+   "track": "political",
+   "summary": {
+    "headline": "President Trump signed a farm bill of nearly $1.4 trillion into law, extending farm programs through 2031.",
+    "track": "political",
+    "coverage": "Coverage is mostly uniform and plain. US outlets such as The Hill and Politico stress the politics and farmer programs, while Free Malaysia Today and Al Jazeera report the signing and its size.",
+    "frames": [
+     {
+      "frame": "Report the signing and its bipartisan backing plainly",
+      "outlets": [
+       "Politico",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Focus on Trump courting farmers at the signing",
+      "outlets": [
+       "The Hill"
+      ]
+     },
+     {
+      "frame": "Focus on the bill's roughly $1.4 trillion size",
+      "outlets": [
+       "Al Jazeera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump signs $1.4 trillion farm bill into law",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law",
+       "published_at": "2026-12-24T03:43:41+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "signed a nearly $1.4 trillion farm bill into law"
+       ],
+       "rationale": "Plain factual report of a law being signed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump signs bill for US farm, food aid",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/24/trump-signs-bill-for-us-farm-food-aid",
+       "published_at": "2026-12-23T23:36:37+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Republicans and Democrats in the Senate united to approve the bill"
+       ],
+       "rationale": "Plain report of bipartisan passage of farm and food aid legislation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Politico",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Trump signs bipartisan farm bill into law",
+       "title_en": null,
+       "url": "https://www.politico.com/news/2026/12/23/trump-signs-bipartisan-farm-bill-into-law-01227162",
+       "published_at": "2026-12-23T22:12:14+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The reauthorization extends key farmer-facing programs through 2031."
+       ],
+       "rationale": "Plain report of farm bill extension, mildly positive for farmers.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Live updates: Trump courts farmers as he signs farm bill; US, China extend trade deal",
+       "title_en": null,
+       "url": "https://thehill.com/homenews/administration/6298710-live-updates-trump-farm-bill-dc-red-cross",
+       "published_at": "2026-12-23T13:52:08+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Trump courts farmers as he signs farm bill"
+       ],
+       "rationale": "Reports signing of a farm bill with farmer-benefit framing, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "MY",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Politico",
+    "url": "https://www.politico.com/news/2026/12/23/trump-signs-bipartisan-farm-bill-into-law-01227162",
+    "title": "Trump signs bipartisan farm bill into law",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "China",
+    "Donald Trump",
+    "House of Representatives",
+    "Mar-a-Lago",
+    "Senate",
+    "Trump",
+    "US"
+   ],
+   "terms": [
+    "china",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-83aefc336b",
+   "rank": 2,
+   "momentum": 0.2362,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The US is considering import quotas and higher tariffs of up to 30% on Australian and New Zealand lamb.",
+   "track": "political",
+   "summary": {
+    "headline": "The US is considering import quotas and higher tariffs of up to 30% on Australian and New Zealand lamb.",
+    "track": "political",
+    "coverage": "Both outlets report the same US lamb tariff proposal. ABC News in Australia stresses that Donald Trump has the final say, while 1News in New Zealand stresses the cost to farmers.",
+    "frames": [
+     {
+      "frame": "Focus on the US president's final decision on tariffs",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     },
+     {
+      "frame": "Stress the tariff rate and the harm to farmers",
+      "outlets": [
+       "1News (TVNZ)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "1News (TVNZ)",
+       "country": "NZ",
+       "kind": "news",
+       "lang": "en",
+       "title": "NZ lamb faces US tariffs of up to 30% in proposed import quotas",
+       "title_en": null,
+       "url": "https://www.1news.co.nz/2026/12/24/nz-lamb-faces-us-tariffs-of-up-to-30-in-proposed-import-quotas",
+       "published_at": "2026-12-24T02:46:47+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "higher costs would hurt Kiwi farmers"
+       ],
+       "rationale": "Minister warns tariffs will harm farmers and raise prices.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NZ",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Donald Trump to decide if Australian lamb should have higher tariffs",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-24/us-trade-panel-recommends-increasing-tariffs-on-australian-lamb/107534178",
+       "published_at": "2026-12-24T02:12:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "the US president set to have the final say"
+       ],
+       "rationale": "Neutral report that a tariff decision is pending.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "1News (TVNZ)",
+    "url": "https://www.1news.co.nz/2026/12/24/nz-lamb-faces-us-tariffs-of-up-to-30-in-proposed-import-quotas",
+    "title": "NZ lamb faces US tariffs of up to 30% in proposed import quotas",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Australia",
+    "Donald Trump",
+    "NZ",
+    "Todd McClay",
+    "US"
+   ],
+   "terms": [
+    "australia",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-04dd2f48e6",
+   "rank": 3,
+   "momentum": 0.2331,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "French and South Korean outlets published pieces on the state of real Christmas trees in their countries on December 23 and 24.",
+   "track": "economic",
+   "summary": {
+    "headline": "French and South Korean outlets published pieces on the state of real Christmas trees in their countries on December 23 and 24.",
+    "track": "economic",
+    "coverage": "Two outlets in two countries covered it. franceinfo in France asks whether the real tree is disappearing, in a skeptical tone. The Korea Herald in South Korea describes a long effort to save Korea's Christmas tree.",
+    "frames": [
+     {
+      "frame": "Question whether the real Christmas tree is disappearing, with a warning tone",
+      "outlets": [
+       "franceinfo"
+      ]
+     },
+     {
+      "frame": "Describe a long effort to save Korea's Christmas tree",
+      "outlets": [
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Le vrai sapin de Noël est-il en train de disparaître ?",
+       "title_en": "Is the real Christmas tree disappearing?",
+       "url": "https://www.franceinfo.fr/environnement/le-vrai-sapin-de-noel-est-il-en-train-de-disparaitre_8341556.html",
+       "published_at": "2026-12-23T15:00:02+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Le vrai sapin de Noël est en danger !",
+        "est attaqué par un minuscule insecte"
+       ],
+       "rationale": "Warns of a pest threat to Christmas tree spruce.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "The long fight to save Korea’s Christmas tree",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10979531",
+       "published_at": "2026-12-24T02:06:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "The long fight to save Korea’s Christmas tree"
+       ],
+       "rationale": "Descriptive report on conservation efforts for a fir tree.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10979531",
+    "title": "The long fight to save Korea’s Christmas tree",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Jeju Island",
+    "Mont d'Or",
+    "Seogwipo",
+    "scolyte",
+    "épicéa"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-65ab7b59c0",
+   "rank": 4,
+   "momentum": 0.2189,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indian food industry body IFBA asks regulators to act on 'no palm oil' claims on food labels",
+   "track": "political",
+   "summary": {
+    "headline": "Indian food industry body IFBA asks regulators to act on 'no palm oil' claims on food labels",
+    "track": "political",
+    "coverage": "Both outlets are Indian and report the same request from the food industry body. The Hindu words it as a call for clarity. BusinessLine words it as a call for action against misleading claims.",
+    "frames": [
+     {
+      "frame": "Report the request as a call for regulatory clarity",
+      "outlets": [
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Frame the labels as misleading and call for regulatory action",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "IFBA seeks regulatory action against misleading ‘No Palm Oil’ claims on food labels",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/ifba-seeks-regulatory-action-against-misleading-no-palm-oil-claims-on-food-labels/article71851600.ece",
+       "published_at": "2026-12-24T05:17:32+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "seeks regulatory action against misleading",
+        "without scientific evidence"
+       ],
+       "rationale": "Calls for regulators to act against misleading food labels.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Food industry body seeks regulatory clarity on 'no palm oil' claims",
+       "title_en": null,
+       "url": "https://www.thehindu.com/sci-tech/health/food-industry-body-seeks-regulatory-clarity-on-no-palm-oil-claims/article71849280.ece",
+       "published_at": "2026-12-23T13:56:21+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "seeks regulatory clarity on 'no palm oil' claims"
+       ],
+       "rationale": "Industry body seeking clearer labelling rules, a neutral regulatory stance.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu",
+    "url": "https://www.thehindu.com/sci-tech/health/food-industry-body-seeks-regulatory-clarity-on-no-palm-oil-claims/article71849280.ece",
+    "title": "Food industry body seeks regulatory clarity on 'no palm oil' claims",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "FSSAI",
+    "Food and Beverage Association",
+    "IFBA",
+    "palm oil"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e8c55f5c07",
+   "rank": 5,
+   "momentum": 0.2078,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+   "track": "economic",
+   "summary": {
+    "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+    "track": "economic",
+    "coverage": "Outlets in the US, Brazil, Norway and Austria stress shortages, food prices and market disruption. Local and regional outlets in Argentina, Chile, Indonesia, Ghana and Colombia report on local weather and farm effects, and Globo Rural covers forests.",
+    "frames": [
+     {
+      "frame": "Warn of shortages, higher prices and global market disruption",
+      "outlets": [
+       "The New York Times",
+       "Exame",
+       "NRK",
+       "ORF",
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Describe local farm, water and climate effects of El Niño",
+      "outlets": [
+       "MyJoyOnline",
+       "BusinessWorld",
+       "La Nación",
+       "El Tiempo"
+      ]
+     },
+     {
+      "frame": "Explain forecasts and research on El Niño patterns and protection",
+      "outlets": [
+       "CNN Indonesia",
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 7,
+      "-1": 10,
+      "0": 4,
+      "1": 1,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 8,
+    "-1": 11,
+    "0": 5,
+    "1": 1,
+    "2": 0,
+    "unclear": 5,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 2,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Cebola mais cara e PIB mais fraco: como o El Niño vai mexer com a economia em 2027",
+       "title_en": "More expensive onions and weaker GDP: how El Niño will affect the economy in 2027",
+       "url": "https://exame.com/agro/cebola-mais-cara-e-pib-mais-fraco-como-o-el-nino-vai-mexer-com-a-economia-em-2027",
+       "published_at": "2026-12-17T11:46:33+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Cebola mais cara e PIB mais fraco"
+       ],
+       "rationale": "Warns of pricier food and weaker GDP from El Niño with projected 9.24% food inflation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NRK",
+       "country": "NO",
+       "kind": "news",
+       "lang": "no",
+       "title": "49 millionar kan snart stå utan mat",
+       "title_en": "49 million people could soon go without food",
+       "url": "https://www.nrk.no/artikkel/49-millionar-kan-snart-sta-utan-mat-1536301",
+       "published_at": "2026-12-20T22:01:40+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "49 millionar kan snart stå utan mat",
+        "Det kan i verste fall koste liv."
+       ],
+       "rationale": "Warns of imminent hunger for 49 million people from El Niño crop failure.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+       "published_at": "2026-12-19T13:00:05+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "A Record El Niño Is Here, and It’s Disrupting Global Markets"
+       ],
+       "rationale": "Record climate event disrupting markets signals serious food supply stress.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Schwerwiegende Folgen von „El Nino“",
+       "title_en": "Serious consequences of \"El Niño\"",
+       "url": "https://science.orf.at/stories/3238760",
+       "published_at": "2026-12-21T13:23:21+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Der stärkste „El Nino“ seit Beginn der Aufzeichnungen",
+        "tödlichen Überschwemmungen in Ecuador oder Dürren in Pazifikstaaten"
+       ],
+       "rationale": "Reports record El Niño and deadly floods and droughts in strong alarming terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Folgen von El Niño – Paraguay ruft wegen Überschwemmungen Klimanotstand aus",
+       "title_en": "Effects of El Niño – Paraguay declares climate emergency due to floods | More than 200,000 people in Paraguay must leave their homes because of severe floods",
+       "url": "https://www.srf.ch/news/international/folgen-von-el-nino-paraguay-ruft-wegen-ueberschwemmungen-klimanotstand-aus",
+       "published_at": "2026-12-23T20:08:45+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "müssen wegen schwerer Überschwemmungen ihre Häuser verlassen"
+       ],
+       "rationale": "Reports severe flooding forcing over 200,000 people from homes, an alarming event.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "CH",
+       1
+      ],
+      [
+       "NO",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNN Indonesia",
+       "country": "ID",
+       "kind": "news",
+       "lang": "id",
+       "title": "BMKG Sebut El Nino Kuat Pasti Diikuti La Nina, RI Bakal Lebih Basah",
+       "title_en": "BMKG says a strong El Nino is definitely followed by La Nina, Indonesia will be wetter | BMKG reveals a strong El Niño phenomenon is followed by La Niña. Data shows this pattern recurs, with La Niña predicted after El Niño until",
+       "url": "https://www.cnnindonesia.com/teknologi/20261215104109-641-1438955/bmkg-sebut-el-nino-kuat-pasti-diikuti-la-nina-ri-bakal-lebih-basah",
+       "published_at": "2026-12-15T03:44:37+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Data menunjukkan pola ini berulang"
+       ],
+       "rationale": "Factual explanation of El Nino and La Nina recurrence patterns.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Pesquisa indica medidas para proteger florestas plantadas dos efeitos do El Niño",
+       "title_en": "Research indicates measures to protect planted forests from the effects of El Niño",
+       "url": "https://globorural.globo.com/clima/noticia/2026/12/pesquisa-indica-medidas-para-proteger-florestas-plantadas-dos-efeitos-do-el-nino.ghtml",
+       "published_at": "2026-12-15T04:00:01+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Diferentemente das lavouras anuais, cujos ciclos permitem a renovação a cada safra"
+       ],
+       "rationale": "Research on protecting planted forests from El Niño, reported plainly.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "El Niño no impacta igual durante todo el año: un estudio detalla cuándo y dónde cambian las lluvias en Sudamérica",
+       "title_en": "El Niño does not affect the whole year equally: a study details when and where rainfall changes in South America",
+       "url": "https://www.infobae.com/america/medio-ambiente/2026/11/12/el-nino-no-impacta-igual-durante-todo-el-ano-un-estudio-detalla-cuando-y-donde-cambian-las-lluvias-en-sudamerica",
+       "published_at": "2026-12-22T16:57:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Un análisis de 75 años de registros identifica variaciones mensuales"
+       ],
+       "rationale": "Plain reporting of a climate study on rainfall patterns affecting the region.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Jacarandás fuera de temporada: cómo influyó el Súper Niño en la floración tardía",
+       "title_en": "Jacarandas out of season: how the Super El Niño influenced late flowering | Speaking with LN+, farmer Carlos Bustazo analyzed the climatic and biological reasons behind the delayed flowering of the iconic specimens of the",
+       "url": "https://www.lanacion.com.ar/sociedad/jacarandas-fuera-de-temporada-como-influyo-el-super-nino-en-la-floracion-tardia-nid12122026",
+       "published_at": "2026-12-12T13:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "analizó las razones climáticas y biológicas detrás del retraso en la floración"
+       ],
+       "rationale": "Descriptive explanation of delayed flowering linked to climate, no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       2
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "ID",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BusinessWorld",
+       "country": "PH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño devastates Chile honey industry",
+       "title_en": null,
+       "url": "https://bworldonline.com/agribusiness/2026/12/13/800679/el-nino-devastates-chile-honey-industry",
+       "published_at": "2026-12-13T12:55:14+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "devastated Chilean",
+        "El Niño have devastated"
+       ],
+       "rationale": "Strong alarmed wording about industry devastation from weather.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Tiempo",
+       "country": "CO",
+       "kind": "news",
+       "lang": "es",
+       "title": "Récords de calor en Bogotá y otras ciudades: ¿qué se puede esperar del fenómeno de El Niño en 2027?",
+       "title_en": "Heat records in Bogotá and other cities: what can be expected from the El Niño phenomenon in 2027? January would be the most critical month and the effects would reach the second half. Water supply and reservoirs are the key points",
+       "url": "https://www.eltiempo.com/vida/medio-ambiente/records-de-calor-en-bogota-y-otras-ciudades-que-se-puede-esperar-del-fenomeno-de-el-nino-en-3610493",
+       "published_at": "2026-12-19T03:25:00+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Récords de calor en Bogotá",
+        "El abastecimiento de agua y los embalses son los puntos débiles"
+       ],
+       "rationale": "Warns of El Niño heat and water shortages threatening supply in the coming months.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño threatens Ghana’s farms, water supply and food prices – Chamber of Agribusiness warns",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/el-nino-threatens-ghanas-farms-water-supply-and-food-prices-chamber-of-agribusiness-warns",
+       "published_at": "2026-12-17T19:20:20+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño threatens Ghana’s farms, water supply and food prices"
+       ],
+       "rationale": "Warns of threats to farms, water and food prices, strongly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "El Niño takes its toll on global agriculture",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/17/2026/el-nio-takes-its-toll-on-global-agriculture",
+       "published_at": "2026-12-17T15:43:01+00:00",
+       "frame": null,
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "El Niño takes its toll on global agriculture"
+       ],
+       "rationale": "Reports collapse of Peru's anchoveta season and harm to farmed fish feed.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CO",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "PH",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The New York Times",
+    "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+    "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+    "official": false
+   },
+   "items": 30,
+   "entities": [
+    "$980 million",
+    "Argentina",
+    "BMKG",
+    "Bogotá",
+    "Bolsa de Cereales de Buenos Aires",
+    "Brasil",
+    "Brasília",
+    "Brazil",
+    "CNM",
+    "Carambeí",
+    "Carlos Bustazo",
+    "Cassiano Ribeiro",
+    "Chamber of Agribusiness",
+    "Chile",
+    "Colombia",
+    "Conab",
+    "Confederação Nacional dos Municípios",
+    "Cristalândia",
+    "Ecuador",
+    "El Nino",
+    "El Niño",
+    "Embrapa",
+    "Estados Unidos",
+    "Faustino Bojie Dy III",
+    "Fernanda Machiaveli",
+    "Fiji",
+    "Ghana",
+    "Hedgepoint Global Markets",
+    "Indonesia",
+    "Karibia",
+    "LN+",
+    "La Nina",
+    "Malawi",
+    "NOAA",
+    "Paine",
+    "Pampas",
+    "Paraguay",
+    "Paraná",
+    "Peru",
+    "Philippines",
+    "Ricardo Wolter",
+    "Semiárido",
+    "Sudamérica",
+    "Super El Niño",
+    "Teuku Faisal",
+    "Tibagi",
+    "Tocantins",
+    "USDA",
+    "Uruguay",
+    "anchoveta",
+    "cevada",
+    "farinha",
+    "fécula",
+    "mandioca",
+    "região Norte"
+   ],
+   "terms": [
+    "argentina",
+    "brazil",
+    "chile",
+    "el niño",
+    "indonesia"
+   ],
+   "narrative": {
+    "id": "s-e8c55f5c07",
+    "days": 12,
+    "first": "2026-12-12",
+    "last": "2026-12-23",
+    "outlets": 13,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     }
+    ],
+    "stance": {
+     "-2": 8,
+     "-1": 11,
+     "0": 5,
+     "1": 1,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "mean": -1.04
+   }
+  },
+  {
+   "id": "s-886352a9d3",
+   "rank": 6,
+   "momentum": 0.1765,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Brazil's December IPCA-15 inflation preview rose 0.67%, with food and beverage prices up 1.34%, according to data released December 23.",
+   "track": "economic",
+   "summary": {
+    "headline": "Brazil's December IPCA-15 inflation preview rose 0.67%, with food and beverage prices up 1.34%, according to data released December 23.",
+    "track": "economic",
+    "coverage": "Both outlets are Brazilian and report the same December inflation data. g1 frames it as a list of what got pricier or cheaper in 2026, while Globo Rural stresses the weight of food in the index.",
+    "frames": [
+     {
+      "frame": "Review which foods got more expensive or cheaper over 2026",
+      "outlets": [
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Report food and beverages as nearly half of the monthly index",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Preço dos alimentos: o que ficou mais caro e o que barateou em 2026",
+       "title_en": "Food prices: what got more expensive and what got cheaper in 2026: IPCA-15 rises 0.67% in December. The Broad National Consumer Price Index (IPCA), Brazil's official inflation measure, rose 0.67% in the December preview, data released this",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/23/preco-dos-alimentos-o-que-ficou-mais-caro-e-o-que-barateou-em-2026.ghtml",
+       "published_at": "2026-12-23T13:48:54+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "o que ficou mais caro e o que barateou em 2026"
+       ],
+       "rationale": "Food price inflation coverage highlighting what became more expensive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Alimentação e bebidas responde por quase metade do IPCA-15 de dezembro",
+       "title_en": "Food and beverages account for nearly half of December's IPCA-15",
+       "url": "https://globorural.globo.com/economia/noticia/2026/12/alimentacao-e-bebidas-responde-por-quase-metade-do-ipca-15-de-dezembro.ghtml",
+       "published_at": "2026-12-23T18:06:37+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Os preços de alimentação e bebidas subiram 1,34% em dezembro"
+       ],
+       "rationale": "Factual reporting of food price index data.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Globo Rural",
+    "url": "https://globorural.globo.com/economia/noticia/2026/12/alimentacao-e-bebidas-responde-por-quase-metade-do-ipca-15-de-dezembro.ghtml",
+    "title": "Food and beverages account for nearly half of December's IPCA-15",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Brazil",
+    "IBGE",
+    "IPCA",
+    "IPCA-15"
+   ],
+   "terms": [
+    "brazil"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-d6949214d0",
+   "rank": 7,
+   "momentum": 0.1525,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Réussir reports that the rustic Nantaise cattle breed is growing in animal numbers and in breeders, supporting a local sector.",
+   "track": "economic",
+   "summary": {
+    "headline": "Réussir reports that the rustic Nantaise cattle breed is growing in animal numbers and in breeders, supporting a local sector.",
+    "track": "economic",
+    "coverage": "Only one outlet, the French trade title Réussir, covered the story. It presents the breed's revival in a positive light.",
+    "frames": [
+     {
+      "frame": "Present the breed's revival as a pastoralism-based sector taking root",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Vache nantaise : Quand le pastoralisme devient le socle d’une filière",
+       "title_en": "Nantaise cattle: When pastoralism becomes the foundation of a sector | A rustic local breed, the Nantaise is experiencing a revival, both in number of animals and number of breeders. Its",
+       "url": "https://www.reussir.fr/articles/vache-nantaise-quand-le-pastoralisme-devient-le-socle-dune-filiere",
+       "published_at": "2026-12-24T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "La nantaise connaît un renouveau"
+       ],
+       "rationale": "Reports a revival of a local cattle breed in neutral, positive terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/vache-nantaise-quand-le-pastoralisme-devient-le-socle-dune-filiere",
+    "title": "Nantaise cattle: When pastoralism becomes the foundation of a sector | A rustic local breed, the Nantaise is experiencing a revival, both in number of animals and number of breeders. Its",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "nantaise"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c2c1e781c9",
+   "rank": 8,
+   "momentum": 0.1525,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Breton importer Le Roch Distribution now distributes Chinese-made pickers, corn headers and straw choppers from Xinwanda and Gengze.",
+   "track": "economic",
+   "summary": {
+    "headline": "Breton importer Le Roch Distribution now distributes Chinese-made pickers, corn headers and straw choppers from Xinwanda and Gengze.",
+    "track": "economic",
+    "coverage": "Only one outlet, the French farming trade title Réussir, covered the story. It reports the new import line plainly.",
+    "frames": [
+     {
+      "frame": "Report the new Chinese equipment import line plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Le Roch Distribution importe des cueilleurs, des becs à maïs et des broyeurs de paille chinois",
+       "title_en": "Le Roch Distribution imports Chinese pickers, corn headers and straw choppers | The Breton importer Paul Le Roch now distributes equipment from Chinese manufacturers Xinwanda and Gengze.",
+       "url": "https://www.reussir.fr/articles/le-roch-distribution-importe-des-cueilleurs-des-becs-mais-et-des-broyeurs-de-paille",
+       "published_at": "2026-12-24T04:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "distribue désormais des matériels des constructeurs chinois"
+       ],
+       "rationale": "Plain report of an equipment importer adding Chinese suppliers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/le-roch-distribution-importe-des-cueilleurs-des-becs-mais-et-des-broyeurs-de-paille",
+    "title": "Le Roch Distribution imports Chinese pickers, corn headers and straw choppers | The Breton importer Paul Le Roch now distributes equipment from Chinese manufacturers Xinwanda and Gengze.",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Gengze",
+    "Le Roch Distribution",
+    "Paul Le Roch",
+    "Xinwanda"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-fd18e9ab88",
+   "rank": 9,
+   "momentum": 0.1517,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Indonesia reaches a new arrangement for Tesso Nilo that splits land between farmers and forest habitat for elephants",
+   "track": "political",
+   "summary": {
+    "headline": "Indonesia reaches a new arrangement for Tesso Nilo that splits land between farmers and forest habitat for elephants",
+    "track": "political",
+    "coverage": "Only one outlet, Antara in Indonesia, covered the story. It reports the arrangement plainly, with land for farmers and forest for elephants.",
+    "frames": [
+     {
+      "frame": "Report the land-sharing deal plainly, as farmers and elephants each getting land",
+      "outlets": [
+       "Antara"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Antara",
+       "country": "ID",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tesso Nilo's new deal: land for farmers, forest for elephants",
+       "title_en": null,
+       "url": "https://en.antaranews.com/news/451274/tesso-nilos-new-deal-land-for-farmers-forest-for-elephants",
+       "published_at": "2026-12-24T03:42:45+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "split into"
+       ],
+       "rationale": "Descriptive report on a land and wildlife agreement.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ID",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Antara",
+    "url": "https://en.antaranews.com/news/451274/tesso-nilos-new-deal-land-for-farmers-forest-for-elephants",
+    "title": "Tesso Nilo's new deal: land for farmers, forest for elephants",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Tesso Nilo"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f4c23eaf74",
+   "rank": 10,
+   "momentum": 0.1503,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Sugarcane prices have been lowered across Pakistan, according to a Dawn piece on sugar politics.",
+   "track": "political",
+   "summary": {
+    "headline": "Sugarcane prices have been lowered across Pakistan, according to a Dawn piece on sugar politics.",
+    "track": "political",
+    "coverage": "Only Dawn in Pakistan covered the story. It frames the lower cane prices as favouring mill owners.",
+    "frames": [
+     {
+      "frame": "Frame the lower cane prices as a policy that favours mill owners",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sugar politics",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2053373/sugar-politics",
+       "published_at": "2026-12-24T03:14:48+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Sugarcane prices have been lowered across the country to suit mill owners"
+       ],
+       "rationale": "Critiques policy as favouring mill owners over growers.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2053373/sugar-politics",
+    "title": "Sugar politics",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Rs425",
+    "Rs500",
+    "Sindh"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f38e296165",
+   "rank": 11,
+   "momentum": 0.1496,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agrarheute warns that storms can push wood-stove smoke back into living rooms and advises against opening one window.",
+   "track": "technical",
+   "summary": {
+    "headline": "Agrarheute warns that storms can push wood-stove smoke back into living rooms and advises against opening one window.",
+    "track": "technical",
+    "coverage": "Only one outlet, the German farming outlet agrarheute, covered the story. It frames it as practical household safety advice for wood heating in stormy weather.",
+    "frames": [
+     {
+      "frame": "Give practical safety advice on wood heating during storms",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Sturm drückt Kaminrauch ins Wohnzimmer - Öffnen Sie niemals dieses Fenster",
+       "title_en": "Storm pushes chimney smoke into the living room - never open this window",
+       "url": "https://www.agrarheute.com/energie/sturm-drueckt-kaminrauch-ins-wohnzimmer-oeffnen-niemals-fenster-644691",
+       "published_at": "2026-12-24T03:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Bei stürmischem Wetter kann das Heizen mit Holz zum Problem werden"
+       ],
+       "rationale": "Practical advice about wood heating smoke, neutral.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/energie/sturm-drueckt-kaminrauch-ins-wohnzimmer-oeffnen-niemals-fenster-644691",
+    "title": "Storm pushes chimney smoke into the living room - never open this window",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-dabc99f9e5",
+   "rank": 12,
+   "momentum": 0.1496,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A farmer who leased land for a wind park is asked to give up his farmstead",
+   "track": "economic",
+   "summary": {
+    "headline": "A farmer who leased land for a wind park is asked to give up his farmstead",
+    "track": "economic",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It reports the case plainly.",
+    "frames": [
+     {
+      "frame": "Report the farmer's lease and demand to leave plainly",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Landwirt verpachtet Land für Windpark: Landwirt soll Hofstelle für Windpark verlassen",
+       "title_en": "Farmer leases land for wind park: Farmer must leave farmstead for wind park",
+       "url": "https://www.agrarheute.com/management/recht/landwirt-verpachtet-land-fuer-windpark-landwirt-hofstelle-fuer-windpark-verlassen-644746",
+       "published_at": "2026-12-24T03:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Er soll die Hofstelle aufgeben."
+       ],
+       "rationale": "Neutral report of a lease clause for a wind park.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/management/recht/landwirt-verpachtet-land-fuer-windpark-landwirt-hofstelle-fuer-windpark-verlassen-644746",
+    "title": "Farmer leases land for wind park: Farmer must leave farmstead for wind park",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Windpark"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 27.146,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 29,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+    "first": "2026-12-12",
+    "last": "2026-12-23",
+    "days": 12,
+    "covered": 11,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 13,
+    "countries": 10,
+    "mean": -1.04,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 8,
+     "-1": 11,
+     "0": 5,
+     "1": 1,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-07",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 218.43,
+    "change_pct": 3.7,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 207.87
+     },
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 388.91,
+    "change_pct": -4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 425.4
+     },
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 361.33,
+    "change_pct": 2.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 310.12
+     },
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.46,
+   "technical": 0.0,
+   "political": -0.5,
+   "economic": -0.36
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-24",
+  "outlets": 16,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -1.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": -0.67,
+     "technical": null,
+     "political": -0.67,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-24",
+  "at": "2026-12-25T05:41:55+00:00"
+ }
+}

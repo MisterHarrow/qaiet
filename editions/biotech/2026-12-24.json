@@ -1,0 +1,4906 @@
+{
+ "generated_at": "2026-12-24T05:43:00+00:00",
+ "desk": "biotech",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Kenya declared its Ebola outbreak over after 42 days without new cases, while flu and Covid rose in France and across Europe, and China reported three MERS cases.",
+ "terms": [
+  {
+   "key": "kenya",
+   "label": "Kenya",
+   "outlets": 10,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 7,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 6,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "ebola",
+   "label": "Ebola",
+   "outlets": 6,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "fda",
+   "label": "FDA",
+   "outlets": 5,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "who",
+   "label": "WHO",
+   "outlets": 5,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "covid-19",
+   "label": "Covid-19",
+   "outlets": 4,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 4,
+   "size": 3
+  },
+  {
+   "key": "korea",
+   "label": "Korea",
+   "outlets": 4,
+   "size": 3,
+   "stories": 2
+  },
+  {
+   "key": "pfizer",
+   "label": "Pfizer",
+   "outlets": 4,
+   "size": 3,
+   "stories": 1
+  },
+  {
+   "key": "astrazeneca",
+   "label": "AstraZeneca",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "cdc",
+   "label": "CDC",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "democratic republic of congo",
+   "label": "Democratic Republic of Congo",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "dr congo",
+   "label": "DR Congo",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "mers",
+   "label": "MERS",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "roche",
+   "label": "Roche",
+   "outlets": 3,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-be45af777f",
+   "rank": 1,
+   "momentum": 0.3456,
+   "features": {
+    "outlets": 11,
+    "countries": 10,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Kenya's Health Ministry declared its Ebola outbreak over after 42 days without new cases.",
+   "track": "technical",
+   "summary": {
+    "headline": "Kenya's Health Ministry declared its Ebola outbreak over after 42 days without new cases.",
+    "track": "technical",
+    "coverage": "Outlets split between the outbreak in Congo and Kenya's end-of-outbreak declaration. African and wire-style outlets stress deaths and fatality rates, while later outlets in Europe, the US and India report Kenya's all-clear.",
+    "frames": [
+     {
+      "frame": "Report Kenya's end of outbreak declaration plainly",
+      "outlets": [
+       "Deutsche Welle",
+       "g1 (Globo)",
+       "Observador",
+       "The Hill",
+       "Nairametrics",
+       "France 24",
+       "The Hindu"
+      ]
+     },
+     {
+      "frame": "Stress rising case counts and deaths in Congo",
+      "outlets": [
+       "Premium Times",
+       "Neue Zürcher Zeitung",
+       "MyJoyOnline",
+       "Anadolu Agency",
+       "SRF",
+       "TASS"
+      ]
+     },
+     {
+      "frame": "Focus on conflict hampering the response and the WHO chief's visit",
+      "outlets": [
+       "Al Jazeera",
+       "The Korea Herald",
+       "Asharq Al-Awsat (English)",
+       "Free Malaysia Today",
+       "Breitbart",
+       "Semafor"
+      ]
+     },
+     {
+      "frame": "Describe panic as Ebola nears a large city, and the field response",
+      "outlets": [
+       "BusinessDay",
+       "BBC News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 9,
+      "-1": 4,
+      "0": 11,
+      "1": 0,
+      "2": 0,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 11,
+   "countries": 10,
+   "stance": {
+    "-2": 9,
+    "-1": 4,
+    "0": 11,
+    "1": 0,
+    "2": 0,
+    "unclear": 5,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 6,
+    "-1": 5,
+    "0": 7,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola has killed more than half of those infected in DR Congo, data shows",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/africa/ebola-has-killed-more-than-half-of-those-infected-in-dr-congo-data-shows/4163290",
+       "published_at": "2026-12-17T23:03:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola has killed more than half of those infected"
+       ],
+       "rationale": "Reports case and death counts plainly, though the outbreak itself is grim.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "In Congo, Ebola inches close to a mega city sparking panic and desperation",
+       "title_en": null,
+       "url": "https://businessday.ng/africa/article/in-congo-ebola-inches-close-to-a-mega-city-sparking-panic-and-desperation",
+       "published_at": "2026-12-17T20:03:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "sparking panic and desperation",
+        "Ebola has marched across"
+       ],
+       "rationale": "Alarming framing of an Ebola outbreak approaching a city.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fatality rate in Congo’s Ebola outbreak reaches 50%",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/fatality-rate-in-congos-ebola-outbreak-reaches-50",
+       "published_at": "2026-12-16T05:02:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Half of all confirmed Ebola patients",
+        "have died"
+       ],
+       "rationale": "Reports a rising Ebola fatality rate, presented as alarming outbreak data.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "DIE NEUESTEN ENTWICKLUNGEN - Ebola-Ausbruch in Zentralafrika: Keine Krankheitsfälle mehr in Kenia – Lage in Kongo-Kinshasa bleibt kritisch",
+       "title_en": "THE LATEST DEVELOPMENTS - Ebola outbreak in Central Africa: Half of all confirmed patients in Congo have died | The World Health Organization (WHO) has declared a health emergency. Infection numbers continue to rise. The most important answers on the",
+       "url": "https://www.nzz.ch/wissenschaft/ebola-ausbruch-in-zentralafrika-mehr-als-300-ebola-tote-in-kongo-erster-fall-in-frankreich-nachgewiesen-ld.10007509",
+       "published_at": "2026-12-15T15:34:29+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Die Hälfte aller bestätigten Patienten in Kongo ist verstorben",
+        "steigen weiterhin an"
+       ],
+       "rationale": "Alarmed coverage of a deadly Ebola outbreak with rising infections.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Premium Times",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries",
+       "title_en": null,
+       "url": "https://www.premiumtimesng.com/health/health-news/932638-ebola-cases-surpass-13000-deaths-hit-6602-across-five-countries.html",
+       "published_at": "2026-12-15T14:04:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Ebola: Cases surpass 13,000, deaths hit 6,602 across five countries"
+       ],
+       "rationale": "Reports a major outbreak with rising toll, alarming in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Conflict worsens Ebola outbreak in DR Congo",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/22/2026/conflict-worsens-ebola-outbreak-in-dr-congo",
+       "published_at": "2026-12-22T23:20:27+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "cannot be contained until new vaccines are developed"
+       ],
+       "rationale": "Alarming warning that the outbreak may not be contained without new vaccines.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "SRF",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "Sieben Monate nach Ausbruch – Fast 7000 Ebola-Tote in Kongo-Kinshasa",
+       "title_en": "Seven months after outbreak: nearly 7,000 Ebola dead in Congo-Kinshasa",
+       "url": "https://www.srf.ch/news/international/sieben-monate-nach-ausbruch-fast-7000-ebola-tote-in-kongo-kinshasa",
+       "published_at": "2026-12-18T20:08:45+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Tausende Menschen sind seit Beginn des Ausbruchs",
+        "Ein Ende ist nicht in Sicht."
+       ],
+       "rationale": "Reports a deadly outbreak with an alarmed tone about no end in sight.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Confirmed Ebola cases in DR Congo exceed 13,500 — Health Ministry",
+       "title_en": null,
+       "url": "https://tass.com/society/2238611",
+       "published_at": "2026-12-21T06:16:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Confirmed Ebola cases in DR Congo exceed 13,500"
+       ],
+       "rationale": "Reports a large outbreak count plainly, with the scale implying severe alarm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CH",
+       2
+      ],
+      [
+       "NG",
+       2
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "RU",
+       1
+      ],
+      [
+       "TR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO Chief Visits DR Congo Town Stricken by Ebola and Attacks",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5354835",
+       "published_at": "2026-12-20T11:48:49+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Town Stricken by Ebola and Attacks"
+       ],
+       "rationale": "Reports the WHO visit to an outbreak zone with a worrying setting.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO chief visits DR Congo town stricken by Ebola and attacks",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/world/2026/12/20/who-chief-visits-dr-congo-town-stricken-by-ebola-and-attacks",
+       "published_at": "2026-12-20T11:56:19+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "a hotspot of the virus that has killed 6,800 people"
+       ],
+       "rationale": "Factual outbreak report whose death toll conveys concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Quênia declara o fim do surto de Ebola após contagem regressiva de 42 dias",
+       "title_en": "Kenya declares end of Ebola outbreak after 42-day countdown | Protesters take part in a protest against a US-backed Ebola quarantine plan that would set up a 50-bed centre at a Kenya Air Force base,",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/23/quenia-declara-o-fim-do-surto-de-ebola-apos-contagem-regressiva-de-42-dias.ghtml",
+       "published_at": "2026-12-23T06:43:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Manifestantes participam de um protesto contra um plano de quarentena"
+       ],
+       "rationale": "Reports the end of the outbreak alongside protests against a US-backed quarantine plan.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BBC News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Inside the fight to stop Ebola spreading in DR Congo",
+       "title_en": null,
+       "url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no",
+       "published_at": "2026-12-22T07:35:32+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "has been helping tackle the outbreak of the virus"
+       ],
+       "rationale": "Plain reporting on outbreak response work.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "DR Congo Launches Ebola Vaccine Trial as W.H.O. Chief Warns Armed Conflict Hurting Response",
+       "title_en": null,
+       "url": "https://www.breitbart.com/africa/2026/12/21/dr-congo-launches-ebola-vaccine-trial-as-w-h-o-chief-warns-armed-conflict-hurting-response",
+       "published_at": "2026-12-21T19:11:53+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Officials in the Democratic Republic of the Congo launched a vaccine trial"
+       ],
+       "rationale": "Plain report of a vaccine trial launch amid an outbreak.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Deutsche Welle",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya: Ebola outbreak over, says Health Ministry",
+       "title_en": null,
+       "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+       "published_at": "2026-12-23T06:32:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "The countdown to Ebola-free status began",
+        "the outbreak continues in DR Congo"
+       ],
+       "rationale": "Outbreak end reported plainly with note that the outbreak continues elsewhere.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO's chief arrives in eastern Congo",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10975074",
+       "published_at": "2026-12-20T04:48:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Congo’s Ebola outbreak is under control in areas spared by violence"
+       ],
+       "rationale": "Reports the WHO chief's remarks on outbreak status plainly without judging.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Observador",
+       "country": "PT",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Quénia declara fim da primeira epidemia de Ébola",
+       "title_en": "Kenya declares end of first Ebola epidemic",
+       "url": "https://observador.pt/2026/12/23/quenia-declara-fim-da-primeira-epidemia-de-ebola",
+       "published_at": "2026-12-23T09:39:11+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Kenya declares end of first Ebola epidemic"
+       ],
+       "rationale": "Plain reporting of an outbreak ending with statistics stated without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya officially Ebola-free: health ministry",
+       "title_en": null,
+       "url": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
+       "published_at": "2026-12-24T05:03:48+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "recorded its first-ever case of Ebola on October 6"
+       ],
+       "rationale": "Plain factual reporting of the official Ebola-free status.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "PT",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO chief urges end to conflict complicating Congo’s bid to beat Ebola",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/18/who-chief-urges-end-to-conflict-complicating-congos-bid-to-beat-ebola",
+       "published_at": "2026-12-18T15:33:47+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Attacks on health centres and displacement hinder efforts",
+        "has killed more than 6,600 people"
+       ],
+       "rationale": "Reports conflict hindering Ebola response with a worried but factual tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "France 24",
+       "country": "FR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya declares end of Ebola outbreak after 42 days without new case",
+       "title_en": null,
+       "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case",
+       "published_at": "2026-12-23T13:44:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plain reporting of a measles outbreak and quarantine measures.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya declares end to Ebola outbreak after 42 days without new cases",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/23/kenya-declares-end-to-ebola-outbreak-after-42-days-without-new-cases",
+       "published_at": "2026-12-23T11:37:15+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "Kenya declares end to Ebola outbreak"
+       ],
+       "rationale": "Reports an outbreak ending plainly, a positive but factual event.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kenya declared Ebola-free after 42 days with no new infections",
+       "title_en": null,
+       "url": "https://thehill.com/policy/international/kenya-declared-ebola-free",
+       "published_at": "2026-12-23T09:41:48+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Personal account of harm from waiting lists expresses strong distress about access.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/africa/kenya-declares-end-to-ebola-outbreak-after-42-days/4168243",
+    "title": "Kenya declares end to Ebola outbreak after 42 days",
+    "official": false
+   },
+   "items": 29,
+   "entities": [
+    "Africa CDC",
+    "Alemanha",
+    "Basileia",
+    "Bunia",
+    "Cantine",
+    "Congo",
+    "DR Congo",
+    "DRC",
+    "Democratic Republic of Congo",
+    "Democratic Republic of the Congo",
+    "EU",
+    "Ebola",
+    "Ebola Bundibugyo",
+    "França",
+    "Geraldine O'Hara",
+    "Health Ministry",
+    "Ituri Province",
+    "Kenya",
+    "Kenya Air Force",
+    "Kongo",
+    "Kongo-Kinshasa",
+    "Mabalako",
+    "NHS",
+    "Nairametrics",
+    "Nigeria",
+    "North Kivu",
+    "Premium Times Nigeria",
+    "Suíça",
+    "Tedros",
+    "Tedros Adhanom Ghebreyesus",
+    "Uganda",
+    "United States",
+    "W.H.O.",
+    "WHO",
+    "World Health Organization"
+   ],
+   "terms": [
+    "democratic republic of congo",
+    "dr congo",
+    "ebola",
+    "kenya",
+    "us",
+    "who"
+   ],
+   "narrative": {
+    "id": "s-be45af777f",
+    "days": 10,
+    "first": "2026-12-15",
+    "last": "2026-12-24",
+    "outlets": 21,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 10,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ],
+    "stance": {
+     "-2": 9,
+     "-1": 4,
+     "0": 11,
+     "1": 0,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "mean": -0.92
+   }
+  },
+  {
+   "id": "s-a05baeefa9",
+   "rank": 2,
+   "momentum": 0.25,
+   "features": {
+    "outlets": 5,
+    "countries": 5,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Health authorities report rising flu, Covid-19 and bronchiolitis circulation in France in the week of Dec. 14-20",
+   "track": "technical",
+   "summary": {
+    "headline": "Health authorities report rising flu, Covid-19 and bronchiolitis circulation in France in the week of Dec. 14-20",
+    "track": "technical",
+    "coverage": "Outlets in Italy, Poland, France and Turkey cover respiratory viruses circulating together, with Rzeczpospolita and franceinfo using alarmed wording. BusinessDay and Free Malaysia Today report WHO advice on Covid vaccines, and ABC News covers a new variant.",
+    "frames": [
+     {
+      "frame": "Report overlapping flu, Covid and bronchiolitis waves, some with alarm",
+      "outlets": [
+       "ANSA",
+       "Rzeczpospolita",
+       "franceinfo",
+       "Anadolu Agency"
+      ]
+     },
+     {
+      "frame": "Report WHO advice on Covid vaccination",
+      "outlets": [
+       "BusinessDay",
+       "Free Malaysia Today"
+      ]
+     },
+     {
+      "frame": "Describe a new variant as slightly more transmissible, with no cause for alarm",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 2,
+      "1": 1,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 5,
+   "countries": 5,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 1,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "La circulation de la grippe, du Covid-19 et de la bronchiolite continue de s'intensifier avant les fêtes, à des niveaux similaires qu'en 2025",
+       "title_en": "Flu, Covid-19 and bronchiolitis circulation continues to intensify before the holidays, at levels similar to 2025",
+       "url": "https://www.franceinfo.fr/sante/maladie/grippe/la-grippe-le-covid-19-et-la-bronchiolite-continuent-de-monter-avant-les-fetes-a-des-niveaux-similaires-qu-en-2025_8340983.html",
+       "published_at": "2026-12-23T07:31:17+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "une triple épidémie sévère en France",
+        "les trois virus circulent de nouveau en parallèle"
+       ],
+       "rationale": "Describes seasonal virus circulation with a note of concern about renewed spread.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "„Jesteśmy w okresie syndemii”. COVID i grypa uderzają jednocześnie",
+       "title_en": "\"We are in a period of syndemic.\" COVID and flu hit at the same time",
+       "url": "https://www.rp.pl/spoleczenstwo/art45668021-jestesmy-w-okresie-syndemii-covid-i-grypa-uderzaja-jednoczesnie",
+       "published_at": "2026-12-21T13:30:03+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Jesteśmy w okresie syndemii",
+        "COVID i grypa uderzają jednocześnie"
+       ],
+       "rationale": "Alarmed framing of simultaneous COVID and flu waves as a syndemic.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ],
+      [
+       "PL",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "New COVID variant 'a little more transmissable'",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336",
+       "published_at": "2026-12-24T04:41:27+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "there is no need to be alarmed"
+       ],
+       "rationale": "Reports case data and authorities' reassurance without amplifying concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ANSA",
+       "country": "IT",
+       "kind": "news",
+       "lang": "it",
+       "title": "L'infettivologo: 'L'influenza circola insieme alla variante canadese del Covid'",
+       "title_en": "Infectious disease expert: 'Influenza circulates together with the Canadian variant of Covid'",
+       "url": "https://www.ansa.it/canale_saluteebenessere/notizie/medicina/2026/12/20/influenza-infettivologo-circola-insieme-a-variante-canadese-del-covid_c4fb343a-68ed-4087-80e7-aec060bb8241.html",
+       "published_at": "2026-12-20T10:38:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Casi nella norma, ma situazione complessa per diversi ceppi"
+       ],
+       "rationale": "Expert describes case numbers as within the norm while noting a complex situation, a balanced factual account.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "IT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Flu, COVID-19, bronchiolitis cases rise in France in week of Dec. 14-20",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/health/flu-covid-19-bronchiolitis-cases-rise-in-france-in-week-of-dec-14-20/4168818",
+       "published_at": "2026-12-23T14:01:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Factual surveillance report of a polio case count.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Consider routine COVID-19 vaccination, WHO urges countries",
+       "title_en": null,
+       "url": "https://businessday.ng/health/article/consider-routine-covid-19-vaccination-who-urges-countries",
+       "published_at": "2026-12-23T14:07:32+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plain report of a community support centre opening, no evaluative framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO says Covid jabs still effective",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/24/who-says-covid-jabs-still-effective",
+       "published_at": "2026-12-23T21:17:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports a fatal MERS case with reassurance that spread risk is low, a mildly worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MY",
+       1
+      ],
+      [
+       "NG",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/health/flu-covid-19-infections-rise-across-europe-ahead-of-holidays/4169253",
+    "title": "Flu, COVID-19 infections rise across Europe ahead of holidays",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Arabian Peninsula",
+    "Ashale Botwe",
+    "Bajaur",
+    "COVID",
+    "COVID-19",
+    "China",
+    "Church of Pentecost",
+    "Covid",
+    "Covid-19",
+    "Daewoong Pharmaceutical",
+    "France",
+    "Greater Accra",
+    "KDCA",
+    "Khyber Pakhtunkhwa",
+    "Liguria",
+    "MERS",
+    "NACOC",
+    "Nabota",
+    "Nicolò",
+    "Pakistan",
+    "Park Seong-soo",
+    "Paweł Grzesiowski",
+    "Polska",
+    "Rezza",
+    "San Raffaele Milano",
+    "Tali Union Council",
+    "bronchiolitis",
+    "flu",
+    "influenza"
+   ],
+   "terms": [
+    "china",
+    "covid-19",
+    "mers"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-81f55419da",
+   "rank": 3,
+   "momentum": 0.2237,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Flu and covid infections rose across Europe ahead of Christmas, with Spain's flu cases nearly doubling.",
+   "track": "technical",
+   "summary": {
+    "headline": "Flu and covid infections rose across Europe ahead of Christmas, with Spain's flu cases nearly doubling.",
+    "track": "technical",
+    "coverage": "Coverage is mostly plain reporting on rising infections before Christmas. Swedish outlets give holiday advice, while Spanish and Turkish outlets report Spain's flu figures and Danish DR notes missing updated data.",
+    "frames": [
+     {
+      "frame": "Give practical advice on infections for Christmas gatherings",
+      "outlets": [
+       "Dagens Nyheter",
+       "Svenska Dagbladet"
+      ]
+     },
+     {
+      "frame": "Report rising Spanish flu figures and hospitalizations",
+      "outlets": [
+       "Anadolu Agency",
+       "El País"
+      ]
+     },
+     {
+      "frame": "Note that no updated flu figures will appear before Christmas Eve",
+      "outlets": [
+       "DR"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 6,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 6,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/health/flu-incidence-nearly-doubles-in-spain-ahead-of-christmas/4169025",
+       "published_at": "2026-12-23T17:23:51+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Hospitalization rate more than doubles as infections rise"
+       ],
+       "rationale": "Plain reporting of flu incidence figures in Spain.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dagens Nyheter",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Flera smittor i jul – så småsjuk kan du vara på firandet",
+       "title_en": "Several infections at Christmas: how sick can you be at the celebrations?",
+       "url": "https://www.dn.se/sverige/flera-smittor-i-jul-sa-smasjuk-kan-du-vara-pa-firandet",
+       "published_at": "2026-12-21T11:44:30+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Flera virus är i omlopp just nu"
+       ],
+       "rationale": "Neutral health advice about circulating viruses during the holidays.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "DR",
+       "country": "DK",
+       "kind": "news",
+       "lang": "da",
+       "title": "Ingen opdaterede influenzatal op til juleaften",
+       "title_en": "No updated influenza figures until Christmas Eve",
+       "url": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
+       "published_at": "2026-12-23T12:05:13+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Ingen opdaterede influenzatal op til juleaften"
+       ],
+       "rationale": "Neutral notice that data updates are delayed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "La gripe crece a las puertas de las Navidades y las comunidades esperan alcanzar el pico de casos entre Año Nuevo y Reyes",
+       "title_en": "Flu grows ahead of Christmas and communities hope to reach the peak of cases between New Year and Epiphany | Experts call on people in risk groups who have not yet been vaccinated to do so. Immunization has dropped three points this season among those over 60",
+       "url": "https://elpais.com/sociedad/2026-12-24/la-gripe-crece-a-las-puertas-de-las-navidades-y-las-comunidades-esperan-alcanzar-el-pico-de-casos-entre-ano-nuevo-y-reyes.html",
+       "published_at": "2026-12-24T04:30:01+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Experts call on people in risk groups who have not yet been…"
+       ],
+       "rationale": "Descriptive flu season reporting with a public health call to vaccinate.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Svenska Dagbladet",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Covid och influensa – så ska du tänka på julafton",
+       "title_en": "Covid and influenza – what to keep in mind on Christmas Eve",
+       "url": "https://www.svd.se/a/Oy3qoq/covid-och-influensa-sa-ska-du-tanka-pa-julafton",
+       "published_at": "2026-12-21T15:50:53+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Smittspridningen av influensa och covid-19 ökar inför jul"
+       ],
+       "rationale": "Plain public health reporting on infection trends.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       2
+      ],
+      [
+       "DK",
+       1
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/health/flu-incidence-nearly-doubles-in-spain-ahead-of-christmas/4169025",
+    "title": "Flu incidence nearly doubles in Spain ahead of Christmas",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Immunization",
+    "Magnus Gisslén",
+    "Spain",
+    "Sverige",
+    "covid-19",
+    "influensa",
+    "influenza"
+   ],
+   "terms": [
+    "covid-19"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-32feb77321",
+   "rank": 4,
+   "momentum": 0.1884,
+   "features": {
+    "outlets": 4,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China told the WHO it confirmed three MERS cases in Urumqi, including one death, its first since 2015.",
+   "track": "technical",
+   "summary": {
+    "headline": "China told the WHO it confirmed three MERS cases in Urumqi, including one death, its first since 2015.",
+    "track": "technical",
+    "coverage": "Most outlets report the three cases and one death plainly, with the first-since-2015 angle. A group of mostly US and European outlets stress that the source is unexplained, and some Asian and South American outlets give expert risk assessments or local responses.",
+    "frames": [
+     {
+      "frame": "Report the three cases, one death and WHO notification plainly",
+      "outlets": [
+       "Exame",
+       "Libération",
+       "franceinfo",
+       "ORF",
+       "Infobae",
+       "NDTV India",
+       "Al Jazeera",
+       "MyJoyOnline",
+       "La Tercera",
+       "Dawn",
+       "The Hill",
+       "New York Post",
+       "Taipei Times",
+       "Free Malaysia Today",
+       "Rzeczpospolita",
+       "The Hindu",
+       "Asharq Al-Awsat (English)",
+       "Gulf News",
+       "The Washington Post",
+       "Helsingin Sanomat"
+      ]
+     },
+     {
+      "frame": "Stress the unexplained source and mysterious, possibly undetected spread",
+      "outlets": [
+       "Bloomberg",
+       "El País",
+       "Frankfurter Allgemeine",
+       "Fox News",
+       "BBC News",
+       "El Financiero",
+       "Folha de S.Paulo"
+      ]
+     },
+     {
+      "frame": "Present expert views that the risk is low and spread unlikely",
+      "outlets": [
+       "The Korea Times",
+       "Daily Maverick",
+       "La Nación",
+       "ABC News (Australia)",
+       "Anadolu Agency"
+      ]
+     },
+     {
+      "frame": "Frame the return as an alert or a trigger for response",
+      "outlets": [
+       "The New York Times",
+       "Korea Biomedical Review",
+       "Breitbart"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 15,
+      "0": 19,
+      "1": 0,
+      "2": 0,
+      "unclear": 2,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 3,
+   "stance": {
+    "-2": 2,
+    "-1": 18,
+    "0": 19,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 16,
+    "0": 18,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "¿Otra vez tú, China? OMS investiga misteriosos casos de un coronavirus mortal que provoca MERS",
+       "title_en": "Him again, China? WHO investigates mysterious cases of a deadly coronavirus causing MERS | The coronavirus that causes MERS has killed more than a third of known infected people since it was identified in 2012. No authorized vaccines exist against it",
+       "url": "https://www.elfinanciero.com.mx/salud/2026/12/21/oms-investiga-misteriosos-contagios-de-mers-en-china",
+       "published_at": "2026-12-21T18:11:33+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Otra vez tú, China?",
+        "ha provocado la muerte de más de un tercio"
+       ],
+       "rationale": "Alarmist framing with high fatality and no approved vaccines stressed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+       "published_at": "2026-12-21T09:46:24+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China on Alert After the Return of a Coronavirus"
+       ],
+       "rationale": "Alarmed framing of a returning virus with a death and extensive contact tracing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "MX",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Anadolu Agency",
+       "country": "TR",
+       "kind": "news",
+       "lang": "en",
+       "title": "EXPLAINER – What is MERS, the deadly virus detected again in China?",
+       "title_en": null,
+       "url": "https://www.aa.com.tr/en/asia-pacific/explainer-what-is-mers-the-deadly-virus-detected-again-in-china/4165895",
+       "published_at": "2026-12-21T11:20:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "the deadly virus detected again in China",
+        "fatality rate around 37%"
+       ],
+       "rationale": "Explainer that stresses the deadliness of MERS with a high fatality rate.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "China Tells WHO of First MERS Cases since 2015, Including Death",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5355085",
+       "published_at": "2026-12-21T06:11:48+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "First MERS Cases since 2015, Including Death"
+       ],
+       "rationale": "Plain report of MERS cases and a death reported to WHO.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "BBC News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Source of Mers virus cases in China remains unexplained",
+       "title_en": null,
+       "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
+       "published_at": "2026-12-22T18:28:47+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "No link between the people infected has been identified",
+        "needs to be managed carefully"
+       ],
+       "rationale": "Plain report of an unexplained outbreak with a cautious note.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "WHO Investigates Mystery MERS Coronavirus Cases in China’s Xinjiang Region",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-21/who-investigates-mystery-mers-coronavirus-cases-in-china-s-xinjiang-region",
+       "published_at": "2026-12-21T09:29:02+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "raising the possibility that the pathogen is spreading undetected"
+       ],
+       "rationale": "Reports an investigation into MERS cases with concern about undetected spread.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Electronic Times (etnews)",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "“중동 간 적도, 낙타 접촉도 없는데”…중국서 '메르스' 11년 만에 발생",
+       "title_en": "\"No contact with camels, no travel to Middle East\": MERS case reported in China for first time in 11 years",
+       "url": "https://www.etnews.com/20261223000368",
+       "published_at": "2026-12-23T07:45:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "중국서 '메르스' 11년 만에 발생",
+        "보건당국이 정확한 감염 경로를 조사하고 있다"
+       ],
+       "rationale": "Disease case reported plainly, with a worried undertone about unknown transmission.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "MERS-Virus: MERS-Fälle in China geben Rätsel auf",
+       "title_en": "MERS virus: MERS cases in China puzzle experts | China reports three cases of the respiratory disease MERS, one patient has died. The pathogen is normally transmitted by dromedary camels. Where the infected people were infected, however, is",
+       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/drei-mers-faelle-in-china-raetselhafte-infektionswege-accg-201795289.html",
+       "published_at": "2026-12-21T12:52:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "MERS-Fälle in China geben Rätsel auf"
+       ],
+       "rationale": "Reports MERS cases with a puzzling unknown source, a mildly worried tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Free Malaysia Today",
+       "country": "MY",
+       "kind": "news",
+       "lang": "en",
+       "title": "China reports first MERS cases since 2015, with 1 death",
+       "title_en": null,
+       "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/18/china-confirms-first-mers-cases-since-2015-with-one-death",
+       "published_at": "2026-12-18T12:29:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "were confirmed to have Middle East respiratory syndrome"
+       ],
+       "rationale": "Reports confirmed MERS cases and a death plainly, with a worried undertone from the outbreak news.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "O que se sabe sobre os misteriosos novos casos de coronavírus na China",
+       "title_en": "What is known about the mysterious new coronavirus cases in China",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/o-que-se-sabe-sobre-os-misteriosos-novos-casos-de-coronavirus-na-china.shtml",
+       "published_at": "2026-12-23T02:15:00+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "O que se sabe sobre os misteriosos novos casos de coronavírus",
+        "um coronavírus letal"
+       ],
+       "rationale": "Frames new cases as mysterious and deadly, a worried tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Fox News",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
+       "title_en": null,
+       "url": "https://www.foxnews.com/health/deadly-coronavirus-relative-surfaces-china-no-clear-link-between-patients",
+       "published_at": "2026-12-22T17:02:38+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "with one death and no source",
+        "the virus rarely spreads between people"
+       ],
+       "rationale": "Reports a MERS outbreak with unknown source; the worry is mild and tied to WHO assessment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "China reports first MERS cases since 2015, including one death",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/asia/china-reports-first-mers-cases-since-2015-including-one-death-1.500791121",
+       "published_at": "2026-12-21T07:11:48+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China reports first MERS cases since 2015, including one death"
+       ],
+       "rationale": "Plain report of a disease event, with the death noted as a concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Helsingin Sanomat",
+       "country": "FI",
+       "kind": "news",
+       "lang": "fi",
+       "title": "Korona­virukset | Kiinassa todettu kolme mers-tartuntaa",
+       "title_en": "Coronaviruses | Three MERS infections confirmed in China",
+       "url": "https://www.hs.fi/maailma/art-2000012496061.html",
+       "published_at": "2026-12-22T03:18:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Kiinassa todettu kolme mers-tartuntaa",
+        "Yksi sairastuneista on kuollut"
+       ],
+       "rationale": "Reports confirmed infections and a death plainly, with mild concern implied by the outcome.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korea tightens quarantine measures after China reports 3 MERS cases, 1 death",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34270",
+       "published_at": "2026-12-21T17:15:09+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "tightened quarantine measures after three cases"
+       ],
+       "rationale": "Reports tightened quarantine in response to MERS cases, mildly alarmed.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Neue Zürcher Zeitung",
+       "country": "CH",
+       "kind": "news",
+       "lang": "de",
+       "title": "In Nordchina werden drei Fälle einer Mers-Infektion entdeckt. Das weckt Sorgen, denn der Erreger ist ein Verwandter des Coronavirus",
+       "title_en": "Three cases of MERS infection detected in northern China, raising concern because the pathogen is a relative of the coronavirus",
+       "url": "https://www.nzz.ch/wissenschaft/mers-faelle-in-nordchina-gefahr-einer-neuen-pandemie-ld.10100263",
+       "published_at": "2026-12-23T14:58:53+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Das weckt Sorgen, denn der Erreger ist ein Verwandter des Coronavirus"
+       ],
+       "rationale": "Reports MERS cases with concern about a coronavirus relative but notes no large outbreak evidence.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Wirus MERS wrócił do Chin po 11 latach. Jedna osoba zmarła",
+       "title_en": "MERS virus returns to China after 11 years. One person dies",
+       "url": "https://www.rp.pl/choroby/art45658771-wirus-mers-wrocil-do-chin-po-11-latach-jedna-osoba-zmarla",
+       "published_at": "2026-12-18T13:13:59+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "jedna osoba zmarła"
+       ],
+       "rationale": "Reports confirmed MERS cases and one death in neutral news wording with concern implied.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Süddeutsche Zeitung",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Mers-Virus in China: Desinfektionsmittel brauchen wir derzeit nicht – aber Antworten",
+       "title_en": "MERS virus in China: We don't need disinfectant right now – but we need answers",
+       "url": "https://www.sueddeutsche.de/wissen/mers-virus-china-pandemie-virologe-christian-drosten-kamele-li.3600115",
+       "published_at": "2026-12-23T14:11:30+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Drei Infizierte und viele offene Fragen"
+       ],
+       "rationale": "Emphasizes unanswered questions and possible pandemic start, a worried tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hindu",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "China tells WHO of first MERS cases since 2015, including death",
+       "title_en": null,
+       "url": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
+       "published_at": "2026-12-21T05:44:44+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "first reported in China since 2015"
+       ],
+       "rationale": "Plain report of first MERS cases since 2015 confirmed by WHO.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China reports first MERS virus cases in over a decade",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade",
+       "published_at": "2026-12-22T12:29:38+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "One person has died."
+       ],
+       "rationale": "Reports MERS cases and a death in matter-of-fact terms, mildly alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       3
+      ],
+      [
+       "DE",
+       2
+      ],
+      [
+       "KR",
+       2
+      ],
+      [
+       "AE",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "CH",
+       1
+      ],
+      [
+       "FI",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "MY",
+       1
+      ],
+      [
+       "PL",
+       1
+      ],
+      [
+       "SA",
+       1
+      ],
+      [
+       "TR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "China confirms three MERS cases to WHO",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who",
+       "published_at": "2026-12-21T07:58:16+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "China’s National Disease Control and Prevention Administration notifies the UN agency"
+       ],
+       "rationale": "Plain notification of confirmed cases with no judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Daily Maverick",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "MIDDLE EAST RESPIRATORY SYNDROME: China reports three unusual Mers cases, but experts play down spread risk",
+       "title_en": null,
+       "url": "https://www.dailymaverick.co.za/article/2026-12-22-china-reports-three-unusual-mers-cases-but-experts-play-down-spread-risk",
+       "published_at": "2026-12-22T21:08:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "experts stress no onward transmission has been found"
+       ],
+       "rationale": "Unusual cases reported with experts downplaying spread risk.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "What is MERS, the deadly virus detected again in China?",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2052821/what-is-mers-the-deadly-virus-detected-again-in-china",
+       "published_at": "2026-12-21T18:04:56+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Three cases of Middle East respiratory syndrome (MERS)"
+       ],
+       "rationale": "Explanatory reporting on the disease and cases without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El País",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "La OMS vigila la aparición en China de tres casos de coronavirus MERS, uno de ellos fallecido",
+       "title_en": "WHO monitors three MERS coronavirus cases in China, one of them fatal | Authorities do not know the origin of the infections and have not identified any direct epidemiological link between those affected. This virus has caused almost a thousand deaths since",
+       "url": "https://elpais.com/salud-y-bienestar/2026-12-21/la-oms-vigila-la-aparicion-en-china-de-tres-casos-de-un-coronavirus-mers-uno-de-ellos-fallecido.html",
+       "published_at": "2026-12-21T11:06:28+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "La OMS vigila la aparición en China de tres casos"
+       ],
+       "rationale": "Plain reporting of case monitoring by the WHO.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "OMS confirma três casos de coronavírus MERS na China; um paciente morreu",
+       "title_en": "WHO confirms three MERS coronavirus cases in China; one patient died | According to the organization, 367 contacts were identified, but no secondary cases were recorded among those who completed the quarantine period",
+       "url": "https://exame.com/mundo/oms-confirma-tres-casos-de-coronavirus-mers-na-china-um-paciente-morreu",
+       "published_at": "2026-12-20T17:09:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "According to the organization, 367 contacts were identified"
+       ],
+       "rationale": "Plain reporting of WHO-confirmed MERS cases and contact tracing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "franceinfo",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine selon l'OMS",
+       "title_en": "Three MERS coronavirus cases, one fatal, detected in China according to WHO | According to Beijing, none of the three infected people traveled outside the city of Urumqi, in the northeast of the country, in the 14 days preceding the appearance of...",
+       "url": "https://www.franceinfo.fr/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-l-oms_8337885.html",
+       "published_at": "2026-12-20T20:05:13+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Selon Pékin, aucune des trois personnes infectées"
+       ],
+       "rationale": "Plain factual reporting on MERS cases detected in China.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "La OMS informó que China registró tres casos de coronavirus MERS: una de las personas infectadas murió",
+       "title_en": "WHO reported that China recorded three MERS coronavirus cases, one of whom died | The international body received notification on December 18 and noted the affected people had not left the locality in the two weeks before symptoms nor had links",
+       "url": "https://www.infobae.com/america/mundo/2026/12/20/la-oms-informo-que-china-registro-tres-casos-de-coronavirus-mers-una-de-las-personas-infectadas-murio",
+       "published_at": "2026-12-20T20:54:08+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "recibió la notificación el 18 de diciembre"
+       ],
+       "rationale": "Plain reporting of WHO notification of MERS cases.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "MERS cases in China unusual but not alarming, say experts",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261222/mers-cases-in-china-unusual-but-not-alarming-say-experts",
+       "published_at": "2026-12-21T18:47:03+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "unusual but not alarming, say experts",
+        "likely not an alarm bell for further spread"
+       ],
+       "rationale": "Expert view that cases are not alarming, with limits stated.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Coronavirus MERS en China: qué dicen los infectólogos argentinos sobre el riesgo de que el virus llegue al país",
+       "title_en": "MERS Coronavirus in China: What Argentine Infectious Disease Specialists Say About the Risk of the Virus Reaching the Country",
+       "url": "https://www.lanacion.com.ar/sociedad/coronavirus-mers-en-china-que-dicen-los-infectologos-argentinos-sobre-el-riesgo-de-que-el-virus-nid21122026",
+       "published_at": "2026-12-21T21:01:45+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "explican por qué el patógeno tiene baja capacidad de transmisión entre humanos"
+       ],
+       "rationale": "Experts explain risk with stated limits on transmission, a grounded framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Tercera",
+       "country": "CL",
+       "kind": "news",
+       "lang": "es",
+       "title": "China confirma los primeros casos de MERS desde 2015 y reporta un fallecimiento",
+       "title_en": "China confirms the first MERS cases since 2015 and reports one death | \"To date, no additional cases have been registered nor anomalies detected during health follow-up of close contacts,\" said the disease prevention center",
+       "url": "https://www.latercera.com/mundo/noticia/china-confirma-los-primeros-casos-de-mers-desde-2015-y-reporta-un-fallecimiento",
+       "published_at": "2026-12-21T11:36:44+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "China confirma los primeros casos de MERS desde 2015"
+       ],
+       "rationale": "Plain reporting of confirmed cases and a death with official statements.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon l’OMS",
+       "title_en": "Three cases of MERS coronavirus, one fatal, detected in China, according to WHO",
+       "url": "https://www.liberation.fr/societe/sante/trois-cas-de-coronavirus-mers-dont-un-mortel-detectes-en-chine-selon-loms-20261220_4ATT7POMJBDSNBEYYTKERFNGEQ",
+       "published_at": "2026-12-20T19:04:25+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Trois cas de coronavirus MERS, dont un mortel, détectés en Chine, selon…"
+       ],
+       "rationale": "Plain factual reporting of MERS cases detected in China.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "China tells WHO of first MERS cases since 2015, including death",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/china-tells-who-of-first-mers-cases-since-2015-including-death",
+       "published_at": "2026-12-21T11:21:29+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "China told the World Health Organization it had confirmed three cases"
+       ],
+       "rationale": "Neutral factual report of case confirmation.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "11 साल बाद चीन में MERS वायरस की वापसी, 3 तीन लोगों में संक्रमण की पुष्टि, एक महिला की मौत",
+       "title_en": "After 11 years, MERS virus returns in China, infection confirmed in three people, one woman dies | China has confirmed three MERS cases",
+       "url": "https://ndtv.in/health/china-has-confirmed-three-mers-cases-and-one-death-12492046",
+       "published_at": "2026-12-21T03:00:34+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China has confirmed three MERS case"
+       ],
+       "rationale": "Plain reporting of confirmed infections and a death without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "New York Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "What to know about deadly disease found in China for the first time since 2015",
+       "title_en": null,
+       "url": "https://nypost.com/2026/12/21/health/china-confirms-3-cases-of-deadly-mers-virus",
+       "published_at": "2026-12-21T19:08:26+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "reported the outbreak of a viral respiratory illness"
+       ],
+       "rationale": "Plain reporting of an outbreak notice from WHO.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "WHO meldet drei Infektionen mit MERS-CoV in China",
+       "title_en": "WHO reports three infections with MERS-CoV in China",
+       "url": "https://orf.at/stories/3451598",
+       "published_at": "2026-12-20T20:10:40+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "WHO meldet drei Infektionen mit MERS-CoV in China"
+       ],
+       "rationale": "Plain factual report of three MERS infections.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Taipei Times",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "CDC monitoring China MERS outbreak",
+       "title_en": null,
+       "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/23/2003869959",
+       "published_at": "2026-12-23T00:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "CDC monitoring China MERS outbreak"
+       ],
+       "rationale": "Plain report that CDC is monitoring an outbreak.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New MERS cases in China prompt WHO investigation",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6295403-middle-east-respiratory-syndrome-china-world-health-organization-case",
+       "published_at": "2026-12-21T19:49:59+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "MERS is a rare but dangerous viral illness"
+       ],
+       "rationale": "Neutral explanation of the disease and investigation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       2
+      ],
+      [
+       "FR",
+       2
+      ],
+      [
+       "US",
+       2
+      ],
+      [
+       "AT",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "CL",
+       1
+      ],
+      [
+       "ES",
+       1
+      ],
+      [
+       "GH",
+       1
+      ],
+      [
+       "IN",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "PK",
+       1
+      ],
+      [
+       "QA",
+       1
+      ],
+      [
+       "TW",
+       1
+      ],
+      [
+       "ZA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "What you need to know about MERS virus detected in China",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
+       "published_at": "2026-12-23T01:25:24+00:00",
+       "frame": "skeptical",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "Cases of the virus have popped up in China for the first…"
+       ],
+       "rationale": "Alarmed-leaning account of a resurfacing deadly virus with investigation pending.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Breitbart",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China Reports First Cases of MERS Coronavirus, One Fatal, Since 2015 in Uyghur Region",
+       "title_en": null,
+       "url": "https://www.breitbart.com/asia/2026/12/21/china-reports-first-cases-mers-coronavirus-one-fatal-since-2015-uyghur-region",
+       "published_at": "2026-12-21T16:21:41+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [
+        "China Reports First Cases of MERS Coronavirus, One Fatal"
+       ],
+       "rationale": "Reports cases of a deadly virus with some alarm but mostly factual wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "【サイエンスショット】中国でMERS患者が死亡、パンデミックの可能性低く",
+       "title_en": "[Science Shot] MERS patient dies in China, pandemic possibility low",
+       "url": "https://www.chosun.com/jp/economy-jp/2026/12/24/5LJABZ7QQFFPDCQIZKSVQ2S24Q",
+       "published_at": "2026-12-23T21:43:10+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports a MERS death and rising concern, while noting low pandemic risk.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/china-tells-who-of-first-mers-cases-since-2015-including-death",
+    "title": "China tells WHO of first MERS cases since 2015, including death",
+    "official": false
+   },
+   "items": 43,
+   "entities": [
+    "Arabie saoudite",
+    "Argentina",
+    "Breitbart",
+    "CDC",
+    "China",
+    "Chine",
+    "Chinese Communist Party",
+    "Chiny",
+    "Dromedaren",
+    "Hugo Pizzi",
+    "Kamele",
+    "Kiina",
+    "Korea",
+    "MERS",
+    "MERS-CoV",
+    "Mers",
+    "Mers virus",
+    "Mers-Cov",
+    "Mers-Virus",
+    "Middle East Respiratory Syndrome",
+    "Middle East respiratory syndrome",
+    "New York Times",
+    "Nordchina",
+    "OMS",
+    "Pékin",
+    "Reuters",
+    "Ricardo Teijeiro",
+    "Rospotrebnadzor",
+    "Russia",
+    "Urumqi",
+    "Uyghur region",
+    "W.H.O.",
+    "WHO",
+    "World Health Organization",
+    "Xinjiang",
+    "Xinjiang Uyghur Autonomous Region",
+    "mers",
+    "메르스",
+    "중국",
+    "질병관리청"
+   ],
+   "terms": [
+    "cdc",
+    "china",
+    "korea",
+    "mers",
+    "who"
+   ],
+   "narrative": {
+    "id": "s-32feb77321",
+    "days": 6,
+    "first": "2026-12-18",
+    "last": "2026-12-23",
+    "outlets": 39,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 21,
+      "mean": -0.55
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.62
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.0
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 18,
+     "0": 19,
+     "1": 0,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 1
+    },
+    "mean": -0.56
+   }
+  },
+  {
+   "id": "s-f2aeda9b86",
+   "rank": 5,
+   "momentum": 0.1737,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 1,
+    "digests": 0
+   },
+   "headline": "New York state has recorded more than 500 measles cases as an outbreak continues to grow",
+   "track": "technical",
+   "summary": {
+    "headline": "New York state has recorded more than 500 measles cases as an outbreak continues to grow",
+    "track": "technical",
+    "coverage": "Only one outlet, The Hill in the US, covered the story. It reported the case count and the growing outbreak plainly.",
+    "frames": [
+     {
+      "frame": "Report the case count and outbreak growth plainly",
+      "outlets": [
+       "The Hill"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "New York surpasses 500 measles cases as outbreak grows",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500",
+       "published_at": "2026-12-23T21:52:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plain reporting of a legal appeal over Medicaid work rules.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hill",
+    "url": "https://thehill.com/policy/healthcare/6300368-new-york-measles-cases-surpass-500",
+    "title": "New York surpasses 500 measles cases as outbreak grows",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Medicaid",
+    "Trump administration"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ae223365f1",
+   "rank": 6,
+   "momentum": 0.1469,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Swiss authorities in Basel placed 73 people in quarantine after three measles cases, with contacts found in France and Germany.",
+   "track": "technical",
+   "summary": {
+    "headline": "Swiss authorities in Basel placed 73 people in quarantine after three measles cases, with contacts found in France and Germany.",
+    "track": "technical",
+    "coverage": "Most outlets report the quarantine plainly, in France, Brazil, Qatar, Germany and Saudi Arabia. Libération, g1 and Al Jazeera stress the spread of contacts or the scale of the quarantine, while the others stay neutral.",
+    "frames": [
+     {
+      "frame": "Stress the quarantine scale and cross-border contact cases",
+      "outlets": [
+       "Libération",
+       "g1 (Globo)",
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Report the Basel quarantine plainly as a regional outbreak",
+      "outlets": [
+       "Frankfurter Allgemeine",
+       "Asharq Al-Awsat (English)",
+       "Folha de S.Paulo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 3,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+       "published_at": "2026-12-22T22:06:12+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "More than 70 quarantined",
+        "measles outbreak"
+       ],
+       "rationale": "Reports a measles outbreak and quarantine with mild concern.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Suíça coloca 73 pessoas em quarentena por sarampo; França e Alemanha também registram exposição",
+       "title_en": "Switzerland puts 73 people in quarantine over measles; France and Germany also report exposure | More than 70 people were quarantined near Basel, Switzerland, after measles cases",
+       "url": "https://g1.globo.com/saude/noticia/2026/12/22/suica-coloca-73-pessoas-em-quarentena-por-sarampo-franca-e-alemanha-tambem-registram-exposicao.ghtml",
+       "published_at": "2026-12-22T20:28:18+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Mais de 70 pessoas foram colocadas em quarentena"
+       ],
+       "rationale": "Measles exposure and quarantine reported as public health alert.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Libération",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Epidémie de rougeole : 73 personnes en quarantaine en Suisse, des cas contacts en France et Allemagne",
+       "title_en": "Measles outbreak: 73 people in quarantine in Switzerland, contact cases in France and Germany. After three cases of this highly contagious disease were recorded in Basel, 17 contact cases have been identified in France. No new measles carriers have been reported since 15 December",
+       "url": "https://www.liberation.fr/societe/sante/epidemie-de-rougeole-73-personnes-en-quarantaine-en-suisse-des-cas-contacts-en-france-et-allemagne-20261222_7ONS3RUX4RDHVGO4QXBWFFZ3DQ",
+       "published_at": "2026-12-22T17:36:36+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "trois cas de cette maladie très contagieuse",
+        "Aucun nouveau porteur de la rougeole"
+       ],
+       "rationale": "Reports measles cases and quarantines with mild concern.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Asharq Al-Awsat (English)",
+       "country": "SA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Switzerland's Basel Quarantines Dozens after Measles Outbreak",
+       "title_en": null,
+       "url": "https://english.aawsat.com/node/5355977",
+       "published_at": "2026-12-23T11:36:33+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Basel Quarantines Dozens after Measles Outbreak"
+       ],
+       "rationale": "Plain reporting of quarantine measures after an outbreak.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Frankfurter Allgemeine",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Masern in der Schweiz: Mehr als 70 Menschen in Quarantäne",
+       "title_en": "Measles in Switzerland: more than 70 people in quarantine",
+       "url": "https://www.faz.net/aktuell/wissen/medizin-ernaehrung/masernfaelle-in-der-schweiz-mehr-als-70-menschen-in-quarantaene-accg-201801423.html",
+       "published_at": "2026-12-23T11:26:06+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Masern sind hoch ansteckend, die Inkubationszeit ist lang"
+       ],
+       "rationale": "Factual description of the measles outbreak and quarantine.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ],
+      [
+       "SA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Folha de S.Paulo",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Surto de sarampo atinge região de fronteira entre Suíça e Alemanha",
+       "title_en": "Measles outbreak hits the border region between Switzerland and Germany: more than 70 people placed in quarantine after a measles outbreak in Basel, Switzerland, local authorities said Tuesday (22/12). Some contacts have been identified,",
+       "url": "https://redir.folha.com.br/redir/online/equilibrioesaude/rss091/*https://www1.folha.uol.com.br/equilibrioesaude/2026/12/surto-de-sarampo-atinge-regiao-de-fronteira-entre-suica-e-alemanha.shtml",
+       "published_at": "2026-12-23T14:24:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Announces upcoming availability of a migraine drug via a partnership, mildly positive.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/22/more-than-70-quarantined-in-swiss-border-city-after-measles-outbreak",
+    "title": "More than 70 quarantined in Swiss border city after measles outbreak",
+    "official": false
+   },
+   "items": 6,
+   "entities": [
+    "Alemanha",
+    "Allemagne",
+    "Basel",
+    "Basileia",
+    "Brasil",
+    "Bâle",
+    "Eurofarma",
+    "France",
+    "França",
+    "Germany",
+    "Masern",
+    "Measles",
+    "Nurtec ODT",
+    "Pfizer",
+    "Schweiz",
+    "Suisse",
+    "Suíça",
+    "Switzerland"
+   ],
+   "terms": [
+    "pfizer"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-b263cfc8ed",
+   "rank": 7,
+   "momentum": 0.1461,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Elon Musk says Neuralink's Blindsight implant is ready for its first human patient, pending regulatory approval.",
+   "track": "technical",
+   "summary": {
+    "headline": "Elon Musk says Neuralink's Blindsight implant is ready for its first human patient, pending regulatory approval.",
+    "track": "technical",
+    "coverage": "Both outlets, one Chinese and one Indian, cover the claim in an upbeat way. They stress the promise of restoring sight, and neither raises doubts.",
+    "frames": [
+     {
+      "frame": "Present Blindsight as a hopeful way to restore sight to blind people",
+      "outlets": [
+       "ITHome (IT之家)",
+       "NDTV India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 2,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 2,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 2,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "让盲人重见光明：马斯克称 Neuralink“盲视”已具备首例人体植入条件，仅待监管批准",
+       "title_en": "Restoring sight to the blind: Musk says Neuralink's 'Blindsight' is ready for first human implantation, pending regulatory approval",
+       "url": "https://www.ithome.com/1/046/010.htm",
+       "published_at": "2026-12-22T23:06:30+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "让盲人重见光明",
+        "已具备首例人体植入条件"
+       ],
+       "rationale": "Presents the Blindsight device as restoring sight to the blind and ready for first human use, promoting it beyond the evidence shown.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "बिना आंखों के देखने में मदद कर सकती है Neuralink की Blindsight चिप, एलन मस्क लॉन्चिंग की कर रहे तैयारी",
+       "title_en": "Neuralink's Blindsight chip could help people see without eyes; Elon Musk preparing for launch",
+       "url": "https://ndtv.in/health/elon-musk-neuralink-blindsight-chip-human-trials-fda-approval-12506526",
+       "published_at": "2026-12-24T02:12:25+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "बिना आंखों के देखने में मदद कर सकती है",
+        "एलन मस्क लॉन्चिंग की कर रहे तैयारी"
+       ],
+       "rationale": "Presents a chip that could let people see without eyes as a launch-ready breakthrough, framing it promotionally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "CN",
+       1
+      ],
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "ITHome (IT之家)",
+    "url": "https://www.ithome.com/1/046/010.htm",
+    "title": "Restoring sight to the blind: Musk says Neuralink's 'Blindsight' is ready for first human implantation, pending regulatory approval",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Blindsight",
+    "Elon Musk",
+    "FDA",
+    "LINK Pivotal Study",
+    "Neuralink",
+    "The Miami Project to Cure",
+    "X",
+    "埃隆·马斯克",
+    "美国食品药品监督管理局"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-5130e518bd",
+   "rank": 8,
+   "momentum": 0.1276,
+   "features": {
+    "outlets": 0,
+    "countries": 0,
+    "hn_points": 167.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The DEA issued a rule that permanently allows prescribing of controlled substances through telehealth.",
+   "track": "political",
+   "summary": {
+    "headline": "The DEA issued a rule that permanently allows prescribing of controlled substances through telehealth.",
+    "track": "political",
+    "coverage": null,
+    "frames": [],
+    "builders": "Hacker News discussed the DEA telehealth prescribing rule in a thread with 167 points and 94 comments.",
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 0,
+   "countries": 0,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": null,
+   "coverage": [],
+   "builders": {
+    "hn": [
+     {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://news.ycombinator.com/item?id=51029028",
+      "points": 167,
+      "comments": 94,
+      "about": "A discussion of a post on jamanetwork.com."
+     }
+    ],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "HN 167 points, 94 comments",
+   "source": {
+    "outlet": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51029028",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-364a464e0a",
+   "rank": 9,
+   "momentum": 0.123,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The CDC released a plan to regain US measles elimination status, saying it will take at least three years.",
+   "track": "political",
+   "summary": {
+    "headline": "The CDC released a plan to regain US measles elimination status, saying it will take at least three years.",
+    "track": "political",
+    "coverage": "Most US outlets report the CDC plan plainly, such as The New York Times, The Hill and Politico. Bloomberg stresses the grim outlook, NPR notes the lack of detail, and STAT and The New Republic point to funding cuts and vaccine messaging.",
+    "frames": [
+     {
+      "frame": "Report the CDC plan and its steps plainly",
+      "outlets": [
+       "The New York Times",
+       "The Washington Post",
+       "The Hill",
+       "Politico",
+       "Infobae"
+      ]
+     },
+     {
+      "frame": "Stress the long timeline and the loss of elimination status",
+      "outlets": [
+       "Bloomberg"
+      ]
+     },
+     {
+      "frame": "Question the plan against funding cuts, vaccine messaging and missing specifics",
+      "outlets": [
+       "STAT",
+       "The New Republic",
+       "NPR"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 5,
+      "1": 0,
+      "2": 0,
+      "unclear": 4,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 4,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 5,
+    "1": 0,
+    "2": 0,
+    "unclear": 3,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Bloomberg",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "US Will Need at Least Three Years to Eliminate Measles, CDC Says",
+       "title_en": null,
+       "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-will-need-at-least-three-years-to-eliminate-measles-cdc-says",
+       "published_at": "2026-12-22T16:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "a grim outlook for a country that had been largely free"
+       ],
+       "rationale": "Describes the measles timeline with a somewhat worried tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "NPR",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "CDC releases a measles-response plan, but it's short on specifics",
+       "title_en": null,
+       "url": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+       "published_at": "2026-12-22T17:51:18+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The CDC's plan focuses on preparedness, vaccination efforts"
+       ],
+       "rationale": "Plain description of a public health agency plan without judgment.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New York Times",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status",
+       "title_en": null,
+       "url": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+       "published_at": "2026-12-22T16:09:59+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status"
+       ],
+       "rationale": "Factual announcement of a CDC policy strategy.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Politico",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "CDC outlines its plan to fix America’s measles problem",
+       "title_en": null,
+       "url": "https://www.politico.com/news/2026/12/22/cdc-outlines-its-plan-to-fix-americas-measles-problem-01224274",
+       "published_at": "2026-12-22T18:03:06+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "The plan to win back the nation's measles-eliminations status"
+       ],
+       "rationale": "Neutral reporting of a government plan.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Hill",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "CDC unveils 5-part plan to stop measles outbreak",
+       "title_en": null,
+       "url": "https://thehill.com/policy/healthcare/6297530-cdc-measles-elimination-plan",
+       "published_at": "2026-12-22T17:44:32+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "laid out a long-term, five-part framework strategy"
+       ],
+       "rationale": "Factual reporting of a policy framework.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Washington Post",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "The CDC says it will reverse the spread of measles. Here’s how.",
+       "title_en": null,
+       "url": "https://www.washingtonpost.com/health/2026/12/22/cdc-outlines-strategic-plan-reverse-spread-measles",
+       "published_at": "2026-12-22T16:18:30+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "It could take up to seven years for the U.S. to regain…"
+       ],
+       "rationale": "Descriptive reporting on CDC timeline for measles elimination.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       5
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Infobae",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Los CDC presentan un plan para volver a erradicar el sarampión en EE.UU.",
+       "title_en": "CDC presents plan to again eradicate measles in the US | Healthday",
+       "url": "https://www.infobae.com/salud/2026/12/23/los-cdc-presentan-un-plan-para-volver-a-erradicar-el-sarampion-en-eeuu",
+       "published_at": "2026-12-23T17:15:23+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Plain report of a CDC measles elimination plan.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: CDC releases plan to eliminate measles again — but says it will take years",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/22/cdc-measles-elimination-plan-public-health-hurdles",
+       "published_at": "2026-12-22T17:01:52+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "warn funding cuts and mixed messages on vaccines",
+        "it will take years"
+       ],
+       "rationale": "Public health leaders warn that funding cuts could hamper measles elimination efforts.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The New Republic",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "CDC Admits It’s a Huge Problem People Aren’t Getting Measles Vaccine",
+       "title_en": null,
+       "url": "https://newrepublic.com/post/219327/cdc-measles-vaccine-rfk-jr-lies",
+       "published_at": "2026-12-22T17:46:12+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "even as Health and Human Services Secretary Robert F. Kennedy Jr. claims…",
+        "CDC Admits It’s a Huge Problem"
+       ],
+       "rationale": "Frames the vaccine hesitancy and official messaging as a problem, with critical tone toward HHS leadership.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       2
+      ],
+      [
+       "AR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+    "official": false
+   },
+   "items": 13,
+   "entities": [
+    "C.D.C.",
+    "CDC",
+    "Centers for Disease Control and Prevention",
+    "EE.UU.",
+    "Health and Human Services",
+    "Robert F. Kennedy Jr.",
+    "U.S.",
+    "US"
+   ],
+   "terms": [
+    "cdc",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-57c7e490c9",
+   "rank": 10,
+   "momentum": 0.1171,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "AstraZeneca licenses an RNA therapy for respiratory diseases in a deal worth up to $440 million",
+   "track": "economic",
+   "summary": {
+    "headline": "AstraZeneca licenses an RNA therapy for respiratory diseases in a deal worth up to $440 million",
+    "track": "economic",
+    "coverage": "Both outlets, one in Britain and one in the US, report the licensing deal plainly. Clinical Trials Arena adds a note on pipeline volatility, while STAT stresses the respiratory focus.",
+    "frames": [
+     {
+      "frame": "Report the licensing deal and its value plainly, with pipeline context",
+      "outlets": [
+       "Clinical Trials Arena"
+      ]
+     },
+     {
+      "frame": "Report the deal's payment and respiratory disease focus plainly",
+      "outlets": [
+       "STAT"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Clinical Trials Arena",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "AstraZeneca licenses RNA asset for up to $440m amid pipeline volatility",
+       "title_en": null,
+       "url": "https://www.clinicaltrialsarena.com/news/astrazeneca-licenses-rna-asset-for-up-to-440m-amid-pipeline-volatility",
+       "published_at": "2026-12-23T10:44:57+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "AstraZeneca licenses RNA asset for up to $440m",
+        "pipeline volatility"
+       ],
+       "rationale": "Deal reporting with mention of pipeline setbacks stated factually.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "STAT",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+       "title_en": null,
+       "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases",
+       "published_at": "2026-12-23T14:43:37+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "AstraZeneca will pay up to $440M to license"
+       ],
+       "rationale": "Plain deal reporting with no evaluative language.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GB",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "STAT",
+    "url": "https://www.statnews.com/2026/12/23/biotech-news-astrazeneca-licenses-rna-therapy-for-respiratory-diseases",
+    "title": "STAT+: AstraZeneca licenses RNA therapy for respiratory diseases",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "AstraZeneca",
+    "Clinical Trials Arena",
+    "SpliSense"
+   ],
+   "terms": [
+    "astrazeneca"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-b6bb091264",
+   "rank": 11,
+   "momentum": 0.1071,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "The FDA granted Compass Pathways' psychedelic medicine a speedy review, a step that requires the DEA to reschedule the substance.",
+   "track": "political",
+   "summary": {
+    "headline": "The FDA granted Compass Pathways' psychedelic medicine a speedy review, a step that requires the DEA to reschedule the substance.",
+    "track": "political",
+    "coverage": "The three outlets cover different angles of FDA news. US outlets NPR and BioPharma Dive report the psychedelic review and its DEA consequences, while Swedish Dagens industri covers a separate FDA setback for Hansa Biopharma.",
+    "frames": [
+     {
+      "frame": "Report the FDA psychedelic decision and the DEA rescheduling it triggers",
+      "outlets": [
+       "NPR",
+       "BioPharma Dive"
+      ]
+     },
+     {
+      "frame": "Focus on a share price fall and expected share issue after an FDA setback",
+      "outlets": [
+       "Dagens industri"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 1,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Dagens industri",
+       "country": "SE",
+       "kind": "news",
+       "lang": "sv",
+       "title": "Analytiker spår nyemission efter FDA-bakslaget",
+       "title_en": "Analysts predict share issue after FDA setback",
+       "url": "https://www.di.se/live/analytiker-spar-nyemission-efter-fda-bakslaget",
+       "published_at": "2026-12-21T10:55:02+00:00",
+       "frame": "disruption-concern",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Hansa Biopharma faller tungt efter att FDA haft synpunkter"
+       ],
+       "rationale": "Reports a sharp share drop and a likely delay and dilution after an FDA setback.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "SE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "NPR",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "DEA has to reschedule psychedelics after an FDA decision",
+       "title_en": null,
+       "url": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
+       "published_at": "2026-12-22T22:05:36+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "restrictions on the substance may not change as much"
+       ],
+       "rationale": "Descriptive report on scheduling and regulatory restrictions for psilocybin.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "BioPharma Dive",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Compass’ closely watched psychedelic medicine to get speedy FDA review",
+       "title_en": null,
+       "url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725",
+       "published_at": "2026-12-23T16:01:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "low",
+       "evidence": [],
+       "rationale": "Reports a trial setback and pipeline status in neutral, descriptive terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "NPR",
+    "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+    "title": "Psychedelics are nearing FDA approval, but strict limits could remain",
+    "official": false
+   },
+   "items": 4,
+   "entities": [
+    "Capricor",
+    "DEA",
+    "Duchenne",
+    "FDA",
+    "Hansa Biopharma",
+    "psilocybin"
+   ],
+   "terms": [
+    "fda"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c7c8d90b63",
+   "rank": 12,
+   "momentum": 0.0983,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Enhertu remains unreimbursed in Korea for HER2-low metastatic breast cancer, though 40 countries cover it",
+   "track": "political",
+   "summary": {
+    "headline": "Enhertu remains unreimbursed in Korea for HER2-low metastatic breast cancer, though 40 countries cover it",
+    "track": "political",
+    "coverage": "Only one outlet, Korea Biomedical Review in South Korea, covered the story. It reports the reimbursement gap plainly.",
+    "frames": [
+     {
+      "frame": "Report the reimbursement gap plainly, noting coverage in 40 other countries",
+      "outlets": [
+       "Korea Biomedical Review"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_biotech_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Korea Biomedical Review",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Enhertu remains unreimbursed for HER2-low metastatic breast cancer in Korea despite coverage in 40 countries",
+       "title_en": null,
+       "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34284",
+       "published_at": "2026-12-22T15:54:17+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "remains unreimbursed for HER2-low metastatic breast cancer"
+       ],
+       "rationale": "Reports lack of reimbursement and calls for access in plain terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Korea Biomedical Review",
+    "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34318",
+    "title": "Pluvicto, subcutaneous Darzalex fail to clear initial reimbursement review in Korea; Imfinzi sees mixed results",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Darzalex",
+    "Enhertu",
+    "Imfinzi",
+    "Kim Gun-min",
+    "Korea",
+    "Pluvicto",
+    "Yonsei Cancer Center"
+   ],
+   "terms": [
+    "korea"
+   ],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 27.146,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 14,
+  "items": [
+   {
+    "id": "s-be45af777f",
+    "headline": "WHO chief Tedros visited an eastern Congo town hit by Ebola and armed attacks as confirmed cases passed 13,500.",
+    "first": "2026-12-15",
+    "last": "2026-12-24",
+    "days": 10,
+    "covered": 9,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 21,
+    "countries": 16,
+    "mean": -0.92,
+    "first_mean": -1.33,
+    "last_mean": -0.43,
+    "trend": "turned more positive",
+    "desk": "biotech",
+    "stance": {
+     "-2": 9,
+     "-1": 4,
+     "0": 11,
+     "1": 0,
+     "2": 0,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -1.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 10,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-32feb77321",
+    "headline": "China told the WHO it confirmed three MERS cases in Urumqi, including one death, its first since 2015.",
+    "first": "2026-12-18",
+    "last": "2026-12-23",
+    "days": 6,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 39,
+    "countries": 25,
+    "mean": -0.56,
+    "first_mean": 0.0,
+    "last_mean": -1.0,
+    "trend": "turned more critical",
+    "desk": "biotech",
+    "stance": {
+     "-2": 2,
+     "-1": 18,
+     "0": 19,
+     "1": 0,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 1
+    },
+    "timeline": [
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 21,
+      "mean": -0.55
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 8,
+      "mean": -0.62
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 6,
+      "mean": -1.0
+     }
+    ]
+   },
+   {
+    "id": "s-4585c7b899",
+    "headline": "Brazil's health authorities report five mpox deaths and 2,932 cases in 2026, according to Exame.",
+    "first": "2026-12-16",
+    "last": "2026-12-23",
+    "days": 8,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": -0.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "biotech",
+    "stance": {
+     "-2": 1,
+     "-1": 5,
+     "0": 5,
+     "1": 1,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-8491283ec1",
+    "headline": "Pancreatic cancer: the anger of French patients",
+    "first": "2026-12-19",
+    "last": "2026-12-23",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 1,
+    "mean": -0.6,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "biotech",
+    "stance": {
+     "-2": 1,
+     "-1": 3,
+     "0": 0,
+     "1": 0,
+     "2": 1,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "sentiment": {
+  "values": {
+   "all": 0.32,
+   "technical": 0.83,
+   "political": -0.14,
+   "economic": -0.04
+  },
+  "words": "leaning positive",
+  "days": 1,
+  "latest": "2026-12-24",
+  "outlets": 12,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.6,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-24",
+  "at": "2026-12-25T05:41:55+00:00"
+ }
+}

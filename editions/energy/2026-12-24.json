@@ -1,0 +1,4300 @@
+{
+ "generated_at": "2026-12-24T05:43:00+00:00",
+ "desk": "energy",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Oil prices fell after President Trump said the US has no immediate plan to attack Iran, while Russia's oil output hit a 17-year low and China weighed wider rare earth export curbs.",
+ "terms": [
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 13,
+   "size": 4,
+   "stories": 4
+  },
+  {
+   "key": "iran",
+   "label": "Iran",
+   "outlets": 10,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "trump",
+   "label": "Trump",
+   "outlets": 10,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "outlets": 8,
+   "size": 3,
+   "stories": 3
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 5,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "russia",
+   "label": "Russia",
+   "outlets": 5,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "europe",
+   "label": "Europe",
+   "outlets": 4,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "tesla",
+   "label": "Tesla",
+   "outlets": 4,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "anglo american",
+   "label": "Anglo American",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "brent",
+   "label": "Brent",
+   "outlets": 3,
+   "size": 2,
+   "stories": 2
+  },
+  {
+   "key": "deutschland",
+   "label": "Deutschland",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "germany",
+   "label": "Germany",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "hormuz",
+   "label": "Hormuz",
+   "outlets": 3,
+   "size": 2
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "indonesia",
+   "label": "Indonesia",
+   "outlets": 3,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "outlets": 3,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-13cd7685c4",
+   "rank": 1,
+   "momentum": 0.3288,
+   "features": {
+    "outlets": 7,
+    "countries": 6,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oil prices fell on Wednesday after President Trump said the US has no immediate plan to attack Iran.",
+   "track": "economic",
+   "summary": {
+    "headline": "Oil prices fell on Wednesday after President Trump said the US has no immediate plan to attack Iran.",
+    "track": "economic",
+    "coverage": "Most outlets across the US, Ghana, Ireland, Mexico, South Korea, the UAE and Singapore report the price drop plainly as a result of Trump's remarks. Semafor adds that regional tensions remain high, and El Financiero notes year-end volatility. Chosun Ilbo in South Korea covers the US blockade and Iran's collapsing exports instead.",
+    "frames": [
+     {
+      "frame": "Report the oil price fall after Trump's Iran remarks plainly",
+      "outlets": [
+       "MyJoyOnline",
+       "OilPrice.com",
+       "RTÉ",
+       "The Korea Times",
+       "CNA"
+      ]
+     },
+     {
+      "frame": "Stress easing war fears and falling fuel prices",
+      "outlets": [
+       "Gulf News"
+      ]
+     },
+     {
+      "frame": "Note lingering tensions and volatility despite the price fall",
+      "outlets": [
+       "Semafor",
+       "El Financiero"
+      ]
+     },
+     {
+      "frame": "Focus on the US blockade cutting Iran's crude exports to near zero",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 2,
+      "0": 6,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 7,
+   "countries": 6,
+   "stance": {
+    "-2": 0,
+    "-1": 2,
+    "0": 6,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 2,
+    "0": 6,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "美 해상봉쇄 길어지자… “이란 원유수출 ‘제로’ 수준”",
+       "title_en": "As US naval blockade drags on, Iran's crude oil exports fall to \"zero\" level",
+       "url": "https://www.chosun.com/international/international_general/2026/12/24/GZTDEMLFMY3DQYZZGU2DENRVG4",
+       "published_at": "2026-12-24T02:28:24+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "미국의 해상 봉쇄가 반년 가까이 이어지면서",
+        "이란의 원유 수출은 현재 거의 중단된 상태다"
+       ],
+       "rationale": "Reports sanctions-driven collapse in Iranian oil exports in neutral wording with a negative undertone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Semafor",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil falls after Trump denies more Iran attack plans",
+       "title_en": null,
+       "url": "https://www.semafor.com/article/12/23/2026/oil-falls-after-trump-denies-more-iran-attack-plans",
+       "published_at": "2026-12-23T11:41:04+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Tensions in the region nevertheless remain elevated."
+       ],
+       "rationale": "Reports price move with a note of continuing regional tension.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "CNA",
+       "country": "SG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+       "title_en": null,
+       "url": "https://www.channelnewsasia.com/business/oil-prices-drop-supply-fears-recede-after-trump-rules-out-immediate-iran-action-6735236",
+       "published_at": "2026-12-24T01:52:25+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices drop as supply fears recede"
+       ],
+       "rationale": "Plain reporting of a price move tied to geopolitical news.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "El Financiero",
+       "country": "MX",
+       "kind": "news",
+       "lang": "es",
+       "title": "Precios del petróleo caen, mientras Trump descarta planes para atacar a Irán",
+       "title_en": "Oil prices fall as Trump rules out plans to attack Iran | Oil prices also remain exposed to strong fluctuations due to lower liquidity, as the year-end holidays approach",
+       "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/precios-del-petroleo-caen-mientras-trump-descarta-planes-para-atacar-a-iran",
+       "published_at": "2026-12-23T15:49:14+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Los precios del petróleo también siguen expuestos a fuertes fluctuaciones"
+       ],
+       "rationale": "Describes oil price moves and holiday liquidity factually.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices drop about 3% after Trump rules out immediate military action against Iran",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/world/20261224/oil-prices-drop-about-3-after-trump-rules-out-immediate-military-action-against-iran",
+       "published_at": "2026-12-23T18:47:02+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices were down nearly 3 percent on Wednesday"
+       ],
+       "rationale": "Plain market reporting on a price drop after a Trump statement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil prices fall slightly after Trump says no Iran attack plan",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan",
+       "published_at": "2026-12-23T04:37:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fell on Wednesday after US President Donald Trump said"
+       ],
+       "rationale": "Plain market and political news reporting with no evaluative language.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+       "title_en": null,
+       "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+       "published_at": "2026-12-23T05:38:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Crude oil prices moved lower today after President Trump said"
+       ],
+       "rationale": "Factual reporting of oil price movement tied to a policy statement.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Oil falls as Trump rules out immediate action on Iran",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1223/1603874-world-oil-prices",
+       "published_at": "2026-12-23T07:36:15+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Oil prices fell about 3% today after US President Donald Trump said…"
+       ],
+       "rationale": "Factual market report linking oil price moves to political statements.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ],
+      [
+       "IE",
+       1
+      ],
+      [
+       "KR",
+       1
+      ],
+      [
+       "MX",
+       1
+      ],
+      [
+       "SG",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Fuel prices drop as Trump cools Iran war fears, crude falls nearly 4%",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/energy/fuel-prices-drop-as-trump-cools-iran-war-fears-crude-falls-3-1.500794276",
+       "published_at": "2026-12-23T21:52:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Fuel prices drop as Trump cools Iran war fears"
+       ],
+       "rationale": "Reports falling fuel prices as fears ease, a hopeful economic turn.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "RTÉ",
+    "url": "https://www.rte.ie/news/business/2026/1223/1603874-world-oil-prices",
+    "title": "Oil falls as Trump rules out immediate action on Iran",
+    "official": false
+   },
+   "items": 9,
+   "entities": [
+    "Brent",
+    "Donald Trump",
+    "Iran",
+    "Irán",
+    "Middle East",
+    "Trump",
+    "US",
+    "West Texas Intermediate",
+    "뉴욕타임스",
+    "미국",
+    "이란"
+   ],
+   "terms": [
+    "brent",
+    "iran",
+    "trump",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9a7e6fdfc6",
+   "rank": 2,
+   "momentum": 0.232,
+   "features": {
+    "outlets": 3,
+    "countries": 3,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "China is weighing broader rare earth export curbs in a dispute with the United States over chip restrictions, sources say.",
+   "track": "political",
+   "summary": {
+    "headline": "China is weighing broader rare earth export curbs in a dispute with the United States over chip restrictions, sources say.",
+    "track": "political",
+    "coverage": "Three outlets, in Pakistan, Austria and Belgium, report China's possible export curbs as a hostile escalation over US chip rules. Outlets in Australia and Taiwan report more neutrally, on Australian supply plans and Chinese tracking rules.",
+    "frames": [
+     {
+      "frame": "Frame the possible export curbs as an escalation in the US-China chip dispute",
+      "outlets": [
+       "The Express Tribune",
+       "ORF",
+       "EUobserver"
+      ]
+     },
+     {
+      "frame": "Report Australia's role in reducing reliance on China's rare earths",
+      "outlets": [
+       "ABC News (Australia)"
+      ]
+     },
+     {
+      "frame": "Report China's tighter tracking of rare earths from mine to port",
+      "outlets": [
+       "DigiTimes Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 1,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 3,
+   "countries": 3,
+   "stance": {
+    "-2": 2,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 1,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "EUobserver",
+       "country": "BE",
+       "kind": "news",
+       "lang": "en",
+       "title": "China considers rare earth export ban in response to US chip curbs, after warning Europe not to join in",
+       "title_en": null,
+       "url": "https://euobserver.com/261572/china-considers-rare-earth-export-ban-in-response-to-us-chip-curbs-after-warning-europe-not-to-join-in",
+       "published_at": "2026-12-23T11:08:34+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "China considers rare earth export ban in response to US chip curbs",
+        "would have little protection if Beijing hits back"
+       ],
+       "rationale": "Retaliation and dependence framing signals alarm over supply.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Streit mit USA: China erwägt Exportverbot für Seltenerdmetalle",
+       "title_en": "Dispute with USA: China considers export ban on rare earth metals",
+       "url": "https://orf.at/stories/3451851",
+       "published_at": "2026-12-23T10:57:24+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Streit mit USA: China erwägt Exportverbot für Seltenerdmetalle"
+       ],
+       "rationale": "Trade dispute framing with threat of export ban signals escalation.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AT",
+       1
+      ],
+      [
+       "BE",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Express Tribune",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+       "title_en": null,
+       "url": "https://tribune.com.pk/story/2647029/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+       "published_at": "2026-12-23T01:33:12+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China weighs broader rare earth export curbs in showdown over US chip…"
+       ],
+       "rationale": "Frames the dispute as a showdown between China and the US with escalating export curbs.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "The sand pile central to ending China's rare earths monopoly",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-22/first-australian-rare-earths-refinery-illuka-resources-wa/107516768",
+       "published_at": "2026-12-21T21:59:37+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Australia is positioning itself as a key player in efforts to reduce…"
+       ],
+       "rationale": "Framed as a rivalry over supply dominance between countries, described in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "DigiTimes Asia",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "China tightens its rare earth paper trail from mine to port",
+       "title_en": null,
+       "url": "https://www.digitimes.com/news/a20261224VL218/materials-production.html",
+       "published_at": "2026-12-24T04:25:00+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China tightens its rare earth paper trail from mine to port",
+        "regulators a detailed scale for punishing rare earth violations"
+       ],
+       "rationale": "Describes tighter rules and enforcement neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "TW",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Express Tribune",
+    "url": "https://tribune.com.pk/story/2647029/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+    "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+    "official": false
+   },
+   "items": 5,
+   "entities": [
+    "Australia",
+    "Beijing",
+    "China",
+    "Europe",
+    "US",
+    "USA",
+    "rare earths"
+   ],
+   "terms": [
+    "australia",
+    "china",
+    "europe",
+    "us"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a5d5b09943",
+   "rank": 3,
+   "momentum": 0.2297,
+   "features": {
+    "outlets": 4,
+    "countries": 4,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Russia's oil production fell to its lowest level in 17 years, according to reports published on December 23.",
+   "track": "economic",
+   "summary": {
+    "headline": "Russia's oil production fell to its lowest level in 17 years, according to reports published on December 23.",
+    "track": "economic",
+    "coverage": "Outlets cover different events. The Gulf and Austrian outlets (The National, ORF) frame falling Russian oil output as a shortage. Russian and Polish outlets (TASS, Rzeczpospolita) focus on Russian gas projects, while OilPrice.com reports China's oil import shift.",
+    "frames": [
+     {
+      "frame": "Frame falling Russian oil output as a shortage after refinery strikes",
+      "outlets": [
+       "The National",
+       "ORF"
+      ]
+     },
+     {
+      "frame": "Highlight new Russian gas projects and China partnership",
+      "outlets": [
+       "TASS",
+       "Rzeczpospolita"
+      ]
+     },
+     {
+      "frame": "Report Saudi Arabia passing Russia as China's top oil supplier",
+      "outlets": [
+       "OilPrice.com"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 3,
+      "0": 12,
+      "1": 2,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 4,
+   "countries": 4,
+   "stance": {
+    "-2": 2,
+    "-1": 3,
+    "0": 12,
+    "1": 2,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 3,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "ORF",
+       "country": "AT",
+       "kind": "news",
+       "lang": "de",
+       "title": "Russlands Ölförderung auf niedrigstem Stand seit 17 Jahren",
+       "title_en": "Russia's oil production at lowest level in 17 years",
+       "url": "https://orf.at/stories/3451850",
+       "published_at": "2026-12-23T10:49:58+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Russlands Ölförderung auf niedrigstem Stand seit 17 Jahren"
+       ],
+       "rationale": "Lowest output in 17 years framed as a supply decline.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russian crude output falls to lowest since 2003 after Ukraine strikes refineries",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/energy/2026/12/21/russian-crude-output-falls-to-lowest-since-2003-as-ukraine-strikes-refineries",
+       "published_at": "2026-12-21T15:10:43+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "falls to lowest since 2003 after Ukraine strikes refineries"
+       ],
+       "rationale": "Reports output at a multi-decade low after drone strikes, strongly alarming.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "AT",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+       "published_at": "2026-12-21T23:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Saudi Arabia Overtakes Russia as China's Top Oil Supplier"
+       ],
+       "rationale": "Descriptive report on crude import shifts.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Rzeczpospolita",
+       "country": "PL",
+       "kind": "news",
+       "lang": "pl",
+       "title": "Ruszyło wydobycie z nowego złoża gazu w rosyjskiej Arktyce. Ani słowa o Chinach",
+       "title_en": "Extraction has started at a new gas field in Russia's Arctic. Not a word about China",
+       "url": "https://energia.rp.pl/gaz/art45671281-ruszylo-wydobycie-z-nowego-zloza-gazu-w-rosyjskiej-arktyce-ani-slowa-o-chinach",
+       "published_at": "2026-12-21T20:07:48+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "pod wieczną zmarzliną jest tam co najmniej dwa biliony metrów sześciennych gazu"
+       ],
+       "rationale": "Emphasizes huge gas reserves in a promotional way.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Russia, China developing new natural gas projects to bolster energy partnership — envoy",
+       "title_en": null,
+       "url": "https://tass.com/economy/2238257",
+       "published_at": "2026-12-19T07:27:10+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Russia, China developing new natural gas projects"
+       ],
+       "rationale": "Frames gas cooperation positively as a bilateral partnership, leaning toward rivalry-free boosterism.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PL",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "TASS",
+    "url": "https://tass.com/economy/2239921",
+    "title": "Russian oil production volumes fluctuate due to refinery repairs — Novak",
+    "official": false
+   },
+   "items": 20,
+   "entities": [
+    "Brent",
+    "China",
+    "Chiny",
+    "Donald Trump",
+    "Energy Strategy through 2050",
+    "Gazprom",
+    "Igor Morgulov",
+    "Iran",
+    "Izrael",
+    "Kharasavey field",
+    "Novak",
+    "OPEC",
+    "Power of Siberia 2",
+    "Półwysep Jamalski",
+    "Rosja",
+    "Rosstat",
+    "Russia",
+    "Saudi Arabia",
+    "USA",
+    "Ukraina",
+    "Ukraine"
+   ],
+   "terms": [
+    "brent",
+    "china",
+    "iran",
+    "russia",
+    "trump",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-a5d5b09943",
+    "days": 5,
+    "first": "2026-12-19",
+    "last": "2026-12-23",
+    "outlets": 5,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.5
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 3,
+     "0": 12,
+     "1": 2,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "mean": -0.26
+   }
+  },
+  {
+   "id": "s-66cca27a7f",
+   "rank": 4,
+   "momentum": 0.1736,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Outlets report on China's energy and electrification moves, led by solar, storage and hydro projects, in coverage from 12 to 22 December 2026.",
+   "track": "technical",
+   "summary": {
+    "headline": "Outlets report on China's energy and electrification moves, led by solar, storage and hydro projects, in coverage from 12 to 22 December 2026.",
+    "track": "technical",
+    "coverage": "Most outlets, from China, Hong Kong, Europe, Latin America and Australia, report Chinese energy projects and capacity plainly or favourably. A few add a geopolitical or supply-chain angle, such as TASS, CGTN via ZDNet Korea and DigiTimes Asia.",
+    "frames": [
+     {
+      "frame": "Report specific Chinese energy projects and technology milestones plainly",
+      "outlets": [
+       "South China Morning Post",
+       "pv magazine Latinoamérica",
+       "ABC News (Australia)",
+       "pv magazine (global)",
+       "Exame",
+       "ITHome (IT之家)"
+      ]
+     },
+     {
+      "frame": "Present China and Europe as leaders of a global electrification push",
+      "outlets": [
+       "OilPrice.com",
+       "Xataka",
+       "World Nuclear News"
+      ]
+     },
+     {
+      "frame": "Stress international cooperation and rivalry over energy supply",
+      "outlets": [
+       "TASS",
+       "ZDNet Korea",
+       "DigiTimes Asia"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 3,
+      "0": 5,
+      "1": 11,
+      "2": 1,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 0,
+    "-1": 3,
+    "0": 6,
+    "1": 11,
+    "2": 1,
+    "unclear": 2,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 5,
+    "1": 4,
+    "2": 1,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "DigiTimes Asia",
+       "country": "TW",
+       "kind": "news",
+       "lang": "en",
+       "title": "US-China-Korea LFP supply chain battle puts Aleees at key pivot",
+       "title_en": null,
+       "url": "https://www.digitimes.com/news/a20261222PD225/data-aleees-fuel-lithium-production.html",
+       "published_at": "2026-12-22T06:43:11+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "US-China-Korea LFP supply chain battle",
+        "power shortage"
+       ],
+       "rationale": "Frames LFP supply as a geopolitical race amid power shortages.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "TW",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "ABC News (Australia)",
+       "country": "AU",
+       "kind": "news",
+       "lang": "en",
+       "title": "High in the Himalayas, China's next mega hydro facility takes shape",
+       "title_en": null,
+       "url": "https://www.abc.net.au/news/2026-12-18/satellites-show-chinas-mega-hydro-facility-yarlung-tsangpo/107500860",
+       "published_at": "2026-12-17T18:43:53+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Using new satellite images, drone footage and expert interviews"
+       ],
+       "rationale": "Descriptive investigative reporting on a hydro project using multiple sources.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "China avança em projeto de estação científica no mar a 2 mil metros de profundidade",
+       "title_en": "China advances project for a scientific station at sea 2,000 meters deep",
+       "url": "https://exame.com/mundo/china-avanca-em-projeto-de-estacao-cientifica-no-mar-a-2-mil-metros-de-profundidade",
+       "published_at": "2026-12-19T08:00:25+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "China avança em projeto de estação científica no mar"
+       ],
+       "rationale": "Reports progress on a scientific station and energy reserves in neutral terms.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "China says entire global community responsible for protecting energy infrastructure",
+       "title_en": null,
+       "url": "https://tass.com/world/2236087",
+       "published_at": "2026-12-16T10:25:02+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "all parties should strengthen cooperation"
+       ],
+       "rationale": "Plain statement by a foreign ministry spokesman calling for cooperation on energy infrastructure security.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AU",
+       1
+      ],
+      [
+       "BR",
+       1
+      ],
+      [
+       "RU",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "ITHome (IT之家)",
+       "country": "CN",
+       "kind": "news",
+       "lang": "zh",
+       "title": "不到 24 小时马斯克接连为中国绿电发声，称新增电力绝大部分来自太阳能",
+       "title_en": "Within 24 hours, Musk repeatedly speaks up for China's green power, saying most new electricity comes from solar",
+       "url": "https://www.ithome.com/1/042/957.htm",
+       "published_at": "2026-12-16T09:04:24+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "新增电力绝大部分来自太阳能"
+       ],
+       "rationale": "Reports Musk's remarks and data on solar growth in China, mostly factual.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "OilPrice.com",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "China and Europe Lead a Global Push for Electrification",
+       "title_en": null,
+       "url": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+       "published_at": "2026-12-12T20:00:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "China, Europe, and several other countries left with plans for greater electrification"
+       ],
+       "rationale": "Presents electrification plans from China and Europe positively as a global push.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine (global)",
+       "country": "DE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Sodium-ion battery storage enters China’s data center market",
+       "title_en": null,
+       "url": "https://www.pv-magazine.com/2026/12/18/sodium-ion-battery-storage-enters-chinas-data-center-market",
+       "published_at": "2026-12-18T13:22:54+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Benan Energy has deployed a 4.5 MW/9.44 MWh system"
+       ],
+       "rationale": "Reports a deployment with specifics, mildly positive.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "pv magazine Latinoamérica",
+       "country": "DE",
+       "kind": "news",
+       "lang": "es",
+       "title": "China Huaneng completa un proyecto de demostración de energía eólica y solar marina «resistente a los tifones»",
+       "title_en": "China Huaneng completes a 'typhoon-resistant' offshore wind and solar power demonstration project",
+       "url": "https://www.pv-magazine-latam.com/2026/12/17/china-huaneng-completa-un-proyecto-de-demostracion-de-energia-eolica-y-solar-marina-resistente-a-los-tifones",
+       "published_at": "2026-12-17T12:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "completa un proyecto de demostración",
+        "resistente a los tifones"
+       ],
+       "rationale": "Reports a completed demonstration project with mildly positive framing.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "South China Morning Post",
+       "country": "HK",
+       "kind": "news",
+       "lang": "en",
+       "title": "China powers ahead on next-generation solar panels",
+       "title_en": null,
+       "url": "https://www.scmp.com/plus/tech/big-tech/article/3377953/china-powers-ahead-next-generation-solar-panels",
+       "published_at": "2026-12-14T06:29:43+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "cleared the last major hurdle to commercialising"
+       ],
+       "rationale": "Reports a research milestone plainly, with mildly positive progress wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "World Nuclear News",
+       "country": "GB",
+       "kind": "news",
+       "lang": "en",
+       "title": "Viewpoint: China, France and nuclear's value in future electricity markets",
+       "title_en": null,
+       "url": "https://www.world-nuclear-news.org/articles/viewpoint-china-france-and-nuclears-value-in-future-electricity-markets",
+       "published_at": "2026-12-16T15:45:53+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "the two countries' perspectives are converging on the value of nuclear energy"
+       ],
+       "rationale": "Commentary noting converging views on nuclear's value, a mildly positive but largely descriptive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       2
+      ],
+      [
+       "CN",
+       1
+      ],
+      [
+       "GB",
+       1
+      ],
+      [
+       "HK",
+       1
+      ],
+      [
+       "US",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "2",
+     "items": [
+      {
+       "outlet": "ZDNet Korea",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "CGTN, 중국이 G20에서 제시한 에너지 풍요를 함께 누리는 세계 비전 조명",
+       "title_en": "CGTN highlights China's vision of a world sharing energy abundance, presented at the G20",
+       "url": "https://zdnet.co.kr/view?no=20261217141012",
+       "published_at": "2026-12-17T05:10:12+00:00",
+       "frame": "national-competition",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "CGTN, 중국이 G20에서 제시한 에너지 풍요를 함께 누리는 세계 비전"
+       ],
+       "rationale": "Promotional sponsored-style content promoting China's energy vision and clean energy leadership.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "Xataka",
+       "country": "ES",
+       "kind": "news",
+       "lang": "es",
+       "title": "Occidente quería liderar la transición energética. China ha terminado fabricándola",
+       "title_en": "The West wanted to lead the energy transition. China ended up manufacturing it",
+       "url": "https://www.xataka.com/energia/occidente-queria-liderar-transicion-energetica-china-ha-terminado-fabricandola",
+       "published_at": "2026-12-13T13:31:20+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "low",
+       "evidence": [
+        "China ha estado levantando un potentísimo parque de energía renovable"
+       ],
+       "rationale": "Frames China's renewable buildout as a rival's achievement the West failed to match, with admiring tone.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ES",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "pv magazine (global)",
+    "url": "https://www.pv-magazine.com/2026/12/21/how-a-350-mw-solar-farm-in-china-powered-its-own-maintenance",
+    "title": "How a 350 MW solar farm in China powered its own maintenance",
+    "official": false
+   },
+   "items": 23,
+   "entities": [
+    "ABC News",
+    "Aleees",
+    "Antoine Herzog",
+    "Baktyluu Mombekov",
+    "Benan Energy",
+    "CATL",
+    "CGTN",
+    "CHN Energy",
+    "COOEC",
+    "COP31",
+    "China",
+    "China Automotive Power Battery Industry Innovation Alliance",
+    "China Huaneng",
+    "China National Nuclear Corporation",
+    "Chinese Foreign Ministry",
+    "EDF",
+    "Ember",
+    "Envision Energy",
+    "Europe",
+    "France",
+    "G20",
+    "Golmud",
+    "Guo Jiakun",
+    "He Fang",
+    "Himalayas",
+    "IT Home",
+    "Indonesia",
+    "Jesse Peltan",
+    "Korea",
+    "Kyrgyzstan",
+    "LFP",
+    "Musk",
+    "North Field Production Sustainability",
+    "Occidente",
+    "Offshore Oil Engineering Company",
+    "Ofgem",
+    "POWERCHINA",
+    "Puxi",
+    "Qatar",
+    "South China Sea",
+    "Sungrow",
+    "Tesla",
+    "U.K.",
+    "US",
+    "United Nations",
+    "Uzbekistan",
+    "lithium iron phosphate",
+    "pv magazine",
+    "中国",
+    "中国光伏行业协会",
+    "华电格尔木火电项目",
+    "嘉源新能科技",
+    "国家能源局",
+    "王宏志"
+   ],
+   "terms": [
+    "china",
+    "europe",
+    "indonesia",
+    "tesla",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-66cca27a7f",
+    "days": 13,
+    "first": "2026-12-12",
+    "last": "2026-12-24",
+    "outlets": 12,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 6,
+     "1": 11,
+     "2": 1,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "mean": 0.48
+   }
+  },
+  {
+   "id": "s-34f4751f0d",
+   "rank": 5,
+   "momentum": 0.1679,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Drone attacks hit oil tankers near Basra, Iraq, with outlets giving conflicting accounts of whether oil exports continue.",
+   "track": "political",
+   "summary": {
+    "headline": "Drone attacks hit oil tankers near Basra, Iraq, with outlets giving conflicting accounts of whether oil exports continue.",
+    "track": "political",
+    "coverage": "Gulf News and Al Jazeera, from the UAE and Qatar, stress escalating attacks and say exports are disrupted or halted. TASS, from Russia, reports the Iraqi Oil Ministry saying exports were not affected.",
+    "frames": [
+     {
+      "frame": "Stress escalating tanker attacks and a halt to Iraqi oil exports",
+      "outlets": [
+       "Gulf News",
+       "Al Jazeera"
+      ]
+     },
+     {
+      "frame": "Relay the Iraqi ministry's statement that exports are unaffected",
+      "outlets": [
+       "TASS"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+       "published_at": "2026-12-23T19:50:40+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Iraq is unable to export oil as drone attacks escalate"
+       ],
+       "rationale": "Reports escalating attacks halting oil exports, a supply shock.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Tanker attacks escalate off Basra as drones hit Iraq's oil shipping hub",
+       "title_en": null,
+       "url": "https://gulfnews.com/world/mena/tanker-attacks-escalate-off-basra-as-drones-hit-iraqs-oil-shipping-hub-1.500793358",
+       "published_at": "2026-12-23T03:48:47+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Tanker attacks escalate off Basra",
+        "drones hit Iraq's oil shipping hub"
+       ],
+       "rationale": "Escalating attacks on oil shipping signal supply risk and harm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "TASS",
+       "country": "RU",
+       "kind": "news",
+       "lang": "en",
+       "title": "Iraq says attacks on tankers near Basra have not affected oil exports",
+       "title_en": null,
+       "url": "https://tass.com/world/2240325",
+       "published_at": "2026-12-23T23:41:01+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Iraqi Oil Ministry Spokesman Salim al-Rikabi noted"
+       ],
+       "rationale": "Official statement reported plainly, warning of possible impact without alarm.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "RU",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Al Jazeera",
+    "Basra",
+    "Iraq",
+    "Salim al-Rikabi"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-efb9ceb6b1",
+   "rank": 6,
+   "momentum": 0.1654,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Abu Dhabi's XRG agrees to acquire Woodside's 10.67% interest in the Browse gas project in Australia.",
+   "track": "economic",
+   "summary": {
+    "headline": "Abu Dhabi's XRG agrees to acquire Woodside's 10.67% interest in the Browse gas project in Australia.",
+    "track": "economic",
+    "coverage": "Both outlets are based in the UAE and report the deal plainly. They differ only in emphasis: one on the Australian portfolio, the other on the LNG position.",
+    "frames": [
+     {
+      "frame": "Report the stake purchase plainly as an Australian portfolio expansion",
+      "outlets": [
+       "The National",
+       "Gulf News"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Gulf News",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "XRG to acquire Woodside's 10.67% Browse interest, deepening Australian LNG position",
+       "title_en": null,
+       "url": "https://gulfnews.com/business/xrg-to-acquire-woodsides-1067-browse-interest-deepening-australian-lng-position-1.500794662",
+       "published_at": "2026-12-24T04:59:03+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "XRG to acquire Woodside's 10.67% Browse interest"
+       ],
+       "rationale": "Plain announcement of a company stake deal with no evaluative wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The National",
+       "country": "AE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
+       "title_en": null,
+       "url": "https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio",
+       "published_at": "2026-12-24T04:20:21+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Abu Dhabi's XRG to acquire stake in Browse gas project"
+       ],
+       "rationale": "Plain report of a stake acquisition.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The National",
+    "url": "https://www.thenationalnews.com/business/2026/12/24/abu-dhabis-xrg-to-acquire-stake-in-browse-gas-project-as-it-boosts-australia-portfolio",
+    "title": "Abu Dhabi's XRG to acquire stake in Browse gas project as it boosts Australia portfolio",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Abu Dhabi",
+    "Australia",
+    "Browse",
+    "Woodside",
+    "XRG"
+   ],
+   "terms": [
+    "australia"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-c955b46db6",
+   "rank": 7,
+   "momentum": 0.1642,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Chile orders the closure of an Anglo American copper mine linked to contamination of the Mapocho River",
+   "track": "political",
+   "summary": {
+    "headline": "Chile orders the closure of an Anglo American copper mine linked to contamination of the Mapocho River",
+    "track": "political",
+    "coverage": "Both outlets, one in Argentina and one in Qatar, report the closure as a regulatory action against the mine. Coverage is uniform in tone.",
+    "frames": [
+     {
+      "frame": "Report the closure as firm regulatory action over contamination",
+      "outlets": [
+       "La Nación",
+       "Al Jazeera"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 2,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "Al Jazeera",
+       "country": "QA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+       "title_en": null,
+       "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+       "published_at": "2026-12-23T22:32:54+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Chile shuts down major copper mine",
+        "environmental contamination crisis"
+       ],
+       "rationale": "Describes a contamination crisis and shutdown with alarming wording.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "La Nación",
+       "country": "AR",
+       "kind": "news",
+       "lang": "es",
+       "title": "Chile ordena el cierre de la mina de Anglo American que contaminó el río Mapocho",
+       "title_en": "Chile orders closure of Anglo American mine that polluted the Mapocho River",
+       "url": "https://www.lanacion.com.ar/el-mundo/chile-ordena-el-cierre-de-la-mina-de-anglo-american-que-contamino-el-rio-mapocho-nid23122026",
+       "published_at": "2026-12-23T21:00:25+00:00",
+       "frame": "pro-regulation",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "no cumplió con las medidas urgentes de seguridad"
+       ],
+       "rationale": "Government enforcement after pollution spills, critical tone toward the company.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "AR",
+       1
+      ],
+      [
+       "QA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Al Jazeera",
+    "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+    "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Anglo American",
+    "Chile",
+    "Mapocho River"
+   ],
+   "terms": [
+    "anglo american"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-503162c62a",
+   "rank": 8,
+   "momentum": 0.1626,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "India's PM Surya Ghar rooftop solar scheme will reopen its portal for new applications on January 4, 2027, with revised timelines.",
+   "track": "political",
+   "summary": {
+    "headline": "India's PM Surya Ghar rooftop solar scheme will reopen its portal for new applications on January 4, 2027, with revised timelines.",
+    "track": "political",
+    "coverage": "Both outlets are Indian. Mercom India reports the revised timelines and reopening date plainly. NDTV India stresses the new deadline rules for applications, loans and installation.",
+    "frames": [
+     {
+      "frame": "Report the portal reopening and revised timelines plainly",
+      "outlets": [
+       "Mercom India"
+      ]
+     },
+     {
+      "frame": "Stress the new deadline rules for applications, loans and installation",
+      "outlets": [
+       "NDTV India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Mercom India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "PM Surya Ghar Revises Timelines, Portal to Reopen on January 4, 2027",
+       "title_en": null,
+       "url": "https://www.mercomindia.com/pm-surya-ghar-revises-timelines-portal-to-reopen-on-january-4-2027",
+       "published_at": "2026-12-22T19:20:29+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "will open for fresh applications on January 4, 2027"
+       ],
+       "rationale": "Plain announcement of revised program timelines and vendor restrictions.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "unclear",
+     "items": [
+      {
+       "outlet": "NDTV India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "hi",
+       "title": "पीएम सूर्य घर योजना में 4 जनवरी से खुलेगा पोर्टल, आवेदन-लोन और इंस्टॉलेशन का डेडलाइन वाला नियम लागू",
+       "title_en": "PM Surya Ghar scheme portal to open January 4, with deadline rules for applications, loans and installation",
+       "url": "https://ndtv.in/utility-news/pm-surya-ghar-yojana-portal-to-open-from-4-january-2027-new-rules-for-applications-loans-and-installation-to-come-into-effect-12506789",
+       "published_at": "2026-12-24T04:06:48+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "low",
+       "evidence": [
+        "PM Surya Ghar Yojana Applications",
+        "पोर्टल, आवेदन-लोन और इंस्टॉलेशन"
+       ],
+       "rationale": "Announces a solar scheme opening, a mildly positive buildout signal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Mercom India",
+    "url": "https://www.mercomindia.com/daily-news-wrap-up-pm-surya-ghar-portal-to-reopen-on-january-4-2027",
+    "title": "Daily News Wrap-Up: PM Surya Ghar Portal to Reopen on January 4, 2027",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "India",
+    "Muft Bijli Yojana",
+    "PM Surya Ghar",
+    "PM Surya Ghar Yojana"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-dd71e625ac",
+   "rank": 9,
+   "momentum": 0.1565,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Daewoo E&C signed an agreement with Boryeong City and a hydrogen fuel cell association on renewable energy projects.",
+   "track": "economic",
+   "summary": {
+    "headline": "Daewoo E&C signed an agreement with Boryeong City and a hydrogen fuel cell association on renewable energy projects.",
+    "track": "economic",
+    "coverage": "Both outlets are South Korean and report the agreement in a positive, business-focused way. Chosun Ilbo stresses a new growth engine, while The Korea Herald stresses wider hydrogen fuel cell opportunities.",
+    "frames": [
+     {
+      "frame": "Present the deal as a new growth engine for the company",
+      "outlets": [
+       "Chosun Ilbo"
+      ]
+     },
+     {
+      "frame": "Describe the partnership as expanding hydrogen fuel cell business opportunities",
+      "outlets": [
+       "The Korea Herald"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 3,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 3,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 2,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Chosun Ilbo",
+       "country": "KR",
+       "kind": "news",
+       "lang": "ko",
+       "title": "大宇建設、保寧市・水素燃料電池協会と新・再生可能エネ事業で業務協約",
+       "title_en": "Daewoo E&C signs MOU with Boryeong City and hydrogen fuel cell association on new and renewable energy projects",
+       "url": "https://www.chosun.com/jp/economy-jp/2026/12/24/BAWKLAWXKVBJZGDSZY7RJPO5IM",
+       "published_at": "2026-12-23T23:31:57+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "未来の新たな成長エンジン確保に乗り出す"
+       ],
+       "rationale": "MOU reported as a positive growth move into new energy.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "The Korea Herald",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Daewoo E&C expands renewable energy business through Boryeong partnership",
+       "title_en": null,
+       "url": "https://www.koreaherald.com/article/10979537",
+       "published_at": "2026-12-24T02:07:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "expanding business opportunities in hydrogen fuel cells"
+       ],
+       "rationale": "Company announcement of expansion into new energy, reported with mild positive framing.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Herald",
+    "url": "https://www.koreaherald.com/article/10979537",
+    "title": "Daewoo E&C expands renewable energy business through Boryeong partnership",
+    "official": false
+   },
+   "items": 3,
+   "entities": [
+    "Boryeong City Government",
+    "Daewoo Engineering & Construction",
+    "Korea Hydrogen and Fuel Cell Industry Association",
+    "保寧市",
+    "大宇建設",
+    "韓国水素燃料電池産業協会",
+    "대우건설",
+    "보령시",
+    "한국수소연료전지산업협회"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-6803c24946",
+   "rank": 10,
+   "momentum": 0.1243,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Dangote Refinery has begun reviewing measures to increase its publicly tradable shares under new Nigerian Exchange rules.",
+   "track": "economic",
+   "summary": {
+    "headline": "Dangote Refinery has begun reviewing measures to increase its publicly tradable shares under new Nigerian Exchange rules.",
+    "track": "economic",
+    "coverage": "Both outlets are Nigerian and report the plan plainly. Coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the free float review plainly as a response to NGX rules",
+      "outlets": [
+       "Nairametrics",
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dangote Refinery eyes 10% free float as NGX rule change looms",
+       "title_en": null,
+       "url": "https://businessday.ng/companies/article/dangote-refinery-eyes-10-free-float-as-ngx-rule-change-looms",
+       "published_at": "2026-12-23T14:09:39+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Dangote Petroleum Refinery & Petrochemicals FZE (DPRP) has begun reviewing measures"
+       ],
+       "rationale": "Neutral corporate and regulatory news about a share float.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Nairametrics",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Dangote Refinery to raise free float to meet new NGX rules",
+       "title_en": null,
+       "url": "https://nairametrics.com/2026/12/23/dangote-refinery-to-raise-free-float-to-meet-new-ngx-rules",
+       "published_at": "2026-12-23T12:01:28+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "says it is reviewing measures to increase its publicly tradable shares"
+       ],
+       "rationale": "Plain report on compliance with exchange rules.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/companies/article/dangote-refinery-eyes-10-free-float-as-ngx-rule-change-looms",
+    "title": "Dangote Refinery eyes 10% free float as NGX rule change looms",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "DPRP",
+    "Dangote Petroleum Refinery & Petrochemicals FZE",
+    "Dangote Refinery",
+    "NGX",
+    "Nairametrics",
+    "Nigerian Exchange"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d2379e10fb",
+   "rank": 11,
+   "momentum": 0.1227,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Macquarie agrees to buy Dublin-based energy trading firm ElectroRoute",
+   "track": "economic",
+   "summary": {
+    "headline": "Macquarie agrees to buy Dublin-based energy trading firm ElectroRoute",
+    "track": "economic",
+    "coverage": "Both outlets are Irish and report the deal plainly. The coverage is uniform.",
+    "frames": [
+     {
+      "frame": "Report the acquisition plainly as a company deal",
+      "outlets": [
+       "RTÉ",
+       "The Irish Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 2,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "The Irish Times",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Macquarie agrees to buy Dublin-based energy trading firm ElectroRoute",
+       "title_en": null,
+       "url": "https://www.irishtimes.com/business/2026/12/23/macquarie-agrees-to-buy-dublin-based-energy-trading-firm-electroroute",
+       "published_at": "2026-12-23T13:29:40+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Macquarie agrees to buy Dublin-based energy trading firm ElectroRoute"
+       ],
+       "rationale": "Plain reporting of an acquisition.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "RTÉ",
+       "country": "IE",
+       "kind": "news",
+       "lang": "en",
+       "title": "Energy trading firm ElectroRoute bought by Macquarie",
+       "title_en": null,
+       "url": "https://www.rte.ie/news/business/2026/1223/1603918-energy-trading-firm-electroroute-bought-by-macquarie",
+       "published_at": "2026-12-23T12:33:09+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "ElectroRoute Holdings Limited and its subsidiaries have been bought by Macquarie"
+       ],
+       "rationale": "Plain reporting of an acquisition deal.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IE",
+       2
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Irish Times",
+    "url": "https://www.irishtimes.com/business/2026/12/23/macquarie-agrees-to-buy-dublin-based-energy-trading-firm-electroroute",
+    "title": "Macquarie agrees to buy Dublin-based energy trading firm ElectroRoute",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Dublin",
+    "ElectroRoute",
+    "ElectroRoute Holdings",
+    "Erova Energy",
+    "Macquarie",
+    "Mitsubishi Corporation"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-d0eb1693a4",
+   "rank": 12,
+   "momentum": 0.1186,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Gujarat Electricity Regulatory Commission denies a time extension for a 25 MW wind-solar hybrid project",
+   "track": "political",
+   "summary": {
+    "headline": "Gujarat Electricity Regulatory Commission denies a time extension for a 25 MW wind-solar hybrid project",
+    "track": "political",
+    "coverage": "Only Mercom India, an Indian outlet, covered the story. It reported the decision plainly.",
+    "frames": [
+     {
+      "frame": "Report the regulator's denial of the extension plainly",
+      "outlets": [
+       "Mercom India"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_energy_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Mercom India",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "GERC Denies Time Extension for 25 MW Wind-Solar Hybrid Project",
+       "title_en": null,
+       "url": "https://www.mercomindia.com/gerc-denies-time-extension-for-25-mw-wind-solar-hybrid-project",
+       "published_at": "2026-12-24T10:08:04+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "GERC Denies Time Extension for 25 MW Wind-Solar Hybrid Project"
+       ],
+       "rationale": "Reports a regulatory decision in neutral terms.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Mercom India",
+    "url": "https://www.mercomindia.com/gerc-denies-time-extension-for-25-mw-wind-solar-hybrid-project",
+    "title": "GERC Denies Time Extension for 25 MW Wind-Solar Hybrid Project",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "GERC",
+    "Gujarat",
+    "Jamnagar",
+    "Kalawad substation"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 27.146,
+  "budget_usd": 30.0,
+  "budget_reached": false
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 35,
+  "items": [
+   {
+    "id": "s-66cca27a7f",
+    "headline": "Outlets report on China's energy and electrification moves, led by solar, storage and hydro projects, in coverage from 12 to 22 December 2026.",
+    "first": "2026-12-12",
+    "last": "2026-12-24",
+    "days": 13,
+    "covered": 12,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 12,
+    "countries": 11,
+    "mean": 0.48,
+    "first_mean": 0.67,
+    "last_mean": 0.25,
+    "trend": "turned more critical",
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 3,
+     "0": 6,
+     "1": 11,
+     "2": 1,
+     "unclear": 2,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.67
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.25
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-d418b20535",
+    "headline": "Houthis attacked Saudi energy sites, including a power plant in Jazan, causing outages, according to Saudi and Houthi statements.",
+    "first": "2026-12-16",
+    "last": "2026-12-24",
+    "days": 9,
+    "covered": 7,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 8,
+    "countries": 7,
+    "mean": -1.67,
+    "first_mean": -1.67,
+    "last_mean": -1.67,
+    "trend": "held steady",
+    "desk": "energy",
+    "stance": {
+     "-2": 8,
+     "-1": 4,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 3,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -1.67
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-997dcd73d3",
+    "headline": "European gas prices fell to their lowest level in nearly four months on mild weather, reports said on December 21.",
+    "first": "2026-12-14",
+    "last": "2026-12-23",
+    "days": 10,
+    "covered": 9,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 6,
+    "countries": 5,
+    "mean": -0.65,
+    "first_mean": -1.33,
+    "last_mean": -0.67,
+    "trend": "turned more positive",
+    "desk": "energy",
+    "stance": {
+     "-2": 3,
+     "-1": 8,
+     "0": 8,
+     "1": 1,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.33
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 4,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   },
+   {
+    "id": "s-a5d5b09943",
+    "headline": "Saudi Arabia overtook Russia as China's top oil supplier in November, according to OilPrice.com.",
+    "first": "2026-12-19",
+    "last": "2026-12-23",
+    "days": 5,
+    "covered": 5,
+    "streak": 5,
+    "ongoing": true,
+    "outlets": 5,
+    "countries": 5,
+    "mean": -0.26,
+    "first_mean": 0.0,
+    "last_mean": -0.5,
+    "trend": "turned more critical",
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 3,
+     "0": 12,
+     "1": 2,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 4,
+      "mean": -0.5
+     }
+    ]
+   },
+   {
+    "id": "s-2b3994fef9",
+    "headline": "Outlets in the US, Italy, India and the UAE report how the Hormuz crisis has reshaped energy supply in 2026.",
+    "first": "2026-12-20",
+    "last": "2026-12-23",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 4,
+    "mean": -1.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 2,
+     "-1": 2,
+     "0": 0,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-858892b711",
+    "headline": "Brazil reaches 80 GW of installed solar generation capacity",
+    "first": "2026-12-14",
+    "last": "2026-12-23",
+    "days": 10,
+    "covered": 9,
+    "streak": 6,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 2,
+    "mean": 0.5,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "energy",
+    "stance": {
+     "-2": 0,
+     "-1": 2,
+     "0": 6,
+     "1": 9,
+     "2": 1,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 1.0
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.6
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.5
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "energy_data": {
+  "kind": "day_ahead_prices",
+  "day": "2026-12-24",
+  "unit": "EUR/MWh",
+  "sources": [
+   {
+    "key": "entsoe",
+    "name": "ENTSO-E",
+    "url": "https://transparency.entsoe.eu/"
+   }
+  ],
+  "source": "ENTSO-E",
+  "url": "https://transparency.entsoe.eu/",
+  "days": 7,
+  "areas": [
+   {
+    "code": "SE1",
+    "label": "Sweden SE1",
+    "mean": 56.98,
+    "min": 17.87,
+    "max": 100.1,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 50.58
+     },
+     {
+      "date": "2026-12-19",
+      "value": 36.23
+     },
+     {
+      "date": "2026-12-20",
+      "value": 89.16
+     },
+     {
+      "date": "2026-12-21",
+      "value": 89.27
+     },
+     {
+      "date": "2026-12-22",
+      "value": 102.74
+     },
+     {
+      "date": "2026-12-23",
+      "value": 38.74
+     },
+     {
+      "date": "2026-12-24",
+      "value": 56.98
+     }
+    ]
+   },
+   {
+    "code": "SE2",
+    "label": "Sweden SE2",
+    "mean": 63.63,
+    "min": 17.77,
+    "max": 115.9,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 57.08
+     },
+     {
+      "date": "2026-12-19",
+      "value": 39.55
+     },
+     {
+      "date": "2026-12-20",
+      "value": 102.0
+     },
+     {
+      "date": "2026-12-21",
+      "value": 93.86
+     },
+     {
+      "date": "2026-12-22",
+      "value": 112.97
+     },
+     {
+      "date": "2026-12-23",
+      "value": 41.77
+     },
+     {
+      "date": "2026-12-24",
+      "value": 63.63
+     }
+    ]
+   },
+   {
+    "code": "SE3",
+    "label": "Sweden SE3",
+    "mean": 75.29,
+    "min": 10.4,
+    "max": 120.99,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 119.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 90.45
+     },
+     {
+      "date": "2026-12-20",
+      "value": 144.56
+     },
+     {
+      "date": "2026-12-21",
+      "value": 151.11
+     },
+     {
+      "date": "2026-12-22",
+      "value": 150.36
+     },
+     {
+      "date": "2026-12-23",
+      "value": 101.17
+     },
+     {
+      "date": "2026-12-24",
+      "value": 75.29
+     }
+    ]
+   },
+   {
+    "code": "SE4",
+    "label": "Sweden SE4",
+    "mean": 84.89,
+    "min": 7.71,
+    "max": 146.84,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 161.32
+     },
+     {
+      "date": "2026-12-19",
+      "value": 129.62
+     },
+     {
+      "date": "2026-12-20",
+      "value": 177.47
+     },
+     {
+      "date": "2026-12-21",
+      "value": 192.86
+     },
+     {
+      "date": "2026-12-22",
+      "value": 178.46
+     },
+     {
+      "date": "2026-12-23",
+      "value": 147.61
+     },
+     {
+      "date": "2026-12-24",
+      "value": 84.89
+     }
+    ]
+   },
+   {
+    "code": "FI",
+    "label": "Finland",
+    "mean": 69.28,
+    "min": 38.5,
+    "max": 109.38,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 64.55
+     },
+     {
+      "date": "2026-12-19",
+      "value": 38.5
+     },
+     {
+      "date": "2026-12-20",
+      "value": 100.69
+     },
+     {
+      "date": "2026-12-21",
+      "value": 95.89
+     },
+     {
+      "date": "2026-12-22",
+      "value": 114.82
+     },
+     {
+      "date": "2026-12-23",
+      "value": 39.8
+     },
+     {
+      "date": "2026-12-24",
+      "value": 69.28
+     }
+    ]
+   },
+   {
+    "code": "DE-LU",
+    "label": "Germany",
+    "mean": 82.01,
+    "min": 1.3,
+    "max": 150.0,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 161.65
+     },
+     {
+      "date": "2026-12-19",
+      "value": 132.08
+     },
+     {
+      "date": "2026-12-20",
+      "value": 182.05
+     },
+     {
+      "date": "2026-12-21",
+      "value": 197.83
+     },
+     {
+      "date": "2026-12-22",
+      "value": 181.09
+     },
+     {
+      "date": "2026-12-23",
+      "value": 146.82
+     },
+     {
+      "date": "2026-12-24",
+      "value": 82.01
+     }
+    ]
+   },
+   {
+    "code": "FR",
+    "label": "France",
+    "mean": 89.6,
+    "min": 14.72,
+    "max": 151.27,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 163.77
+     },
+     {
+      "date": "2026-12-19",
+      "value": 58.32
+     },
+     {
+      "date": "2026-12-20",
+      "value": 93.49
+     },
+     {
+      "date": "2026-12-21",
+      "value": 179.19
+     },
+     {
+      "date": "2026-12-22",
+      "value": 171.0
+     },
+     {
+      "date": "2026-12-23",
+      "value": 147.05
+     },
+     {
+      "date": "2026-12-24",
+      "value": 89.6
+     }
+    ]
+   },
+   {
+    "code": "ES",
+    "label": "Spain",
+    "mean": 147.91,
+    "min": 98.74,
+    "max": 244.25,
+    "partial": false,
+    "source": "entsoe",
+    "series": [
+     {
+      "date": "2026-12-18",
+      "value": 173.67
+     },
+     {
+      "date": "2026-12-19",
+      "value": 46.11
+     },
+     {
+      "date": "2026-12-20",
+      "value": 27.27
+     },
+     {
+      "date": "2026-12-21",
+      "value": 145.78
+     },
+     {
+      "date": "2026-12-22",
+      "value": 116.95
+     },
+     {
+      "date": "2026-12-23",
+      "value": 140.97
+     },
+     {
+      "date": "2026-12-24",
+      "value": 147.91
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": 0.22,
+   "technical": 0.5,
+   "political": -0.75,
+   "economic": 0.51
+  },
+  "words": "leaning positive",
+  "days": 1,
+  "latest": "2026-12-24",
+  "outlets": 26,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": 0.67
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "Middle East": {
+    "values": {
+     "all": -0.53,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.43,
+     "technical": null,
+     "political": -0.33,
+     "economic": 0.63
+    },
+    "words": "leaning positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": -0.4,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": 0.5,
+     "technical": null,
+     "political": null,
+     "economic": 0.72
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-24",
+  "at": "2026-12-25T05:41:55+00:00"
+ }
+}
