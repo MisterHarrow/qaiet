@@ -128,9 +128,9 @@ def test_ai_masthead_order_map_then_strips_then_the_line(tmp_path):
     assert 'class="mp-stats gpu-st"' in front and '<caption class="eyebrow">By chip</caption>' in front
     assert '<table class="gg gpu-main" data-sortable>' in front and 'id="gpu-tab-all" data-default' in front and ">Azure</a></th>" in front and ">AWS</a></th>" in front
     assert "Google and Alibaba: no prices yet." in front  # AWS comes from its public price files
-    # Tencent has its own sentence (2026-12-15): it rents none of these chips by the hour
-    assert "Tencent: no hourly price for these chips (it rents only older V100 and T4 GPUs by the hour)." in front
-    assert 'title="Tencent: no hourly price for these chips' in front
+    # Tencent has its own sentence (2026-12-15): its hourly A100 is often sold out
+    assert "Tencent: no price lately (its hourly A100 is often sold out)." in front
+    assert 'title="Tencent: no price lately' in front
     for desk in ("energy", "food"):
         page = (tmp_path / desk / "index.html").read_text()
         assert "gpu-h" not in page and "mstrip-h" not in page
@@ -597,6 +597,10 @@ def test_tencent_names_gpu_types_that_are_listed_but_sold_out(settings):
                              "Price": {"UnitPrice": 28.0, "ChargeUnit": "HOUR"}}]}
     rows, notes = gpu_prices.tencent_best(configs, settings)
     assert rows == [] and notes == ["Tencent listed no GPU types", "not on sale: GT4 (ap-tokyo)"]
+    configs = {r: [{"InstanceFamily": f, "GpuCount": 1, "Status": "SOLD_OUT"} for f in ("GN10X", "GN7", "GT4")]
+               for r in ("ap-beijing", "ap-shanghai")}
+    _, notes = gpu_prices.tencent_best(configs, settings)  # the table's family (GT4, the A100) first, once per family
+    assert notes[-1] == "not on sale: GT4 (ap-beijing, ap-shanghai); GN10X (ap-beijing, ap-shanghai); GN7 (ap-beijing, ap-shanghai)"
 
 
 
