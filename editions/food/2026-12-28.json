@@ -1,0 +1,3298 @@
+{
+ "generated_at": "2026-12-28T05:43:49+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027, while Rabobank expects a 48-cent-per-kilogram milk price for farmers in 2027.",
+ "terms": [
+  {
+   "key": "el niño",
+   "label": "El Niño",
+   "outlets": 3,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "argentina",
+   "label": "Argentina",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "australia",
+   "label": "Australia",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "brasil",
+   "label": "Brasil",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "eu",
+   "label": "EU",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "outlets": 2,
+   "size": 4,
+   "stories": 2
+  },
+  {
+   "key": "new zealand",
+   "label": "New Zealand",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "nigeria",
+   "label": "Nigeria",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "south korea",
+   "label": "South Korea",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "us",
+   "label": "US",
+   "outlets": 2,
+   "size": 4,
+   "stories": 1
+  },
+  {
+   "key": "vietnam",
+   "label": "Vietnam",
+   "outlets": 2,
+   "size": 4
+  },
+  {
+   "key": "abhijit banerjee",
+   "label": "Abhijit Banerjee",
+   "outlets": 1,
+   "size": 2,
+   "stories": 1
+  },
+  {
+   "key": "abp food",
+   "label": "ABP Food Group",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "africa",
+   "label": "Africa",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agri-sector",
+   "label": "agri-sector",
+   "outlets": 1,
+   "size": 2
+  },
+  {
+   "key": "agricultura",
+   "label": "Agricultura",
+   "outlets": 1,
+   "size": 2
+  }
+ ],
+ "stories": [
+  {
+   "id": "s-60e8ae6be5",
+   "rank": 1,
+   "momentum": 0.2706,
+   "features": {
+    "outlets": 2,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Farm Progress reported on December 16 that Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Farm Progress reported on December 16 that Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+    "track": "economic",
+    "coverage": "The story says 2 outlets in 1 country, but the four headlines cover separate topics: Matopiba rain, Brazil's soybean exports, palm oil tariffs and US grain prices. Brazilian outlets (Globo Rural, g1, Exame) focus on local risks and policy, while Farm Progress looks at the market effect.",
+    "frames": [
+     {
+      "frame": "Warn of dry weather and weaker soybean exports",
+      "outlets": [
+       "Globo Rural",
+       "g1 (Globo)"
+      ]
+     },
+     {
+      "frame": "Report the palm oil tariff decision plainly",
+      "outlets": [
+       "Exame"
+      ]
+     },
+     {
+      "frame": "Focus on Brazil's risks lifting US grain prices",
+      "outlets": [
+       "Farm Progress"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 2,
+      "-1": 15,
+      "0": 16,
+      "1": 17,
+      "2": 2,
+      "unclear": 5,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 1,
+   "stance": {
+    "-2": 2,
+    "-1": 15,
+    "0": 16,
+    "1": 17,
+    "2": 2,
+    "unclear": 5,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 4,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "split",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "g1 (Globo)",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Brasil pode exportar menos soja com maior concorrência dos EUA, prevê Conab",
+       "title_en": "Brazil may export less soybean with greater US competition, Conab predicts | Soybean harvest, the flagship summer crop in the Campos Gerais; Conab reduced its projections for the",
+       "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/15/brasil-exportacoes-soja.ghtml",
+       "published_at": "2026-12-15T12:58:26+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Brasil pode exportar menos soja com maior concorrência dos EUA",
+        "reduziu nesta terça-feira (15) suas projeções"
+       ],
+       "rationale": "Reports reduced export projections amid competition, mildly negative in tone.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Redução da chuva no Matopiba acende alerta na reta final do plantio de soja",
+       "title_en": "Reduced rain in Matopiba raises alarm at the end of soybean planting",
+       "url": "https://globorural.globo.com/agricultura/soja/noticia/2026/12/reducao-da-chuva-no-matopiba-acende-alerta-na-reta-final-do-plantio-de-soja.ghtml",
+       "published_at": "2026-12-14T13:24:23+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Redução da chuva no Matopiba acende alerta",
+        "As condições climáticas continuam favoráveis às"
+       ],
+       "rationale": "Reports planting progress and reduced rain with a mild alert, mostly plain data.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       2
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Exame",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Em meio a ajuste fiscal, governo decide se renova tarifa zero para óleo de palma importado",
+       "title_en": "Amid fiscal adjustment, government decides whether to renew zero tariff on imported palm oil",
+       "url": "https://exame.com/exame-in/em-meio-a-ajuste-fiscal-governo-decide-se-renova-tarifa-zero-para-oleo-de-palma-importado",
+       "published_at": "2026-12-15T17:37:51+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "governo decide se renova tarifa zero para óleo de palma importado"
+       ],
+       "rationale": "Reports a pending government decision on tariffs without judging it.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "Farm Progress",
+       "country": "US",
+       "kind": "news",
+       "lang": "en",
+       "title": "Brazil’s crop risks could spark winter rally in corn and soybeans",
+       "title_en": null,
+       "url": "https://www.farmprogress.com/marketing/brazil-s-crop-risks-could-spark-winter-rally-in-corn-and-soybeans",
+       "published_at": "2026-12-16T04:48:57+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "could drive up U.S. grain prices in 2027’s first quarter"
+       ],
+       "rationale": "Forecasts higher grain prices and a rally, framed as an opportunity for markets.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "US",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farm Progress",
+    "url": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
+    "title": "El Niño cuts Brazil's corn forecast, threatens soy crop",
+    "official": false
+   },
+   "items": 57,
+   "entities": [
+    "Abrafrutas",
+    "AgRural",
+    "Argentina",
+    "BNDES",
+    "Bahia",
+    "Banco Central",
+    "Banco do Brasil",
+    "Brasil",
+    "Brasília",
+    "Brazil",
+    "CBS",
+    "CNA",
+    "Campos Gerais",
+    "Cassiano Ribeiro",
+    "Censo Agropecuário de 2017",
+    "Centro de Estudos Avançados em Economia Aplicada (Cepea)",
+    "Comex Stat",
+    "Conab",
+    "Confederação da Agricultura e Pecuária do Brasil",
+    "Conselho Internacional de Transporte Limpo",
+    "Consórcio Antiferrugem",
+    "Costa do Marfim",
+    "Cup of Excellence Brazil",
+    "Departamento de Agricultura dos EUA",
+    "EUA",
+    "El Niño",
+    "Eloizo Duraes",
+    "Embrapa",
+    "FGV Agro",
+    "Farm Progress America",
+    "Farsul",
+    "Globo Rural",
+    "IBGE",
+    "IBS",
+    "ICCT",
+    "Ibraoliva",
+    "Imea",
+    "Instituto Brasileiro de Olivicultura",
+    "Juliana Torres",
+    "Maranhão",
+    "Mato Grosso",
+    "Mato Grosso do Sul",
+    "Matopiba",
+    "Ministério da Agricultura",
+    "Ministério da Agricultura e Pecuária",
+    "PIMAgro",
+    "Paraná",
+    "Piauí",
+    "Porto de Santos",
+    "Rabobank",
+    "Rainforest Aliance",
+    "Reuters",
+    "Rio Grande do Sul",
+    "SAF",
+    "Santa Catarina",
+    "Scot Consultoria",
+    "Serra Gaúcha",
+    "Silvio Porto",
+    "South America",
+    "StoneX",
+    "Sudeste",
+    "Thiago Grimm",
+    "Tocantins",
+    "U.S.",
+    "USDA",
+    "Vera Vista",
+    "Vietnã",
+    "Vinícola Salton",
+    "Waldyr Promicia",
+    "agronegócio",
+    "agronegócio brasileiro",
+    "algodão",
+    "arroz",
+    "açúcar",
+    "cigarrinha-do-milho",
+    "etanol de milho",
+    "feijão",
+    "indústria de fertilizantes",
+    "milho",
+    "soja",
+    "trigo"
+   ],
+   "terms": [
+    "argentina",
+    "brasil",
+    "el niño",
+    "us"
+   ],
+   "narrative": {
+    "id": "s-60e8ae6be5",
+    "days": 14,
+    "first": "2026-12-14",
+    "last": "2026-12-27",
+    "outlets": 4,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     }
+    ],
+    "stance": {
+     "-2": 2,
+     "-1": 15,
+     "0": 16,
+     "1": 17,
+     "2": 2,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "mean": 0.04
+   }
+  },
+  {
+   "id": "s-6c02326760",
+   "rank": 2,
+   "momentum": 0.2552,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Pakistan's government is expected to notify a newly formed cotton board in the first week of January",
+   "track": "political",
+   "summary": {
+    "headline": "Pakistan's government is expected to notify a newly formed cotton board in the first week of January",
+    "track": "political",
+    "coverage": "Only Dawn in Pakistan covered the story. It reported the expected notification plainly, as part of an effort to revive the cotton sector.",
+    "frames": [
+     {
+      "frame": "Report the expected board notification plainly as a push to revive cotton",
+      "outlets": [
+       "Dawn"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Dawn",
+       "country": "PK",
+       "kind": "news",
+       "lang": "en",
+       "title": "Govt expected to notify newly formed cotton board in first week of Jan",
+       "title_en": null,
+       "url": "https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan",
+       "published_at": "2026-12-28T05:12:40+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "In a bid to revive the country’s flagging cotton sector"
+       ],
+       "rationale": "Plain reporting on a government move to notify a new cotton board, with no judgment on outcomes.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "PK",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Dawn",
+    "url": "https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan",
+    "title": "Govt expected to notify newly formed cotton board in first week of Jan",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "All Pakistan Textile Mills Association",
+    "Pakistan",
+    "Pakistan Cotton Board"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-63236ae7f5",
+   "rank": 3,
+   "momentum": 0.2531,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Korean restaurants in South Korea are closing even as Korean food grows more popular around the world, The Korea Times reports",
+   "track": "economic",
+   "summary": {
+    "headline": "Korean restaurants in South Korea are closing even as Korean food grows more popular around the world, The Korea Times reports",
+    "track": "economic",
+    "coverage": "Only one outlet, The Korea Times in South Korea, covered the story. It frames the closures as a problem for the domestic restaurant sector, set against the global popularity of Korean food.",
+    "frames": [
+     {
+      "frame": "Frame domestic restaurant closures as a contrast to the global Korean food boom",
+      "outlets": [
+       "The Korea Times"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Korea Times",
+       "country": "KR",
+       "kind": "news",
+       "lang": "en",
+       "title": "Korean restaurants disappearing at home despite global K-food boom",
+       "title_en": null,
+       "url": "https://www.koreatimes.co.kr/southkorea/20261228/korean-restaurants-disappearing-at-home-despite-global-k-food-boom",
+       "published_at": "2026-12-28T04:47:02+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "restaurants serving it in its home country are finding it increasingly difficult…",
+        "rice prices have risen by around 20 percent"
+       ],
+       "rationale": "Highlights rising rice and seaweed prices squeezing restaurants, a critical tone on food costs.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "KR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Korea Times",
+    "url": "https://www.koreatimes.co.kr/southkorea/20261228/korean-restaurants-disappearing-at-home-despite-global-k-food-boom",
+    "title": "Korean restaurants disappearing at home despite global K-food boom",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "BBC",
+    "South Korea",
+    "dried seaweed",
+    "rice"
+   ],
+   "terms": [
+    "south korea"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9f41565d2b",
+   "rank": 4,
+   "momentum": 0.2495,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Lovol presents new hybrid tractors that it says can save more than 20 percent of diesel fuel",
+   "track": "technical",
+   "summary": {
+    "headline": "Lovol presents new hybrid tractors that it says can save more than 20 percent of diesel fuel",
+    "track": "technical",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It reports the fuel saving claim as the company's own.",
+    "frames": [
+     {
+      "frame": "Report the diesel saving as a company claim with a positive tone",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Lovol: Neue Hybrid-Traktoren sollen über 20 Prozent Diesel sparen",
+       "title_en": "Lovol: new hybrid tractors are said to save over 20 percent diesel",
+       "url": "https://www.agrarheute.com/technik/traktoren/lovol-neue-hybrid-traktoren-ueber-20-prozent-diesel-sparen-644265",
+       "published_at": "2026-12-28T04:03:00+00:00",
+       "frame": "hype",
+       "track": "technical",
+       "confidence": "medium",
+       "evidence": [
+        "Lovol: new hybrid tractors are said to save over 20 percent diesel"
+       ],
+       "rationale": "Promotes new hybrid tractor savings claims in a positive, product-led way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/technik/traktoren/lovol-neue-hybrid-traktoren-ueber-20-prozent-diesel-sparen-644265",
+    "title": "Lovol: new hybrid tractors are said to save over 20 percent diesel",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Europe",
+    "Lovol"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-05f6d003f0",
+   "rank": 5,
+   "momentum": 0.2493,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Arvalis coordinated studies and trials showing genetic progress continues in cereal and maize crops, Réussir reported",
+   "track": "technical",
+   "summary": {
+    "headline": "Arvalis coordinated studies and trials showing genetic progress continues in cereal and maize crops, Réussir reported",
+    "track": "technical",
+    "coverage": "Only one outlet, Réussir in France, covered the story. It reports the findings plainly.",
+    "frames": [
+     {
+      "frame": "Report the genetic progress findings plainly",
+      "outlets": [
+       "Réussir"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Céréales à paille et maïs : le progrès génétique existe toujours",
+       "title_en": "Cereal and Maize Crops: Genetic Progress Still Exists",
+       "url": "https://www.reussir.fr/articles/cereales-paille-et-mais-le-progres-genetique-existe-toujours",
+       "published_at": "2026-12-28T04:00:00+00:00",
+       "frame": "grounded",
+       "track": "technical",
+       "confidence": "high",
+       "evidence": [
+        "Arvalis a coordonné des études et des essais"
+       ],
+       "rationale": "Reports genetic progress findings from trials in a plain, evidence-based way.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/cereales-paille-et-mais-le-progres-genetique-existe-toujours",
+    "title": "Cereal and Maize Crops: Genetic Progress Still Exists",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Arvalis"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-c93d453e29",
+   "rank": 6,
+   "momentum": 0.2489,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Rabobank expects a milk price of 48 cents per kilogram for farmers in 2027.",
+   "track": "economic",
+   "summary": {
+    "headline": "Rabobank expects a milk price of 48 cents per kilogram for farmers in 2027.",
+    "track": "economic",
+    "coverage": "Only one outlet, the German farm outlet agrarheute, covered the story. It presents the forecast as good news for farmers, with higher prices and better margins.",
+    "frames": [
+     {
+      "frame": "Present the forecast as higher milk prices and better margins for farmers",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 1,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans positive",
+   "coverage": [
+    {
+     "stance": "1",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Milchmarkt: Rabobank erwartet 2027 Milchpreis von 48 Cent/kg für Landwirte",
+       "title_en": "Milk market: Rabobank expects 2027 milk price of 48 cents/kg for farmers",
+       "url": "https://www.agrarheute.com/markt/milch/milchmarkt-rabobank-erwartet-2027-milchpreis-48-centkg-fuer-landwirte-644566",
+       "published_at": "2026-12-28T03:55:00+00:00",
+       "frame": "boom",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Rabobank erwartet einen höheren Milchpreis und bessere Margen"
+       ],
+       "rationale": "Forecasts higher milk prices and better margins for farmers, a positive outlook.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/markt/milch/milchmarkt-rabobank-erwartet-2027-milchpreis-48-centkg-fuer-landwirte-644566",
+    "title": "Milk market: Rabobank expects 2027 milk price of 48 cents/kg for farmers",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "EU",
+    "Rabobank"
+   ],
+   "terms": [
+    "eu"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-bc702de0fd",
+   "rank": 7,
+   "momentum": 0.2445,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Scroll.in published a piece on a book in which three economists debate whether a carbon tax can work.",
+   "track": "economic",
+   "summary": {
+    "headline": "Scroll.in published a piece on a book in which three economists debate whether a carbon tax can work.",
+    "track": "economic",
+    "coverage": "Only one outlet, Scroll.in in India, covered the story. It reports the book's debate in a neutral tone.",
+    "frames": [
+     {
+      "frame": "Report the economists' debate on a carbon tax plainly",
+      "outlets": [
+       "Scroll.in"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Scroll.in",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Can a ‘carbon tax’ work? Three economists debate the idea in this book",
+       "title_en": null,
+       "url": "https://scroll.in/article/1097812/can-a-carbon-tax-work-three-economists-debate-the-idea-in-this-book",
+       "published_at": "2026-12-28T03:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "medium",
+       "evidence": [
+        "Can a ‘carbon tax’ work? Three economists debate the idea"
+       ],
+       "rationale": "Book excerpt presenting a debate over a policy idea without a clear frame on food supply.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Scroll.in",
+    "url": "https://scroll.in/article/1097812/can-a-carbon-tax-work-three-economists-debate-the-idea-in-this-book",
+    "title": "Can a ‘carbon tax’ work? Three economists debate the idea in this book",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Abhijit Banerjee",
+    "Esther Duflo",
+    "Michael Greenstone"
+   ],
+   "terms": [
+    "abhijit banerjee"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-a0a903f103",
+   "rank": 8,
+   "momentum": 0.2445,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "A homebuilder bought a plot for 120,000 euros, and the owner must sell the land to the municipality.",
+   "track": "economic",
+   "summary": {
+    "headline": "A homebuilder bought a plot for 120,000 euros, and the owner must sell the land to the municipality.",
+    "track": "economic",
+    "coverage": "Only one outlet, the German farming outlet agrarheute, covered the story. It reports the plot sale and the price plainly.",
+    "frames": [
+     {
+      "frame": "Report the plot sale and its price plainly",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Hausbauer kauft Grundstück für 120.000 Euro: Eigentümer muss an Gemeinde verkaufen",
+       "title_en": "Homebuilder buys plot for 120,000 euros: owner must sell to municipality",
+       "url": "https://www.agrarheute.com/land-leben/hausbauer-kauft-grundstueck-fuer-120000-euro-gemeinde-nimmt-baugrundstueck-weg-644752",
+       "published_at": "2026-12-25T13:02:38+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "medium",
+       "evidence": [
+        "Der Kaufpreis beträgt 120.000 Euro"
+       ],
+       "rationale": "Plain report of a property purchase and pre-emption right, not about food.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/land-leben/hausbauer-kauft-grundstueck-fuer-120000-euro-gemeinde-nimmt-baugrundstueck-weg-644752",
+    "title": "Homebuilder buys plot for 120,000 euros: owner must sell to municipality",
+    "official": false
+   },
+   "items": 2,
+   "entities": [
+    "Gemeinde",
+    "Germany"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-92015cb1d3",
+   "rank": 9,
+   "momentum": 0.2445,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agrarheute reports on expected diesel and petrol prices in Germany for 2027, noting little change in the national average.",
+   "track": "economic",
+   "summary": {
+    "headline": "Agrarheute reports on expected diesel and petrol prices in Germany for 2027, noting little change in the national average.",
+    "track": "economic",
+    "coverage": "Only one outlet, the German farm publication agrarheute, covered the story. It reports the price outlook plainly.",
+    "frames": [
+     {
+      "frame": "Report fuel price expectations for 2027 plainly",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Dieselpreise und Benzinpreise steigen 2027: Was Diesel und Benzin 2027 kosten",
+       "title_en": "Diesel and petrol prices rise in 2027: what diesel and petrol cost in 2027",
+       "url": "https://www.agrarheute.com/markt/diesel/dieselpreise-benzinpreise-steigen-2027-diesel-benzin-2027-kosten-644760",
+       "published_at": "2026-12-28T03:00:00+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Dieselpreise und Benzinpreise im bundesweiten Durchschnitt fast nicht verändert"
+       ],
+       "rationale": "Factual weekly fuel price report with no judgment.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/markt/diesel/dieselpreise-benzinpreise-steigen-2027-diesel-benzin-2027-kosten-644760",
+    "title": "Diesel and petrol prices rise in 2027: what diesel and petrol cost in 2027",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Germany"
+   ],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-8f5fdc9e7d",
+   "rank": 10,
+   "momentum": 0.2445,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "BusinessDay reports a crush for food at festive-season distributions, which it links to a worsening cost-of-living crisis.",
+   "track": "economic",
+   "summary": {
+    "headline": "BusinessDay reports a crush for food at festive-season distributions, which it links to a worsening cost-of-living crisis.",
+    "track": "economic",
+    "coverage": "Only one outlet, Nigeria's BusinessDay, covered the story. It frames the food stampede as a sign of worsening living costs.",
+    "frames": [
+     {
+      "frame": "Frame the stampede as a sign of a worsening cost-of-living crisis",
+      "outlets": [
+       "BusinessDay"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "BusinessDay",
+       "country": "NG",
+       "kind": "news",
+       "lang": "en",
+       "title": "Festive food stampede exposes worsening cost-of-living crisis",
+       "title_en": null,
+       "url": "https://businessday.ng/news-2/article/festive-food-stampede-exposes-worsening-cost-of-living-crisis",
+       "published_at": "2026-12-28T03:00:08+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Festive food stampede exposes worsening cost-of-living crisis",
+        "over 50 deaths recorded in three states"
+       ],
+       "rationale": "Describes food affordability worsening with deaths, signalling acute distress over food access.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "NG",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "BusinessDay",
+    "url": "https://businessday.ng/news-2/article/festive-food-stampede-exposes-worsening-cost-of-living-crisis",
+    "title": "Festive food stampede exposes worsening cost-of-living crisis",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "India"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-9c0ad0bdd4",
+   "rank": 11,
+   "momentum": 0.2386,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Industry sources say India's move to curb foreign direct investment in tobacco could hurt 6 million growers",
+   "track": "economic",
+   "summary": {
+    "headline": "Industry sources say India's move to curb foreign direct investment in tobacco could hurt 6 million growers",
+    "track": "economic",
+    "coverage": "Only one outlet, The Hindu BusinessLine in India, covered the story. It relays industry sources who warn of harm to tobacco growers.",
+    "frames": [
+     {
+      "frame": "Warn that the investment curb may hurt tobacco growers, citing industry sources",
+      "outlets": [
+       "The Hindu BusinessLine - Agri-Business"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 1,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 1,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "leans critical",
+   "coverage": [
+    {
+     "stance": "-1",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Indian government’s move to curb FDI in tobacco sector may hurt 6 million growers: Industry sources",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-governments-move-to-curb-fdi-in-tobacco-sector-may-hurt-6-million-growers-industry-sources/article71862202.ece",
+       "published_at": "2026-12-28T01:43:00+00:00",
+       "frame": "pro-acceleration",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Indian government’s move to curb FDI in tobacco sector may hurt 6…"
+       ],
+       "rationale": "Warns that curbing FDI could harm growers and seeks easing of rules, a critical stance.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/indian-governments-move-to-curb-fdi-in-tobacco-sector-may-hurt-6-million-growers-industry-sources/article71862202.ece",
+    "title": "Indian government’s move to curb FDI in tobacco sector may hurt 6 million growers: Industry sources",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Andhra Pradesh",
+    "Commerce Ministry",
+    "India",
+    "PMO",
+    "tobacco"
+   ],
+   "terms": [
+    "india"
+   ],
+   "narrative": null
+  },
+  {
+   "id": "s-6938f745ee",
+   "rank": 12,
+   "momentum": 0.2353,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Agrarheute lists changes for German farmers in 2027, including agricultural diesel, old-age pensions and training.",
+   "track": "political",
+   "summary": {
+    "headline": "Agrarheute lists changes for German farmers in 2027, including agricultural diesel, old-age pensions and training.",
+    "track": "political",
+    "coverage": "Only one outlet, the German trade publication agrarheute, covered the story. It presents the changes as a plain overview for farmers.",
+    "frames": [
+     {
+      "frame": "Report the upcoming changes for farmers plainly as a practical overview",
+      "outlets": [
+       "agrarheute"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 0,
+      "-1": 0,
+      "0": 1,
+      "1": 0,
+      "2": 0,
+      "unclear": 0,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 1,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Agrardiesel, Altersrente, Ausbildung: Was sich für Landwirte 2027 ändert",
+       "title_en": "Agricultural Diesel, Old-Age Pension, Training: What Changes for Farmers in 2027",
+       "url": "https://www.agrarheute.com/management/recht/gesetzesaenderungen-2027",
+       "published_at": "2026-12-28T01:00:00+00:00",
+       "frame": "neutral",
+       "track": "political",
+       "confidence": "high",
+       "evidence": [
+        "Was sich für Landwirte 2027 ändert"
+       ],
+       "rationale": "Explainer on regulatory changes for farmers, presented neutrally.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/management/recht/gesetzesaenderungen-2027",
+    "title": "Agricultural Diesel, Old-Age Pension, Training: What Changes for Farmers in 2027",
+    "official": false
+   },
+   "items": 1,
+   "entities": [
+    "Germany"
+   ],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 30.0571,
+  "budget_usd": 30.0,
+  "budget_reached": true
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 37,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+    "first": "2026-12-12",
+    "last": "2026-12-27",
+    "days": 16,
+    "covered": 13,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 14,
+    "countries": 11,
+    "mean": -1.11,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 10,
+     "-1": 11,
+     "0": 5,
+     "1": 1,
+     "2": 0,
+     "unclear": 6,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+    "first": "2026-12-14",
+    "last": "2026-12-27",
+    "days": 14,
+    "covered": 13,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.04,
+    "first_mean": 0.11,
+    "last_mean": -0.25,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 15,
+     "0": 16,
+     "1": 17,
+     "2": 2,
+     "unclear": 5,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     }
+    ]
+   },
+   {
+    "id": "s-f74451c933",
+    "headline": "Maize prices in Ghana's Sissala area fell from GH¢600 to GH¢180 as farmers called for a Grains Board.",
+    "first": "2026-12-21",
+    "last": "2026-12-27",
+    "days": 7,
+    "covered": 5,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 2,
+    "countries": 2,
+    "mean": -0.2,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 0,
+     "0": 9,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     }
+    ]
+   },
+   {
+    "id": "s-3015214c8a",
+    "headline": "Dairy Throwback: A look inside Macroom’s buffalo farm",
+    "first": "2026-12-24",
+    "last": "2026-12-27",
+    "days": 4,
+    "covered": 4,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 1,
+    "countries": 1,
+    "mean": 0.0,
+    "first_mean": null,
+    "last_mean": null,
+    "trend": null,
+    "desk": "food",
+    "stance": {
+     "-2": 0,
+     "-1": 0,
+     "0": 5,
+     "1": 0,
+     "2": 0,
+     "unclear": 0,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-14",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 218.56,
+    "change_pct": 4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     },
+     {
+      "date": "2026-12-14",
+      "value": 218.56
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 381.7,
+    "change_pct": -6.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     },
+     {
+      "date": "2026-12-14",
+      "value": 381.7
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 365.38,
+    "change_pct": 2.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     },
+     {
+      "date": "2026-12-14",
+      "value": 365.38
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.18,
+   "technical": -0.04,
+   "political": 0.0,
+   "economic": -0.31
+  },
+  "words": "leaning critical",
+  "days": 1,
+  "latest": "2026-12-28",
+  "outlets": 10,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.33,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "leaning critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-28",
+  "at": "2026-12-29T05:41:04+00:00"
+ }
+}
