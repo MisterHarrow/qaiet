@@ -1,0 +1,2706 @@
+{
+ "generated_at": "2026-12-30T05:41:15+00:00",
+ "desk": "food",
+ "period": {
+  "key": "day",
+  "label": "24 hours",
+  "hours": 24
+ },
+ "data_since": null,
+ "weather": "Farm Progress reported Brazil's crop risks could lift US corn and soybean prices in early 2027, while Rabobank expects a 48-cent-per-kilogram milk price for farmers in 2027.",
+ "terms": [],
+ "stories": [
+  {
+   "id": "s-f74451c933",
+   "rank": 1,
+   "momentum": 0.3066,
+   "features": {
+    "outlets": 2,
+    "countries": 2,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Maize prices in Ghana's Sissala area fell from GH¢600 to GH¢180 as farmers called for a Grains Board.",
+   "track": "economic",
+   "summary": {
+    "headline": "Maize prices in Ghana's Sissala area fell from GH¢600 to GH¢180 as farmers called for a Grains Board.",
+    "track": "economic",
+    "coverage": "Two outlets covered separate events. Brazil's Globo Rural reported grain futures rising in Chicago in a plain market note. Ghana's MyJoyOnline reported a local maize price collapse and farmers' demands.",
+    "frames": [
+     {
+      "frame": "Stress a sharp maize price crash and farmers' demand for a Grains Board",
+      "outlets": [
+       "MyJoyOnline"
+      ]
+     },
+     {
+      "frame": "Report Chicago grain futures rising at the open",
+      "outlets": [
+       "Globo Rural"
+      ]
+     }
+    ],
+    "builders": null,
+    "basis": {
+     "news_prompt": "news_label_food_v1",
+     "stance": {
+      "-2": 1,
+      "-1": 0,
+      "0": 9,
+      "1": 0,
+      "2": 0,
+      "unclear": 1,
+      "unlabeled": 0
+     }
+    }
+   },
+   "outlets": 2,
+   "countries": 2,
+   "stance": {
+    "-2": 1,
+    "-1": 1,
+    "0": 12,
+    "1": 0,
+    "2": 0,
+    "unclear": 1,
+    "unlabeled": 3
+   },
+   "stance_outlets": {
+    "-2": 1,
+    "-1": 0,
+    "0": 2,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 0
+   },
+   "stance_summary": "mostly neutral",
+   "coverage": [
+    {
+     "stance": "-2",
+     "items": [
+      {
+       "outlet": "MyJoyOnline",
+       "country": "GH",
+       "kind": "news",
+       "lang": "en",
+       "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
+       "title_en": null,
+       "url": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board",
+       "published_at": "2026-12-27T03:17:00+00:00",
+       "frame": "shortage",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Maize price crashes from GH¢600 to GH¢180",
+        "protect farmers from falling cereal prices"
+       ],
+       "rationale": "Sharp maize price collapse hurting farmers, with calls for market protection.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "GH",
+       1
+      ]
+     ]
+    },
+    {
+     "stance": "0",
+     "items": [
+      {
+       "outlet": "Globo Rural",
+       "country": "BR",
+       "kind": "news",
+       "lang": "pt",
+       "title": "Soja, milho e trigo sobem na abertura dos negócios em Chicago",
+       "title_en": "Soybeans, Corn and Wheat Rise at the Open of Trading in Chicago",
+       "url": "https://globorural.globo.com/cotacoes/noticia/2026/12/soja-milho-e-trigo-sobem-na-abertura-dos-negocios-em-chicago.ghtml",
+       "published_at": "2026-12-21T14:53:11+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Os contratos futuros de grãos operavam em alta"
+       ],
+       "rationale": "Routine daily market reporting of grain futures.",
+       "llm_opt_out": false
+      },
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Marché des oléagineux du 24 et 25 décembre 2026 : Les prix du soja et du colza ont cédé du terrain avant Noël, tandis que les huiles végétales se sont raffermies",
+       "title_en": "Oilseed market of December 24 and 25, 2026: soybean and rapeseed prices fell before Christmas, while vegetable oils firmed",
+       "url": "https://www.reussir.fr/articles/marche-des-oleagineux-du-24-et-25-decembre-2026-les-prix-du-soja-et-du-colza-ont-cede-du",
+       "published_at": "2026-12-28T07:14:07+00:00",
+       "frame": "neutral",
+       "track": "economic",
+       "confidence": "high",
+       "evidence": [
+        "Les prix du soja et du colza ont cédé du terrain"
+       ],
+       "rationale": "Routine market report of price movements.",
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "BR",
+       1
+      ],
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "MyJoyOnline",
+    "url": "https://www.myjoyonline.com/maize-price-crashes-from-gh%c2%a2600-to-gh%c2%a2180-as-sissala-farmers-demand-grains-board",
+    "title": "Maize price crashes from GH¢600 to GH¢180 as Sissala farmers demand Grains Board",
+    "official": false
+   },
+   "items": 18,
+   "entities": [
+    "Agrinvest",
+    "Bolsa de Chicago",
+    "Brasil",
+    "Cepea/Esalq",
+    "Chicago",
+    "China",
+    "Estados Unidos",
+    "Ghana",
+    "Granar",
+    "La Dépêche",
+    "Nova York",
+    "Paranaguá",
+    "Royal Rural",
+    "Sissala",
+    "Sissala Grains Board",
+    "Upper West Region",
+    "algodão",
+    "açúcar",
+    "bolsa de Chicago",
+    "café arábica",
+    "milho",
+    "soja",
+    "trigo"
+   ],
+   "terms": [],
+   "narrative": {
+    "id": "s-f74451c933",
+    "days": 9,
+    "first": "2026-12-21",
+    "last": "2026-12-29",
+    "outlets": 3,
+    "ongoing": true,
+    "timeline": [
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     }
+    ],
+    "stance": {
+     "-2": 1,
+     "-1": 1,
+     "0": 12,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 3
+    },
+    "mean": -0.21
+   }
+  },
+  {
+   "id": "s-5e4bb283fa",
+   "rank": 2,
+   "momentum": 0.2138,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Limousine : Deux nouveaux indicateurs génomiques sur la qualité des sabots",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Limousine : Deux nouveaux indicateurs génomiques sur la qualité des sabots",
+       "title_en": null,
+       "url": "https://www.reussir.fr/articles/limousine-deux-nouveaux-indicateurs-genomiques-sur-la-qualite-des-sabots",
+       "published_at": "2026-12-30T04:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/limousine-deux-nouveaux-indicateurs-genomiques-sur-la-qualite-des-sabots",
+    "title": "Limousine : Deux nouveaux indicateurs génomiques sur la qualité des sabots",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-431eb3c784",
+   "rank": 3,
+   "momentum": 0.2138,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Kverneland – Moins d’usure et de consommation de GNR avec la herse rotative Rotago",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "Réussir",
+       "country": "FR",
+       "kind": "news",
+       "lang": "fr",
+       "title": "Kverneland – Moins d’usure et de consommation de GNR avec la herse rotative Rotago",
+       "title_en": null,
+       "url": "https://www.reussir.fr/articles/kverneland-moins-dusure-et-de-consommation-de-gnr-avec-la-herse-rotative-rotago",
+       "published_at": "2026-12-30T04:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "FR",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Réussir",
+    "url": "https://www.reussir.fr/articles/kverneland-moins-dusure-et-de-consommation-de-gnr-avec-la-herse-rotative-rotago",
+    "title": "Kverneland – Moins d’usure et de consommation de GNR avec la herse rotative Rotago",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-33f28584ef",
+   "rank": 4,
+   "momentum": 0.2138,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Oldtimer-Traktor steckt bis zur Hälfte im Schlamm – Schweizer wagen Trip auf Route 66",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Oldtimer-Traktor steckt bis zur Hälfte im Schlamm – Schweizer wagen Trip auf Route 66",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/technik/traktoren/oldtimer-traktor-steckt-haelfte-schlamm-schweizer-wagen-trip-route-66-644720",
+       "published_at": "2026-12-30T04:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/technik/traktoren/oldtimer-traktor-steckt-haelfte-schlamm-schweizer-wagen-trip-route-66-644720",
+    "title": "Oldtimer-Traktor steckt bis zur Hälfte im Schlamm – Schweizer wagen Trip auf Route 66",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-30e8488c07",
+   "rank": 5,
+   "momentum": 0.2123,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "The Hindu BusinessLine - Agri-Business",
+       "country": "IN",
+       "kind": "news",
+       "lang": "en",
+       "title": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+       "title_en": null,
+       "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
+       "published_at": "2026-12-30T03:38:09+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "IN",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "The Hindu BusinessLine - Agri-Business",
+    "url": "https://www.thehindubusinessline.com/economy/agri-business/telanganas-water-crisis-forces-govt-to-prioritise-drinking-needs-alternative-crops/article71869197.ece",
+    "title": "Telangana’s water crisis forces govt to prioritise drinking needs, alternative crops",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-ed615b8ffe",
+   "rank": 6,
+   "momentum": 0.2097,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Landwirt soll 67.000 Euro zahlen - an Bahnbetreiber: Rind ist vor einen Zug gelaufen",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Landwirt soll 67.000 Euro zahlen - an Bahnbetreiber: Rind ist vor einen Zug gelaufen",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/management/recht/landwirt-67000-euro-zahlen-bahnbetreiber-rind-zug-gelaufen-644801",
+       "published_at": "2026-12-30T03:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/management/recht/landwirt-67000-euro-zahlen-bahnbetreiber-rind-zug-gelaufen-644801",
+    "title": "Landwirt soll 67.000 Euro zahlen - an Bahnbetreiber: Rind ist vor einen Zug gelaufen",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-e2d7a50b9c",
+   "rank": 7,
+   "momentum": 0.2097,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Kiwifruit can pay, but start-up costs demand deep pockets",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "Farmer's Weekly (South Africa)",
+       "country": "ZA",
+       "kind": "news",
+       "lang": "en",
+       "title": "Kiwifruit can pay, but start-up costs demand deep pockets",
+       "title_en": null,
+       "url": "https://www.farmersweekly.co.za/crops/fruit-and-nuts/kiwifruit-can-pay-but-start-up-costs-demand-deep-pockets",
+       "published_at": "2026-12-30T03:00:29+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "ZA",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "Farmer's Weekly (South Africa)",
+    "url": "https://www.farmersweekly.co.za/crops/fruit-and-nuts/kiwifruit-can-pay-but-start-up-costs-demand-deep-pockets",
+    "title": "Kiwifruit can pay, but start-up costs demand deep pockets",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-5884cd59c8",
+   "rank": 8,
+   "momentum": 0.2097,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Ehepaar wohnt dauerhaft im Wohnwagen - Baubehörde verbietet jede Wohnnutzung",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Ehepaar wohnt dauerhaft im Wohnwagen - Baubehörde verbietet jede Wohnnutzung",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/land-leben/ehepaar-wohnt-dauerhaft-wohnwagen-baubehoerde-verbietet-wohnnutzung-644802",
+       "published_at": "2026-12-30T03:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/land-leben/ehepaar-wohnt-dauerhaft-wohnwagen-baubehoerde-verbietet-wohnnutzung-644802",
+    "title": "Ehepaar wohnt dauerhaft im Wohnwagen - Baubehörde verbietet jede Wohnnutzung",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-4535702e88",
+   "rank": 9,
+   "momentum": 0.2057,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Kleinwindrad für den Garten: Neues Windrad erzeugt schon bei wenig Wind Strom",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Kleinwindrad für den Garten: Neues Windrad erzeugt schon bei wenig Wind Strom",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/energie/kleinwindrad-fuer-garten-neues-windrad-erzeugt-schon-wenig-wind-strom-644713",
+       "published_at": "2026-12-30T02:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/energie/kleinwindrad-fuer-garten-neues-windrad-erzeugt-schon-wenig-wind-strom-644713",
+    "title": "Kleinwindrad für den Garten: Neues Windrad erzeugt schon bei wenig Wind Strom",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-cc1f86f34f",
+   "rank": 10,
+   "momentum": 0.2022,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Mit Knoblauch frisch vom Feld: Dieser Landwirte macht den Neben- zum Haupterwerb",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Mit Knoblauch frisch vom Feld: Dieser Landwirte macht den Neben- zum Haupterwerb",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/pflanze/getreide/knoblauch-frisch-feld-landwirte-macht-neben-haupterwerb-644468",
+       "published_at": "2026-12-30T01:07:01+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/pflanze/getreide/knoblauch-frisch-feld-landwirte-macht-neben-haupterwerb-644468",
+    "title": "Mit Knoblauch frisch vom Feld: Dieser Landwirte macht den Neben- zum Haupterwerb",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-f93dffbe41",
+   "rank": 11,
+   "momentum": 0.202,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "Landwirt: Wenn der schönste Beruf der Welt keine Empfehlung mehr ist",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "Landwirt: Wenn der schönste Beruf der Welt keine Empfehlung mehr ist",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/management/betriebsfuehrung/landwirt-schoenste-beruf-welt-keine-empfehlung-mehr-644567",
+       "published_at": "2026-12-30T01:03:58+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/management/betriebsfuehrung/landwirt-schoenste-beruf-welt-keine-empfehlung-mehr-644567",
+    "title": "Landwirt: Wenn der schönste Beruf der Welt keine Empfehlung mehr ist",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  },
+  {
+   "id": "s-abfce4ace5",
+   "rank": 12,
+   "momentum": 0.2018,
+   "features": {
+    "outlets": 1,
+    "countries": 1,
+    "hn_points": 0.0,
+    "star_velocity": 0.0,
+    "hf_trending": 0.0,
+    "social": 0.0,
+    "aggregators": 0,
+    "digests": 0
+   },
+   "headline": "„Du musst gehen können, wenn du gehen willst“ - das finanzielle Leid der Landwirtin",
+   "track": null,
+   "summary": null,
+   "outlets": 1,
+   "countries": 1,
+   "stance": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_outlets": {
+    "-2": 0,
+    "-1": 0,
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "unclear": 0,
+    "unlabeled": 1
+   },
+   "stance_summary": null,
+   "coverage": [
+    {
+     "stance": "unlabeled",
+     "items": [
+      {
+       "outlet": "agrarheute",
+       "country": "DE",
+       "kind": "news",
+       "lang": "de",
+       "title": "„Du musst gehen können, wenn du gehen willst“ - das finanzielle Leid der Landwirtin",
+       "title_en": null,
+       "url": "https://www.agrarheute.com/management/betriebsfuehrung/gehen-koennen-gehen-willst-finanzielle-leid-landwirtin-644776",
+       "published_at": "2026-12-30T01:00:00+00:00",
+       "frame": null,
+       "track": null,
+       "confidence": null,
+       "evidence": [],
+       "rationale": null,
+       "llm_opt_out": false
+      }
+     ],
+     "countries": [
+      [
+       "DE",
+       1
+      ]
+     ]
+    }
+   ],
+   "builders": {
+    "hn": [],
+    "repos": [],
+    "models": [],
+    "papers": [],
+    "social": 0,
+    "official": [],
+    "digests": [],
+    "posts": [],
+    "digest_links": {},
+    "x": [],
+    "reddit": [],
+    "via": [],
+    "via_links": {}
+   },
+   "builders_line": "",
+   "source": {
+    "outlet": "agrarheute",
+    "url": "https://www.agrarheute.com/management/betriebsfuehrung/gehen-koennen-gehen-willst-finanzielle-leid-landwirtin-644776",
+    "title": "„Du musst gehen können, wenn du gehen willst“ - das finanzielle Leid der Landwirtin",
+    "official": false
+   },
+   "items": 1,
+   "entities": [],
+   "terms": [],
+   "narrative": null
+  }
+ ],
+ "rising": [],
+ "rising_groups": [],
+ "llm": {
+  "month_spend_usd": 30.8839,
+  "budget_usd": 30.0,
+  "budget_reached": true
+ },
+ "narratives": {
+  "min_days": 4,
+  "total": 37,
+  "items": [
+   {
+    "id": "s-e8c55f5c07",
+    "headline": "A strong El Niño is affecting farming, food supplies and markets worldwide, according to outlets reporting from December 12 to 21.",
+    "first": "2026-12-12",
+    "last": "2026-12-29",
+    "days": 18,
+    "covered": 14,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 15,
+    "countries": 12,
+    "mean": -1.11,
+    "first_mean": -0.43,
+    "last_mean": -1.5,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 10,
+     "-1": 11,
+     "0": 5,
+     "1": 1,
+     "2": 0,
+     "unclear": 7,
+     "unlabeled": 0
+    },
+    "timeline": [
+     {
+      "date": "2026-12-12",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-13",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-14",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.43
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 5,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 3,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.5
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-28",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-60e8ae6be5",
+    "headline": "Farm Progress reported on December 16 that Brazil's crop risks could lift US corn and soybean prices in early 2027.",
+    "first": "2026-12-14",
+    "last": "2026-12-29",
+    "days": 16,
+    "covered": 15,
+    "streak": 9,
+    "ongoing": true,
+    "outlets": 4,
+    "countries": 2,
+    "mean": 0.04,
+    "first_mean": 0.11,
+    "last_mean": -0.25,
+    "trend": "turned more critical",
+    "desk": "food",
+    "stance": {
+     "-2": 2,
+     "-1": 15,
+     "0": 16,
+     "1": 17,
+     "2": 2,
+     "unclear": 8,
+     "unlabeled": 9
+    },
+    "timeline": [
+     {
+      "date": "2026-12-14",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-15",
+      "quiet": false,
+      "outlets": 3,
+      "mean": 0.11
+     },
+     {
+      "date": "2026-12-16",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.75
+     },
+     {
+      "date": "2026-12-17",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.4
+     },
+     {
+      "date": "2026-12-18",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.67
+     },
+     {
+      "date": "2026-12-19",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-20",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -0.5
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -1.0
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 2,
+      "mean": 0.5
+     },
+     {
+      "date": "2026-12-28",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     },
+     {
+      "date": "2026-12-29",
+      "quiet": false,
+      "outlets": 1,
+      "mean": null
+     }
+    ]
+   },
+   {
+    "id": "s-f74451c933",
+    "headline": "Maize prices in Ghana's Sissala area fell from GH¢600 to GH¢180 as farmers called for a Grains Board.",
+    "first": "2026-12-21",
+    "last": "2026-12-29",
+    "days": 9,
+    "covered": 7,
+    "streak": 4,
+    "ongoing": true,
+    "outlets": 3,
+    "countries": 3,
+    "mean": -0.21,
+    "first_mean": 0.0,
+    "last_mean": -0.25,
+    "trend": "held steady",
+    "desk": "food",
+    "stance": {
+     "-2": 1,
+     "-1": 1,
+     "0": 12,
+     "1": 0,
+     "2": 0,
+     "unclear": 1,
+     "unlabeled": 3
+    },
+    "timeline": [
+     {
+      "date": "2026-12-21",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-22",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-23",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-24",
+      "quiet": false,
+      "outlets": 1,
+      "mean": 0.0
+     },
+     {
+      "date": "2026-12-25",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-26",
+      "quiet": true,
+      "outlets": 0,
+      "mean": null
+     },
+     {
+      "date": "2026-12-27",
+      "quiet": false,
+      "outlets": 1,
+      "mean": -2.0
+     },
+     {
+      "date": "2026-12-28",
+      "quiet": false,
+      "outlets": 2,
+      "mean": -0.25
+     },
+     {
+      "date": "2026-12-29",
+      "quiet": false,
+      "outlets": 2,
+      "mean": null
+     }
+    ]
+   }
+  ],
+  "since": "2026-11-24"
+ },
+ "gap": {},
+ "food_data": {
+  "kind": "farm_prices",
+  "week": "2026-12-14",
+  "source": "European Commission",
+  "url": "https://agridata.ec.europa.eu/extensions/DataPortal/prices.html",
+  "license": "CC BY 4.0",
+  "points": 12,
+  "figures": [
+   {
+    "kind": "cereal",
+    "label": "Milling wheat",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 218.56,
+    "change_pct": 4.5,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 213.66
+     },
+     {
+      "date": "2026-10-05",
+      "value": 208.93
+     },
+     {
+      "date": "2026-10-12",
+      "value": 218.21
+     },
+     {
+      "date": "2026-10-19",
+      "value": 220.93
+     },
+     {
+      "date": "2026-10-26",
+      "value": 219.17
+     },
+     {
+      "date": "2026-11-02",
+      "value": 204.5
+     },
+     {
+      "date": "2026-11-09",
+      "value": 210.54
+     },
+     {
+      "date": "2026-11-16",
+      "value": 209.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 211.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 218.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 218.43
+     },
+     {
+      "date": "2026-12-14",
+      "value": 218.56
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed maize",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 213.6,
+    "change_pct": 1.8,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 222.82
+     },
+     {
+      "date": "2026-09-28",
+      "value": 220.77
+     },
+     {
+      "date": "2026-10-05",
+      "value": 221.96
+     },
+     {
+      "date": "2026-10-12",
+      "value": 219.12
+     },
+     {
+      "date": "2026-10-19",
+      "value": 221.52
+     },
+     {
+      "date": "2026-10-26",
+      "value": 213.87
+     },
+     {
+      "date": "2026-11-02",
+      "value": 214.69
+     },
+     {
+      "date": "2026-11-09",
+      "value": 209.91
+     },
+     {
+      "date": "2026-11-16",
+      "value": 224.78
+     },
+     {
+      "date": "2026-11-23",
+      "value": 205.23
+     },
+     {
+      "date": "2026-11-30",
+      "value": 211.08
+     },
+     {
+      "date": "2026-12-07",
+      "value": 213.6
+     }
+    ]
+   },
+   {
+    "kind": "cereal",
+    "label": "Feed barley",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-12-07",
+    "monthly": false,
+    "value": 189.73,
+    "change_pct": 2.9,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-21",
+      "value": 180.98
+     },
+     {
+      "date": "2026-09-28",
+      "value": 181.63
+     },
+     {
+      "date": "2026-10-05",
+      "value": 180.09
+     },
+     {
+      "date": "2026-10-12",
+      "value": 170.67
+     },
+     {
+      "date": "2026-10-19",
+      "value": 180.72
+     },
+     {
+      "date": "2026-10-26",
+      "value": 175.86
+     },
+     {
+      "date": "2026-11-02",
+      "value": 164.31
+     },
+     {
+      "date": "2026-11-09",
+      "value": 184.38
+     },
+     {
+      "date": "2026-11-16",
+      "value": 179.19
+     },
+     {
+      "date": "2026-11-23",
+      "value": 187.09
+     },
+     {
+      "date": "2026-11-30",
+      "value": 184.32
+     },
+     {
+      "date": "2026-12-07",
+      "value": 189.73
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Butter",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 381.7,
+    "change_pct": -6.4,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 412.54
+     },
+     {
+      "date": "2026-10-05",
+      "value": 414.03
+     },
+     {
+      "date": "2026-10-12",
+      "value": 398.53
+     },
+     {
+      "date": "2026-10-19",
+      "value": 406.0
+     },
+     {
+      "date": "2026-10-26",
+      "value": 395.69
+     },
+     {
+      "date": "2026-11-02",
+      "value": 405.49
+     },
+     {
+      "date": "2026-11-09",
+      "value": 407.14
+     },
+     {
+      "date": "2026-11-16",
+      "value": 407.68
+     },
+     {
+      "date": "2026-11-23",
+      "value": 400.79
+     },
+     {
+      "date": "2026-11-30",
+      "value": 383.78
+     },
+     {
+      "date": "2026-12-07",
+      "value": 388.91
+     },
+     {
+      "date": "2026-12-14",
+      "value": 381.7
+     }
+    ]
+   },
+   {
+    "kind": "dairy",
+    "label": "Skimmed milk powder",
+    "unit": "€/100 kg",
+    "unit_words": "€ per 100 kg",
+    "period": "2026-12-14",
+    "monthly": false,
+    "value": 365.38,
+    "change_pct": 2.0,
+    "change_over": "4 wk",
+    "series": [
+     {
+      "date": "2026-09-28",
+      "value": 320.59
+     },
+     {
+      "date": "2026-10-05",
+      "value": 325.33
+     },
+     {
+      "date": "2026-10-12",
+      "value": 330.57
+     },
+     {
+      "date": "2026-10-19",
+      "value": 340.04
+     },
+     {
+      "date": "2026-10-26",
+      "value": 341.57
+     },
+     {
+      "date": "2026-11-02",
+      "value": 351.99
+     },
+     {
+      "date": "2026-11-09",
+      "value": 352.52
+     },
+     {
+      "date": "2026-11-16",
+      "value": 358.05
+     },
+     {
+      "date": "2026-11-23",
+      "value": 364.6
+     },
+     {
+      "date": "2026-11-30",
+      "value": 365.23
+     },
+     {
+      "date": "2026-12-07",
+      "value": 361.33
+     },
+     {
+      "date": "2026-12-14",
+      "value": 365.38
+     }
+    ]
+   },
+   {
+    "kind": "fertiliser",
+    "label": "Nitrogen fertiliser",
+    "unit": "€/t",
+    "unit_words": "€ per tonne",
+    "period": "2026-11-01",
+    "monthly": true,
+    "value": 504.0,
+    "change_pct": 2.9,
+    "change_over": "1 mo",
+    "series": [
+     {
+      "date": "2025-12-01",
+      "value": 398.0
+     },
+     {
+      "date": "2026-01-01",
+      "value": 405.0
+     },
+     {
+      "date": "2026-02-01",
+      "value": 414.0
+     },
+     {
+      "date": "2026-03-01",
+      "value": 515.0
+     },
+     {
+      "date": "2026-04-01",
+      "value": 552.0
+     },
+     {
+      "date": "2026-05-01",
+      "value": 538.0
+     },
+     {
+      "date": "2026-06-01",
+      "value": 481.0
+     },
+     {
+      "date": "2026-07-01",
+      "value": 447.0
+     },
+     {
+      "date": "2026-08-01",
+      "value": 453.0
+     },
+     {
+      "date": "2026-09-01",
+      "value": 470.0
+     },
+     {
+      "date": "2026-10-01",
+      "value": 490.0
+     },
+     {
+      "date": "2026-11-01",
+      "value": 504.0
+     }
+    ]
+   }
+  ]
+ },
+ "sentiment": {
+  "values": {
+   "all": -0.07,
+   "technical": 0.33,
+   "political": 0.25,
+   "economic": -0.5
+  },
+  "words": "neutral",
+  "days": 1,
+  "latest": "2026-12-29",
+  "outlets": 10,
+  "places": {
+   "North America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Latin America": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Europe": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Middle East": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Africa": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "East Asia": {
+    "values": {
+     "all": 0.67,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "positive",
+    "days": 1
+   },
+   "South Asia": {
+    "values": {
+     "all": -0.5,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "critical",
+    "days": 1
+   },
+   "Southeast Asia": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "Oceania": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "US": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MX": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GB": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ES": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IT": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NO": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "DK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "FI": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "UA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "RU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IL": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AE": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "QA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "EG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "GH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ZA": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "CN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "HK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TW": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "JP": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "KR": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "IN": {
+    "values": {
+     "all": 0.0,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": "neutral",
+    "days": 1
+   },
+   "PK": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "BD": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "SG": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "MY": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "TH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "VN": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "ID": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "PH": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "AU": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   },
+   "NZ": {
+    "values": {
+     "all": null,
+     "technical": null,
+     "political": null,
+     "economic": null
+    },
+    "words": null,
+    "days": 0
+   }
+  },
+  "min_outlets": 3
+ },
+ "frozen": {
+  "date": "2026-12-30",
+  "at": "2026-12-31T05:42:15+00:00"
+ }
+}
